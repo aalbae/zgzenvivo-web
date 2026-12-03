@@ -1,0 +1,93 @@
+/* ZGZ en vivo · estilos
+   Tema oscuro (por defecto) y tema claro: variables de color en :root y en [data-theme].
+
+   CÓMO CAMBIAR EL DISEÑO SIN QUE LOS NAVEGADORES ENSEÑEN EL VIEJO:
+   1. Cambia lo que quieras en estilos.css.
+   2. Abre index.html y busca  estilos.css?v=1  (Ctrl + B en el Bloc de notas o Ctrl + F en Visual Studio Code).
+   3. Cambia el 1 por 2. La siguiente vez será 3, y así cada vez.
+   4. Sube la carpeta entera.
+   (Número actual: v=2) */
+
+:root{--bg:#17181d;--ink:#ecebe6;--mut:#9a9ba3;--card:#f1efe8;--cardink:#16161a;--red:#e8402f;--vio:#8c6bff;--line:#2e3038;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#e4e2dc;--ink:#16161a;--mut:#5b5c64;--card:#fbfaf6;--line:#c9c7bf;color-scheme:light}}
+:root[data-theme="light"]{--bg:#e4e2dc;--ink:#16161a;--mut:#5b5c64;--card:#fbfaf6;--line:#c9c7bf;color-scheme:light}
+:root[data-theme="dark"]{--bg:#17181d;--ink:#ecebe6;--mut:#9a9ba3;--card:#f1efe8;--line:#2e3038;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+body>header{padding:28px 20px 8px;max-width:1100px;margin:auto}
+.headrow{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.dime{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;margin-top:4px;margin-right:40px}
+.dime .dm{font:400 13px/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--ink);display:flex;flex-direction:column;align-items:center}
+.dime .dm.t{transform:rotate(-3deg)}.dime .dm.b{transform:rotate(2deg)}
+.dime .dm svg{width:30px;height:26px;color:var(--red);display:block}
+.op-link{display:inline-block;padding:3px 9px 2px;background:var(--red);border:2px solid var(--ink);color:#fff;text-decoration:none;font:400 15px/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.08em;border-radius:2px;transform:rotate(-4deg);box-shadow:3px 3px 0 var(--vio);text-shadow:1px 1px 0 #000;transition:transform .15s,box-shadow .15s}
+.op-link:hover{transform:rotate(3deg) scale(1.08);box-shadow:4px 4px 0 var(--vio)}
+.op-link:active{transform:rotate(0) scale(.96);box-shadow:2px 2px 0 var(--vio)}
+.up{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;justify-content:center;width:54px;height:54px;background:var(--red);color:#fff;border:3px solid var(--ink);border-radius:2px;text-decoration:none;font:400 13px/1 Anton,Impact,sans-serif;letter-spacing:.06em;flex-direction:column;box-shadow:4px 4px 0 var(--vio);transform:rotate(-4deg);opacity:0;pointer-events:none;transition:opacity .25s,transform .15s}
+.up svg{width:22px;height:22px}
+.up.on{opacity:1;pointer-events:auto}
+.up:hover{transform:rotate(3deg) scale(1.08)}
+@media(max-width:520px){.headrow{gap:8px}.dime{margin-right:12px}.dime .dm{font-size:10.5px}.dime .dm svg{width:22px;height:18px}.op-link{font-size:11px;padding:3px 7px 2px;box-shadow:2px 2px 0 var(--vio)}h1{font-size:clamp(48px,12vw,68px)}}
+h1{font:400 clamp(56px,13vw,132px)/.88 Anton,Impact,sans-serif;margin:0;text-transform:uppercase;letter-spacing:.01em}
+h1 .by{font:400 clamp(14px,2.6vw,22px)/1 Anton,Impact,sans-serif;white-space:nowrap;display:inline-block;letter-spacing:.12em;margin-left:.6em;vertical-align:baseline;opacity:.85}
+h1 span{display:inline-block;background:var(--red);color:#fff;padding:0 .12em;transform:rotate(-2deg)}
+.sub{color:var(--mut);max-width:52ch;margin:14px 0 0}
+nav{max-width:1100px;margin:18px auto 0;padding:0 20px;display:flex;gap:8px;flex-wrap:wrap}
+nav button,.chip,.btn{font:600 14px "IBM Plex Sans",sans-serif;border:2px solid var(--ink);background:transparent;color:var(--ink);padding:8px 14px;border-radius:2px;cursor:pointer}
+nav button[aria-selected=true],.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--vio);outline-offset:2px}
+main{max-width:1100px;margin:auto;padding:20px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+input,select{font:inherit;background:var(--bg);color:var(--ink);border:2px solid var(--line);padding:8px 10px;border-radius:2px;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.flyer{background:var(--card);color:var(--cardink);padding:16px 16px 14px;position:relative;box-shadow:5px 5px 0 var(--vio);border-radius:1px}
+.flyer:nth-child(odd){transform:rotate(-.6deg)}.flyer:nth-child(even){transform:rotate(.5deg);box-shadow:5px 5px 0 var(--red)}
+.date{font:400 44px/1 Anton,Impact,sans-serif;text-transform:uppercase}
+.date small{display:block;font:600 13px "IBM Plex Sans",sans-serif;color:#5b5c64;letter-spacing:.04em}
+.flyer h3{font:400 26px/1.05 Anton,Impact,sans-serif;margin:10px 0 2px;text-transform:uppercase}
+.flyer h3 .gratis{font:600 .5em 'IBM Plex Sans',sans-serif;text-transform:lowercase;letter-spacing:.02em;vertical-align:middle;white-space:nowrap}
+.flyer h3 .nota{font-size:.8em;margin-right:.25em;display:inline-block;transform:rotate(-8deg)}
+.venue{font-weight:600}.meta{color:#55565e;font-size:14px}
+.flyer p{margin:0}.date{display:block}search{display:block}form .acc,form .h-captcha,form .hp{margin:0}
+.tag{display:inline-block;font-size:12px;font-weight:600;border:1.5px solid currentColor;padding:1px 7px;margin:8px 4px 0 0;border-radius:2px}
+.ex{color:var(--red)}
+.dhead{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.dhead .date{flex:0 0 auto}
+.est{flex:0 1 auto;min-width:0;margin-top:6px;white-space:nowrap;overflow:hidden;
+  font:400 11.5px/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.05em;
+  background:rgba(240,228,184,.7);color:#3a3426;padding:4px 8px 3px;
+  transform:rotate(3deg);clip-path:polygon(3% 0,97% 4%,100% 50%,96% 100%,2% 96%,0 45%)}
+.flyer:nth-child(even) .est{transform:rotate(-2.5deg)}
+.est.pend{background:transparent;color:#777;box-shadow:none;outline:2px dashed #aaa;outline-offset:-2px;font-size:13px;transform:none}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;font-size:14px}
+.links a{color:var(--cardink);font-weight:600}
+.x{position:absolute;top:6px;right:8px;background:none;border:0;font-size:20px;cursor:pointer;color:#777}
+.empty{color:var(--mut);padding:30px 0}
+dialog{background:var(--bg);color:var(--ink);border:2px solid var(--ink);max-width:420px;width:92vw;padding:20px}
+dialog::backdrop{background:#000a}
+form{display:grid;gap:10px}label{display:grid;gap:3px;font-size:14px;font-weight:600}
+.feeds h2{font:400 28px Anton,Impact,sans-serif;text-transform:uppercase;margin:26px 0 8px}
+.feeds ul{list-style:none;margin:0;padding:0;columns:260px;gap:20px}
+.feeds li{padding:5px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+.feeds a{color:var(--ink)}.feeds a:hover{color:var(--red)}
+.tag.nv{background:var(--vio);color:#fff;border-color:var(--vio)}.feeds li{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.feeds li a:first-child{flex:1 1 100%;font-weight:600}.feeds li .chip{padding:3px 9px;font-size:13px}.tools .chip{padding:8px 12px}
+.note{color:var(--mut);font-size:14px;margin-top:24px;max-width:70ch}
+.rssbox{margin:0 0 26px;padding:14px;border:2px dashed var(--line)}
+.rssbox h2{font:400 26px Anton,Impact,sans-serif;text-transform:uppercase;margin:0 0 10px}
+.rssbox .grid{margin-top:10px}.rssbox .snip{font-size:14px;color:#55565e;margin:6px 0}
+.rssbox .row{padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+[hidden]{display:none!important}
+.venue .map{display:inline-flex;vertical-align:-4px;margin-left:4px;transition:transform .2s}.venue .map svg{width:20px;height:20px}.venue .map:hover{transform:translateY(-2px) scale(1.15)}
+#theme{padding:3px 10px;line-height:0;display:inline-flex;align-items:center}#theme svg{width:30px;height:30px;transition:transform .35s}#theme:hover svg{transform:rotate(25deg) scale(1.12)}
+
+
+
+.op{max-width:1100px;margin:30px auto 10px;padding:0 20px}
+.op h2{font:400 30px Anton,Impact,sans-serif;text-transform:uppercase;margin:0 0 6px}
+.op form{display:grid;gap:10px;max-width:560px}
+.op textarea{font:inherit;background:var(--bg);color:var(--ink);border:2px solid var(--line);padding:8px 10px;border-radius:2px;min-height:110px;resize:vertical}
+.op .hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.op .msg{font-size:14px;min-height:1.4em}
+.foot{max-width:1100px;margin:10px auto 40px;padding:0 20px}
+.lic a{color:var(--ink)}

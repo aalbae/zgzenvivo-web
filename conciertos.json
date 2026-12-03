@@ -1,0 +1,465 @@
+{
+ "actualizado": "2026-11-19",
+ "conciertos": [
+  {
+   "date": "2026-11-19",
+   "time": "21:00",
+   "band": "Derobert And The Half Truths",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": "https://www.aragonmusical.com/agenda/derobert-and-the-half-truths/"
+  },
+  {
+   "date": "2026-11-19",
+   "time": "21:00",
+   "band": "Heavenphetamine",
+   "support": "",
+   "venue": "Sala La Lata de Bombillas",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": "https://www.aragonmusical.com/agenda/heavenphetamine/"
+  },
+  {
+   "date": "2026-11-20",
+   "time": "",
+   "band": "GBH",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "city": "Zaragoza",
+   "estilo": "Hardcore",
+   "url": ""
+  },
+  {
+   "date": "2026-11-20",
+   "time": "",
+   "band": "MOJO THUNDER",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "city": "Zaragoza",
+   "estilo": "Rock",
+   "url": ""
+  },
+  {
+   "date": "2026-11-20",
+   "time": "",
+   "band": "TRAGO MORTAL",
+   "support": "ZARRIOS",
+   "venue": "Sala Utopia",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2026-11-20",
+   "time": "20:00",
+   "band": "Motosierras",
+   "support": "Los Zumbidos",
+   "venue": "Sala Creedence",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": "https://www.aragonmusical.com/agenda/motosierras-los-zumbidos/"
+  },
+  {
+   "date": "2026-11-20",
+   "time": "23:00",
+   "band": "Child Of Panoptes",
+   "support": "Post Party Garage Psych!",
+   "venue": "Sala Creedence",
+   "city": "Zaragoza",
+   "estilo": "Stoner / Garage / Psych",
+   "url": "https://www.aragonmusical.com/agenda/child-of-panoptes-post-party-garage-psych/"
+  },
+  {
+   "date": "2026-11-21",
+   "time": "",
+   "band": "PERFECT BLUE",
+   "support": "SIIXS, ASTRAY",
+   "venue": "Sala Utopia",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2026-11-21",
+   "time": "13:00",
+   "band": "Los Polipos",
+   "support": "Solomillo Wellington, Eh, Mertxe!",
+   "venue": "Sala La Lata de Bombillas",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": "https://www.aragonmusical.com/agenda/los-polipos-solomillo-wellington-eh-mertxe/"
+  },
+  {
+   "date": "2026-11-25",
+   "time": "21:00",
+   "band": "Split Dogs",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "city": "Zaragoza",
+   "estilo": "Punk",
+   "url": ""
+  },
+  {
+   "date": "2026-11-27",
+   "time": "",
+   "band": "LIKE A STONE",
+   "support": "",
+   "venue": "Sala Z",
+   "city": "Zaragoza",
+   "estilo": "Rock",
+   "url": ""
+  },
+  {
+   "date": "2026-11-28",
+   "time": "",
+   "band": "KLEEJOSS",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "city": "Zaragoza",
+   "estilo": "Rock",
+   "url": ""
+  },
+  {
+   "date": "2026-11-28",
+   "time": "",
+   "band": "ARMHONY",
+   "support": "AXESTORM",
+   "venue": "Sala Utopia",
+   "city": "Zaragoza",
+   "estilo": "Heavy / Metal",
+   "url": ""
+  },
+  {
+   "date": "2026-11-28",
+   "time": "22:00",
+   "band": "Parquesvr",
+   "support": "",
+   "venue": "Sala Oasis",
+   "city": "Zaragoza",
+   "estilo": "Rock",
+   "url": "https://www.laganzua.net/conciertos/parquesvr-zaragoza-1017897"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "",
+   "band": "EVO",
+   "support": "",
+   "venue": "Sala Utopia",
+   "city": "Zaragoza",
+   "estilo": "Heavy / Metal",
+   "url": ""
+  },
+  {
+   "date": "2026-12-05",
+   "time": "",
+   "band": "WARG",
+   "support": "",
+   "venue": "Sala Utopia",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2026-12-05",
+   "time": "",
+   "band": "ZENITH",
+   "support": "",
+   "venue": "Sala López",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2026-12-06",
+   "time": "20:30",
+   "band": "REBROTE",
+   "support": "",
+   "venue": "Sala Oasis",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2026-12-07",
+   "time": "",
+   "band": "MIKKEY DEE & friends",
+   "support": "NEWTRON",
+   "venue": "Sala Oasis",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2026-12-11",
+   "time": "",
+   "band": "LAS NOVIAS",
+   "support": "",
+   "venue": "Sala Oasis",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "band": "TYRANTS",
+   "support": "",
+   "venue": "Sala Utopia",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2027-01-09",
+   "time": "",
+   "band": "Drugos",
+   "support": "",
+   "venue": "Sala López",
+   "city": "Zaragoza",
+   "estilo": "Rock",
+   "url": "https://www.laganzua.net/conciertos/drugos-zaragoza-1018167"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "",
+   "band": "Los Enemigos",
+   "support": "",
+   "venue": "Sala Oasis",
+   "city": "Zaragoza",
+   "estilo": "Rock",
+   "url": "https://www.laganzua.net/conciertos/los-enemigos-zaragoza-1018169"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "",
+   "band": "Rubén Pozo",
+   "support": "",
+   "venue": "Sala La Lata de Bombillas",
+   "city": "Zaragoza",
+   "estilo": "Rock",
+   "url": "https://www.laganzua.net/conciertos/ruben-pozo-zaragoza-1018134"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "",
+   "band": "EL ALTAR DEL HOLOCAUSTO",
+   "support": "",
+   "venue": "Sala López",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2027-01-30",
+   "time": "",
+   "band": "PÖLVORA",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2027-01-30",
+   "time": "",
+   "band": "SEPULNATION",
+   "support": "",
+   "venue": "Sala Utopia",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2027-01-30",
+   "time": "",
+   "band": "Levitants",
+   "support": "",
+   "venue": "Sala La Lata de Bombillas",
+   "city": "Zaragoza",
+   "estilo": "Post-punk",
+   "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647"
+  },
+  {
+   "date": "2027-02-06",
+   "time": "",
+   "band": "The Steepwater Band",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "city": "Zaragoza",
+   "estilo": "Blues",
+   "url": "https://www.laganzua.net/conciertos/the-steepwater-band-zaragoza-1017664"
+  },
+  {
+   "date": "2027-02-13",
+   "time": "",
+   "band": "STREAMER",
+   "support": "",
+   "venue": "Sala Utopia",
+   "city": "Zaragoza",
+   "estilo": "Heavy / Metal",
+   "url": ""
+  },
+  {
+   "date": "2027-02-18",
+   "time": "",
+   "band": "Rupatrupa",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "city": "Zaragoza",
+   "estilo": "Reggae / Ska",
+   "url": "https://www.laganzua.net/conciertos/rupatrupa-zaragoza-1017489"
+  },
+  {
+   "date": "2027-02-20",
+   "time": "",
+   "band": "LENDAKARIS MUERTOS",
+   "support": "",
+   "venue": "Teatro de las Esquinas",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2027-02-26",
+   "time": "",
+   "band": "BIHOTZA",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "city": "Zaragoza",
+   "estilo": "Punk",
+   "url": ""
+  },
+  {
+   "date": "2027-02-26",
+   "time": "",
+   "band": "Ginebras",
+   "support": "",
+   "venue": "Sala Oasis",
+   "city": "Zaragoza",
+   "estilo": "Punk",
+   "url": "https://www.laganzua.net/conciertos/ginebras-zaragoza-1015980"
+  },
+  {
+   "date": "2027-03-05",
+   "time": "",
+   "band": "TERMINAL VIOLENCE",
+   "support": "RADITY",
+   "venue": "Por confirmar",
+   "city": "Zaragoza",
+   "estilo": "Heavy / Metal",
+   "url": ""
+  },
+  {
+   "date": "2027-03-05",
+   "time": "",
+   "band": "LAURA DSK",
+   "support": "NO KONFORME",
+   "venue": "Sala Roze",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2027-03-06",
+   "time": "20:30",
+   "band": "Anabel Lee",
+   "support": "",
+   "venue": "Sala La Lata de Bombillas",
+   "city": "Zaragoza",
+   "estilo": "Punk",
+   "url": ""
+  },
+  {
+   "date": "2027-03-13",
+   "time": "",
+   "band": "SONS OF AGUIRRE & SCILA",
+   "support": "",
+   "venue": "Sala Oasis",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2027-03-19",
+   "time": "",
+   "band": "SIEMPRE HÉROES",
+   "support": "",
+   "venue": "Sala Multiusos",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2027-03-20",
+   "time": "",
+   "band": "THE CRUEL INTENTIONS",
+   "support": "",
+   "venue": "Por confirmar",
+   "city": "Zaragoza",
+   "estilo": "Heavy / Metal",
+   "url": ""
+  },
+  {
+   "date": "2027-04-22",
+   "time": "",
+   "band": "TALCO",
+   "support": "",
+   "venue": "Sala Oasis",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2027-04-30",
+   "time": "",
+   "band": "Nerve Agent",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "city": "Zaragoza",
+   "estilo": "Punk",
+   "url": ""
+  },
+  {
+   "date": "2027-05-15",
+   "time": "",
+   "band": "Viva Belgrado",
+   "support": "",
+   "venue": "Sala Oasis",
+   "city": "Zaragoza",
+   "estilo": "Punk",
+   "url": ""
+  },
+  {
+   "date": "2027-05-22",
+   "time": "",
+   "band": "STRATOVARIUS",
+   "support": "MAGO DE OZ, OBUS",
+   "venue": "Sala Multiusos",
+   "city": "Zaragoza",
+   "estilo": "",
+   "url": ""
+  },
+  {
+   "date": "2027-09-18",
+   "time": "",
+   "band": "Gotthard",
+   "support": "",
+   "venue": "Sala Multiusos",
+   "city": "Zaragoza",
+   "estilo": "Heavy / Metal",
+   "url": "https://www.laganzua.net/conciertos/gotthard-zaragoza-1017715"
+  },
+  {
+   "date": "2027-11-12",
+   "time": "21:00",
+   "band": "Tierra Santa",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "city": "Zaragoza",
+   "estilo": "Heavy / Metal",
+   "url": ""
+  }
+ ]
+}

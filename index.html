@@ -1,0 +1,1398 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#17181d">
+<script>/* tema: oscuro por defecto; si el visitante eligió otro con el botón, se respeta */try{var t=localStorage.getItem('zgz_tema');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conciertos en Zaragoza hoy y esta semana | ZGZ en vivo</title>
+<meta name="description" content="Agenda de conciertos en Zaragoza actualizada cada día: punk, metal, rock, reggae e indie en Sala López, Oasis, Sala Z, Las Armas, Rock &amp; Blues y más.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://zgzenvivo.es/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZGZ en vivo">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://zgzenvivo.es/">
+<meta property="og:title" content="Conciertos en Zaragoza hoy y esta semana | ZGZ en vivo">
+<meta property="og:description" content="Agenda de conciertos en Zaragoza actualizada cada día: punk, metal, rock, reggae e indie en Sala López, Oasis, Sala Z, Las Armas, Rock &amp; Blues y más.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZGZ en vivo","alternateName":"Conciertos en Zaragoza","url":"https://zgzenvivo.es/","inLanguage":"es"}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="estilos.css?v=2">
+<style>/* hueco reservado para la lista y el aviso de actualización: así nada salta mientras carga */#list{min-height:100vh;align-content:start;align-items:start}.op .opw{display:grid;grid-template-columns:minmax(0,560px) auto minmax(0,1fr);gap:20px 28px;align-items:center}.op .o{font:400 24px Anton,Impact,sans-serif;color:#8b8c94;text-transform:uppercase}.op .ig{display:flex;flex-direction:column;align-items:center;gap:8px;margin:0;text-align:center}.op .igb{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border-radius:999px;color:#fff;font:600 16px "IBM Plex Sans",sans-serif;text-decoration:none;background:linear-gradient(45deg,#f58529,#dd2a7b 45%,#8134af 75%,#515bd4);box-shadow:0 4px 14px rgba(221,42,123,.3);transition:transform .15s,box-shadow .15s}.op .igb:hover,.op .igb:focus-visible{transform:translateY(-2px);box-shadow:0 6px 18px rgba(221,42,123,.45)}@media(max-width:760px){.op .opw{grid-template-columns:1fr}.op .ig{order:-2}.op .o{text-align:center;order:-1;margin:-8px 0}}#list .sup{font-size:15.5px;color:#2e2f35;font-weight:500}  /* teloneros: algo más grandes y oscuros */#list>.flyer{content-visibility:auto;contain-intrinsic-size:auto 260px}  /* el móvil solo dibuja las tarjetas que se ven */#upd{min-height:1.5em}</style>
+</head>
+<body>
+<header id="arriba">
+  <section class="headrow" aria-label="Portada">
+    <h1>ZGZ<br><span>en vivo</span><small class="by">BY ANHELL</small></h1>
+    <aside class="dime" aria-label="Opina">
+      <span class="dm t">Si das un concierto<br>y no sales<svg viewBox="0 0 30 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3c6 2 9 8 7 19"/><path d="M9 16l6 7 6-6"/></svg></span>
+      <a class="op-link" href="#opiniones">Dímelo</a>
+      <span class="dm b"><svg viewBox="0 0 30 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 23c-6-2-9-8-7-19"/><path d="M9 10l6-7 6 6"/></svg>Si quieres<br>contarme algo</span>
+    </aside>
+  </section>
+  <p class="sub">La agenda más completa de conciertos en salas de Zaragoza</p>
+</header>
+<nav><button class="btn" id="theme" type="button" aria-label="Cambiar tema"></button><button class="btn" id="infob" type="button" aria-haspopup="dialog">Info de la web</button></nav>
+<dialog id="infod" aria-labelledby="infot">
+  <h2 id="infot" style="font:400 28px Anton,Impact,sans-serif;text-transform:uppercase;margin:0 0 10px">Info de la web</h2>
+  <p style="margin:0 0 12px">Esta página es un trabajo educativo sin ánimo de lucro. Su único objetivo es publicar la agenda más completa de los conciertos de Zaragoza con el fin de promover la cultura musical. Siempre con los principios de respeto, igualdad y solidaridad.</p>
+<p style="margin:0 0 16px;font:400 24px Anton,Impact,sans-serif;text-transform:uppercase">¡Disfruta!</p>
+  <footer style="display:flex;align-items:center;gap:12px"><button class="btn main" type="button" id="infox" style="flex:0 0 auto">Cerrar</button><small style="font-size:10.5px;line-height:1.35;color:var(--mut)">© 2026 ZGZ en vivo por Anhell · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="license noopener noreferrer" style="color:inherit">Licencia CC BY-NC-ND 4.0</a>: compártela citando la fuente, sin uso comercial y sin modificarla.</small></footer>
+</dialog>
+<main>
+  <search class="tools">
+    <input id="q" type="search" placeholder="Buscar grupo o sala" aria-label="Buscar">
+    <select id="sala" aria-label="Sala"><option value="">Todas las salas</option></select>
+    <select id="estilo" aria-label="Estilo"><option value="">Estilo musical</option></select>
+  </search>
+  <section class="grid" id="list" aria-label="Conciertos" aria-live="polite"></section>
+</main>
+<section class="op" id="opiniones">
+  <h2>Tu opinión</h2>
+  <p class="note" style="margin:0 0 12px">¿Falta un concierto o una sala? ¿Algo está mal? Cuéntamelo por Instagram o con el formulario.</p>
+  <div class="opw">
+  <form id="opf" novalidate>
+    <label>Nombre (opcional)<input name="name" maxlength="60" autocomplete="name"></label>
+    <label>Tu correo (opcional, solo si quieres respuesta)<input name="email" type="email" maxlength="80" autocomplete="email"></label>
+    <label>Tu mensaje<textarea name="message" maxlength="1500" required></textarea></label>
+    <p class="hp" aria-hidden="true"><label>No marcar<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>
+    <p class="h-captcha" data-captcha="true"></p>
+    <p class="acc"><button class="btn main" type="submit" id="opb">Enviar opinión</button></p>
+    <p class="msg" id="opm" role="status"></p>
+  </form>
+  <span class="o" aria-hidden="true">o</span>
+  <p class="ig"><a class="igb" href="https://ig.me/m/zgzenvivo" target="_blank" rel="noopener"><img src="instagram.svg" width="22" height="22" alt="">Escríbeme por Instagram</a><span class="note">@zgzenvivo</span></p>
+  </div>
+</section>
+<section class="op" id="adm" hidden>
+  <h2>Añadir concierto (solo tú)</h2>
+  <p class="note" style="margin:0 0 12px">Lo que añadas aquí lo ves tú al instante, en este navegador. Para que lo vea todo el mundo: pulsa "Copiar manuales.json", pégalo en un archivo con ese nombre y súbelo al repositorio zgz-datos de GitHub (no hace desplegar Netlify; se ve en unos 5 minutos).</p>
+  <form id="admf" novalidate>
+    <label>Fecha<input type="date" name="date" required></label>
+    <label>Grupo<input name="band" maxlength="80" required></label>
+    <label>Teloneros (opcional, separados por coma)<input name="support" maxlength="120"></label>
+    <label>Sala<input name="venue" list="admv" maxlength="80" required></label>
+    <datalist id="admv"></datalist>
+    <label>Hora (opcional)<input type="time" name="time"></label>
+    <label>Estilo (opcional, si lo pones manda sobre la búsqueda)<input name="estilo" list="admest" maxlength="40"></label>
+    <label>Segundo estilo (opcional)<input name="estilo2" list="admest" maxlength="40"></label>
+    <label>Tercer estilo (opcional)<input name="estilo3" list="admest" maxlength="40"></label>
+    <datalist id="admest"><option value="Hardcore"><option value="Post-punk"><option value="Post-rock / Math rock"><option value="Punk"><option value="Heavy / Metal"><option value="Stoner / Psych / Garage"><option value="Reggae / Ska"><option value="Blues / Soul"><option value="Rap / Hip-hop"><option value="Electrónica"><option value="Flamenco / Rumba"><option value="Jazz"><option value="Folk / Cantautor"><option value="Latino"><option value="Clásica"><option value="Rock &amp; Roll / Rockabilly"><option value="Pop / Indie"><option value="Rock"><option value="Fusión"><option value="Sin estilo"></datalist>
+    <label>Enlace (opcional)<input name="url" type="url" maxlength="300" placeholder="https://"></label>
+    <p class="acc"><button class="btn main" type="submit">Añadir concierto</button></p>
+    <p class="msg" id="admm" role="status"></p>
+  </form>
+  <section id="adml" aria-label="Conciertos añadidos a mano" style="margin:10px 0"></section>
+  <h2 style="font-size:24px;margin-top:22px">Poner o corregir estilos</h2>
+  <p class="note" style="margin:0 0 10px">Elige el estilo y queda puesto al momento en este navegador. Para que lo vea todo el mundo, pulsa "Copiar manuales.json" y súbelo al repositorio zgz-datos (los estilos van dentro).</p>
+  <form id="admef" novalidate style="grid-template-columns:1fr 1fr 1fr 1fr auto;align-items:end;max-width:1000px">
+    <label>Grupo<input name="band" list="admbands" maxlength="80" required></label>
+    <label>Estilo<select name="estilo" id="admesel"></select></label>
+    <label>Segundo estilo (opcional)<select name="estilo2" id="admesel2"></select></label>
+    <label>Tercer estilo (opcional)<select name="estilo3" id="admesel3"></select></label>
+    <p class="acc"><button class="btn main" type="submit">Poner</button></p>
+  </form>
+  <datalist id="admbands"></datalist>
+  <p class="msg" id="admem" role="status"></p>
+  <section id="admel" aria-label="Estilos" style="margin:6px 0 14px"></section>
+  <h2 style="font-size:24px;margin-top:22px">Poner o corregir horas</h2>
+  <p class="note" style="margin:0 0 10px">Si un concierto sale sin hora o con la hora mal, ponla aquí o en la lista de abajo. Queda puesta al momento en este navegador; para que la vea todo el mundo, pulsa "Copiar manuales.json" y súbelo al repositorio zgz-datos (las horas van dentro).</p>
+  <form id="admhf" novalidate style="grid-template-columns:1fr 1.4fr 1fr auto;align-items:end;max-width:820px">
+    <label>Fecha<input type="date" name="date" required></label>
+    <label>Grupo<input name="band" list="admbands" maxlength="80" required></label>
+    <label>Hora<input type="time" name="time" required></label>
+    <p class="acc"><button class="btn main" type="submit">Poner</button></p>
+  </form>
+  <p class="msg" id="admhm" role="status"></p>
+  <section id="admhl" aria-label="Horas" style="margin:6px 0 14px"></section>
+  <p><button class="btn" type="button" id="admc">Copiar manuales.json</button></p>
+  <textarea id="admj" readonly aria-label="Contenido de manuales.json" style="width:100%;max-width:560px"></textarea>
+</section>
+<a class="up" id="up" href="#arriba" aria-label="Volver arriba"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5"/><path d="M5 11l7-7 7 7"/></svg>Arriba</a>
+<footer class="pie">
+<p class="note foot" id="upd"></p>
+<p class="note foot" style="margin-top:0">ZGZ en vivo reúne en una sola página los próximos conciertos en Zaragoza: punk, hardcore, metal, rock, reggae, ska, blues e indie en salas como Sala López, Sala Oasis, Sala Z, Las Armas, La Lata de Bombillas, Rock &amp; Blues, La Casa del Loco, CSO Kike Mur, Sala Creedence o Teatro de las Esquinas. Se actualiza sola varias veces al día con las agendas de la ciudad. Los datos vienen de las webs de salas, ticketeras y organizadores: si un concierto cambia de fecha, hora o precio, o se cancela, es ajeno a nosotros y no podemos hacernos responsables. Confírmalo siempre en la web oficial del concierto o de la sala.</p>
+<p class="note foot lic" style="margin-top:0" xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">© 2026 <a property="dct:title" rel="cc:attributionURL" href="https://zgzenvivo.es/">ZGZ en vivo</a> por <span property="cc:attributionName">Anhell</span>. Esta web está bajo una licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="license noopener noreferrer">Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional</a>. <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="license noopener noreferrer" style="display:inline-block;vertical-align:middle"><img src="https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png" alt="Licencia CC BY-NC-ND 4.0" width="88" height="31" style="display:block"></a></p>
+<details class="note foot" id="src" style="margin-top:0" hidden><summary style="cursor:pointer;font-weight:600">Estado de las fuentes</summary><p id="srcl" style="display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0"></p></details>
+</footer>
+<script>
+var RELAY='https://umbra-rele.angelalbae.workers.dev/?url=';  /* relé principal (Cloudflare, gratis) */
+var RELAY2=RELAY;  /* sin Netlify ya no hay relé de reserva propio: se reintenta el principal */  /* relé de reserva (Netlify): solo se usa si el principal no responde, p. ej. bloqueos de LaLiga */
+var RELAYDOWN=false;
+/* datos ya preparados: un robot de GitHub lee todas las agendas y RSS 4 veces al día y los guarda aquí.
+   Los visitantes leen solo este archivo (rápido y sin gastar). Si falla o tiene más de 12 horas, se lee en directo como antes. */
+var DATOS_URL='data/datos.json';
+var DATOS_MAX=30*3600e3;  /* GitHub a veces retrasa o se salta pasadas del robot: hasta 30 h se usan los datos guardados en vez de tirar del relé */
+/* conciertos, estilos y horas puestos a mano: se leen del repositorio zgz-datos (subirlos ahí no hace desplegar Netlify).
+   Si ahí no están, se usa el manuales.json de la propia web, como antes. */
+var MAN_URL='data/manuales.json';
+var RECOLECTOR=/[?&]recolector=1/.test(location.search);  /* modo del robot: lee todo en directo y deja el resultado preparado */
+var SNAP=null;
+var W3KEY='754700ae-fc02-4f95-b3b8-d119bf54d9dc';  /* Clave pública de tu formulario */
+/* Panel de admin: abre la web con ?admin=TU-CLAVE. Aquí no está la clave, solo su huella (SHA-256), que no se puede deshacer. */
+var ADMINHASH='c38fd2372b3a47effdf1937f764ab99c4b0250108b6dd8f850533c3d42d024eb';
+function sha256(s){
+  function r(x,n){return(x>>>n)|(x<<(32-n))}
+  var K=[],Hh=[],i,j,p=2;
+  for(i=0;i<64;p++){for(j=2;j*j<=p;j++)if(p%j===0)break;if(j*j>p){if(i<8)Hh[i]=(Math.pow(p,1/2)*4294967296)|0;K[i++]=(Math.pow(p,1/3)*4294967296)|0}}
+  var b=unescape(encodeURIComponent(s)),w=[],l=b.length*8;
+  for(i=0;i<b.length;i++)w[i>>2]|=b.charCodeAt(i)<<(24-(i%4)*8);
+  w[l>>5]|=0x80<<(24-l%32);w[((l+64>>9)<<4)+15]=l;
+  for(j=0;j<w.length;j+=16){
+    var a=Hh.slice(0),W=[];
+    for(i=0;i<64;i++){
+      if(i<16)W[i]=w[j+i]|0;
+      else W[i]=(W[i-16]+(r(W[i-15],7)^r(W[i-15],18)^(W[i-15]>>>3))+W[i-7]+(r(W[i-2],17)^r(W[i-2],19)^(W[i-2]>>>10)))|0;
+      var t1=(a[7]+(r(a[4],6)^r(a[4],11)^r(a[4],25))+((a[4]&a[5])^(~a[4]&a[6]))+K[i]+W[i])|0,t2=((r(a[0],2)^r(a[0],13)^r(a[0],22))+((a[0]&a[1])^(a[0]&a[2])^(a[1]&a[2])))|0;
+      a=[(t1+t2)|0].concat(a);a[4]=(a[4]+t1)|0;a.length=8}
+    for(i=0;i<8;i++)Hh[i]=(Hh[i]+a[i])|0}
+  return Hh.map(function(x){return('00000000'+(x>>>0).toString(16)).slice(-8)}).join('')}
+var ADMIN=(function(){var k=new URLSearchParams(location.search).get('admin');if(!k)return false;var ok=sha256('zgzenvivo:'+k)===ADMINHASH;
+  try{if(ok)history.replaceState(null,'',location.pathname+'?admin=1'+location.hash)}catch(e){}  /* la clave no se queda en la barra de direcciones */
+  return ok||(k==='1'&&sessionStorage.getItem('zgz_adm')===ADMINHASH)})();
+try{if(ADMIN)sessionStorage.setItem('zgz_adm',ADMINHASH)}catch(e){}
+var $=function(s){return document.querySelector(s)},enc=encodeURIComponent;
+if(ADMIN)$('#src').hidden=false;
+function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var MES=['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'],DIA=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
+var MN={enero:1,febrero:2,marzo:3,abril:4,mayo:5,junio:6,julio:7,agosto:8,septiembre:9,setiembre:9,octubre:10,noviembre:11,diciembre:12};
+var gigs=[];
+function pad(n){return String(n).padStart(2,'0')}
+function iso(y,m,d){return y+'-'+pad(m)+'-'+pad(d)}
+/* el día de la agenda termina a las 4 de la mañana: los conciertos de la noche se ven hasta entonces */
+var FIN_DIA=4;
+function ahora(){return new Date(Date.now()-FIN_DIA*3600e3)}
+function ds(n){var d=ahora();d.setDate(d.getDate()+n);return iso(d.getFullYear(),d.getMonth()+1,d.getDate())}
+function vkey(v){return String(v||'').toLowerCase().replace(/['’]n['’]/g,'&').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/^(la|el|sala|teatro)\s+/,'').replace(/[^a-z0-9]/g,'')}
+function cleanVenue(v){v=String(v||'');var i=v.search(/\s*[\{\[]|"@|@context/);if(i>0)v=v.slice(0,i);v=v.replace(/([a-záéíóúñ])(Zaragoza|Huesca|Teruel)$/,'$1').replace(/\*/g,'').replace(/\s+/g,' ').trim();return(!v||/^[-–—]+$/.test(v))?'Por confirmar':v}
+/* clave del grupo para no repetir: "Fito & Fitipaldis" = "Fito y Fitipaldis" */
+function bkey(b){return vkey(String(b||'').replace(/\s+(&|y|and|e|\+)\s+/gi,' '))}
+/* en el desplegable de salas, todos los centros cívicos van juntos (en la tarjeta sigue saliendo cuál es) */
+/* sitios con muy pocos conciertos: no salen en el desplegable, pero sus conciertos sí salen en la lista y en el buscador */
+var SALAS_OCULTAS=/santa engracia|la muela|fundaci[oó]n ibercaja|plaza (de )?san francisco|moncayo|mayores|convivencia/i;
+function salaGrupo(v){var s=shortVenue(v);if(/centro c[ií]vico/i.test(s))return'Centros cívicos';
+  return s}
+function shortVenue(v){v=cleanVenue(v);var c=v.split(/\s[-–—]\s|\s*[\(\[\{,;:|\/]/)[0].trim();return c.length>=3?c:v}
+function agVenue(v){
+  if(/^\s*(sala de m[uú]sica\.\s*)?sala zeta\s*$/i.test(v||''))return'Sala Z';
+  v=String(v||'').replace(/\s+/g,' ').trim();if(!v)return'Por confirmar';
+  var map=[[/rock ?(&|and|n'?) ?blues/i,'Sala Rock & Blues'],[/lata de bombillas y oasis/i,'Sala Oasis'],[/lata de bombillas/i,'Sala La Lata de Bombillas'],[/oasis/i,'Sala Oasis'],[/casa del loco/i,'La Casa del Loco'],[/ley seca|dry law/i,'La Ley Seca'],[/\broze\b/i,'Sala Roze'],[/creedence/i,'Sala Creedence'],[/utop[ií]a/i,'Sala Utopía'],[/estadio.*ibercaja|ibercaja estadio/i,'Estadio Ibercaja'],[/caixa ?forum/i,'CaixaForum'],[/t[uú]nel/i,'El Túnel'],[/^ver descripci[oó]n$/i,'Por confirmar'],[/^auditorio de\.?$/i,'Auditorio de Zaragoza'],[/veintiuno/i,'Sala El Veintiuno'],[/esquinas/i,'Teatro de las Esquinas'],[/multiuso/i,'Sala Multiusos'],[/mozart/i,'Sala Mozart'],[/luis galve/i,'Sala Luis Galve'],[/princesa leonor|^auditorio(\s+de\s+zaragoza)?\s*(\(.*\))?\s*$/i,'Auditorio de Zaragoza'],[/l[oó]pez/i,'Sala López'],[/kike mur/i,'CSO Kike Mur'],[/arrebato/i,'Sala Arrebato'],[/sala z$/i,'Sala Z'],[/zity/i,'Espacio Zity'],[/pabell[oó]n pr[ií]ncipe felipe/i,'Pabellón Príncipe Felipe']];
+  for(var i=0;i<map.length;i++)if(map[i][0].test(v))return map[i][1];
+  return cleanVenue(v)}
+var GSTY=[[/hardcore|hxc/i,'Hardcore'],[/post.?punk/i,'Post-punk'],[/punk|oi!|street/i,'Punk'],[/thrash|death|black metal|doom|sludge|metal|heavy|hard rock|speed/i,'Heavy / Metal'],[/stoner|psych|garage|grunge/i,'Stoner / Garage / Psych'],[/reggae|\bdub\b|\bska\b/i,'Reggae / Ska'],[/blues/i,'Blues'],[/rock/i,'Rock'],[/indie|pop|folk|electr|rap|hip.?hop|flamenco|jazz|cl[aá]sic|latino|rumba/i,'Otros estilos']];
+function gigStyle(x){var t=[x.genre,x.band,x.support].join(' ');for(var i=0;i<GSTY.length;i++)if(GSTY[i][0].test(t))return GSTY[i][1];return''}
+var PIN='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5C7.6 1.5 4 5 4 9.4c0 5.8 8 13.1 8 13.1s8-7.3 8-13.1C20 5 16.4 1.5 12 1.5z" fill="#ea4335"/><path d="M12 1.5C7.6 1.5 4 5 4 9.4c0 2.2 1.1 4.6 2.6 6.8L12 9.4z" fill="#4285f4" opacity=".9"/><path d="M12 22.5s8-7.3 8-13.1c0-1.4-.4-2.8-1-4L12 9.4z" fill="#34a853" opacity=".85"/><circle cx="12" cy="9.4" r="3.2" fill="#fff"/></svg>';
+function mapUrl(x){return 'https://www.google.com/maps/search/?api=1&query='+enc(cleanVenue(x.venue)+', '+(x.city||'Zaragoza'))}
+function tix(x){return 'https://www.google.com/search?q='+enc('entradas '+x.band+' '+x.venue+' '+(x.city||'Zaragoza')+' '+x.date)}
+
+/* ---------- lectura a través del relé ---------- */
+function relayFetch(base,u,ms){var c=new AbortController(),t=setTimeout(function(){c.abort()},ms);
+  return fetch(base+enc(u),{signal:c.signal}).then(function(r){clearTimeout(t);return r},function(e){clearTimeout(t);throw e})}
+function get(u){return RECOLECTOR?getRobot(u):getRelay(u)}
+/* el robot lee cada web directamente (desde GitHub no hay bloqueos de CORS ni de Cloudflare); si falla, por el relé */
+function getRobot(u){var c=new AbortController(),t=setTimeout(function(){c.abort()},15000);
+  return fetch(u,{signal:c.signal}).then(function(r){clearTimeout(t);if(!r.ok)throw 0;return r.text()}).catch(function(){clearTimeout(t);return getRelay(u)})}
+function getRelay(u){
+  /* si el principal no se puede ni contactar (bloqueo, caída), se usa el de reserva y se recuerda para el resto de la visita */
+  var p=RELAYDOWN?relayFetch(RELAY2,u,15000):relayFetch(RELAY,u,6000).catch(function(){RELAYDOWN=true;return relayFetch(RELAY2,u,15000)});
+  return p.then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()})}
+
+/* para buscar estilos: solo el relé de Cloudflare (gratis). Si está bloqueado, no se usa el de Netlify: se deja para otra visita */
+function getEst(u){if(RECOLECTOR)return getRobot(u);if(RELAYDOWN)return Promise.reject(new Error('relé bloqueado'));
+  return relayFetch(RELAY,u,6000).catch(function(e){RELAYDOWN=true;throw e}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()})}
+
+/* primero directo (si la web lo permite), si no, por el relé */
+function getDirect(u){var c=new AbortController(),t=setTimeout(function(){c.abort()},10000);
+  return fetch(u,{signal:c.signal}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(x){clearTimeout(t);return x}).catch(function(){clearTimeout(t);return get(u)})}
+
+/* ---------- Agenda del Ayuntamiento de Zaragoza (datos abiertos): Teatro Principal, Auditorio, centros cívicos, Inverfest… ---------- */
+var AYTO_URLS=[0,500,1000,1500,2000].map(function(n){return 'https://www.zaragoza.es/sede/servicio/cultura/evento/list.json?rows=500&start='+n});
+function aytoTxt(v){if(!v)return'';if(typeof v!=='object')return String(v);if(Array.isArray(v))return v.map(aytoTxt).join(' ');return[v.title,v.name,v.nombre,v.label,v.value].filter(Boolean).join(' ')}
+function aytoDate(x){var m=String(x||'').match(/(20\d{2})-(\d{2})-(\d{2})/);return m?m[0]:''}
+var AYTO_MUS=/m[uú]sica|concierto|recital|orquesta|\bcoro\b|\bcoral\b|jazz|flamenco|cantautor|inverfest|\bbanda\b|sinf[oó]nic|en directo|\bgira\b|\btour\b/i;
+var AYTO_NO=/taller|curso|exposici|conferencia|\bcine\b|proyecci|cuentacuentos|cuento musical|visita guiada|club de lectura|charla|inscripci|jornada|mercadillo|teatro infantil|teatro musical|el musical\b|danza|magia|ludoteca|homenaje|po[eé]tic|poes[ií]a|iniciaci[oó]n|^c[oó]mo |clase|huella sonora|encendido/i;
+function parseAyto(txt){
+  var j=typeof txt==='string'?JSON.parse(txt):txt,rs=j.result||j.results||j.rows||j.items||j.data||(Array.isArray(j)?j:[]),out=[],td=ds(0);
+  if(!Array.isArray(rs))return out;
+  rs.forEach(function(e){
+    var title=String(e.title||e.name||e.nombre||'').replace(/\s+/g,' ').trim();if(!title)return;
+    var cat=[aytoTxt(e.temas),aytoTxt(e.tema),aytoTxt(e.category),aytoTxt(e.categoria),aytoTxt(e.tipo),aytoTxt(e.programa||e.program)].join(' ').replace(/\s+/g,' ').trim();
+    if(!(/m[uú]sica|concierto/i.test(cat)||AYTO_MUS.test(title)))return;
+    if(AYTO_NO.test(title))return;
+    var subs=Array.isArray(e.subEvent)?e.subEvent:(e.subEvent?[e.subEvent]:[]);if(!subs.length)subs=[e];
+    subs.slice(0,12).forEach(function(sb){
+      var sd=sb.startDate||e.startDate,d=aytoDate(sd),d2=aytoDate(sb.endDate||e.endDate);
+      if(!d||d<td)return;
+      if(d2&&(new Date(d2)-new Date(d))/864e5>3)return;  /* lo que dura semanas (exposiciones, ciclos) no es un concierto */
+      var loc=sb.location||e.location||sb.lugar||e.lugar||'',venue=typeof loc==='string'?loc:(loc.title||loc.name||loc.nombre||'');
+      venue=String(venue).replace(/^sala de m[uú]sica\.\s*/i,'').replace(/^sala zeta$/i,'Sala Z');
+      var hm=String(sb.horario||e.horario||sb.hora||e.hora||'').match(/\b([01]?\d|2[0-3])[:.h]\s?([0-5]\d)/)||String(sd||'').match(/T([01]\d|2[0-3]):([0-5]\d)/);
+      var time=hm?pad(hm[1])+':'+hm[2]:'';if(time==='00:00')time='';
+      var u=e.url||e.uri||(e.id?'https://www.zaragoza.es/sede/servicio/cultura/evento/'+e.id:'');if(!/^https?:/.test(u))u='';
+      out.push({date:d,band:title,support:'',genre:/m[uú]sica|concierto/i.test(cat)?'':cat.slice(0,80),venue:agVenue(venue||'Por confirmar'),city:'Zaragoza',time:time,url:u,free:/gratuit|gratis|entrada libre/i.test(aytoTxt(e.price)+' '+aytoTxt(e.precio)+' '+aytoTxt(e.offers))?1:0})})});
+  return out}
+
+/* ---------- Teatro Principal (su web usa "The Events Calendar": tiene datos ordenados en /wp-json/tribe/events/v1/events) ----------
+   Es un teatro: solo entra lo que suena a música (concierto, gira, piano, cantautor…), no obras, magia ni documentales */
+var TPZ='https://teatroprincipalzaragoza.com';
+var TPZ_MUS=/concierto|m[uú]sica|musical tour|\bgira\b|\btour\b|recital|piano|cantautor|cantaor|cante|orquesta|sinf[oó]nic|\bcoro\b|\bcoral\b|jazz|flamenco|inverfest|en directo|\blive\b|tributo|aniversario|antolog[ií]a/i;
+var TPZ_NO=/magia|documental|proyecci|teatro infantil|mon[oó]logo|comedy|humor|danza|ballet|circo|obra de teatro|conferencia|gala de|musical\b(?! tour)/i;
+function tpzUrls(){var a=[];for(var i=1;i<=3;i++)a.push(TPZ+'/wp-json/tribe/events/v1/events?per_page=50&page='+i+'&start_date='+ds(0));return a}
+function tpzTxt(h){return plain(String(h||'').replace(/&#8217;|&rsquo;/g,'’').replace(/&#8211;|&ndash;/g,'–'))}
+function parseTPZ(txt){
+  var j=JSON.parse(txt),out=[],td=ds(0);
+  (j.events||[]).forEach(function(e){
+    var title=tpzTxt(e.title),info=title+' '+tpzTxt(e.excerpt)+' '+tpzTxt(e.description).slice(0,600)+' '+(e.categories||[]).map(function(c){return c.name}).join(' ');
+    if(!title||!TPZ_MUS.test(info)||TPZ_NO.test(title))return;
+    var m=String(e.start_date||'').match(/(20\d{2}-\d{2}-\d{2})[ T](\d{2}):(\d{2})/);if(!m||m[1]<td)return;
+    out.push({date:m[1],time:(m[2]+':'+m[3])==='00:00'?'':m[2]+':'+m[3],band:title.replace(/\s*[|·–-]\s*(inverfest|teatro principal).*$/i,'').trim(),support:'',genre:'',venue:'Teatro Principal',city:'Zaragoza',url:e.url||TPZ+'/programacion/'})});
+  return out}
+/* si la web no da esos datos, su calendario en formato iCal */
+function parseTPZics(txt){return parseICS(txt).filter(function(g){return TPZ_MUS.test(g.band+' '+g.support)&&!TPZ_NO.test(g.band)}).map(function(g){g.venue='Teatro Principal';return g})}
+
+/* ---------- Sala López (su web: "TÍTULO - 27 NOV 20:00HS") ---------- */
+var LMES={ene:1,feb:2,mar:3,abr:4,may:5,jun:6,jul:7,ago:8,sep:9,set:9,oct:10,nov:11,dic:12};
+/* La Casa del Loco (Wix): titulares "Vie. 11 Diciembre  PEDRÁ", a veces otro debajo "(Tributo a Extremoduro)", y luego el enlace de entradas.
+   No pone el año: si la fecha ya ha pasado, es del año que viene */
+function parseLoco(html){
+  var doc=new DOMParser().parseFromString(String(html).replace(/></g,'> <'),'text/html'),out=[],cur=null,prev=null,hoy=ds(0),y0=ahora().getFullYear();
+  var RE=/^(lun|mar|mi[eé]|jue|vie|s[aá]b|dom)[a-zé]*\.?\s+(\d{1,2})\s+(?:de\s+)?(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)\b\s*(.*)$/i;
+  [].slice.call(doc.querySelectorAll('h1,h2,h3,h4,h5,h6,p,a[href]')).forEach(function(el){
+    if(el.tagName==='A'){var h=el.getAttribute('href')||'';if(cur&&!cur.url&&/^https?:/.test(h)&&!/locozaragozadiscoteca|wix|instagram|facebook|google|fourvenues/i.test(h))cur.url=h;return}
+    if(el.querySelector&&el.querySelector('h1,h2,h3,h4,h5,h6,p'))return;
+    var t=(el.textContent||'').replace(/\s+/g,' ').trim();if(!t)return;var m=t.match(RE);
+    if(m){var mo=MN[m[3].toLowerCase()],d=iso(y0,mo,+m[2]),dias=function(x,y){return(new Date(x)-new Date(y))/864e5};
+      if(prev&&dias(prev,d)>60){y0++;d=iso(y0,mo,+m[2])}  /* la lista va por fechas: si de pronto vuelve atrás, es que ha cambiado el año */
+      else if(!prev&&dias(hoy,d)>60){y0++;d=iso(y0,mo,+m[2])}
+      prev=d;if(d<hoy){cur=null;return}  /* ya ha pasado */
+      cur={date:d,title:m[4].trim(),sub:''};out.push(cur);return}
+    if(cur&&!cur.sub&&/^\(.{3,120}\)$/.test(t))cur.sub=t.slice(1,-1).trim();else if(cur&&!cur.title&&t.length<80)cur.title=t});
+  return out.filter(function(e){return e.title&&!/nochevieja|cotill[oó]n|fiesta|sesi[oó]n dj|\bdj\b/i.test(e.title)}).map(function(e){
+    var free=/entrada libre|gratis/i.test(e.title+' '+e.sub),title=e.title.replace(/\s*\((entrada libre|gratis)[^)]*\)\s*/ig,' ').trim(),sub=/entrada libre|gratis/i.test(e.sub)?'':e.sub,pt=title.match(/\s*\(((?:tributos?|homenaje)[^)]*)\)\s*$/i);if(pt&&!sub){sub=pt[1];title=title.slice(0,pt.index).trim()}
+    var band=sub&&/tributo|homenaje/i.test(sub)?title+' ‘'+sub+'’':title;
+    return{date:e.date,time:'',band:band,support:'',genre:'',venue:'La Casa del Loco',city:'Zaragoza',url:e.url||'https://www.locozaragozadiscoteca.com/',tix:e.url||'',free:free?1:0}})}
+/* Sala Creedence (su web, WordPress): fichas con la fecha "diciembre 2, 2026" y el título en un <h2> */
+function parseCreedence(html){
+  var doc=new DOMParser().parseFromString(html,'text/html'),out=[],seen={};
+  [].slice.call(doc.querySelectorAll('.dynamic-list-content')).forEach(function(c){
+    var dt=c.querySelector('.post-meta-date'),h=c.querySelector('h2,h3');if(!dt||!h)return;
+    var m=dt.textContent.trim().match(/^(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)\s+(\d{1,2}),\s*(20\d\d)/i);if(!m)return;
+    var a=h.querySelector('a'),url=a?a.getAttribute('href')||'':'';if(url&&seen[url])return;seen[url]=1;
+    var t=h.textContent.replace(/\s+/g,' ').trim().replace(/\s*[–—-]\s*\d+\s*a[ñn]os de sala creedence.*$/i,'').replace(/\s*\((eeuu|usa|uk|ita|fr|suiza|canad[aá]|australia|brasil|alemania|francia|italia|[A-Z]{2,4})\)/gi,'').replace(/\s*«[^»]*»/g,'').replace(/\s+[–—]\s+.*$/,'').trim();
+    if(!t||PM_SKIP.test(t))return;var names=t.split(/\s+\+\s+/).map(function(x){return x.trim()}).filter(Boolean);
+    out.push({date:iso(+m[3],MN[m[1].toLowerCase()],+m[2]),time:'',band:names[0],support:names.slice(1).join(', '),genre:'',venue:'Sala Creedence',city:'Zaragoza',url:url||'https://creedencesound.com/sala-creedence-conciertos-y-sesiones'})});
+  return out}
+/* Arena Rock (promotora: La Casa del Loco, La Ley Seca…): su calendario de WordPress en JSON. Se saltan los "PROGRAMACIÓN de…" del mes y los aplazados */
+function parseArena(txt){
+  var j=JSON.parse(txt),out=[];([].concat(j.events||[])).forEach(function(e){
+    var t=u25txt(e.title),v=e.venue||{},city=String(v.city||'');if(!t||/aplazad|cancelad|programaci[oó]n/i.test(t)||(city&&!/zaragoza/i.test(city)))return;
+    var m=String(e.start_date||'').match(/^(\d{4}-\d{2}-\d{2})\s+(\d{2}):(\d{2})/);if(!m)return;
+    var band=tkBand(t);if(band.length<2||PM_SKIP.test(band))return;
+    /* en Arena Rock el título de los tributos es el grupo original (p. ej. "SYSTEM OF A DOWN – METALLICA") y lo de tributo va en el resumen */
+    var ex=u25txt(e.excerpt||'').replace(/\s+/g,' ').trim(),de=u25txt(e.description||'').slice(0,400);
+    if(!/tributo|homenaje/i.test(band)&&/tributo|homenaje/i.test(ex+' '+de)){
+      band=ex&&ex.length<90&&/tributo|homenaje/i.test(ex)?ex:band+' ‘Tributo’'}
+    out.push({date:m[1],time:m[2]==='00'&&m[3]==='00'?'':m[2]+':'+m[3],band:band,support:'',genre:'',venue:agVenue(u25txt(v.venue)||'Por confirmar'),city:'Zaragoza',url:e.url||'',free:/gratis|entrada libre/i.test(u25txt(e.cost)+' '+t)?1:0})});
+  return out}
+/* página de una sala en Taquilla.com: "Próximas sesiones", cada una un <h3 class="l-title-entity"> y debajo "Sábado, 05 Dic … 21:00" (sin año) */
+/* JacksOnLive: la página de Zaragoza lleva dentro un JSON con unos 100 conciertos (fecha, hora, sala, estilo) */
+function parseJackson(html){
+  var doc=new DOMParser().parseFromString(html,'text/html'),j=null,el=doc.querySelector('[data-page]');
+  try{j=JSON.parse(el.getAttribute('data-page'))}catch(e){}
+  if(!j){var sc=[].slice.call(doc.scripts).filter(function(x){return /"component"\s*:\s*"Provincia/.test(x.textContent)})[0];if(sc)try{j=JSON.parse(sc.textContent)}catch(e){}}
+  if(!j||!j.props)return [];var c=j.props.conciertos,L=Array.isArray(c)?c:(c&&c.data)||[],out=[];
+  L.forEach(function(x){
+    var m=String(x.hora||'').match(/^(\d{4}-\d{2}-\d{2})\s+(\d{2}):(\d{2})/);if(!m)return;
+    if(/cancel|postpon/i.test(x.eventStatus||'')||/cl[aá]sica/i.test(x.type||''))return;
+    var sp=x.spot||{},mun=String(sp.municipio||sp.municipio_nombre||'');if(mun&&!/zaragoza/i.test(mun))return;
+    var n=String(x.nombre||'').replace(/^concierto de\s+/i,'').replace(/\s+en\s+(zaragoza|[A-ZÁÉÍÓÚ][\wáéíóúñ ]+)$/,'').trim();if(n.length<2||PM_SKIP.test(n))return;
+    var names=/^tributo/i.test(n)?[n]:n.split(/\s+[+&]\s+/).map(function(z){return z.trim()}).filter(Boolean);
+    var v=String(sp.nombre||'').replace(/\s+de zaragoza$/i,'');if(/sin confirmar/i.test(v))v='Por confirmar';
+    out.push({date:m[1],time:m[2]+m[3]==='0000'?'':m[2]+':'+m[3],band:names[0],support:names.slice(1).join(', '),genre:'',venue:agVenue(v),city:'Zaragoza',url:x.path||'https://www.jacksonlive.es/zaragoza'})});
+  return out}
+function parseTaqSala(html,sala){
+  var doc=new DOMParser().parseFromString(html,'text/html'),out=[],hoy=ds(0),y0=ahora().getFullYear(),M={ene:1,feb:2,mar:3,abr:4,may:5,jun:6,jul:7,ago:8,sep:9,oct:10,nov:11,dic:12},prev=null;
+  [].slice.call(doc.querySelectorAll('h3.l-title-entity')).forEach(function(h){
+    var ul=h.nextElementSibling;if(!ul||!/ent-results-list/.test(ul.className||''))return;
+    var tx=(ul.textContent||'').replace(/\s+/g,' '),m=tx.match(/(\d{1,2})\s+(ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)/i);if(!m)return;
+    var t=(h.textContent||'').replace(/\s+/g,' ').trim();
+    if(/barcelona|madrid|valencia|bilbao|sevilla|murcia|huesca|teruel|pamplona|coslada|portugalete/i.test(t))return;  /* la misma gira en otra ciudad */
+    var mo=M[m[2].toLowerCase()],d=iso(y0,mo,+m[1]);if(d<hoy&&!prev&&d>=ds(-60)){prev=d;return}if(d<hoy&&(!prev||d<prev))d=iso(y0+1,mo,+m[1]);if(prev&&d<prev)d=iso(+d.slice(0,4)+1,mo,+m[1]);prev=d;if(d<hoy)return;
+    var hm=tx.match(/(?:^|\D)([01]\d|2[0-3]):([0-5]\d)(?!\d)/),hora=hm&&hm[1]!=='09'?hm[1]+':'+hm[2]:'';
+    var band=t.replace(/^concierto( de)?\s+/i,'').replace(/\s*[-–.]\s*(jue|vie|s[aá]b|dom|lun|mar|mi[eé])\.?\s+\d.*$/i,'').replace(/\s*[-–.]?\s*(pub|sala)?\s*utop[ií]a\b.*$/i,'').replace(/\s+en\s+(zaragoza|utop[ií]a)\b.*$/i,'').replace(/\s+[-–]\s+.*\btour\b.*$/i,'').replace(/\s+en$/i,'').trim();
+    if(band.length<2||PM_SKIP.test(band))return;var names=band.split(/\s+[+&]\s+/).map(function(x){return x.trim()}).filter(Boolean);
+    out.push({date:d,time:hora,band:names[0],support:names.slice(1).join(', '),genre:'',venue:sala,city:'Zaragoza',url:'https://www.taquilla.com/zaragoza/sala-utopia-zaragoza'})});
+  return out}
+function parseLopez(html){
+  var doc=new DOMParser().parseFromString(String(html).replace(/<br\s*\/?>/gi,' '),'text/html'),out=[],seen={},y=ahora().getFullYear();
+  var re=/^\s*(.+?)\s*[-–—|]\s*(\d{1,2})\s+(ene|feb|mar|abr|may|jun|jul|ago|sep|set|oct|nov|dic)[a-z]*\.?\s+(\d{1,2})[:.](\d{2})\s*h?s?\b/i;
+  [].slice.call(doc.querySelectorAll('h1,h2,h3,h4,h5,h6,a,p,span,div,li,article')).forEach(function(el){
+    var t=(el.textContent||'').replace(/\s+/g,' ').trim();if(t.length<8||t.length>160)return;
+    var m=t.match(re);if(!m)return;
+    var title=m[1].replace(/\|?\s*sold\s*out\s*\|?/ig,' ').replace(/\binverfest\b/ig,' ').replace(/[|·\-–]?\s*\b(vibra mahou|mahou|ambar|estrella galicia|son estrella galicia)\b\s*[|·\-–]?/ig,' ').replace(/^[\s|\-–]+|[\s|\-–]+$/g,'').replace(/\s+/g,' ').trim();
+    if(!title||/party|fiesta|nochevieja|tardeo|remember|session|sesi[oó]n|flow 2000/i.test(title))return;
+    var mo=LMES[m[3].toLowerCase().slice(0,3)],d=iso(y,mo,+m[2]);if(d<ds(-1)){if(d>=ds(-60))return;d=iso(y+1,mo,+m[2])}  /* sin año: uno de hace unos días ya ha pasado (no es del año que viene) */
+    var k=d+'|'+vkey(title);if(seen[k])return;seen[k]=1;
+    out.push({date:d,band:title,support:'',genre:'',venue:'Sala López',city:'Zaragoza',time:pad(m[4])+':'+m[5],url:'https://salalopez.com/eventos/'})});
+  return out}
+
+/* ---------- Zaragoza Heavy ---------- */
+function parseZH(html){
+  var doc=new DOMParser().parseFromString(String(html).replace(/<br\s*\/?>/gi,' '),'text/html'),out=[],now=new Date(),year=now.getFullYear(),last=0,first=true;
+  [].slice.call(doc.querySelectorAll('tr')).forEach(function(tr){
+    var td=[].slice.call(tr.querySelectorAll('td,th'));if(td.length<3)return;
+    var tx=function(c){return(c.textContent||'').replace(/\s+/g,' ').trim()};
+    var di=0,m=tx(td[0]).match(/(\d{1,2})\s*de\s*([a-záéíóú]+)/i);if(!m){di=1;m=tx(td[1]).match(/(\d{1,2})\s*de\s*([a-záéíóú]+)/i)}if(!m||td.length<di+3)return;td=td.slice(di);
+    var mo=MN[m[2].toLowerCase()];if(!mo)return;
+    if(first){if(mo<now.getMonth())year++;first=false}else if(mo<last)year++;
+    last=mo;
+    var bt=tx(td[1]),note='',i=bt.indexOf('(');
+    if(i>-1){note=bt.slice(i+1).replace(/\)\s*$/,'').trim();bt=bt.slice(0,i).trim()}
+    var names=bt.split(/\s*\+\s*/).map(function(x){return x.trim()}).filter(Boolean);if(!names.length)return;
+    var vt=tx(td[2]),city='Zaragoza',pm=vt.match(/^(Pinseque)\s*\((.+)\)$/i);
+    if(pm){city=pm[1];vt=pm[2]}
+    out.push({date:iso(year,mo,+m[1]),band:names[0],support:names.slice(1).join(', '),genre:/festival/i.test(note)?'':note,venue:agVenue(vt),city:city,url:'https://zaragozaheavy.es/agenda/'})});
+  return out}
+
+/* ---------- La Ganzúa ---------- */
+var AGDATE=/(lunes|martes|miércoles|jueves|viernes|sábado|domingo)\s+(\d{1,2})\s+de\s+(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)\s+de\s+(20\d{2})/i;
+function ganzuaItem(title,txt,cities,href){
+  title=String(title||'').replace(/\s+/g,' ').trim();txt=String(txt||'').replace(/\s+/g,' ').trim();
+  var m=txt.match(AGDATE);if(!m)return null;
+  var date=iso(+m[4],MN[m[3].toLowerCase()],+m[2]),pre=txt.slice(0,m.index),rest=txt.slice(m.index+m[0].length);
+  var gi=pre.indexOf('|'),genre=gi>-1?pre.slice(gi+1).trim():'';
+  var i=title.lastIndexOf(' en '),band=i>0?title.slice(0,i).trim():title;
+  rest=rest.replace(/ver entradas/ig,' ').replace(/,/g,' ').replace(/\s+/g,' ').trim();
+  var cs=(cities||[]).map(function(c){return String(c).replace(/\s+/g,' ').trim()}).filter(Boolean),used={},again=true;
+  while(again){again=false;cs.forEach(function(c){if(used[c])return;var l=rest.toLowerCase(),lc=c.toLowerCase();
+    if(l.indexOf(lc)===0){rest=rest.slice(c.length).trim();used[c]=1;again=true}
+    else if(l.length>=lc.length&&l.lastIndexOf(lc)===l.length-lc.length){rest=rest.slice(0,rest.length-c.length).trim();used[c]=1;again=true}})}
+  return{date:date,band:band,support:'',genre:genre,venue:agVenue(rest),city:cs[0]||'Zaragoza',url:href||'',free:/\bgratis\b|entrada libre/i.test(txt)?1:0}}
+function parseGanzua(html){
+  var doc=new DOMParser().parseFromString(html,'text/html'),out=[];
+  [].slice.call(doc.querySelectorAll('h2 a')).forEach(function(a){
+    var h=a.getAttribute('href')||'';if(!/conciertos\//.test(h)||!/\d{5,}/.test(h))return;
+    var li=a.closest('li')||a.parentNode.parentNode,cs=[].slice.call(li.querySelectorAll('a')).filter(function(x){return /^conciertos en/i.test(x.getAttribute('title')||'')}).map(function(x){return x.textContent});
+    var g=ganzuaItem(a.textContent,li.textContent,cs,new URL(h,'https://www.laganzua.net/').href);if(g)out.push(g)});
+  return out}
+
+/* ---------- Aragón Musical ---------- */
+function amItem(title,txt,venue,href){
+  title=String(title||'').replace(/\s+/g,' ').trim();txt=String(txt||'').replace(/\s+/g,' ');
+  var m=txt.match(/(\d{1,2})\/(\d{1,2})\/(20\d{2})/);if(!m||!title)return null;
+  var tm=txt.slice(m.index+m[0].length).match(/(\d{1,2}):(\d{2})/),names=title.split(/\s+\+\s+/).map(function(x){return x.trim()}).filter(Boolean);
+  return{date:iso(+m[3],+m[2],+m[1]),band:names[0],support:names.slice(1).join(', '),genre:'',venue:agVenue(venue),city:/\bteruel\b/i.test(venue)?'Teruel':/\bhuesca\b/i.test(venue)?'Huesca':'Zaragoza',time:tm?pad(tm[1])+':'+tm[2]:'',url:href||''}}
+function parseAM(html){
+  var doc=new DOMParser().parseFromString(html,'text/html'),out=[];
+  [].slice.call(doc.querySelectorAll('h3 a')).forEach(function(a){
+    var h=a.getAttribute('href')||'';if(!/\/agenda\/[^?#]/.test(h)||/\/categorias\//.test(h))return;
+    var el=a.parentNode,found=null;
+    for(var k=0;k<6&&el;k++){
+      var n=[].slice.call(el.querySelectorAll('h3 a')).filter(function(x){var y=x.getAttribute('href')||'';return /\/agenda\/[^?#]/.test(y)&&!/\/categorias\//.test(y)}).length;
+      if(n>1)break;
+      if(/\d{1,2}\/\d{1,2}\/20\d{2}/.test(el.textContent)){found=el;break}
+      el=el.parentNode}
+    if(!found)return;
+    var v=found.querySelector('a[href*="/lugares/"]');
+    var g=amItem(a.textContent,found.textContent,v?v.textContent:'',new URL(h,'https://www.aragonmusical.com/').href);if(g)out.push(g)});
+  return out}
+
+/* ---------- Convoca.la (iCal) ---------- */
+function icsUnfold(t){return String(t||'').replace(/\r\n?/g,'\n').replace(/\n[ \t]/g,'')}
+function icsVal(v){return String(v||'').replace(/\\n/gi,' ').replace(/\\,/g,',').replace(/\\;/g,';').replace(/\\\\/g,'\\').replace(/\s+/g,' ').trim()}
+function icsDate(raw){
+  var m=String(raw||'').match(/(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2})(\d{2})?(Z)?)?/);if(!m)return null;
+  if(m[7]){try{var d=new Date(Date.UTC(+m[1],+m[2]-1,+m[3],+m[4],+m[5],+(m[6]||0)));
+    var p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d),o={};p.forEach(function(x){o[x.type]=x.value});
+    return{date:o.year+'-'+o.month+'-'+o.day,time:o.hour+':'+o.minute}}catch(e){}}
+  return{date:m[1]+'-'+m[2]+'-'+m[3],time:m[4]?m[4]+':'+m[5]:''}}
+function parseICS(txt){
+  var out=[];icsUnfold(txt).split('BEGIN:VEVENT').slice(1).map(function(b){return b.split('END:VEVENT')[0]}).forEach(function(ev){
+    var P={};ev.split('\n').forEach(function(l){var i=l.indexOf(':');if(i<1)return;var k=l.slice(0,i).split(';')[0].toUpperCase();if(!(k in P))P[k]=l.slice(i+1)});
+    var dt=icsDate(P.DTSTART);if(!dt||!P.SUMMARY)return;
+    var title=icsVal(P.SUMMARY).replace(/^\d{4}-\d{2}-\d{2}\s*[-–:]?\s*/,''),m=title.match(/^([^:]{2,40}):\s*(.+)$/);
+    var list=(m?m[2]:title).split(/\s+\+\s+|\s+y\s+(?=[A-ZÁÉÍÓÚÑ])/).map(function(x){return x.trim()}).filter(Boolean);
+    if(!list.length)return;
+    var loc=icsVal(P.LOCATION),venue=loc.split(/\s+[-–]\s+|,/)[0].trim();
+    out.push({date:dt.date,time:dt.time,band:list[0],support:list.slice(1).join(', '),genre:'',venue:agVenue(venue),city:'Zaragoza',url:icsVal(P.URL)||'https://zgz.convoca.la/'})});
+  return out}
+
+/* ---------- Planomato (sin RSS: se lee su archivo mensual) ----------
+   En los teatros (de las Esquinas, Principal, del Mercado…) y el Auditorio solo entra si el título dice concierto, gira, tour, tributo… para no colar obras de teatro */
+var PM_SKIP=/candlelight|orquesta|filarm[oó]nic|sinf[oó]nic|temporada de grandes|zarzuela|[oó]pera|\bcoro\b|misa|infantil|ni[ñn]os|croqueta|cine|tertulia|hackathon|ofrenda|teatro infantil|mon[oó]logo|mercad|feria|visita|presentaci[oó]n|libro|carrera|tapas|cena |exposici|flamenco|corales|egb|confabulad|charla|taller/i;
+var PM_MUS=/concierto|gira|\btour\b|festival|en directo|\blive\b|\bfest\b|tributo/i;
+function pmBand(t){t=String(t||'').replace(/\s+/g,' ').trim().replace(/\s*\([^)]*\)/g,'').replace(/^rock ?& ?blues:\s*/i,'');
+  t=t.replace(/^conciertos?\s+(de|del)\s+/i,'').replace(/\s+[-–|]\s+.*$/,'').replace(/\s+en\s+(concierto|directo)\b.*$/i,'').replace(/\s+en\s+(la\s+|el\s+)?(sala|teatro|casa|espacio|the|oasis|auditorio|pabell|zaragoza|rock)\b.*$/i,'').replace(/\s+(en|regresa|vuelve|llega|presenta|actúa)\s+(a\s+)?(Zaragoza|la Sala|el |Espacio|Sala)\b.*$/i,'').trim();
+  return t}
+/* Planomato (diseño de 2026): por cada día un <h3> "Miércoles, 2 de diciembre" y debajo una lista de fichas
+   con <span>Título</span><span>Concierto</span><span>Sala</span> */
+function parsePM(html){
+  var doc=new DOMParser().parseFromString(html,'text/html'),out=[],seen={};
+  var tm=(doc.title||'').match(/(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)\s+(20\d\d)/i),y0=tm?+tm[2]:ahora().getFullYear(),m0=tm?MN[tm[1].toLowerCase()]:0;
+  [].slice.call(doc.querySelectorAll('h3')).forEach(function(h){
+    var m=(h.textContent||'').match(/(\d{1,2})\s+de\s+(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)/i);if(!m)return;
+    var mo=MN[m[2].toLowerCase()],y=y0+(m0&&mo<m0?1:0),ul=h.nextElementSibling;
+    while(ul&&ul.tagName!=='UL'&&ul.tagName!=='H3')ul=ul.nextElementSibling;if(!ul||ul.tagName!=='UL')return;
+    [].slice.call(ul.querySelectorAll('a[href*="/p/"]')).forEach(function(a){
+      if(/hasta el/i.test(a.textContent||''))return;  /* temporadas y exposiciones de varios meses */
+      var sp=[].slice.call(a.querySelectorAll('span')).map(function(x){return(x.textContent||'').replace(/\s+/g,' ').trim()}).filter(function(x){return x&&x!=='→'&&!/^★|^gratis$/i.test(x)});
+      var ci=-1;sp.forEach(function(x,i){if(ci<0&&i>0&&/^(concierto|festival|m[uú]sica)$/i.test(x))ci=i});if(ci<0)return;
+      var title=sp[0],venue=(sp[ci+1]||'').replace(/,\s*(C\.|Calle|Av\.|Avda).*$/i,'').trim(),href=a.getAttribute('href')||'';
+      if(!title||PM_SKIP.test(title)||/iglesia|museo|librer|plaza de|calles|conservatorio|csma/i.test(venue))return;
+      if(/auditorio|mozart|galve/i.test(venue)&&!PM_MUS.test(title))return;  /* en el Auditorio, solo si es claramente un concierto de grupo */
+      var band=pmBand(title.replace(/^concierto de\s+/i,'').replace(/\s+en\s+(sala|teatro|el |la ).*$/i,''));if(band.length<2)return;
+      var url=new URL(href,'https://www.planomato.com/').href,d=iso(y,mo,+m[1]);if(seen[d+url])return;seen[d+url]=1;
+      out.push({date:d,band:band,support:'',genre:'',venue:agVenue(venue||'Por confirmar'),city:'Zaragoza',url:url,free:/\bgratis\b/i.test(a.textContent||'')?1:0})})});
+  return out.length?out:parsePMviejo(html)}
+function parsePMviejo(html){
+  var doc=new DOMParser().parseFromString(html,'text/html'),out=[],links={};
+  [].slice.call(doc.querySelectorAll('a')).forEach(function(a){var k=(a.textContent||'').replace(/\s+/g,' ').trim().toLowerCase();if(k&&!links[k])links[k]=a.getAttribute('href')||''});
+  var tx=(doc.body?doc.body.textContent:'').replace(/\s+/g,' '),re=/\[(\d{2})-(\d{2})-(20\d{2})\]\s*([^\[\]|]{2,160}?)\s*\|\s*([^\[\]|]{2,160}?)\s*\(Zaragoza\)/g,m;
+  while((m=re.exec(tx))){
+    var title=m[4].trim(),venue=m[5].trim(),known=!/teatro|^auditorio de zaragoza$|^sala mozart$/i.test(agVenue(venue))&&VENUES0.some(function(v){return vkey(v)===vkey(agVenue(venue))});
+    if(PM_SKIP.test(title)||/iglesia|museo|librer|plaza de|calles/i.test(venue))continue;
+    if(!known&&!PM_MUS.test(title))continue;
+    var band=pmBand(title);if(band.length<2)continue;
+    var h=links[title.toLowerCase()]||'';
+    out.push({date:iso(+m[3],+m[2],+m[1]),band:band,support:'',genre:'',venue:agVenue(venue),city:'Zaragoza',url:h?new URL(h,'https://www.planomato.com/').href:'https://www.planomato.com/es/zaragoza/conciertos'})}
+  return out}
+function pmMonths(n){var a=[],d=new Date();d.setDate(1);for(var i=0;i<n;i++){a.push('https://www.planomato.com/es/zaragoza/archivo/p/'+d.getFullYear()+'/'+pad(d.getMonth()+1)+'?categoria=musica');d.setMonth(d.getMonth()+1)}return a}
+
+/* ---------- Conciertos.club (fichas de sala; aquí está la programación de Sala Z que sale en su Facebook) ---------- */
+/* fichas de sala de conciertos.club/zaragoza/locales/...: 'trozo-de-la-direccion':'Nombre de la sala'. Añade aquí las que te falten */
+var CCLUB={'sala-z':'Sala Z','oasis-club-teatro':'Sala Oasis','rock-blues-cafe':'Sala Rock & Blues','la-lata-de-bombillas':'Sala La Lata de Bombillas','la-ley-seca':'La Ley Seca','la-campana-underground':'La Campana Underground','el-refugio-del-crapula':'El Refugio del Crápula','teatro-de-las-esquinas':'Teatro de las Esquinas','sala-utopia':'Sala Utopía','roze':'Sala Roze','el-corazon-verde':'El Corazón Verde','las-armas':'Las Armas','auditorio-de-zaragoza-sala-multiusos':'Sala Multiusos','sala-multiusos-del-auditorio':'Sala Multiusos','auditorio-de-zaragoza-sala-mozart':'Sala Mozart'};
+function parseCClub(html,sala){
+  var doc=new DOMParser().parseFromString(String(html).replace(/<br\s*\/?>/gi,' ').replace(/></g,'> <'),'text/html'),out=[],seen={};
+  var isGig=function(h){return /\/zaragoza\/conciertos\/\d+-/.test(h||'')};
+  [].slice.call(doc.querySelectorAll('a[href]')).forEach(function(a){
+    var h=a.getAttribute('href'),title=(a.textContent||'').replace(/\s+/g,' ').trim();
+    if(!isGig(h)||!title||/m[aá]s informaci[oó]n|comprar/i.test(title))return;
+    var url=new URL(h,'https://conciertos.club/').href;if(seen[url])return;
+    var el=a.parentNode,found=null;
+    for(var k=0;k<6&&el;k++){
+      var n={};[].slice.call(el.querySelectorAll('a[href]')).forEach(function(x){if(isGig(x.getAttribute('href')))n[x.getAttribute('href').split('?')[0]]=1});
+      if(Object.keys(n).length>1)break;
+      if(/\d{1,2}\/\d{1,2}\/\d{2,4}/.test(el.textContent)){found=el;break}
+      el=el.parentNode}
+    if(!found)return;
+    var tx=found.textContent.replace(/\s+/g,' '),m=tx.match(/(\d{1,2})\/(\d{1,2})\/(20\d{2}|\d{2})/),tm=tx.slice(m.index+m[0].length).match(/\b(\d{1,2}):(\d{2})\b/);
+    var y=+m[3];if(y<100)y+=2000;
+    var lv=found.querySelector('a[href*="/locales/"]'),venue=lv?lv.textContent.replace(/\.\s*Zaragoza\s*$/i,'').trim():'';
+    var gl=(a.parentNode.textContent||'').replace(/\s+/g,' '),gi=gl.indexOf(title),genre=gi>-1?gl.slice(gi+title.length).replace(/^\s*\/\s*/,'').split(/\s{2,}|\d+[,.]?\d*\s*€|entrada|\s[LMXJVSD]?\d{1,2}\/\d{1,2}\/\d{2,4}|\s\d{1,2}:\d{2}/i)[0].trim():'';
+    if(/cl[aá]sica|l[ií]rica|danza|ballet|[oó]pera|zarzuela|infantil|familiar/i.test(genre)||PM_SKIP.test(title)||/cascanueces/i.test(title))return;  /* en el Auditorio también hay clásica y ballet */
+    var names=title.split(/\s+\+\s+/).map(function(x){return x.trim()}).filter(Boolean);
+    seen[url]=1;
+    out.push({date:iso(y,+m[2],+m[1]),time:tm?pad(tm[1])+':'+tm[2]:'',band:names[0],support:names.slice(1).join(', '),genre:genre.length<40?genre:'',venue:agVenue(venue||sala||'Por confirmar'),city:'Zaragoza',url:url,free:/entrada libre|\bgratis\b|gratuit/i.test(tx)?1:0})});
+  return out}
+
+/* ---------- webs de venta de entradas: leen los datos de evento que estas webs ponen para Google (schema.org) ---------- */
+var TICKETS=[['Taquilla.com','https://www.taquilla.com/conciertos/zaragoza'],['Songkick','https://www.songkick.com/metro-areas/28809-spain-zaragoza'],['Songkick · pág. 2','https://www.songkick.com/metro-areas/28809-spain-zaragoza?page=2'],['Fever','https://feverup.com/es/zaragoza/conciertos-festivales'],['El Corte Inglés','https://www.elcorteingles.es/entradas/conciertos/zaragoza/'],
+ ['Ticketmaster','https://www.ticketmaster.es/discover/zaragoza?categoryId=KZFzniwnSyZfZ7v7nJ'],
+ ['Entradium · Creedence','https://entradium.com/es/organizers/sala-creedence','Sala Creedence'],
+ ['Tomaticket · Oasis','https://www.tomaticket.es/es-es/recintos/sala-oasis-zaragoza'],['Tomaticket · López','https://www.tomaticket.es/es-es/recintos/sala-lopez-zaragoza']];
+/* para añadir otra web: ['Nombre','dirección de su página de conciertos de Zaragoza o de una sala'] (y su dominio en el relé) */
+var TK_SKIP=/candlelight|cinesa|\bcine\b|drone ?art|harry potter|bus del vino|mon[oó]logo|ya te lo dijo|escape|museo|exposici|infantil|parque tem|tabú|tarjeta regalo|\bvip\b|parking|abono/i;
+function ldEvents(html){
+  var doc=new DOMParser().parseFromString(html,'text/html'),out=[];
+  function walk(o){if(!o||typeof o!=='object')return;if(Array.isArray(o)){o.forEach(walk);return}
+    var t=[].concat(o['@type']||[]).join(' ');if(/Event|Festival/.test(t)&&o.startDate)out.push(o);
+    ['@graph','itemListElement','item','subEvent','event','events','mainEntity'].forEach(function(k){if(o[k])walk(o[k])})}
+  [].slice.call(doc.querySelectorAll('script[type="application/ld+json"]')).forEach(function(s){try{walk(JSON.parse(s.textContent))}catch(e){}});
+  return out}
+function ldDate(s){s=String(s||'').trim().replace(/([+-]\d{2})(\d{2})$/,'$1:$2');var m=s.match(/^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?/);if(!m)return null;
+  if(m[4]&&/(Z|[+-]\d{2}:\d{2})$/.test(s)){try{var p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(s)),o={};p.forEach(function(x){o[x.type]=x.value});return{date:o.year+'-'+o.month+'-'+o.day,time:o.hour+':'+o.minute}}catch(e){}}
+  return{date:m[1]+'-'+m[2]+'-'+m[3],time:m[4]&&!(m[4]==='00'&&m[5]==='00')?m[4]+':'+m[5]:''}}
+function tkBand(n){n=String(n||'').replace(/\s+/g,' ').trim().replace(/^(entradas?|concierto de|concierto|conciertos de)\s+/i,'').replace(/\s*[|·]\s.*$/,'').replace(/\s+(en|at)\s+(sala|teatro|el |la |auditorio|pabell|espacio|rock|oasis|zaragoza)\b.*$/i,'').replace(/\s+[-–]\s+.*$/,'').replace(/\s*\(?20\d\d\)?$/,'').trim();return n}
+/* plan B para webs sin datos estándar (Entradium): fichas con enlace a /events/ y fecha tipo "28 nov" */
+var MABR={ene:1,feb:2,mar:3,abr:4,may:5,jun:6,jul:7,ago:8,sep:9,oct:10,nov:11,dic:12};
+function parseCards(html,sala){
+  var doc=new DOMParser().parseFromString(String(html).replace(/></g,'> <'),'text/html'),out=[],seen={},now=new Date();
+  var isEv=function(h){return /\/events\/[a-z0-9-]+/i.test(h||'')};
+  [].slice.call(doc.querySelectorAll('a[href]')).forEach(function(a){
+    var hr=a.getAttribute('href');if(!isEv(hr))return;var url=new URL(hr,'https://entradium.com/').href.split('?')[0];if(seen[url])return;
+    var el=a,found=null;for(var k=0;k<6&&el;k++){var n={};[].slice.call(el.querySelectorAll?el.querySelectorAll('a[href]'):[]).forEach(function(x){if(isEv(x.getAttribute('href')))n[x.getAttribute('href').split('?')[0]]=1});if(Object.keys(n).length>1)break;
+      if(/\b\d{1,2}\s+(ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)/i.test(el.textContent||'')){found=el;break}el=el.parentNode}
+    if(!found)return;var tx=found.textContent.replace(/\s+/g,' ').trim(),m=tx.match(/\b(\d{1,2})\s+(ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)[a-z]*\.?(?:\s+(20\d\d))?/i);
+    var mo=MABR[m[2].toLowerCase()],y=m[3]?+m[3]:now.getFullYear();if(!m[3]&&mo<now.getMonth()+1)y++;
+    var hd=found.querySelector('h1,h2,h3,h4,h5,strong'),title=((hd&&hd.textContent)||a.getAttribute('title')||a.textContent||'').replace(/\s+/g,' ').trim();
+    if(!title||title.length>120||TK_SKIP.test(title)||PM_SKIP.test(title))return;
+    var tm=tx.match(/\b(\d{1,2}):(\d{2})\b/),band=tkBand(title);if(band.length<2)return;seen[url]=1;
+    var names=band.split(/\s+\+\s+/).map(function(x){return x.trim()}).filter(Boolean);
+    out.push({date:iso(y,mo,+m[1]),time:tm?pad(tm[1])+':'+tm[2]:'',band:names[0],support:names.slice(1).join(', '),genre:'',venue:agVenue(sala||'Por confirmar'),city:'Zaragoza',url:url,tix:url})});
+  return out}
+/* Fever: fichas <a href="/m/..."> con el sitio, <h3>título</h3> y la fecha "28 nov" */
+function parseFever(html){
+  var doc=new DOMParser().parseFromString(html,'text/html'),out=[],seen={},now=ahora();
+  [].slice.call(doc.querySelectorAll('a[href*="/m/"]')).forEach(function(a){
+    var h3=a.querySelector('h3');if(!h3)return;var url=new URL(a.getAttribute('href'),'https://feverup.com/').href.split('?')[0];if(seen[url])return;
+    var title=h3.textContent.replace(/\s+/g,' ').trim(),loc=a.querySelector('fv-plan-location'),venue=loc?loc.textContent.replace(/\s+/g,' ').trim():'',dm=null;
+    [].slice.call(a.querySelectorAll('div')).some(function(d){if(d.children.length)return false;var m=(d.textContent||'').trim().match(/^(\d{1,2})\s+(ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)[a-z]*\.?$/i);if(m)dm=m;return!!m});
+    if(!dm||!title||TK_SKIP.test(title)||PM_SKIP.test(title))return;
+    var mo=MABR[dm[2].toLowerCase()],ym=title.match(/\b(20\d\d)\b/),y=ym?+ym[1]:now.getFullYear();if(!ym&&mo<now.getMonth()+1)y++;
+    if(/barcelona|madrid|valencia|bilbao|sevilla|huesca|teruel|pamplona|logro[nñ]o/i.test(venue))return;  /* de otra ciudad */
+    var band=tkBand(title.replace(/^nueva fecha:\s*/i,'').replace(/\s*,?\s*zaragoza\s*(20\d\d)?\s*$/i,'').replace(/\s+20\d\d\s*$/,'').replace(/\s+(en|-|–|·)\s*$/i,'').trim());if(band.length<2)return;seen[url]=1;
+    out.push({date:iso(y,mo,+dm[1]),time:'',band:band,support:'',genre:'',venue:agVenue(venue||'Por confirmar'),city:'Zaragoza',url:url,tix:url})});
+  return out}
+/* Taquilla.com: fichas <div data-link="/entradas/..."> con <h3>grupo</h3> y "El 27-11-2026" (o la fecha "26/02/2027" sobre la foto); no dicen la sala */
+function parseTaq(html){
+  var doc=new DOMParser().parseFromString(html,'text/html'),out=[],seen={};
+  [].slice.call(doc.querySelectorAll('div[data-link*="/entradas/"]')).forEach(function(c){
+    var h3=c.querySelector('h3');if(!h3)return;var url=new URL(c.getAttribute('data-link'),'https://www.taquilla.com/').href.split('?')[0];if(seen[url])return;
+    var tx=(c.textContent||'').replace(/\s+/g,' '),m=tx.match(/\bEl (\d{2})-(\d{2})-(20\d\d)\b/),im=c.querySelector('img'),fo=im&&im.parentNode?(im.parentNode.textContent||'').trim().match(/(\d{2})\/(\d{2})\/(20\d\d)/):null;m=m||fo;
+    var title=h3.textContent.replace(/\s+/g,' ').trim();if(!m||!title||TK_SKIP.test(title)||PM_SKIP.test(title))return;
+    var band=tkBand(title);if(band.length<2)return;seen[url]=1;var names=band.split(/\s+\+\s+/).map(function(x){return x.trim()}).filter(Boolean);
+    out.push({date:iso(+m[3],+m[2],+m[1]),time:'',band:names[0],support:names.slice(1).join(', '),genre:'',venue:'Por confirmar',city:'Zaragoza',url:url,tix:url})});
+  return out}
+var TK_PROPIO={'Fever':parseFever,'Taquilla.com':parseTaq};
+function parseTickets(html,src,sala){
+  var out=[],evs=ldEvents(html);if(!evs.length&&TK_PROPIO[src])return TK_PROPIO[src](html);if(!evs.length&&sala)return parseCards(html,sala);evs.forEach(function(e){
+    var name=String(e.name||'').replace(/\s+/g,' ').trim();if(!name||TK_SKIP.test(name)||PM_SKIP.test(name))return;
+    var loc=[].concat(e.location||[])[0]||{},ad=loc.address||{},city=typeof ad==='string'?ad:[ad.addressLocality,ad.addressRegion,ad.streetAddress].join(' ');
+    var where=[loc.name,city].join(' ');if(city.trim()&&!/zaragoza/i.test(where))return;  /* si dice otra ciudad, fuera */
+    var d=ldDate(e.startDate);if(!d)return;var off=[].concat(e.offers||[])[0]||{},fr=e.isAccessibleForFree===true||String(e.isAccessibleForFree)==='true'||off.price===0||off.price==='0'||off.lowPrice===0||isFree(name);
+    var perf=[].concat(e.performer||[]).map(function(x){return x&&x.name?String(x.name).trim():''}).filter(Boolean);
+    var band=perf[0]||tkBand(name);if(band.length<2)return;
+    var vn=String(loc.name||sala||'').replace(/,?\s*zaragoza\s*$/i,'').trim();
+    if(/teatro|^auditorio de zaragoza$|^sala mozart$/i.test(agVenue(vn))&&!PM_MUS.test(name)&&!perf.length)return;  /* en teatros, solo si es claramente un concierto */
+    out.push({date:d.date,time:d.time,band:band,support:perf.slice(1).join(', '),genre:'',venue:agVenue(vn||'Por confirmar'),city:'Zaragoza',url:/^https?:/.test(e.url||'')?e.url:'',tix:/^https?:/.test(e.url||'')?e.url:'',free:fr?1:0})});
+  return out}
+
+/* ---------- Vive Zaragoza (vivezaragoza.es/conciertos): "Grupo viernes, 20 de noviembre · 20:00 Sala de Música. Creedence★ 4.5 · Barrio 9€" ---------- */
+var VZDATE=/(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo),?\s+(\d{1,2})\s+de\s+(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)(?:\s+de\s+(20\d\d))?\s*(?:·\s*(\d{1,2}):(\d{2}))?/i;
+function parseVive(html){
+  var doc=new DOMParser().parseFromString(String(html).replace(/></g,'> <'),'text/html'),out=[],seen={},now=ahora();
+  var isEv=function(h){return /\/evento\/[a-z0-9-]+/i.test(h||'')};
+  [].slice.call(doc.querySelectorAll('a[href]')).forEach(function(a){
+    var hr=a.getAttribute('href');if(!isEv(hr))return;var url=new URL(hr,'https://vivezaragoza.es/').href.split('?')[0];if(seen[url])return;
+    var el=a,tx='';for(var k=0;k<5&&el;k++){var t=(el.textContent||'').replace(/\s+/g,' ').trim();if(VZDATE.test(t)){tx=t;break}
+      var n={};[].slice.call(el.parentNode&&el.parentNode.querySelectorAll?el.parentNode.querySelectorAll('a[href]'):[]).forEach(function(x){if(isEv(x.getAttribute('href')))n[x.getAttribute('href').split('?')[0]]=1});if(Object.keys(n).length>1)break;el=el.parentNode}
+    var m=tx.match(VZDATE);if(!m)return;
+    var title=tx.slice(0,m.index).replace(/^(hoy|mañana|ma[nñ]ana|(lun|mar|mi[eé]|jue|vie|s[aá]b|dom)\s+\d{1,2})\s+/i,'').trim();
+    if(!title||title.length>140||TK_SKIP.test(title))return;
+    var mo=MN[m[3].toLowerCase()],y=m[4]?+m[4]:now.getFullYear();if(!m[4]&&mo<now.getMonth()+1)y++;
+    var rest=tx.slice(m.index+m[0].length).replace(/^\s*[·|-]?\s*/,''),venue=rest.split(/★|\s·\s|\s\d+([,.]\d+)?\s*€|\s(gratis|consultar precio)\b/i)[0].replace(/^sala de m[uú]sica\.?\s*/i,'').trim();
+    if(/teatro|^auditorio de zaragoza$|^sala mozart$/i.test(agVenue(venue))&&!PM_MUS.test(title)&&/obra|comedia|teatro/i.test(title))return;
+    var names=title.split(/\s+\+\s+/).map(function(x){return x.trim()}).filter(Boolean);seen[url]=1;
+    out.push({date:iso(y,mo,+m[2]),time:m[5]?pad(m[5])+':'+m[6]:'',band:names[0],support:names.slice(1).join(', '),genre:'',venue:agVenue(venue||'Por confirmar'),city:'Zaragoza',url:url,free:/\bgratis\b|entrada libre/i.test(rest)?1:0})});
+  return out}
+
+/* nombre limpio: solo el grupo. Quita emojis, "Música", "Concierto de", "Gira … 2026." delante, "- Gira …", "presenta …", "en Zaragoza" y el año */
+var GIRA=/\b(gira|tour|concierto|conciertos|presenta|presentaci[oó]n|aniversario|world tour|live)\b/i;
+function isFree(s){return /\b(gratis|gratuit[oa]|entrada\s+(libre|gratuita|gratis)|free entry)\b/i.test(String(s||''))}
+function cleanBand(n){
+  var s=String(n||'').replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}]/gu,' ').replace(/[«»“”"]/g,'').replace(/\s+/g,' ').trim();
+  s=s.replace(/\b(concierto|actuaci[oó]n|directo)\s+(gratuit[oa]|gratis)\s*(de|del|con|:)?\s*/ig,'').replace(/[(\[]?\s*\b(entrada\s+(libre|gratuita|gratis)|gratis|gratuit[oa]|free entry)\b\s*[)\]]?/ig,' ');
+  s=s.replace(/[(\[]?\s*\b(hoy|ma[nñ]ana)\b\s*[)\]]?/ig,' ').replace(/[(\[]?\s*\b(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)?,?\s*\d{1,2}\s+de\s+(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)(\s+de\s+20\d\d)?\s*[)\]]?/ig,' ').replace(/[(\[]?\s*\b\d{1,2}\/\d{1,2}(\/\d{2,4})?\b\s*[)\]]?/g,' ').replace(/[(\[]?\s*\b(a las\s+)?\d{1,2}[:.]\d{2}\s*h?\b\s*[)\]]?/ig,' ').replace(/[(\[]?\s*\b\d{1,2}\s?h\b\s*[)\]]?/ig,' ').replace(/\s+/g,' ').replace(/^[\s\-–·:,|]+|[\s\-–·:,|]+$/g,'').trim();
+  s=s.replace(/^(m[uú]sica)\s*[:.\-–]?\s+/i,'').replace(/^(entradas|evento)\s*[:.\-–]?\s+/i,'').replace(/^(concierto|conciertos)\s+(de|del)\s+/i,'').replace(/^(concierto|conciertos)\s*[:.\-–]?\s+/i,'');
+  var dot=s.split(/\.\s+/);if(dot.length>1&&/\b(gira|tour)\b/i.test(dot.slice(0,-1).join('. ')))s=dot[dot.length-1];   /* "Gira Los Mejores Años 2026. Hombres G" */
+  var dash=s.split(/\s+[-–—|·]\s+|:\s+/);if(dash.length>1&&(GIRA.test(dash.slice(1).join(' '))||dash.slice(1).join(' ').split(' ').length>=4))s=dash[0];  /* "Bunbury - Nuevas Mutaciones Tour", "Hombres G - Los Mejores Años de nuestra vida" */
+  s=s.replace(/\s+en\s+(la\s+|el\s+)?(sala|teatro|auditorio|pabell[oó]n|espacio|oasis|rock|centro|caf[eé]|club)\b.*$/i,'');
+  s=s.replace(/\s+(presenta|presentan|presentando)\b.*$/i,'').replace(/\s+en\s+zaragoza\b.*$/i,'').replace(/[\s,.(]*\b20\d\d\)?\s*$/,'').replace(/[\s.,;:\-–]+$/,'').trim();
+  s=s.replace(/\s*\((?:fra|francia|france|usa|eeuu|ee\.?\s?uu\.?|uk|reino unido|ita|italia|italy|ale|alemania|ger|germany|deu|por|portugal|arg|argentina|mex|m[eé]xico|chile|can|canad[aá]|aus|australia|bel|b[eé]lgica|hol|holanda|nl|suecia|swe|noruega|nor|finlandia|fin|jap[oó]n|jpn|irl|irlanda|esc|escocia|islandia|brasil|bra|cuba|col|colombia|polonia|pol|suiza|sui|austria|aut|grecia|gre|dinamarca|den|madrid|barcelona|bcn|valencia|bilbao|sevilla|euskadi|galicia|catalunya|asturias|navarra|pamplona|logro[nñ]o|huesca|teruel)\)\s*$/i,'').trim();
+  return s.length>=2?s:String(n||'').trim()}
+
+/* ---------- union25.org: su API de WordPress (se lee directa, sin relé) ---------- */
+/* el título siempre es "Concierto de GRUPO en SALA (Ciudad) · 23 de enero, 2027" y el texto empieza por "GRUPO (Estilo)" */
+var U25='https://union25.org/wp-json/wp/v2/concierto?search=Zaragoza&per_page=100&_fields=title,link,content';
+var U25MES={enero:1,febrero:2,marzo:3,abril:4,mayo:5,junio:6,julio:7,agosto:8,septiembre:9,setiembre:9,octubre:10,noviembre:11,diciembre:12};
+function u25txt(h){var d=document.createElement('textarea');d.innerHTML=String(h||'').replace(/<[^>]+>/g,' ');return d.value.replace(/\s+/g,' ').trim()}
+function parseU25(x){
+  var j=JSON.parse(x),out=[];if(!Array.isArray(j))return out;
+  j.forEach(function(it){
+    var t=u25txt(it.title&&it.title.rendered),m=t.match(/^(.*?)\s+en\s+(.+?)\s+\(([^)]+)\)\s*·\s*(\d{1,2})\s+de\s+([a-záéíóú]+),?\s*(20\d\d)\s*$/i);
+    if(!m||!/zaragoza/i.test(m[3]))return;
+    var mes=U25MES[m[5].toLowerCase()];if(!mes)return;
+    var who=m[1].replace(/^concierto\s+(de\s+)?/i,'').trim(),parts=who.split(/\s+\+\s+/);
+    var c=u25txt(it.content&&it.content.rendered),est=(c.match(/^[^()]{1,90}\(([^)]{3,60})\)/)||[])[1]||'',h=c.match(/a las\s+(\d{1,2})[:.](\d{2})/i);
+    out.push({date:m[6]+'-'+pad(mes)+'-'+pad(m[4]),band:parts[0],support:parts.slice(1).join(', '),genre:est,venue:agVenue(m[2]),city:'Zaragoza',time:h&&+h[1]<24?pad(h[1])+':'+h[2]:'',url:it.link||''})});
+  return out}
+
+/* ---------- carga de todas las fuentes ---------- */
+function pages(n,fn){var a=[];for(var i=1;i<=n;i++)a.push(fn(i));return a}
+/* el robot, si una web le devuelve una página sin conciertos o falla (a veces bloquean un rato a los servidores de GitHub),
+   espera unos segundos y lo vuelve a intentar, y si sigue igual prueba por el relé */
+function leer(u,parse,fn){var f=fn||get;
+  if(!RECOLECTOR)return f(u).then(parse);
+  var vale=function(x){return x&&x.length};
+  return f(u).then(parse).catch(function(){return null}).then(function(x){if(vale(x))return x;
+    return new Promise(function(r){setTimeout(r,8000)}).then(function(){return f(u).then(parse)}).catch(function(){return null}).then(function(y){if(vale(y))return y;
+      return getRelay(u).then(parse).catch(function(){return x||y||null})})})}
+function settle(list,parse,fn){return Promise.all(list.map(function(u){return leer(u,parse,fn).catch(function(){return null})})).then(function(r){var ok=r.filter(function(x){return x}),rows=[];ok.forEach(function(x){rows=rows.concat(x)});return{rows:rows,ok:ok.length>0}})}
+function loadLive(){
+  var td=ds(0);
+  var jobs=[
+    ['Zaragoza Heavy',settle(['https://zaragozaheavy.es/agenda/'],parseZH)],
+    ['La Ganzúa',settle(pages(8,function(p){return 'https://www.laganzua.net/conciertos/aragon'+(p>1?'-pagina-'+p:'')}),parseGanzua)],
+    ['Aragón Musical',settle(pages(8,function(p){return 'https://www.aragonmusical.com/agenda/'+(p>1?'?pno='+p:'')}),parseAM)],
+    ['Convoca.la',settle(['https://zgz.convoca.la/feed/ics?tags=Concierto'],parseICS,getDirect)],
+    ['Planomato',settle(pmMonths(4),parsePM)],
+    ['Vive Zaragoza',settle(['https://vivezaragoza.es/conciertos'],parseVive)],
+    ['Ayuntamiento de Zaragoza',settle(AYTO_URLS,parseAyto,getDirect)],
+    ['Sala López',settle(['https://salalopez.com/eventos/','https://www.salalopez.com/'],parseLopez,getDirect)],
+    ['La Casa del Loco',settle(['https://www.locozaragozadiscoteca.com/'],parseLoco)],
+    ['JacksOnLive',settle(['https://www.jacksonlive.es/zaragoza'],parseJackson)],
+    ['Taquilla · Sala Utopía',settle(['https://www.taquilla.com/zaragoza/sala-utopia-zaragoza'],function(h){return parseTaqSala(h,'Sala Utopía')})],
+    ['Sala Creedence',settle(['https://creedencesound.com/sala-creedence-conciertos-y-sesiones'],parseCreedence)],
+    ['Arena Rock',settle(['https://www.arenarock.es/wp-json/tribe/events/v1/events?per_page=50&start_date='+ds(0)],parseArena)],
+    ['Teatro Principal',settle(tpzUrls(),parseTPZ,getDirect).then(function(r){return r.ok?r:settle([TPZ+'/eventos/?ical=1'],parseTPZics,getDirect)})],
+    ['Union25',settle(pages(2,function(p){return U25+(p>1?'&page='+p:'')}),parseU25,getDirect)],
+    ['Conciertos.club',Promise.all(Object.keys(CCLUB).map(function(s){return settle(['https://conciertos.club/zaragoza/locales/'+s],function(h){return parseCClub(h,CCLUB[s])})})).then(function(rs){var rows=[];rs.forEach(function(r){rows=rows.concat(r.rows)});return{rows:rows,ok:rs.some(function(r){return r.ok})}})]].concat(
+    TICKETS.map(function(t){return[t[0],settle([t[1]],function(h){return parseTickets(h,t[0],t[2])})]}));
+  return Promise.all(jobs.map(function(j){return j[1]})).then(function(res){
+    var seen={},all=[],st=[];
+    res.forEach(function(r,i){var n=0;r.rows.forEach(function(g){
+      if(isFree(g.band))g.free=1;var hn=String(g.band||'').match(/\b(\d{1,2})[:.](\d{2})\s*h?\b/);if(!g.time&&hn&&+hn[1]<24)g.time=pad(hn[1])+':'+hn[2];g.band=cleanBand(g.band);if(!g.date||!g.band||g.date<td||!/^\s*zaragoza\s*$/i.test(g.city||''))return;
+      var k=g.date+'|'+bkey(g.band);if(seen[k]){fillGig(seen[k],g);return}seen[k]=g;
+      g.estilo=gigStyle(g);all.push(g);n++});
+      st.push({n:jobs[i][0],ok:r.ok,c:n})});
+    return{rows:all,st:st}})}
+
+
+/* ---------- RSS (todas las fuentes de Umbra) ---------- */
+var FEEDS=[
+['Aragón Musical','https://www.aragonmusical.com/feed/'],['Aragón Musical · Noticias','https://www.aragonmusical.com/category/noticias/feed/'],
+['Zaragoza Heavy','https://zaragozaheavy.es/feed/'],['Zaragoza Heavy · Crónicas','https://zaragozaheavy.es/category/cronicas/feed/'],
+['Zaragozala · Agenda y conciertos','https://zaragozala.com/feed/'],['Requesound · Conciertos','https://www.requesound.com/feed/'],
+['Enjoy Zaragoza · Conciertos','https://www.enjoyzaragoza.es/feed/'],
+['Mondosonoro','https://www.mondosonoro.com/feed/'],
+['Rockzone','https://www.rockzonemag.com/feed/'],['Science of Noise','https://www.scienceofnoise.net/feed/'],
+['Rafabasa','https://www.rafabasa.com/feed/'],['Mariskal Rock','https://mariskalrock.com/feed/'],
+['Insonoro','https://www.insonoro.com/rss.php'],['Radio Tópo','https://www.radiotopo.org/feed/'],
+['Metal Injection · Nuevos lanzamientos','https://metalinjection.net/category/upcoming-releases/heavy-new-releases/feed'],
+['Louder','https://www.loudersound.com/feeds.xml'],['MetalSucks','https://www.metalsucks.net/feed'],
+['No Clean Singing','https://www.nocleansinging.com/feed/'],['Decibel','https://www.decibelmagazine.com/feed/'],
+['Punknews','https://static.punknews.org/feeds/punknews.rdf'],['Heavy Blog Is Heavy','https://www.heavyblogisheavy.com/rss/'],
+['Stereogum · Band to Watch','https://stereogum.com/category/band-to-watch/feed'],['Kerrang!','https://www.kerrang.com/feed.rss']];
+var VENUES0=['CSO Kike Mur','Sala Arrebato','El Túnel de Zaragoza','Sala Lata de Zinc','Sala Rock & Blues','Las Armas','Sala López','Sala Oasis','La Casa del Loco','Sala La Lata de Bombillas','Teatro de las Esquinas','Sala El Veintiuno','Estación del Norte','Sala Creedence','La Ley Seca','Sala Utopia','Sala Z','Sala Multiusos','Auditorio de Zaragoza','Teatro Principal','Teatro del Mercado','Pabellón Príncipe Felipe','Espacio Zity','Centro de Historias','Sala Roze'];
+function plain(h){try{return(new DOMParser().parseFromString(h||'','text/html').body.textContent||'').replace(/\s+/g,' ').trim()}catch(e){return''}}
+function rssTag(el,names){var c=el.children;for(var i=0;i<c.length;i++){if(names.indexOf(c[i].localName)>-1)return c[i]}return null}
+function rssParse(txt,src){
+  var d=new DOMParser().parseFromString(txt,'application/xml');
+  var els=[].slice.call(d.getElementsByTagName('item'));
+  if(!els.length)els=[].slice.call(d.getElementsByTagName('entry'));
+  return els.slice(0,10).map(function(it){
+    var t=rssTag(it,['title']),dt=rssTag(it,['pubDate','published','updated','date']),link='',c=it.children;
+    for(var i=0;i<c.length;i++){if(c[i].localName==='link'){var rel=c[i].getAttribute('rel');if(!link||!rel||rel==='alternate'){link=c[i].getAttribute('href')||c[i].textContent.trim();if(!rel||rel==='alternate')break}}}
+    var ts=dt?Date.parse(dt.textContent.trim()):NaN,de=rssTag(it,['description','summary','content','encoded']);
+    return{x:de?plain(de.textContent).slice(0,700):'',s:src,t:t?t.textContent.replace(/\s+/g,' ').trim():'',l:link,d:isNaN(ts)?0:ts}
+  }).filter(function(x){return x.t&&/^https?:\/\//i.test(x.l)})}
+function guessDate(t,pub){
+  var m=t.match(/\b(\d{1,2})[\/.\-](\d{1,2})[\/.\-](20\d{2})\b/);if(m)return iso(m[3],+m[2],+m[1]);
+  m=t.match(/\b(\d{1,2}) de (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)(?: de (20\d{2}))?/i);
+  if(!m)return'';
+  var y=+(m[3]||(pub?pub.slice(0,4):new Date().getFullYear())),mo=MN[m[2].toLowerCase()],d=iso(y,mo,+m[1]);
+  if(!m[3]&&pub&&d<pub)d=iso(y+1,mo,+m[1]);return d}
+function rssDateG(t,pub){
+  var d=guessDate(t,pub);if(!d||!pub)return d;
+  var d0=guessDate(t,pub.slice(0,4)+'-01-01');
+  if(d0&&d0!==d){var gap=(new Date(pub+'T12:00')-new Date(d0+'T12:00'))/864e5;if(gap<=120)return''}
+  return d}
+function knownVenues(){var o=VENUES0.slice();AG.forEach(function(g){if(g.venue&&g.venue!=='Por confirmar'&&o.indexOf(g.venue)<0)o.push(g.venue)});return o}
+function guessVenue(t){t=t.toLowerCase();var all=knownVenues();
+  for(var i=0;i<all.length;i++){var v=all[i],l=v.toLowerCase(),short=l.replace(/^(sala|teatro|cso) (de las |de la |del |de )?/,'');
+    if(t.indexOf(l)>-1||(short.length>=5&&t.indexOf(short)>-1))return v}return''}
+function guessBands(t){t=t.toLowerCase();var seen={};return AG.map(function(g){return g.band}).filter(function(n){var l=(n||'').toLowerCase();if(l.length<4||seen[l]||t.indexOf(l)<0)return false;seen[l]=1;return true}).slice(0,3)}
+function rssBand(t){
+  var k=guessBands(t)[0];if(k)return k;
+  var m=(t||'').split(/[.|\n]/)[0].replace(/^[\s"“«]*(concierto|gira|festival|entradas|cartel)\s+(de|del|en directo de)\s+/i,'');
+  m=m.split(/\s+(?:en|llega|llegan|actuar[aá]n?|tocar[aá]n?|presenta[n]?|presentar[aá]n?|vuelve[n]?|regresa[n]?|visita[n]?|estar[aá]n?|anuncia[n]?|celebra[n]?|cierra[n]?|inicia[n]?)\b|\s[:–—\-]\s|[:,;!?"”»]/i)[0].replace(/\s+\+\s+.*$/,'').trim();
+  if(m.length<3||m.length>40||m.split(/\s+/).length>5||!/^[A-ZÁÉÍÓÚÑ0-9]/.test(m))return'';
+  if(/^(un|una|este|esta|estos|estas|nuevo|nueva|ya|cómo|como|por|qué|todo|todos|cuenta|sala|festival|concierto|gira|ciclo|noche)\b/i.test(m))return'';
+  return m}
+var RSS_VENSRC=[[/creedence/i,'Sala Creedence'],[/lata de bombillas/i,'Sala La Lata de Bombillas']];
+var RSS_ZSRC=/zaragoza|arag[oó]n|creedence|lata de bombillas/i;
+var RSS_NEWV=/\b(Sala|Teatro|Auditorio|Café|Pub|Club|Espacio|CSO|Bar)\s+(?:de\s+(?:la\s+|las\s+|los\s+|el\s+)?)?[A-ZÁÉÍÓÚÑ0-9][\wÁÉÍÓÚÑáéíóúñ&'’.-]*(?:\s+(?:y\s+|de\s+|del\s+)?[A-ZÁÉÍÓÚÑ0-9][\wÁÉÍÓÚÑáéíóúñ&'’.-]*){0,3}/;
+var RSS_NEWV_BAD=/\b(Zaragoza|Madrid|Barcelona|Valencia|Bilbao|Sevilla|Huesca|Teruel|Pamplona|Logroño|Granada|Málaga|Murcia|Vigo|Gijón|Oviedo|Valladolid)\b/;
+function rssNewVenue(t){
+  var m=t.match(RSS_NEWV);if(!m)return'';
+  var v=m[0].replace(RSS_NEWV_BAD,'').replace(/\s+/g,' ').trim();
+  v=v.replace(/(\s+(de|del|y|en|el|la|con|para))+$/i,'').replace(/[.,;:]+$/,'').trim();
+  if(v.split(' ').length<2||v.length>40||/^(Sala|Teatro|Auditorio|Café|Pub|Club|Espacio|CSO|Bar)\s+(Grande|Principal|Nueva|Pequeña)$/i.test(v))return'';
+  return v}
+function rssToGigs(pool){
+  var out=[],td=ds(0),lim=ds(120);
+  pool.forEach(function(it){
+    var t=(it.t||'')+'. '+(it.x||'');
+    if(!/concierto|gira|en directo|entradas|actuar|tocar|cartel|presenta|sala/i.test(t))return;
+    var v=guessVenue(t),src=String(it.s||''),zs=RSS_ZSRC.test(src);
+    if(!v||v==='Por confirmar'){for(var q=0;q<RSS_VENSRC.length;q++)if(RSS_VENSRC[q][0].test(src)){v=RSS_VENSRC[q][1];break}}
+    if(!v||v==='Por confirmar'){
+      if(!(zs||/zaragoza/i.test(t)))return;
+      var nv=rssNewVenue(t);if(!nv)return;
+      v=agVenue(nv)}
+    if(!v||v==='Por confirmar')return;
+    if(/teatro|^auditorio de zaragoza$|^sala mozart$/i.test(v)&&!PM_MUS.test(it.t||''))return;  /* en teatros, solo si la noticia habla de concierto, gira, tributo… */
+    var known=guessBands(t)[0],pub=it.d?new Date(it.d).toISOString().slice(0,10):'',d=rssDateG(t,pub),b=known||rssBand(it.t||t);
+    if(!d||!b||d<td||d>lim)return;
+    b=cleanBand(b);out.push({date:d,band:b,support:'',genre:'',venue:v,city:/huesca|veintiuno/i.test(v)?'Huesca':'Zaragoza',url:it.l,news:1,estilo:gigStyle({genre:'',band:b,support:''})})});
+  return out}
+function loadRSS(){
+  var items=[],idx=0,res={};
+  function worker(){return new Promise(function(done){(function next(){
+    if(idx>=FEEDS.length)return done();
+    var f=FEEDS[idx++];
+    get(f[1]).then(function(x){
+      if(!/<(rss|feed|rdf)/i.test(x))throw 0;
+      var it=rssParse(x,f[0]);if(!it.length)throw 0;
+      items=items.concat(it);res[f[0]]=true}).catch(function(){res[f[0]]=false}).then(next)})()})}
+  return Promise.all([worker(),worker(),worker(),worker()]).then(function(){
+    var seen={};items=items.filter(function(x){if(seen[x.l])return false;seen[x.l]=1;return true});
+    RSSITEMS=items;RS=rssToGigs(items);
+    STR=FEEDS.map(function(f){return{n:f[0],ok:!!res[f[0]]}})})}
+
+/* ---------- estilo musical: se busca en MusicBrainz, Wikipedia, noticias y reseñas ---------- */
+/* LISTA DE ESTILOS: [nombre, palabras que lo delatan, peso]. Para añadir uno, copia una línea y cambia nombre y palabras.
+   El orden importa: los de varias palabras ("hard rock", "death metal") van antes que los sueltos ("rock", "metal"),
+   porque cada palabra cuenta solo para el primer estilo que la recoge. En la etiqueta salen hasta 4: Rap/Metal, Garage/Alternativo/Rock… */
+var EST=[
+ ['Tributo',/tributo|versiones|tribute|cover band/g,1],
+ ['Metalcore',/metalcore|deathcore|electronicore|mathcore/g,1],
+ ['Hardcore',/hardcore|\bhxc\b|beatdown|powerviolence/g,1],
+ ['Crust',/crust|grindcore|\bgrind\b|d-beat/g,1],
+ ['Post-punk',/post.?punk|pos punk/g,1],
+ ['Gótico',/g[oó]tic|gothic|deathrock|dark ?wave|cold ?wave|dark rock|rock oscuro/g,1],
+ ['New wave',/new wave|synth.?pop|tecno.?pop|techno.?pop|electro.?pop/g,1],
+ ['Post-rock',/post.?rock|post.?metal|math.?rock/g,1],
+ ['Oi!',/\boi!|street punk/g,1],
+ ['Pop punk',/pop.?punk|punk.?pop|skate punk|melodic punk|punk mel[oó]dico/g,1],
+ ['Ska',/\bska\b|rocksteady|two.?tone/g,1],
+ ['Punk',/punk/g,1],
+ ['Thrash',/thrash/g,1],
+ ['Death metal',/death metal|melodeath|death mel[oó]dico/g,1],
+ ['Black metal',/black metal/g,1],
+ ['Doom',/\bdoom\b|sludge/g,1],
+ ['Power metal',/power metal|symphonic metal|metal sinf[oó]nico|folk metal|epic metal|metal [eé]pico/g,1],
+ ['Heavy',/heavy metal|nwobhm|speed metal|\bheavy\b/g,1],
+ ['Hard rock',/hard rock|hard blues|sleaze|glam|arena rock|\baor\b/g,1],
+ ['Metal',/metal|djent/g,1],
+ ['Stoner',/stoner|desert rock|fuzz/g,1],
+ ['Psicodelia',/psych|psicod|space rock|kraut/g,1],
+ ['Progresivo',/progresiv|progressive|\bprog\b/g,1],
+ ['Garage',/garage|garaje/g,1],
+ ['Grunge',/grunge/g,1],
+ ['Surf',/\bsurf\b/g,1],
+ ['Rockabilly',/rockabilly|psychobilly|doo.?wop|teddy ?boys?|\bjive\b/g,1],
+ ['Rock & Roll',/rock\s*(?:['‘’]?n['‘’]?|and|&|y)\s*roll|frat rock/g,1],
+ ['Rock urbano',/rock urbano|rock callejero|rock transgresivo/g,1],
+ ['Alternativo',/alternativ|alt.?rock|alt.?country/g,1],
+ ['Shoegaze',/shoegaze|noise pop|dream pop/g,1],
+ ['Noise rock',/noise rock/g,1],
+ ['Reggae',/reggae(?!t)|\bdub\b|dancehall/g,1],
+ ['R&B',/r&b|\brnb\b|rhythm (?:and|&) blues/g,1],
+ ['Soul',/\bsoul\b|motown/g,1],
+ ['Funk',/\bfunk|groove/g,1],
+ ['Gospel',/gospel|espiritual negro/g,1],
+ ['Blues',/blues|boogie/g,1],
+ ['Reggaetón',/reggaet|reguet|dembow/g,1],
+ ['Trap',/\btrap\b|\bdrill\b/g,1],
+ ['Urbano',/urban[ao]|afrobeat/g,.6],
+ ['Hip-hop',/hip.?hop/g,1],
+ ['Rap',/\brap\b|raper[oa]|\bgrime\b/g,1],
+ ['Techno',/techno|tecno\b|trance|hardstyle|eurodance/g,1],
+ ['House',/\bhouse\b|deep house/g,1],
+ ['Drum and bass',/drum (?:and|&|n) bass|\bdnb\b|jungle/g,1],
+ ['Electrónica',/electr[oó]nic|electronic|synth|ambient|\bidm\b|chiptune|\bedm\b/g,1],
+ ['Flamenco',/flamenc|buler[ií]a|cante jondo/g,1],
+ ['Copla',/\bcopla\b/g,1],
+ ['Rumba',/rumba/g,1],
+ ['Jazz',/jazz|bebop|bossa|big ?band/g,1],
+ ['Swing',/\bswing\b/g,1],
+ ['Cantautor',/cantautor|singer.?songwriter|m[uú]sica de autor|canci[oó]n de autor/g,1],
+ ['Country',/country|bluegrass|hillbilly|honky|western/g,1],
+ ['Americana',/\bamericana\b|american roots/g,1],
+ ['Celta',/celt/g,1],
+ ['Folk',/\bfolk|folclore|folklore|m[uú]sica de ra[ií]z|tradicional|\bjota\b/g,1],
+ ['Mestizaje',/world music|mestizaje|[eé]tnic|balkan|klezmer|\bafro\b/g,1],
+ ['Cumbia',/cumbia/g,1],
+ ['Salsa',/\bsalsa\b|son cubano/g,1],
+ ['Latino',/bachata|merengue|\btango\b|latin|bolero|ranchera/g,1],
+ ['Clásica',/m[uú]sica cl[aá]sica|classical music|\bcl[aá]sica\b|classical|orquesta|orchestra|sinf[oó]nic|symphon|filarm[oó]nic|philharmon|soprano|mezzosoprano|\bbar[ií]tono|[oó]pera\b|barroc|baroque|m[uú]sica de c[aá]mara|chamber music|cuarteto de cuerda|string quartet|camerata|\blied\b|compositor cl|pianista cl|classical pianist|guitarrista cl/g,1],
+ ['Indie',/indie|britpop|\bemo\b|power pop|lo.?fi/g,.8],
+ ['Pop',/\bpop\b|balada|mel[oó]dic/g,.6],
+ ['Rock',/rock/g,.5]];
+/* hasta 4 estilos: el que más puntúa y los que se le acercan */
+function estTop(acc,min){min=min||.5;
+  var l=EST.map(function(c){return[c[0],acc[c[0]]||0]}).filter(function(x){return x[1]>=min}).sort(function(a,b){return b[1]-a[1]});
+  if(!l.length)return'';var top=l[0][1];
+  return l.filter(function(x){return x[1]>=Math.max(min,top*.4)}).slice(0,4).map(function(x){return x[0]}).join(' + ')}
+/* opciones extra del panel: Fusión (solo a mano) y Sin estilo (no se pone etiqueta ni se busca) */
+var NOEST='Sin estilo';
+function estJoin(a,b,c){if(c)return estJoin(estJoin(a,b),c);a=String(a||'').trim();b=String(b||'').trim();if(!a||a===NOEST)return a||b;if(!b||b===NOEST||b===a)return a;return a+' + '+b}
+function estOpts(){return EST.map(function(c){return'<option>'+esc(c[0])+'</option>'}).join('')+'<option>Fusión</option><option value="'+NOEST+'">Sin estilo (no poner nada)</option>'}
+/* nombres de salas, medios y festivales que contienen palabras de estilo y no cuentan */
+var EST_NOISE=[/(correo|comercio|bolet[ií]n|libro|sede|factura|formato|versi[oó]n|tienda) electr[oó]nic[oa]s?/g,/m[uú]sica electr[oó]nica en vivo/g,/rock ?(&|and|n'?) ?blues/g,/zaragoza ?heavy/g,/mariskal ?rock/g,/rockzone/g,/metal ?injection/g,/metalsucks/g,/heavy blog/g,/rock ?fm/g,/rockdelux/g,/leyendas del rock/g,/rock imperium/g,/azkena rock/g,/vi[ñn]a rock/g,/rock in rio/g,/metal ?hammer/g,/portal del metal/g,/hard rock caf[eé]/g];
+var ESTKEY='zgz_estilos_v2',ESTC={},ESTQ=[],ESTP={},ESTRUN=0,RSSITEMS=[],estT;
+try{ESTC=JSON.parse(localStorage.getItem(ESTKEY)||'{}')||{}}catch(e){ESTC={}}
+/* cuando cambian las reglas de estilos, sube ESTREGLAS: los grupos guardados "sin estilo" se vuelven a buscar (los que tienen estilo se quedan) */
+var ESTREGLAS='3';
+try{if(localStorage.getItem('zgz_estilos_reglas')!==ESTREGLAS){Object.keys(ESTC).forEach(function(k){var e=ESTC[k].e;if(!e||e==='Pop / Indie'||e==='Rock & Roll / Rockabilly')delete ESTC[k]});localStorage.setItem(ESTKEY,JSON.stringify(ESTC));localStorage.setItem('zgz_estilos_reglas',ESTREGLAS)}}catch(e){}
+function estSave(){try{localStorage.setItem(ESTKEY,JSON.stringify(ESTC))}catch(e){}}
+function noop(){}
+function estScore(txt,band){
+  var t=' '+String(txt||'').toLowerCase()+' ',b=String(band||'').toLowerCase().trim(),raw={},mx=0,out={};
+  if(b.length>1)t=t.split(b).join(' ');  /* el nombre del grupo no cuenta: "Black Rock" no es rock por llamarse así */
+  EST_NOISE.forEach(function(r){t=t.replace(r,' ')});
+  t=t.replace(/\bpop[\s\-\/]*rock\b/g,' rock ');  /* "pop rock" es rock (Fito, Hombres G…) */
+  var mxg=0;EST.forEach(function(c){var n=0;t=t.replace(c[1],function(){n++;return' '});if(n){raw[c[0]]=n;if(n>mx)mx=n;if(c[2]>=1&&n>mxg)mxg=n}});if(mxg)mx=mxg;
+  EST.forEach(function(c){if(raw[c[0]])out[c[0]]=raw[c[0]]/mx*c[2]});
+  return mx?out:null}
+function estAdd(acc,sc,w){if(!sc)return false;for(var k in sc)acc[k]=(acc[k]||0)+sc[k]*w;return true}
+function estBest(acc,min){var best='',bs=0;EST.forEach(function(c){var s=acc[c[0]]||0;if(s>bs+1e-9){bs=s;best=c[0]}});return bs>=(min||.5)?best:''}
+/* MusicBrainz: etiquetas de estilo que pone la comunidad (máx. 1 consulta por segundo) */
+function estMB(band){
+  var k=vkey(band);if(!k)return Promise.resolve('');
+  return fetch('https://musicbrainz.org/ws/2/artist/?fmt=json&limit=6&query='+enc('artist:"'+band.replace(/["\\]/g,' ')+'"')).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+    var c=(j.artists||[]).filter(function(a){return a.score>=80&&(vkey(a.name)===k||(a.aliases||[]).some(function(x){return vkey(x.name)===k}))});
+    function rank(a){var t=(a.tags||[]).length?1:0;return t*2+(t&&a.country==='ES'?1:0)}
+    c.sort(function(a,b){return(rank(b)-rank(a))||(b.score-a.score)});
+    var a=c[0];if(!a||!(a.tags||[]).length)return'';
+    return a.tags.slice().sort(function(x,y){return y.count-x.count}).slice(0,8).map(function(t){return t.name}).join(', ')})}
+var mbLast=Promise.resolve();
+function mbQ(band){var p=mbLast.then(function(){return estMB(band)});mbLast=p.catch(noop).then(function(){return new Promise(function(r){setTimeout(r,1100)})});return p}
+/* Wikipedia: la primera frase suele decir "es un grupo de punk rock de…" */
+function estWiki(lang,band){
+  var k=vkey(band);if(!k)return Promise.resolve('');
+  var u='https://'+lang+'.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&generator=search&gsrlimit=5&gsrsearch='+enc('"'+band+'" '+(lang==='es'?'grupo música':'band music'))+'&prop=extracts&exintro=1&explaintext=1&exlimit=5&exchars=500';
+  return fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+    var pg=j.query&&j.query.pages?j.query.pages:{},ps=Object.keys(pg).map(function(i){return pg[i]});
+    var p=ps.filter(function(p){return vkey(String(p.title||'').replace(/\s*\([^)]*\)\s*$/,''))===k&&/grupo|banda|\bband\b|m[uú]sic|cantante|singer|rapper|raper[oa]|d[uú]o\b|\bdj\b|cantautor|songwriter/i.test(p.extract||'')})[0];
+    return p?String(p.extract).slice(0,400):''})}
+/* Noticias y reseñas: Google Noticias (titulares), Bing Noticias (titular + resumen) y los RSS de música de la web */
+function estRss(u,band){
+  var b=band.toLowerCase();
+  return getEst(u).then(function(x){
+    var d=new DOMParser().parseFromString(x,'application/xml');
+    return[].slice.call(d.getElementsByTagName('item')).slice(0,20).map(function(it){
+      var t=it.getElementsByTagName('title')[0],ds=it.getElementsByTagName('description')[0];t=t?t.textContent:'';
+      if(/news\.google/.test(u)){var i=t.lastIndexOf(' - ');if(i>0)t=t.slice(0,i);ds=null}
+      return t+'. '+(ds?plain(ds.textContent).slice(0,400):'')}).filter(function(t){return t.toLowerCase().indexOf(b)>-1})})
+  .catch(function(){return[]})}
+function gnews(q,en){return 'https://news.google.com/rss/search?q='+enc(q)+(en?'&hl=en-US&gl=US&ceid=US:en':'&hl=es&gl=ES&ceid=ES:es')}
+function bnews(q){return 'https://www.bing.com/news/search?format=rss&q='+enc(q)}
+function estNews(band){
+  var b=band.toLowerCase(),out=RSSITEMS.filter(function(it){return(it.t+' '+it.x).toLowerCase().indexOf(b)>-1&&!/rese[ñn]a|cr[ií]tica|review/i.test(it.t)}).map(function(it){return it.t+'. '+it.x.slice(0,300)});
+  if(band.length<3)return Promise.resolve(out);
+  return estRss(gnews('"'+band+'" (concierto OR banda OR grupo OR gira)'),band).then(function(n){return out.concat(n)})}
+function estReviews(band){
+  var b=band.toLowerCase(),out=RSSITEMS.filter(function(it){return(it.t+' '+it.x).toLowerCase().indexOf(b)>-1&&/rese[ñn]a|cr[ií]tica|review|disco|[aá]lbum/i.test(it.t)}).map(function(it){return it.t+'. '+it.x.slice(0,500)});
+  if(band.length<3)return Promise.resolve(out);
+  return Promise.all([
+    estRss(gnews('"'+band+'" (reseña OR crítica OR disco OR álbum OR entrevista)'),band),
+    estRss(gnews('"'+band+'" (review OR album)',1),band),
+    estRss(bnews('"'+band+'" reseña disco'),band),
+    estRss(bnews('"'+band+'" album review'),band)
+  ]).then(function(r){var s={};return out.concat.apply(out,r).filter(function(t){if(s[t])return false;s[t]=1;return true})})}
+/* los estilos en el orden en que aparecen en el texto (como cuando lo lees tú): "rap metal" → Rap + Metal */
+function estOrden(list,band){
+  function sp(m){return new Array(m.length+1).join(' ')}
+  var t=' '+list.join(' . ').toLowerCase()+' ',b=String(band||'').toLowerCase().trim(),pos={};
+  if(b.length>1)t=t.split(b).join(sp(b));
+  EST_NOISE.forEach(function(r){t=t.replace(r,sp)});
+  t=t.replace(/\bpop[\s\-\/]*rock\b/g,function(m){return sp(m).slice(4)+'rock'});  /* "pop rock" es rock */
+  t=t.replace(/\brock alternativo\b/g,function(m){return sp(m).slice(11)+'alternativo'});  /* "rock alternativo" es alternativo */
+  EST.forEach(function(c){t=t.replace(c[1],function(m){var i=arguments[arguments.length-2];if(!(c[0] in pos)||i<pos[c[0]])pos[c[0]]=i;return sp(m)})});
+  return Object.keys(pos).sort(function(x,y){return pos[x]-pos[y]}).slice(0,4).join(' + ')}
+/* buscador: manda el PRIMER resultado (suele ser Wikipedia o la web del grupo); del 2º y 3º solo se añade un estilo
+   si sale en al menos dos de ellos (así no se cuelan palabras sueltas); al final, lo que diga la agenda */
+function estWebOrden(l,genres,band){
+  /* lo que viene después de "influencias", "influido por"… son otros estilos, no el suyo */
+  function sinInfl(t){return String(t).split(/influen|influid|inspirad|heredero|bebe de|mezcla de|con toques de|with elements|influenced/i)[0]}
+  /* la frase principal de un resultado: la primera que dice algún estilo */
+  function principal(t){var fr=sinInfl(t).split(/[.;!?](?:\s|$)| [-–|] /);for(var i=0;i<fr.length;i++){var e=estOrden([fr[i]],band);if(e)return e.split(' + ')}return[]}
+  var por=l.map(function(t){return estOrden([sinInfl(t)],band).split(' + ').filter(Boolean)}),cuenta={},out=[];
+  por.forEach(function(lst){lst.forEach(function(x){cuenta[x]=(cuenta[x]||0)+1})});
+  var base=[];for(var k=0;k<l.length&&!base.length;k++)base=principal(l[k]);
+  base.forEach(function(x){if(out.indexOf(x)<0)out.push(x)});
+  por.forEach(function(lst){lst.forEach(function(x){if(cuenta[x]>=2&&out.indexOf(x)<0)out.push(x)})});
+  estOrden(genres.map(sinInfl),band).split(' + ').filter(Boolean).forEach(function(x){if(out.indexOf(x)<0)out.push(x)});
+  return out.slice(0,4).join(' + ')}
+/* Buscador web (lo mismo que sale en "Más info": los resúmenes de los primeros resultados suelen decir el estilo
+   ("folclore sudamericano", "punk rock de Carabanchel"…). Primero Bing; si no responde, DuckDuckGo. */
+var WEBST={bing:0,bingVacio:0,bingFallo:0,bingItems:0,web:0,webVacio:0,webFallo:0,webAlgo:0,ddg:0,ddgVacio:0,ddgFallo:0,muestraBing:'',muestraWeb:'',muestraDdg:''};  /* para ver si el buscador responde (va en datos.json) */
+function webTextos(x,band){
+  var b=band.toLowerCase(),out=[];
+  if(/<(rss|channel)[\s>]/i.test(x)){
+    var d=new DOMParser().parseFromString(x,'application/xml');
+    [].slice.call(d.getElementsByTagName('item')).slice(0,10).forEach(function(it){var t=it.getElementsByTagName('title')[0],ds=it.getElementsByTagName('description')[0];out.push((t?t.textContent:'')+'. '+(ds?plain(ds.textContent):''))})}
+  else{
+    var h=new DOMParser().parseFromString(x,'text/html');
+    [].slice.call(h.querySelectorAll('li.b_algo, .result, .b_ans')).slice(0,10).forEach(function(r){
+      var t=r.querySelector('h2, .result__title'),c=r.querySelector('.b_caption p, .b_lineclamp2, .b_lineclamp3, .b_lineclamp4, .result__snippet, p');
+      out.push(((t?t.textContent:'')+'. '+(c?c.textContent:'')).replace(/\s+/g,' ').trim())})}
+  return out.filter(function(t){return t.toLowerCase().indexOf(b)>-1}).slice(0,3)}  /* solo los 3 primeros resultados que hablan del grupo: más allá suele haber ruido */
+function estWeb(band){
+  var q='"'+band+'" grupo musical estilo';  /* la misma búsqueda que harías tú */
+  function ddg(){return getEst('https://html.duckduckgo.com/html/?kl=es-es&q='+enc(q)).then(function(h){
+      if(!WEBST.muestraDdg)WEBST.muestraDdg=String(h).replace(/\s+/g,' ').slice(0,300);
+      var l=webTextos(h,band);if(l.length)WEBST.ddg++;else WEBST.ddgVacio++;return l},function(){WEBST.ddgFallo++;return[]})}
+  /* 2º: la página normal de resultados de Bing (lo que ves tú) */
+  function web(){return getEst('https://www.bing.com/search?setlang=es&cc=ES&mkt=es-ES&q='+enc(q)).then(function(h){
+      h=String(h);WEBST.webAlgo+=(h.match(/b_algo/g)||[]).length;
+      if(!WEBST.muestraWeb){var k=h.indexOf('b_algo');WEBST.muestraWeb=(k>-1?h.slice(k,k+400):h.slice(0,300)).replace(/\s+/g,' ')}
+      var l=webTextos(h,band);if(l.length){WEBST.web++;return l}WEBST.webVacio++;return ddg()},function(){WEBST.webFallo++;return ddg()})}
+  /* 1º: Bing en formato RSS */
+  return getEst('https://www.bing.com/search?format=rss&setlang=es&cc=ES&q='+enc(q)).then(function(x){
+      x=String(x);WEBST.bingItems+=(x.match(/<item>/g)||[]).length;
+      if(!WEBST.muestraBing||WEBST.muestraBing.indexOf('<item>')<0){var k=x.indexOf('<item>');WEBST.muestraBing=(k>-1?x.slice(k,k+400):x.slice(0,300)).replace(/\s+/g,' ')}
+      var l=webTextos(x,band);if(l.length){WEBST.bing++;return l}WEBST.bingVacio++;return web()},
+    function(){WEBST.bingFallo++;return web()})}
+/* Bandcamp: el propio grupo pone su género y etiquetas */
+function estBandcamp(band){
+  var k=vkey(band);if(!k)return Promise.resolve('');
+  return getEst('https://bandcamp.com/search?item_type=b&q='+enc(band)).then(function(x){
+    var d=new DOMParser().parseFromString(x,'text/html'),txt='';
+    [].slice.call(d.querySelectorAll('.searchresult, li.searchresult')).some(function(li){
+      var hd=li.querySelector('.heading');if(!hd||vkey(hd.textContent)!==k)return false;
+      txt=[].slice.call(li.querySelectorAll('.genre,.tags')).map(function(e){return e.textContent.replace(/^\s*(genre|tags)\s*:/i,'')}).join(', ');return true});
+    return txt.replace(/\s+/g,' ').trim()}).catch(function(){return''})}
+/* palabras del nombre que ya dicen el estilo ("Big Band", "Coro Gospel", "Orquesta…"). Para añadir más, copia una línea */
+var EST_NOMBRE=[
+ /* [palabras, estilo, seguro]: si es "seguro" se pone directamente sin buscar; si no, solo suma como una pista más */
+ [/big ?band/i,'Jazz',1],
+ [/gospel/i,'Gospel',1],
+ [/orquesta|orchestra|sinf[oó]nic|filarm[oó]nic|camerata|cuarteto de cuerda|string quartet|\bcoral\b|\bcoros?\b|[oó]pera\b|m[uú]sica cl[aá]sica|\bbarroc|\brecital\b|banda de m[uú]sica|banda municipal|academia general militar/i,'Clásica',1],
+ [/\btuna\b|\bjotas?\b/i,'Folk',1],
+ [/\bjazz\b|\bswing\b/i,'Jazz'],
+ [/\bsoul\b|\bfunk\b/i,'Soul'],
+ [/\bdj\b|\bdjs\b/i,'Electrónica'],
+ [/\bflamenc/i,'Flamenco'],[/\brumba\b/i,'Rumba'],
+ [/rockabilly|psychobilly|rock ?'?n'? ?roll|rock and roll/i,'Rockabilly'],
+ [/\bpunk\b/i,'Punk'],[/\bmetal\b/i,'Metal'],[/\bblues\b/i,'Blues'],[/\bfolk\b/i,'Folk'],[/cantautor/i,'Cantautor']];
+function estNombreX(band){var b=String(band||''),r=null;EST_NOMBRE.some(function(x){if(x[0].test(b)){r=x;return true}});return r}
+function estNombre(band){var x=estNombreX(band);return x?x[1]:''}
+/* nombre para buscar: sin "(Francia)", "(USA)"…; si no sale nada, se prueba con el primer nombre ("Cecilia Bartoli y Lang Lang" → "Cecilia Bartoli") */
+function estLimpio(b){return String(b||'').replace(/\s*\([^)]*\)\s*/g,' ').replace(/\s+/g,' ').trim()}
+function estCorto(b){var c=estLimpio(b).split(/\s+(?:&|y|and|feat\.?|ft\.?|\+|con|w\/)\s+/i)[0].replace(/\s+(big ?band|tr[ií]o|trio|cuarteto|quartet|quinteto|quintet|band)$/i,'').trim();
+  return(c.split(' ').length>=2||c.length>=6)?c:''}
+/* tributos: "Tributo a Judas Priest", "Zenith, tributo a Ghost", agenda "Tributo Ghost"… → el grupo homenajeado (o '' si no se sabe) */
+function estTribOrig(band,genres){
+  var txt=genres.concat([band]),m=null;
+  if(!/tribut|versiones|cover band/i.test(txt.join(' ')))return null;
+  txt.some(function(t){m=String(t||'').match(/tribut[oe]s?\s*(?:a\s+|al\s+|de\s+)?(?:los\s+|las\s+|la\s+|el\s+)?['‘’"]?([^,.;:()\[\]'‘’"+\/]{2,40})/i)||String(t||'').match(/([^,.;:()\[\]'‘’"+\/]{2,40}?)\s+tribute/i);return !!m});
+  return m?m[1].replace(/\s+(band|banda|show)$/i,'').trim():''}
+function estBuscar(band,genres){
+  /* un tributo lleva "Tributo" + el estilo del grupo homenajeado */
+  var orig=estTribOrig(band,genres);
+  if(orig!==null){
+    var conT=function(e){return['Tributo'].concat(String(e||'').split(' + ').filter(function(x){return x&&x!=='Tributo'})).slice(0,4).join(' + ')};
+    if(!orig)return Promise.resolve({e:'Tributo',s:'el nombre del concierto',t:Date.now(),ok:1});
+    var ya=estOrden([orig],'');  /* "Tributo bandas rock 90" ya dice el estilo */
+    if(ya)return Promise.resolve({e:conT(ya),s:'tributo ('+orig+')',t:Date.now(),ok:1});
+    return estFind(orig,[],0,1).then(function(r){return{e:conT(r.e),s:'tributo a '+orig+(r.s?' ('+r.s+')':''),t:Date.now(),ok:1}},
+      function(){return{e:'Tributo',s:'el nombre del concierto',t:Date.now(),ok:1}})}
+  var a=estLimpio(band)||band,c=estCorto(band);
+  function resto(noWeb){
+    var nx=estNombreX(band);if(nx&&nx[2])return Promise.resolve({e:nx[1],s:'el nombre del concierto',t:Date.now(),ok:1});
+    return estFind(a,genres,noWeb).then(function(r){
+      if(r.e||!c||vkey(c)===vkey(a))return r;
+      return estFind(c,genres,noWeb).then(function(r2){r2.ok=(r2.ok||0)+(r.ok||0);return r2.e?r2:r})})}
+  /* el robot, LO PRIMERO: el buscador ("grupo" grupo musical estilo) y los estilos en el orden en que salen; luego lo que diga la agenda.
+     Solo si el buscador no dice nada, se mira lo demás (nombre del concierto, Wikipedia, MusicBrainz, reseñas…) */
+  if(RECOLECTOR)return estWeb(a).then(function(l){
+    var e=l.length?estWebOrden(l,genres,a):'';
+    return e?{e:e,s:'el buscador (Más info)'+(genres.length?', la agenda':''),t:Date.now(),ok:1}:resto(1)});
+  return resto(0)}
+function estFind(band,genres,noWeb,esOrig){
+  var acc={},src=[],ok=0;
+  if(!esOrig&&/tributo|tribute/i.test(band))return Promise.resolve({e:'Tributo',s:'el nombre del concierto',t:Date.now(),ok:1});
+  function add(t,w,n){if(estAdd(acc,estScore(t,band),w)&&src.indexOf(n)<0)src.push(n)}
+  var nh=estNombre(band);if(nh){acc[nh]=(acc[nh]||0)+1;src.push('el nombre del concierto')}
+  /* varias noticias o reseñas se suman, pero con un tope para que no ahoguen al resto */
+  function addList(list,cap,n){
+    var na={},mx=0,k;list.forEach(function(t){estAdd(na,estScore(t,band),1)});
+    for(k in na)if(na[k]>mx)mx=na[k];if(!mx)return;
+    var f=Math.min(cap,mx)/mx;for(k in na)acc[k]=(acc[k]||0)+na[k]*f;src.push(n)}
+  genres.forEach(function(g){add(g,3,'la agenda')});
+  function fin(){return{e:estTop(acc),s:src.join(', '),t:Date.now(),ok:ok}}
+  if(RECOLECTOR&&!noWeb)return estWeb(band).then(function(l){
+    var e=estOrden(genres.concat(l),band);
+    if(e)return{e:e,s:(genres.length?'la agenda, ':'')+(l.length?'el buscador (Más info)':''),t:Date.now(),ok:1};
+    return estFind(band,genres,1,esOrig)});
+  /* paso 1: lo gratis (la agenda y el nombre ya están sumados; MusicBrainz y Wikipedia van directos, sin relé) */
+  return Promise.all([
+    mbQ(band).then(function(t){ok++;add(t,3,'MusicBrainz')},noop),
+    estWiki('es',band).then(function(t){ok++;add(t,3,'Wikipedia')},noop),
+    estWiki('en',band).then(function(t){ok++;add(t,2,'Wikipedia')},noop)
+  ]).then(function(){
+    if(estBest(acc,1))return fin();  /* con una fuente sólida basta: no se gasta relé */
+    /* paso 2: solo si no salió claro, lo que pasa por el relé (Bandcamp, reseñas y noticias) */
+    return Promise.all([
+      estBandcamp(band).then(function(t){if(t)ok++;add(t,3,'Bandcamp')}),
+      estReviews(band).then(function(l){if(l.length)ok++;addList(l,4,'reseñas')}),
+      estNews(band).then(function(l){if(l.length)ok++;addList(l,2,'noticias')})
+    ]).then(fin)})}
+var EST_V=9;  /* súbelo si cambias la tabla de estilos: el robot vuelve a buscar todos los grupos */
+function estFresh(c){return c&&c.v===EST_V&&(Date.now()-c.t)<(c.e?30:3)*864e5}
+function estRender(){clearTimeout(estT);estT=setTimeout(render,600)}
+function estQueue(){
+  if(SNAP)return;  /* con los datos preparados, los estilos ya vienen buscados */
+  var by={},order=[];
+  gigs.forEach(function(g){if((g.man&&g.estiloMan)||estFix(g.band))return;var k=vkey(g.band);if(!k)return;if(!by[k]){by[k]={b:g.band,g:[]};order.push(k)}if(g.genre)by[k].g.push(g.genre)});
+  order.forEach(function(k){if(ESTP[k]||estFresh(ESTC[k]))return;ESTP[k]=1;ESTQ.push(by[k])});
+  while(ESTRUN<3&&ESTQ.length)estWork()}
+function estWork(){
+  var it=ESTQ.shift();if(!it)return;ESTRUN++;var k=vkey(it.b);
+  estBuscar(it.b,it.g).then(function(r){if(r.e||(r.ok&&!RELAYDOWN)){ESTC[k]={e:r.e,s:r.s,t:r.t,v:EST_V};estSave()}},noop)
+  .then(function(){delete ESTP[k];estRender();ESTRUN--;estWork()})}
+/* estilos puestos a mano: aquí los fijos, y los que pongas desde el panel van en manuales.json */
+var ESTILOS_FIJOS={'Rata Blanca':'Heavy + Metal','The Fuzztones':'Garage + Psicodelia + Punk','Fuzztones':'Garage + Psicodelia + Punk','El Reloj':'Hard rock + Progresivo + Rock','Relojes':'Hard rock + Progresivo + Rock','A Rata':'Punk + Indie + Rock','Rata':'Punk + Indie + Rock','Split Dogs':'Punk + Rock','Fito & Fitipaldis':'Rock & Roll + Rock','Fito y Fitipaldis':'Rock & Roll + Rock','Kamikazes':'Punk + Rock','Def Con Dos':'Rap + Metal','Dire Straits':'Rock + Blues','Tyrants':'Tributo + Heavy','Volavent':'Indie + Rock','Bunbury':'Rock + Latino','Enrique Bunbury':'Rock + Latino','Vacaciones Permanentes':'Indie','Jam del Zorro':'Rock','El Roce de Platero':'Tributo','Atroz':'Rock','Bloodhunter':'Death metal','Death Legacy':'Death metal','Blue Brothers Tribute Band':'Tributo'};
+var MANEST={},LOCEST={};
+try{LOCEST=JSON.parse(localStorage.getItem('zgz_estilos_man')||'{}')||{}}catch(e){LOCEST={}}
+/* estilos.csv en zgz-datos: una tabla "grupo,estilo" que editas en GitHub. Manda sobre todo lo demás. */
+var ESTCSV_URL='data/estilos.csv',ESTCSV={};
+function csvFilas(t){var out=[],row=[],c='',q=false;t=String(t).replace(/^\ufeff/,'');
+  for(var i=0;i<t.length;i++){var ch=t[i];
+    if(q){if(ch==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=ch}
+    else if(ch==='"')q=true;else if(ch===','||ch===';'){row.push(c);c=''}else if(ch==='\n'||ch==='\r'){if(ch==='\r'&&t[i+1]==='\n')i++;row.push(c);out.push(row);row=[];c=''}else c+=ch}
+  if(c||row.length){row.push(c);out.push(row)}return out}
+function estCsvNorm(e){return String(e||'').split(/\s*(?:\+|\/|·|\|)\s*/).map(function(x){x=x.trim();if(!x)return'';
+  var m=EST.filter(function(c){return c[0].toLowerCase()===x.toLowerCase()})[0];return m?m[0]:x.charAt(0).toUpperCase()+x.slice(1)}).filter(Boolean).slice(0,4).join(' + ')}
+function loadEstCsv(){
+  var no=false;try{no=sessionStorage.getItem('zgzEstCsvNo')==='1'}catch(e){}
+  if(no)return Promise.resolve();
+  return fetch(ESTCSV_URL,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+    var o={};csvFilas(t).forEach(function(f,i){var g=(f[0]||'').trim(),e=(f[1]||'').trim();if(!g||(i===0&&/^grupo$/i.test(g)))return;if(/^(-|ninguno|sin estilo)$/i.test(e))o[vkey(g)]=NOEST;else if(e)o[vkey(g)]=estCsvNorm(e)});
+    ESTCSV=o}).catch(function(){try{sessionStorage.setItem('zgzEstCsvNo','1')}catch(e){}})}
+function estFix(band){var k=vkey(band),o=ADMIN?LOCEST:MANEST,n;if(ESTCSV[k])return ESTCSV[k];for(n in o)if(vkey(n)===k)return o[n];for(n in ESTILOS_FIJOS)if(vkey(n)===k)return ESTILOS_FIJOS[n];return''}
+var EOM=null;  /* durante un pintado, cada estilo se calcula una sola vez */
+function estOf(x){if(EOM){var m=EOM.get(x);if(m)return m;m=estOf0(x);EOM.set(x,m);return m}return estOf0(x)}
+function estOf0(x){
+  if(x.estiloMan)return x.estiloMan===NOEST?{}:{e:x.estiloMan,s:'añadido a mano'};
+  var fx=estFix(x.band);if(fx)return fx===NOEST?{}:{e:fx,s:'puesto a mano'};
+  var k=vkey(x.band),c=ESTC[k];if(c&&c.e)return c;
+  if(ESTP[k]){var p=x.genre?estTop(estScore(x.genre,x.band)||{},.3):'';return p?{e:p,s:'la agenda (provisional)'}:{p:1}}
+  return{}}
+function estTag(x){var r=estOf(x);
+  if(r.e)return'<span class="est" title="Según '+esc(r.s||'')+'">'+esc(String(r.e).split(' + ').join('/'))+'</span>';
+  return r.p?'<span class="est pend">Buscando…</span>':''}
+/* la etiqueta va al lado de la fecha; si no cabe, se encoge hasta que quepa */
+/* encoge la etiqueta de estilo para que quepa. Antes medía y cambiaba tarjeta a tarjeta (cientos de recálculos de la página,
+   muy lento en el móvil); ahora mide todas de golpe, ajusta todas de golpe, y solo repasa las que aún no caben */
+function estFit(cards){
+  var hs=(cards?cards.map(function(c){return c.querySelector&&c.querySelector('.dhead')}).filter(Boolean):[].slice.call(document.querySelectorAll('.flyer .dhead'))).map(function(hd){return{t:hd.querySelector('.est'),d:hd.querySelector('.date'),hd:hd}}).filter(function(x){return x.t&&x.d});
+  hs.forEach(function(x){x.av=x.hd.clientWidth-x.d.offsetWidth-10});                       /* 1 lectura */
+  hs.forEach(function(x){x.t.style.maxWidth=Math.max(40,x.av)+'px';x.t.style.fontSize='11.5px'}); /* 1 escritura */
+  hs.forEach(function(x){x.sw=x.t.scrollWidth;x.cw=x.t.clientWidth});                       /* 1 lectura */
+  var mal=hs.filter(function(x){return x.sw>x.cw+1});
+  mal.forEach(function(x){x.fs=Math.max(8,Math.floor(11.5*x.cw/x.sw*2)/2);x.t.style.fontSize=x.fs+'px'});
+  var aun=mal.filter(function(x){return x.fs>8&&x.t.scrollWidth>x.t.clientWidth+1});         /* último repaso */
+  aun.forEach(function(x){x.t.style.fontSize=Math.max(8,x.fs-1)+'px'})}
+var fitT;window.addEventListener('resize',function(){clearTimeout(fitT);fitT=setTimeout(function(){estVer([].slice.call($('#list').children))},150)});
+try{document.fonts&&document.fonts.ready.then(function(){estVer([].slice.call($('#list').children))})}catch(e){}
+
+/* ---------- pintado ---------- */
+function fillSel(id,vals,all){var s=$(id),cur=s.value;s.innerHTML='<option value="">'+all+'</option>'+vals.map(function(v){return'<option>'+esc(v)+'</option>'}).join('');s.value=cur}
+function uniq(k,f){var o={};gigs.forEach(function(g){var v=f?f(g[k]):g[k];if(v&&v!=='Por confirmar')o[v]=1});return Object.keys(o).sort(function(a,b){return a.localeCompare(b)})}
+/* ---------- filtro de estilos: agrupa los estilos de las tarjetas en menos opciones ---------- */
+/* para mover un estilo de grupo, cámbialo de lista; lo que no esté en ningún grupo va a "Otros estilos" */
+var EGRP=[
+ ['Punk / Hardcore / Post-punk',['Punk','Hardcore','Post-punk','Crust','Oi!','Pop punk','Gótico','Punk / Hardcore']],
+ ['Metal / Heavy',['Heavy / Metal','Metal','Heavy','Thrash','Death metal','Black metal','Doom','Power metal','Metalcore','Hard rock']],
+ ['Rock / Garage / Rockabilly',['Rock','Stoner / Psych / Garage','Rock & Roll / Rockabilly','Rockabilly','Rock & Roll','Stoner','Psicodelia','Progresivo','Garage','Grunge','Surf','Rock urbano','Alternativo']],
+ ['Pop / Indie / Alternativo',['Pop / Indie','Post-rock / Math rock','Post-rock','Indie','Pop','Shoegaze','Noise rock','New wave','Alternativo']],
+ ['Reggae / Ska',['Reggae / Ska','Ska','Reggae']],
+ ['Blues / Soul / Jazz',['Blues / Soul','Blues','Soul','Funk','R&B','Gospel','Jazz','Swing']],
+ ['Folk / Cantautor / Flamenco',['Folk / Cantautor','Flamenco / Rumba','Folk','Cantautor','Country','Americana','Celta','Flamenco','Copla','Rumba','Mestizaje']],
+ ['Rap / Electrónica / Latino',['Rap / Hip-hop','Electrónica','Latino','Rap','Hip-hop','Trap','Reggaetón','Urbano','Techno','House','Drum and bass','Cumbia','Salsa']],
+ ['Clásica',['Clásica']],
+ ['Tributos / Versiones',['Tributo / Versiones','Tributo']]];
+function estGrp(x){var e=estOf(x).e;if(!e)return[];var o=[];
+  String(e).split(' + ').forEach(function(p){p=p.trim();var gs=EGRP.filter(function(r){return r[0]===p||r[1].indexOf(p)>-1}).map(function(r){return r[0]});if(!gs.length)gs=['Otros estilos'];gs.forEach(function(g){if(o.indexOf(g)<0)o.push(g)})});return o}
+function estSel(cnt,cur){var s=$('#estilo'),ks=Object.keys(cnt).sort(function(a,b){return(cnt[b]-cnt[a])||a.localeCompare(b)});
+  if(cur&&!cnt[cur])ks.push(cur);
+  var h='<option value="">Estilo musical</option>'+ks.map(function(k){return'<option value="'+esc(k)+'">'+esc(k)+' ('+(cnt[k]||0)+')</option>'}).join('');
+  if(s._h!==h){s.innerHTML=h;s.value=cur;s._h=h}}  /* solo se rehace si cambia, para no cerrar el desplegable mientras lo usas */
+/* buscador que perdona faltas: sin tildes, sin mayúsculas, "k" = "c", "v" = "b", "y" = "i", sin "h", letras dobles juntas,
+   y si aun así no está, acepta 1 letra mal en palabras de 4-6 letras y 2 en las más largas (kreedaance → Creedence) */
+function buscaSon(t){return String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ph/g,'f').replace(/qu/g,'k').replace(/c(?=[aou])/g,'k').replace(/k/g,'c').replace(/v/g,'b').replace(/z/g,'s').replace(/y/g,'i').replace(/w/g,'u').replace(/h/g,'').replace(/(.)\1+/g,'$1')}
+function buscaDist(a,b,max){if(Math.abs(a.length-b.length)>max)return max+1;var p=[],c,i,j;for(j=0;j<=b.length;j++)p[j]=j;
+  for(i=1;i<=a.length;i++){c=[i];var mn=i;for(j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));if(c[j]<mn)mn=c[j]}if(mn>max)return max+1;p=c}return p[b.length]}
+var BUSCA_MEM={};
+function buscaVale(q,texto){
+  var t=texto.toLowerCase();if(t.indexOf(q)>-1)return true;
+  var k=texto,m=BUSCA_MEM[k];if(!m){m=BUSCA_MEM[k]={s:buscaSon(texto)};m.w=m.s.split(/[^a-z0-9]+/).filter(Boolean)}
+  var qs=buscaSon(q);if(qs&&m.s.indexOf(qs)>-1)return true;
+  var qw=qs.split(/[^a-z0-9]+/).filter(function(w){return w&&!BUSCA_NO.test(w)});if(!qw.length)return false;
+  return qw.every(function(w){if(BUSCA_ALIAS[w])return m.s.indexOf(BUSCA_ALIAS[w])>-1;
+    if(w.length<5)return m.w.some(function(x){return x.indexOf(w)===0});  /* palabras cortas (punk, rock, fito): sin adivinar */
+    var max=w.length<=8?1:2;return m.w.some(function(x){return x.indexOf(w)===0||buscaDist(w,x,max)<=max||(w.length>=6&&x.length>w.length&&buscaDist(w,x.slice(0,w.length),max)<=max)})})}
+var BUSCA_NO=/^(el|la|los|las|lo|the|de|del|y|and|en|a)$/,BUSCA_ALIAS={seta:'sala s'};
+function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()}catch(e){}try{admHoraRender()}catch(e){}
+  var q=$('#q').value.toLowerCase(),sa=$('#sala').value,cu='next',td=ds(0),ah=ds(30),wd=ahora().getDay(),fi=ds(wd===0||wd>=5?0:5-wd),ff=ds(wd===0?0:7-wd);
+  var l=gigs.filter(function(x){return x.date>=td&&!quitado(x)&&(cu!=='next30'||x.date<=ah)&&(cu!=='finde'||(x.date>=fi&&x.date<=ff))&&(!sa||salaGrupo(x.venue)===sa)&&(!q||buscaVale(q,x.band+' '+x.support+' '+x.venue+' '+(estOf(x).e||'')))});
+  var eg=$('#estilo').value,cnt={};l.forEach(function(x){estGrp(x).forEach(function(g){cnt[g]=(cnt[g]||0)+1})});
+  estSel(cnt,eg);if(eg)l=l.filter(function(x){return estGrp(x).indexOf(eg)>-1});
+  var CARD=function(x,i){
+    var d=new Date(x.date+'T12:00');
+    return'<article class="flyer"><header class="dhead"><time class="date" datetime="'+esc(x.date+(x.time?'T'+x.time:''))+'"><small>'+DIA[d.getDay()]+'</small>'+d.getDate()+' '+MES[d.getMonth()]+'</time>'+estTag(x)+'</header><h3>'+(i%2===0&&x.band.length<=16?'<span class="nota" aria-hidden="true">🎵</span>':'')+esc(x.band)+(x.free?' <small class="gratis">(gratis)</small>':'')+'</h3>'+(x.support?'<p class="meta sup">+ '+esc(x.support)+'</p>':'')+'<p class="venue" title="'+esc(x.venue)+'">'+esc(shortVenue(x.venue))+(cleanVenue(x.venue)!=='Por confirmar'?' <a class="map" href="'+esc(mapUrl(x))+'" target="_blank" rel="noopener" aria-label="Ver '+esc(shortVenue(x.venue))+' en Google Maps" title="Ver en Google Maps">'+PIN+'</a>':'')+'</p><p class="meta">'+esc(x.city)+(x.time?' · <time>'+esc(x.time)+'</time>':'')+'</p><footer class="links">'+(x.url&&!urlGen(x.url)?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+(x.news?'Noticia':'Web del concierto')+'</a>':'')+'<a href="'+esc(x.tix||tix(x))+'" target="_blank" rel="noopener"'+(x.tix?' title="Ir a la web de venta"':' title="Buscar dónde comprar"')+'>Entradas ↗</a>'+'<a href="https://www.google.com/search?q='+enc(isTrib(x)?'"'+x.band+'" banda tributo':x.band+' grupo musical noticias')+'" target="_blank" rel="noopener">Más info</a>'+'<a href="https://www.youtube.com/results?search_query='+enc(x.band)+'" target="_blank" rel="noopener">YouTube</a><a href="https://www.google.com/search?q='+enc(isTrib(x)?'"'+x.band+'" tributo concierto crónica':x.band+' reseña disco')+'" target="_blank" rel="noopener">Reseñas</a></footer></article>'};pintar(l,CARD);EOM=null}
+/* pinta primero las tarjetas que se ven (y ajusta sus etiquetas antes de enseñarlas) y el resto por tandas pequeñas:
+   así la web responde al momento al escribir o filtrar, sobre todo en el móvil */
+var RTOK=0;
+function pintar(l,F){var el=$('#list'),tok=++RTOK,N=16,P=30,H={slice:function(a,b){return l.slice(a,b).map(function(x,j){return F(x,a+j)})},length:l.length};
+  if(!H.length){el.innerHTML='<p class="empty">No hay conciertos con ese filtro.</p>';return}
+  el.innerHTML=H.slice(0,N).join('');estFit([].slice.call(el.children));
+  var i=N,luego=window.requestIdleCallback?function(f){requestIdleCallback(f,{timeout:120})}:function(f){setTimeout(f,16)};
+  (function mas(){if(tok!==RTOK||i>=H.length)return;
+    var antes=el.children.length;el.insertAdjacentHTML('beforeend',H.slice(i,i+P).join(''));
+    estVer([].slice.call(el.children,antes));i+=P;luego(mas)})()}
+/* las etiquetas de estilo de las tarjetas de más abajo se ajustan cuando van a aparecer en pantalla, no todas de golpe */
+var EST_IO=null;
+function estVer(cards){
+  if(!window.IntersectionObserver){estFit(cards);return}
+  if(!EST_IO)EST_IO=new IntersectionObserver(function(es){var v=es.filter(function(e){return e.isIntersecting}).map(function(e){EST_IO.unobserve(e.target);return e.target});if(v.length)estFit(v)},{rootMargin:'800px 0px'});
+  cards.forEach(function(c){EST_IO.observe(c)})}
+var AG=[],RS=[],STA=[],STR=[],SAVED=[],hora0='';
+/* el mismo concierto puede venir de varias agendas: si una no trae la hora (o teloneros, estilo o enlace) se coge de otra */
+/* enlaces que llevan a la portada de una agenda y no a la ficha del concierto */
+function urlGen(u){return !u||/^https?:\/\/[^\/]+\/?$/.test(u)||/zaragozaheavy\.es\/agenda\/?$|planomato\.com\/es\/zaragoza\/conciertos\/?$|convoca\.la\/?$/.test(u)}
+function fillGig(a,b,soloHora){if(!a||!b||a===b)return;if(!a.time&&b.time)a.time=b.time;if(!a.tix&&b.tix)a.tix=b.tix;if(!a.free&&b.free)a.free=1;if(soloHora)return;if(!a.support&&b.support)a.support=b.support;if(!a.genre&&b.genre)a.genre=b.genre;if((urlGen(a.url)||a.news)&&b.url&&!urlGen(b.url)&&!b.news){a.url=b.url;a.news=0}}
+function merge(){var seen={},all=[];manAll().concat(AG,RS).forEach(function(g){var k=g.date+'|'+bkey(g.band);if(seen[k]){fillGig(seen[k],g);return}seen[k]=g;all.push(g)});
+  SAVED.forEach(function(g){fillGig(seen[g.date+'|'+bkey(g.band)],g,1)});  /* y si ninguna agenda en directo la trae, la de la copia guardada */
+  return all}
+var SALAS_FIJAS=['Sala Arrebato','CSO Kike Mur'];  /* aparecen siempre en el desplegable de salas */
+var SALAS_FUERA=/belchite|\bteruel\b|veintiuno|genius/i;  /* El Veintiuno es una sala de Huesca */  /* conciertos y salas que no se muestran */
+var FUERA_TITULOS=/locuras paralelas|^el funeral$|cosas que caen del cielo|d[ií]a de san judas|te quiero,? goya|^curso\b|^cursos\b|^taller\b|^talleres\b|\bcurso de\b|\btaller de\b|masterclass|festival de magia|karaoke|^(el )?musical\b|\bel musical\b|\bmusical (infantil|familiar|de broadway)|sonrisas y l[aá]grimas|juega e imagina|^m[uú]sica$|gershwin y el auge|^encuentros con|^gala |concurso|^fiesta |sesi[oó]n de escucha|\btuna\b|open mic|rondalla|proyecto palmira|^voy a pas[aá]rmelo|beatbox|actuaci[oó]n musical|^pop del 2000|ma[ñn]anavieja|tach[aá]n teatro|historia de la m[uú]sica|rap terap[eé]utico|gira el mundo, caracol|flashmob|lago de los cisnes|compa[ñn][ií]a |sara baras|fedarcor|en clave de invierno|zona joven|hip hop skillz|maem[ií]a tour|con v de voz|swing solidario|\bcoros?\b|\bcoral\b|asociaci[oó]n gospel|orfe[oó]n|escolan[ií]a|^escuela de\b|navidad|navide[ñn]|villancic|zambomb|aguinaldo|^ronda\b|xmas party|christmas party|a[ñn]o nuevo|new years? fest|happy new year|nochevieja|campanadas|reyes magos|^bailes? (latinos?|de sal[oó]n|en l[ií]nea)\b|asociaci[oó]n cultural|casa de (canarias|andaluc|galicia|asturias|extremadura|castilla|le[oó]n|murcia|navarra)|hogar (extreme|canario|navarro|soriano)|centro (aragon[eé]s|andaluz|gallego|asturiano)|grupo rociero|^new years? eve$|^(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo) \d+ \w+ ·/i;  /* obras de teatro que se cuelan: añade aquí más nombres separados por | */
+/* tributos: en "Más info" y "Reseñas" se busca la banda tributo, no el grupo original */
+function isTrib(x){return /tribut|versiones|cover band/i.test([x.band,x.support,x.genre].join(' '))||/^Tributo/.test(estOf(x).e||'')}
+/* conciertos que van los primeros de su día (fecha y texto que tiene que aparecer en el grupo o teloneros) */
+var PRIMERO=[{date:'2026-11-21',re:/platero/i}];
+/* horas puestas a mano: aquí las fijas (fecha, texto del grupo o teloneros, hora) y las del panel van en manuales.json */
+var HORAS_FIJAS=[{date:'2026-11-20',re:/trago mortal|zarrios/i,time:'21:30'},{date:'2026-11-20',re:/sinatra|jazz room/i,time:'19:00'},{date:'2026-11-20',re:/buzz lovers|nirvana/i,time:'20:00'}];
+var MANHORA={},LOCHORA={};
+try{LOCHORA=JSON.parse(localStorage.getItem('zgz_horas_man')||'{}')||{}}catch(e){LOCHORA={}}
+function horaKey(g){return g.date+'|'+vkey(g.band)}
+function horaFix(g){var o=ADMIN?LOCHORA:MANHORA,k=horaKey(g);if(o[k])return o[k];var t=(g.band||'')+' '+(g.support||'');for(var i=0;i<HORAS_FIJAS.length;i++){var x=HORAS_FIJAS[i];if(x.date===g.date&&x.re.test(t))return x.time}return''}
+function firstOf(g){var t=(g.band||'')+' '+(g.support||'');return PRIMERO.some(function(p){return p.date===g.date&&p.re.test(t)})?1:0}
+/* mismo día y misma sala = mismo concierto: se queda el del cartel más grande (más grupos) */
+function lineup(g){return[g.band].concat(String(g.support||'').split(/\s*,\s*/)).filter(function(n){return String(n||'').trim()}).length}
+function gigScore(g){return firstOf(g)*1000+lineup(g)*10+(g.man?3:0)+(g.time?1:0)+((g.band||'').length+(g.support||'').length)/1000}
+function dedupeVenue(rows){
+  var at={},out=[],pc=[],aud=[];
+  rows.forEach(function(g){
+    var v=cleanVenue(g.venue)==='Por confirmar'?'':vkey(shortVenue(g.venue));
+    if(!v){pc.push(g);return}
+    if(v==='auditoriodezaragoza'){aud.push(g);return}  /* "Auditorio" sin sala: se decide abajo */
+    var k=g.date+'|'+v,L=at[k]||(at[k]=[]);
+    for(var j=0;j<L.length;j++){var o=out[L[j]];if(!mismoBolo(g,o))continue;
+      if(gigScore(g)>gigScore(o)){fillGig(g,o,1);out[L[j]]=g}else fillGig(o,g,1);return}
+    L.push(out.length);out.push(g)});
+  /* los que no dicen sala (p. ej. Taquilla): si ese día ya hay uno con sala que es claramente el mismo, se juntan con él */
+  pc.forEach(function(g){var A=boloPal(g),ka=vkey(g.band);
+    var o=out.filter(function(o){if(o.date!==g.date)return false;var kb=vkey(o.band);if(ka&&kb&&(ka.indexOf(kb)>=0||kb.indexOf(ka)>=0))return true;
+      var B=boloPal(o);return A.filter(function(w){return B.indexOf(w)>=0}).length>=2})[0];
+    if(o)fillGig(o,g,1);else out.push(g)});
+  /* "Auditorio de Zaragoza" sin sala: si ese día el mismo grupo está en la Mozart, Multiusos o Luis Galve, es ese concierto */
+  aud.forEach(function(g){var A=boloPal(g),ka=vkey(g.band);
+    var o=out.filter(function(o){if(o.date!==g.date||!AUD_SALAS.test(cleanVenue(o.venue)))return false;var kb=vkey(o.band);if(ka&&kb&&(ka.indexOf(kb)>=0||kb.indexOf(ka)>=0))return true;
+      var B=boloPal(o);return A.filter(function(w){return B.indexOf(w)>=0}).length>=2})[0];
+    if(o)fillGig(o,g,1);else out.push(g)});
+  return out}
+var AUD_SALAS=/^(sala mozart|sala multiusos|sala luis galve|auditorio de zaragoza)$/i;
+/* dos anuncios del mismo día y sala solo se juntan si comparten algún nombre (p. ej. "Cristina Len" y "Cristina Len en AIEnRUTA");
+   si son grupos distintos (p. ej. The Fuzztones y otro evento esa noche) salen los dos */
+var BOLO_NO=/^(the|los|las|del|con|and|sala|tributo|banda|concierto|conciertos|presenta|presentan|gira|tour|live|directo|band|dj|djs|aniversario|fiesta|noche|special|guests?|invitados?|zaragoza|teatro|festival|fest|anos|años)$/;
+function boloPal(g){return (' '+[g.band,g.support].join(' ')+' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z0-9]+/).filter(function(w){return w.length>=3&&!BOLO_NO.test(w)})}
+function mismoBolo(a,b){var A=boloPal(a),B=boloPal(b);if(!A.length||!B.length)return true;
+  var ka=vkey(a.band),kb=vkey(b.band);if(ka&&kb&&(ka.indexOf(kb)>=0||kb.indexOf(ka)>=0))return true;
+  if(A.some(function(w){return B.some(function(x){return x===w||(w.length>=5&&x.length>=5&&casiIgual(w,x))})}))return true;  /* Kosmetica = Kosmetika */
+  if(/\b(gira|tour|fest|festival)\b/i.test([a.band,b.band].join(' ')))return true;  /* nombre de gira o festival frente al grupo */
+  var ta=a.time||a._t0||'',tb=b.time||b._t0||'';if(ta&&tb&&ta===tb)return true;  /* misma hora: mismo cartel */
+  return false}
+function casiIgual(a,b){if(Math.abs(a.length-b.length)>1)return false;var i=0,j=0,d=0;
+  while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue}if(++d>1)return false;
+    if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++}}
+  return d+(a.length-i)+(b.length-j)<=1}
+function setGigs(rows){
+  rows.forEach(function(g){g.venue=agVenue(g.venue);if(!g.man&&isFree(g.band))g.free=1;g.band=g.man?g.band:cleanBand(g.band);if(g._t0===undefined)g._t0=g.time||'';g.time=horaFix(g)||g._t0});  /* _t0: la hora original, por si quitas la puesta a mano */
+  gigs=dedupeVenue(rows.filter(function(g){return !SALAS_FUERA.test([g.venue,g.city,g.band].join(' '))&&!FUERA_TITULOS.test(String(g.band||'').trim())})).sort(function(a,b){
+    if(a.date!==b.date)return a.date<b.date?-1:1;
+    var f=firstOf(b)-firstOf(a);if(f)return f;
+    var ta=a.time||'99',tb=b.time||'99';return ta<tb?-1:ta>tb?1:0});  /* sin hora, al final del día */
+  var vs=uniq('venue',salaGrupo).filter(function(s){return !SALAS_OCULTAS.test(s)});SALAS_FIJAS.forEach(function(s){if(vs.indexOf(s)<0)vs.push(s)});
+  vs.sort(function(a,b){return a.localeCompare(b)});
+  fillSel('#sala',vs,'Todas las salas');render();estQueue();try{seoEvents()}catch(e){}}
+/* datos de evento para Google (pueden salir como "eventos" en la búsqueda) */
+function madOff(d){var y=+d.slice(0,4);function lastSun(m){var x=new Date(Date.UTC(y,m,31));x.setUTCDate(31-x.getUTCDay());return iso(y,m+1,x.getUTCDate())}return d>=lastSun(2)&&d<lastSun(9)?'+02:00':'+01:00'}
+function seoEvents(){
+  var td=ds(0),ev=gigs.filter(function(g){return g.date>=td&&g.venue&&g.venue!=='Por confirmar'}).slice(0,150).map(function(g){
+    var o={"@type":"MusicEvent",name:g.band+(g.support?' + '+g.support:'')+' en '+shortVenue(g.venue),startDate:g.date+(g.time?'T'+g.time+':00'+madOff(g.date):''),
+      eventStatus:"https://schema.org/EventScheduled",eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",
+      location:{"@type":"Place",name:cleanVenue(g.venue),address:{"@type":"PostalAddress",addressLocality:g.city||'Zaragoza',addressRegion:'Aragón',addressCountry:'ES'}},
+      performer:[g.band].concat(g.support?g.support.split(/\s*,\s*/):[]).filter(Boolean).map(function(n){return{"@type":"MusicGroup",name:n}}),
+      url:g.url&&/^https?:/.test(g.url)?g.url:'https://zgzenvivo.es/'};
+    var e=estOf(g).e;if(e)o.description='Concierto de '+e.toLowerCase()+' en '+shortVenue(g.venue)+', '+(g.city||'Zaragoza')+'.';
+    return o});
+  var s=document.getElementById('ldev');if(!s){s=document.createElement('script');s.type='application/ld+json';s.id='ldev';document.head.appendChild(s)}
+  s.textContent=JSON.stringify({"@context":"https://schema.org","@graph":ev})}
+function hora(){return new Date().toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})}
+function chip(n,ok,c){return'<span style="font:600 12px \'IBM Plex Sans\',sans-serif;padding:3px 8px;border-radius:2px;color:#fff;background:'+(ok?'#1b7a3d':'#c0262d')+'">'+(ok?'✓ ':'✕ ')+esc(n)+(ok&&c!=null?' · '+c:'')+'</span>'}
+function showSt(fin){
+  var okA=STA.filter(function(x){return x.ok}).length,okR=STR.filter(function(x){return x.ok}).length;
+  $('#upd').textContent=(fin?(SNAP?'Actualizado a las ':'Actualizado en directo a las ')+hora0+' · ':'Leyendo… ')+gigs.length+' conciertos'+(ADMIN?' · agendas '+okA+'/'+STA.length+(STR.length?' · RSS '+okR+'/'+STR.length+' fuentes':''):'')+'.';
+  $('#srcl').innerHTML=STA.map(function(x){return chip(x.n,x.ok,x.c)}).join('')+STR.map(function(x){return chip(x.n,x.ok)}).join('')}
+function fallback(){
+  return fetch('conciertos.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
+    setGigs((d.conciertos||[]).concat(manAll()));
+    var p=(d.actualizado||'').split('-');$('#upd').textContent='No se pudo leer en directo; mostrando la copia guardada'+(p.length===3?' del '+p[2]+'/'+p[1]+'/'+p[0]:'')+'.'})}
+var busy=false;
+/* ---------- datos preparados por el robot ---------- */
+function loadSnap(){return fetch(DATOS_URL,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  if(!d||!d.t||!((d.AG||[]).length+(d.RS||[]).length))throw 0;return d})}
+function estMezcla(e){e=e||{};for(var k in e)if(!ESTC[k]||(ESTC[k].t||0)<(e[k].t||0))ESTC[k]=e[k]}
+function snapFlow(){
+  var man=loadMan();  /* los datos del robot y los manuales se piden a la vez, no uno detrás de otro */
+  return loadSnap().then(function(d){
+    if(Date.now()-new Date(d.t).getTime()>DATOS_MAX)throw 0;  /* datos viejos: mejor en directo */
+    if(SNAP&&SNAP.t===d.t)return;  /* no hay nada nuevo desde la última vez */
+    if(!gigs.length)$('#list').innerHTML='<p class="empty">Cargando conciertos…</p>';
+    SNAP=d;AG=d.AG||[];RS=d.RS||[];STA=d.STA||[];STR=d.STR||[];estMezcla(d.ESTC);
+    hora0=new Date(d.t).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
+    return man.then(function(){setGigs(merge());showSt(true)})})}
+/* el robot avisa de que ha terminado cuando ya no quedan estilos por buscar (máximo 10 minutos) */
+function recFin(){var t0=Date.now();(function esperar(){
+  if((ESTQ.length||ESTRUN)&&Date.now()-t0<15*60e3)return setTimeout(esperar,2000);
+  window.ZGZ_DATOS=JSON.parse(JSON.stringify({t:new Date().toISOString(),AG:AG,RS:RS,STA:STA,STR:STR,ESTC:ESTC,WEB:WEBST}))})()}
+function load(){
+  if(busy)return;busy=true;
+  (ADMIN||RECOLECTOR?Promise.reject():snapFlow()).catch(function(){SNAP=null;return loadDirecto()}).then(function(){busy=false},function(){busy=false})}
+function loadDirecto(){
+  /* el robot parte de los estilos ya buscados la vez anterior, para no repetir búsquedas */
+  return (RECOLECTOR?loadSnap().then(function(d){estMezcla(d.ESTC)}).catch(noop):Promise.resolve()).then(directo)}
+function directo(){
+  $('#upd').textContent='Leyendo las agendas en directo…';
+  if(!gigs.length){$('#list').innerHTML='<p class="empty">Cargando conciertos…</p>';
+    /* la copia guardada se pinta al momento (también la ve Google); luego se sustituye por la lectura en directo */
+    fetch('conciertos.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){SAVED=d.conciertos||[];if(!AG.length&&!RS.length&&SAVED.length)setGigs(SAVED.concat(manAll()))}).catch(noop)}
+  return loadMan().then(loadLive).then(function(r){AG=r.rows;STA=r.st;if(AG.length){setGigs(merge());showSt(false)}},function(){})
+  .then(function(){$('#upd').textContent='Leyendo las '+FEEDS.length+' fuentes RSS…';return loadRSS()}).catch(function(){})
+  .then(function(){
+    hora0=hora();var all=merge();
+    if(AG.length||RS.length||MAN.length){setGigs(all);showSt(true)}
+    else return fallback().catch(function(){$('#list').innerHTML='<p class="empty">No se pudo cargar la agenda. Inténtalo de nuevo en unos minutos.</p>';$('#upd').textContent=''})})
+  .then(function(){if(RECOLECTOR)recFin()})}
+var qT;$('#q').addEventListener('input',function(){clearTimeout(qT);qT=setTimeout(render,200)});  /* espera a que dejes de escribir */
+['sala','estilo'].forEach(function(id){$('#'+id).addEventListener('change',render)});
+function isDark(){var r=document.documentElement;return r.dataset.theme?r.dataset.theme==='dark':!matchMedia('(prefers-color-scheme:light)').matches}
+var SUN='<svg viewBox="0 0 32 32" aria-hidden="true"><polygon fill="currentColor" points="16.0,0.5 18.7,5.9 23.8,2.6 23.4,8.6 29.4,8.2 26.1,13.3 31.5,16.0 26.1,18.7 29.4,23.7 23.4,23.4 23.8,29.4 18.7,26.1 16.0,31.5 13.3,26.1 8.3,29.4 8.6,23.4 2.6,23.8 5.9,18.7 0.5,16.0 5.9,13.3 2.6,8.2 8.6,8.6 8.2,2.6 13.3,5.9"/><circle cx="16" cy="16" r="8.5" fill="var(--red)"/><path d="M8.6 13.6h14.8v1.2l-1 .2c-.2 2.4-1.3 3.5-3.1 3.5s-2.6-1.2-2.9-2.9h-.8c-.3 1.7-1.1 2.9-2.9 2.9s-2.9-1.1-3.1-3.5l-1-.2z" fill="#111"/><path d="M12.6 21.2q3.4 2.2 6.8 0" stroke="#111" stroke-width="1.3" fill="none" stroke-linecap="round"/></svg>',MOON='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M20.5 2.5A13.5 13.5 0 1 0 29.5 22 11 11 0 0 1 20.5 2.5z" fill="currentColor"/><path d="M24 4l-4.5 8h3.5l-3 7 7-9h-3.8l2.8-6z" fill="var(--red)"/><circle cx="12" cy="17" r="1.4" fill="var(--bg)"/><circle cx="16.5" cy="22.5" r="1" fill="var(--bg)"/><circle cx="10.5" cy="23" r=".8" fill="var(--bg)"/></svg>';
+function themeBtn(){var b=$('#theme'),d=isDark();b.innerHTML=d?SUN:MOON;b.setAttribute('aria-label',d?'Cambiar a fondo claro (día)':'Cambiar a fondo oscuro (noche)')}
+$('#theme').onclick=function(){var t=isDark()?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('zgz_tema',t)}catch(e){}var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#17181d':'#e4e2dc';themeBtn()};
+themeBtn();
+(function(){var d=$('#infod');
+  $('#infob').onclick=function(){if(d.showModal)d.showModal();else d.setAttribute('open','')};
+  $('#infox').onclick=function(){if(d.close)d.close();else d.removeAttribute('open')};
+  d.addEventListener('click',function(e){if(e.target===d&&d.close)d.close()})})();
+try{matchMedia('(prefers-color-scheme:light)').addEventListener('change',themeBtn)}catch(e){}
+
+$('#opf').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target,m=$('#opm'),b=$('#opb');
+  if(!f.message.value.trim()){m.textContent='Escribe algo antes de enviar.';return}
+  if(f.botcheck.checked)return;
+  if(!W3KEY){m.textContent='Falta configurar la clave de Web3Forms.';return}
+  var cap=f.querySelector('[name="h-captcha-response"]'),cv=cap?cap.value:'';
+  if(!cv){m.textContent='Marca la casilla de verificación antes de enviar.';return}
+  b.disabled=true;m.textContent='Enviando…';
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({access_key:W3KEY,subject:'Opinión desde ZGZ en vivo',from_name:'ZGZ en vivo',name:f.name.value.trim(),email:f.email.value.trim(),replyto:f.email.value.trim(),message:f.message.value.trim(),botcheck:'','h-captcha-response':cv})})
+    .then(function(r){return r.json().then(function(j){if(!r.ok||!j.success)throw new Error(j.message||'Error al enviar el formulario');return j})})
+    .then(function(){f.reset();try{if(window.hcaptcha)hcaptcha.reset()}catch(x){}m.textContent='¡Gracias! Tu opinión se ha enviado correctamente.'})
+    .catch(function(err){try{if(window.hcaptcha)hcaptcha.reset()}catch(x){}m.textContent='No se pudo enviar: '+(err&&err.message?err.message:'comprueba la clave y la configuración de Web3Forms')})
+    .then(function(){b.disabled=false})});
+/* ---------- conciertos manuales ---------- */
+var LOCKEY='zgz_manual',MAN=[],LOC=[],MANQUITAR=[];
+/* "quitar" en manuales.json: conciertos que no deben salir, p. ej. {"band":"Def Con Dos","date":"2027-11-27"} (sin "date" quita todas sus fechas) */
+function quitado(x){if(!MANQUITAR.length)return false;var k=vkey(x.band);return MANQUITAR.some(function(q){if(!q)return false;var b=typeof q==='string'?q:q.band;return b&&vkey(b)===k&&(!q.date||q.date===x.date)})}
+try{LOC=JSON.parse(localStorage.getItem(LOCKEY)||'[]')}catch(e){LOC=[]}
+if(!Array.isArray(LOC))LOC=[];
+function manOk(g){return !!(g&&/^\d{4}-\d{2}-\d{2}$/.test(g.date||'')&&String(g.band||'').trim()&&String(g.venue||'').trim())}
+function manNorm(g){var u=/^https?:\/\//i.test(g.url||'')?g.url:'';return{date:g.date,band:String(g.band).trim(),support:String(g.support||'').trim(),genre:'',venue:agVenue(g.venue),city:'Zaragoza',time:/^\d{2}:\d{2}$/.test(g.time||'')?g.time:'',url:u,man:1,estiloMan:String(g.estilo||'').trim()}}
+function manAll(){return MAN.concat(ADMIN?LOC:[]).filter(manOk).map(manNorm)}
+function locSave(){try{localStorage.setItem(LOCKEY,JSON.stringify(LOC))}catch(e){}}
+function locRender(){
+  if(!ADMIN)return;var td=ds(0);
+  $('#adml').innerHTML=LOC.map(function(g,i){
+    return'<p style="display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);margin:0"><span style="flex:1">'+esc(g.date)+' · <b>'+esc(g.band)+'</b> · '+esc(g.venue)+'</span><button class="btn" type="button" data-i="'+i+'" aria-label="Quitar '+esc(g.band)+'">Quitar</button></p>'}).join('');
+  $('#admj').value=JSON.stringify({conciertos:LOC.filter(manOk).filter(function(g){return g.date>=td}),estilos:LOCEST,horas:horasVigentes()},null,1)}
+function manFetch(u,o){return fetch(u,o).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function loadMan(){return Promise.all([loadMan0(),loadEstCsv()])}
+function loadMan0(){
+  var sinRemoto=false;try{sinRemoto=sessionStorage.getItem('zgzManNo')==='1'}catch(e){}
+  return (sinRemoto?Promise.reject():manFetch(MAN_URL,{cache:'no-cache'})).catch(function(){try{sessionStorage.setItem('zgzManNo','1')}catch(e){}return manFetch('manuales.json?v='+Date.now())}).then(function(d){
+    MAN=(Array.isArray(d)?d:d.conciertos)||[];
+    MANQUITAR=(!Array.isArray(d)&&Array.isArray(d.quitar))?d.quitar:[];
+    MANEST=(!Array.isArray(d)&&d.estilos&&typeof d.estilos==='object')?d.estilos:{};
+    MANHORA=(!Array.isArray(d)&&d.horas&&typeof d.horas==='object')?d.horas:{};
+    if(ADMIN&&!Object.keys(LOCHORA).length&&Object.keys(MANHORA).length){LOCHORA=JSON.parse(JSON.stringify(MANHORA));try{localStorage.setItem('zgz_horas_man',JSON.stringify(LOCHORA))}catch(e){}}
+    if(ADMIN&&!Object.keys(LOCEST).length&&Object.keys(MANEST).length){LOCEST=JSON.parse(JSON.stringify(MANEST));try{localStorage.setItem('zgz_estilos_man',JSON.stringify(LOCEST))}catch(e){}}
+    if(ADMIN&&!LOC.length&&MAN.length){LOC=MAN.slice();locSave()}
+    locRender()}).catch(function(){})}
+if(ADMIN){
+  $('#adm').hidden=false;
+  var nm=[];SALAS_FIJAS.concat(VENUES0).forEach(function(s){if(nm.indexOf(s)<0)nm.push(s)});
+  $('#admv').innerHTML=nm.map(function(s){return'<option value="'+esc(s)+'">'}).join('');
+  locRender();
+  $('#admf').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target,m=$('#admm');
+    var g={date:f.date.value,band:f.band.value.trim(),support:f.support.value.trim(),venue:f.venue.value.trim(),time:f.time.value,url:f.url.value.trim(),estilo:estJoin(f.estilo.value.trim(),f.estilo2.value.trim(),f.estilo3.value.trim())};
+    if(!manOk(g)){m.textContent='Faltan la fecha, el grupo o la sala.';return}
+    if(g.url&&!/^https?:\/\//i.test(g.url)){m.textContent='El enlace debe empezar por http:// o https://';return}
+    LOC.push(g);locSave();locRender();setGigs(merge());f.reset();m.textContent='Añadido: '+g.band+'.'});
+  $('#adml').addEventListener('click',function(e){
+    var b=e.target.closest('button[data-i]');if(!b)return;
+    LOC.splice(+b.dataset.i,1);locSave();locRender();setGigs(merge())});
+  $('#admc').onclick=function(){
+    var t=$('#admj'),m=$('#admm');
+    function ok(){m.textContent='Copiado. Pégalo en el manuales.json del repositorio zgz-datos de GitHub.'}
+    function no(){t.select();m.textContent='Selecciona el texto de abajo y cópialo a mano.'}
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t.value).then(ok,no);else no()}
+}
+
+/* ---------- panel: estilos a mano ---------- */
+function admEstRender(){
+  if(!ADMIN)return;
+  var td=ds(0),seen={},falta=[],bands=[];
+  gigs.forEach(function(g){var k=vkey(g.band);if(!k||seen[k]||g.date<td)return;seen[k]=1;bands.push(g.band);var r=estOf(g);if(!r.e&&!r.p&&estFix(g.band)!==NOEST&&g.estiloMan!==NOEST)falta.push(g)});
+  $('#admbands').innerHTML=bands.map(function(b){return'<option value="'+esc(b)+'">'}).join('');
+  var opts='<option value="">Elegir…</option>'+estOpts();
+  $('#admel').innerHTML=(falta.length?'<p style="margin:0 0 6px;font-weight:600">Sin estilo ('+falta.length+'):</p>':'<p class="note" style="margin:0">Todos los conciertos tienen estilo.</p>')+
+    falta.map(function(g){return'<p style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:6px 0;border-bottom:1px solid var(--line);margin:0"><span style="flex:1 1 220px">'+esc(g.date)+' · <b>'+esc(g.band)+'</b> · '+esc(shortVenue(g.venue))+' · <a href="https://www.google.com/search?q='+enc(g.band+' grupo estilo')+'" target="_blank" rel="noopener" style="color:var(--ink)">buscar</a></span><select data-b="'+esc(g.band)+'" aria-label="Estilo de '+esc(g.band)+'">'+opts+'</select></p>'}).join('');
+  var li=Object.keys(LOCEST);
+  if(li.length)$('#admel').innerHTML+='<p style="margin:12px 0 6px;font-weight:600">Puestos a mano ('+li.length+'):</p>'+li.map(function(k){return'<p style="display:flex;gap:10px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line);margin:0"><span style="flex:1">'+esc(k)+' → <b>'+esc(LOCEST[k])+'</b></span><button class="btn" type="button" data-q="'+esc(k)+'">Quitar</button></p>'}).join('')}
+function admEstSet(band,e){var k=vkey(band);if(!k)return;for(var n in LOCEST)if(vkey(n)===k)delete LOCEST[n];if(e)LOCEST[band]=e;try{localStorage.setItem('zgz_estilos_man',JSON.stringify(LOCEST))}catch(x){}locRender();render();try{seoEvents()}catch(x){}}
+if(ADMIN){
+  $('#admesel').innerHTML=estOpts();
+  $('#admesel2').innerHTML=$('#admesel3').innerHTML='<option value="">— Ninguno —</option>'+EST.map(function(c){return'<option>'+esc(c[0])+'</option>'}).join('')+'<option>Fusión</option>';
+  $('#admest').innerHTML=EST.map(function(c){return'<option value="'+esc(c[0])+'">'}).join('');
+  $('#admef').addEventListener('submit',function(e){e.preventDefault();var f=e.target,b=f.band.value.trim();if(!b){$('#admem').textContent='Escribe el grupo.';return}
+    var e=estJoin(f.estilo.value,f.estilo2.value,f.estilo3.value);admEstSet(b,e);$('#admem').textContent='Puesto: '+b+' → '+e+'.';f.band.value='';f.estilo2.value='';f.estilo3.value=''});
+  $('#admel').addEventListener('change',function(e){var s=e.target.closest('select[data-b]');if(s&&s.value){$('#admem').textContent='Puesto: '+s.dataset.b+' → '+s.value+'.';admEstSet(s.dataset.b,s.value)}});
+  $('#admel').addEventListener('click',function(e){var b=e.target.closest('button[data-q]');if(!b)return;var k=b.dataset.q;delete LOCEST[k];try{localStorage.setItem('zgz_estilos_man',JSON.stringify(LOCEST))}catch(x){}locRender();render()});
+}
+
+/* ---------- panel: horas a mano ---------- */
+function horasVigentes(){var td=ds(0),o={};for(var k in LOCHORA)if(k.slice(0,10)>=td)o[k]=LOCHORA[k];return o}
+function admHoraSet(date,band,time){var k=date+'|'+vkey(band);if(!vkey(band))return;if(time)LOCHORA[k]=time;else delete LOCHORA[k];try{localStorage.setItem('zgz_horas_man',JSON.stringify(LOCHORA))}catch(x){}locRender();setGigs(merge())}
+function admHoraRender(){
+  if(!ADMIN)return;var td=ds(0),lim=ds(14),nm={};gigs.forEach(function(g){nm[horaKey(g)]=g.band});
+  var falta=gigs.filter(function(g){return g.date>=td&&g.date<=lim&&!g.time});
+  var h=falta.length?'<p style="margin:0 0 6px;font-weight:600">Sin hora en los próximos 14 días ('+falta.length+'):</p>'+falta.map(function(g){return'<p style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:6px 0;border-bottom:1px solid var(--line);margin:0"><span style="flex:1 1 220px">'+esc(g.date)+' · <b>'+esc(g.band)+'</b> · '+esc(shortVenue(g.venue))+' · <a href="https://www.google.com/search?q='+enc(g.band+' '+shortVenue(g.venue)+' Zaragoza '+g.date+' hora')+'" target="_blank" rel="noopener" style="color:var(--ink)">buscar</a></span><input type="time" data-d="'+esc(g.date)+'" data-b="'+esc(g.band)+'" aria-label="Hora de '+esc(g.band)+'"></p>'}).join(''):'<p class="note" style="margin:0">Todos los conciertos de los próximos 14 días tienen hora.</p>';
+  var li=Object.keys(LOCHORA).sort();
+  if(li.length)h+='<p style="margin:12px 0 6px;font-weight:600">Horas puestas a mano ('+li.length+'):</p>'+li.map(function(k){return'<p style="display:flex;gap:10px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line);margin:0"><span style="flex:1">'+esc(k.slice(0,10))+' · '+esc(nm[k]||k.slice(11))+' → <b>'+esc(LOCHORA[k])+'</b></span><button class="btn" type="button" data-h="'+esc(k)+'">Quitar</button></p>'}).join('');
+  $('#admhl').innerHTML=h}
+if(ADMIN){
+  $('#admhf').addEventListener('submit',function(e){e.preventDefault();var f=e.target,m=$('#admhm');if(!f.date.value||!f.band.value.trim()||!f.time.value){m.textContent='Faltan la fecha, el grupo o la hora.';return}
+    admHoraSet(f.date.value,f.band.value.trim(),f.time.value);m.textContent='Puesta: '+f.band.value.trim()+' → '+f.time.value+'.';f.band.value='';f.time.value=''});
+  $('#admhl').addEventListener('change',function(e){var i=e.target.closest('input[data-b]');if(i&&i.value){$('#admhm').textContent='Puesta: '+i.dataset.b+' → '+i.value+'.';admHoraSet(i.dataset.d,i.dataset.b,i.value)}});
+  $('#admhl').addEventListener('click',function(e){var b=e.target.closest('button[data-h]');if(!b)return;delete LOCHORA[b.dataset.h];try{localStorage.setItem('zgz_horas_man',JSON.stringify(LOCHORA))}catch(x){}locRender();setGigs(merge())});
+}
+/* botón de volver arriba: aparece al bajar */
+(function(){var u=$('#up');function chk(){u.classList.toggle('on',window.scrollY>500)}window.addEventListener('scroll',chk,{passive:true});chk()})();
+load();
+setInterval(load,15*60*1000);
+</script>
+<script src="https://web3forms.com/client/script.js" async defer></script>
+<!-- Cloudflare Web Analytics: cuenta las visitas (sin cookies). No cuenta al robot ni a ti cuando entras con ?admin= -->
+<script>(function(){if(/[?&](recolector|admin)=/.test(location.search))return;var s=document.createElement('script');s.type='module';s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "541ea5bb05ab48df85352573ed48c6d0"}');document.body.appendChild(s)})();</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>
