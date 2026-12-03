@@ -1,0 +1,134 @@
+{
+  "conciertos": [
+    {
+      "date": "2026-11-28",
+      "band": "Paula Dea",
+      "support": "DJ Payas Ranger, DJ Trippyluca",
+      "venue": "CSO Kike Mur",
+      "time": "21:00",
+      "url": "https://zgz.convoca.la/event/aniversario-bielas"
+    },
+    {
+      "date": "2026-11-29",
+      "band": "Jabi Izurieta",
+      "support": "",
+      "venue": "El Fantasma",
+      "time": "",
+      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317572"
+    },
+    {
+      "date": "2026-12-06",
+      "band": "Lamara Cruz",
+      "support": "",
+      "venue": "Sala López",
+      "time": "19:30",
+      "url": "https://union25.org/concierto/lamara-cruz-zaragoza-6-diciembre-2026/"
+    },
+    {
+      "date": "2026-12-12",
+      "band": "Lizzie and the Banshees ‘Tributo Siouxsie and the Banshees’",
+      "support": "",
+      "venue": "La Casa del Loco",
+      "time": "",
+      "url": "https://union25.org/concierto/lizzie-and-the-banshees-tributo-siouxsie-and-the-banshees-zaragoza-12-diciembre-2026/",
+      "estilo": "Tributo + Post-punk"
+    },
+    {
+      "date": "2026-12-20",
+      "band": "Broadway Party",
+      "support": "",
+      "venue": "Sala López",
+      "time": "",
+      "url": "https://union25.org/concierto/broadway-party-zaragoza-20-diciembre-2026/"
+    },
+    {
+      "date": "2026-12-26",
+      "band": "¡Cállese Señora! ‘Tributo Siniestro Total’",
+      "support": "",
+      "venue": "Sala Rock & Blues",
+      "time": "12:30",
+      "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
+      "estilo": "Tributo + Punk + Rock"
+    },
+    {
+      "date": "2026-12-26",
+      "band": "Rock en Familia: Descubriendo a Extremoduro",
+      "support": "",
+      "venue": "Teatro de las Esquinas",
+      "time": "16:30",
+      "url": "https://union25.org/concierto/rock-familia-descubriendo-a-extremoduro-zaragoza-26-diciembre-2026/",
+      "estilo": "Tributo + Rock urbano"
+    },
+    {
+      "date": "2027-01-02",
+      "band": "THE ERIC CLAPTON EXPERIENCE",
+      "support": "",
+      "venue": "Teatro de las Esquinas",
+      "time": "20:00",
+      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/857-the-eric-clapton-experience.html",
+      "estilo": "Tributo + Blues + Rock"
+    },
+    {
+      "date": "2027-02-05",
+      "band": "Disorder (tributo a System of a Down), Bombtruck (tributo a Rage Against the Machine), Black Horsemen (tributo a Metallica)",
+      "support": "",
+      "venue": "La Casa del Loco",
+      "time": "20:30",
+      "url": "https://www.locozaragozadiscoteca.com/",
+      "estilo": "Tributo + Metal + Rock"
+    },
+    {
+      "date": "2027-02-20",
+      "band": "Spino",
+      "support": "Cöntraband",
+      "venue": "Sala Utopía",
+      "time": "21:00",
+      "url": "https://www.taquilla.com/zaragoza/sala-utopia-zaragoza"
+    },
+    {
+      "date": "2027-03-05",
+      "band": "Terminal Violence",
+      "support": "Radity",
+      "venue": "Sala Utopía",
+      "time": "21:30",
+      "url": "https://www.taquilla.com/zaragoza/sala-utopia-zaragoza",
+      "estilo": "Thrash + Metal"
+    },
+    {
+      "date": "2027-05-27",
+      "band": "Lörihen",
+      "support": "",
+      "venue": "Sala Utopía",
+      "time": "20:00",
+      "url": "https://lorihenoficial.com/",
+      "estilo": "Heavy + Metal"
+    },
+    {
+      "date": "2027-03-20",
+      "band": "The Cruel Intentions",
+      "support": "Shotgun Sally",
+      "venue": "Por confirmar",
+      "time": "",
+      "url": "https://zaragozaheavy.es/agenda/",
+      "estilo": "Hard rock + Glam"
+    }
+  ],
+  "quitar": [
+    {
+      "band": "Macaco",
+      "date": "2026-12-04"
+    },
+    {
+      "band": "EN",
+      "date": "2026-12-02"
+    },
+    {
+      "band": "PANCHO VARONA. Inverfest",
+      "date": "2027-01-15"
+    },
+    {
+      "band": "Carlos López-Otín",
+      "date": "2026-12-04"
+    }
+  ]
+}
