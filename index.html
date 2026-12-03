@@ -726,7 +726,7 @@ function rssToGigs(pool){
     if(/teatro|^auditorio de zaragoza$|^sala mozart$/i.test(v)&&!PM_MUS.test(it.t||''))return;  /* en teatros, solo si la noticia habla de concierto, gira, tributo… */
     var known=guessBands(t)[0],pub=it.d?new Date(it.d).toISOString().slice(0,10):'',d=rssDateG(t,pub),b=known||rssBand(it.t||t);
     if(!d||!b||d<td||d>lim)return;
-    b=cleanBand(b);out.push({date:d,band:b,support:'',genre:'',venue:v,city:/huesca|veintiuno/i.test(v)?'Huesca':'Zaragoza',url:it.l,news:1,estilo:gigStyle({genre:'',band:b,support:''})})});
+    b=cleanBand(b);if(BAND_GENERICO.test(String(b).trim()))return;out.push({date:d,band:b,support:'',genre:'',venue:v,city:/huesca|veintiuno/i.test(v)?'Huesca':'Zaragoza',url:it.l,news:1,estilo:gigStyle({genre:'',band:b,support:''})})});
   return out}
 function loadRSS(){
   var items=[],idx=0,res={};
@@ -1167,7 +1167,8 @@ function horaFix(g){var o=ADMIN?LOCHORA:MANHORA,k=horaKey(g);if(o[k])return o[k]
 function firstOf(g){var t=(g.band||'')+' '+(g.support||'');return PRIMERO.some(function(p){return p.date===g.date&&p.re.test(t)})?1:0}
 /* mismo día y misma sala = mismo concierto: se queda el del cartel más grande (más grupos) */
 function lineup(g){return[g.band].concat(String(g.support||'').split(/\s*,\s*/)).filter(function(n){return String(n||'').trim()}).length}
-function gigScore(g){return firstOf(g)*1000+lineup(g)*10+(g.man?3:0)+(g.time?1:0)+((g.band||'').length+(g.support||'').length)/1000}
+function gigScore(g){return (g.news?-1e5:0)+firstOf(g)*1000+lineup(g)*10+(g.man?3:0)+(g.time?1:0)+((g.band||'').length+(g.support||'').length)/1000}
+var BAND_GENERICO=/^(el |la |los )?(rock|metal|heavy|heavy metal|punk|pop|jazz|blues|indie|rap|hip.?hop|folk|soul|funk|reggae|ska|tributo|concierto|conciertos|directo|festival|m[uú]sica|gira|rock urbano|hard rock)$/i;
 function dedupeVenue(rows){
   var at={},out=[],pc=[],aud=[];
   rows.forEach(function(g){
@@ -1188,6 +1189,10 @@ function dedupeVenue(rows){
     var o=out.filter(function(o){if(o.date!==g.date||!AUD_SALAS.test(cleanVenue(o.venue)))return false;var kb=vkey(o.band);if(ka&&kb&&(ka.indexOf(kb)>=0||kb.indexOf(ka)>=0))return true;
       var B=boloPal(o);return A.filter(function(w){return B.indexOf(w)>=0}).length>=2})[0];
     if(o)fillGig(o,g,1);else out.push(g)});
+  /* lo sacado de una noticia, si ese día y en esa sala ya hay un concierto de una agenda, es ese mismo concierto (la noticia habla de él) */
+  out=out.filter(function(g){if(!g.news)return true;var v=vkey(shortVenue(g.venue));if(!v||cleanVenue(g.venue)==='Por confirmar')return true;
+    var o=out.filter(function(o){return o!==g&&!o.news&&o.date===g.date&&vkey(shortVenue(o.venue))===v})[0];
+    if(!o)return true;fillGig(o,g,1);return false});
   return out}
 var AUD_SALAS=/^(sala mozart|sala multiusos|sala luis galve|auditorio de zaragoza)$/i;
 /* dos anuncios del mismo día y sala solo se juntan si comparten algún nombre (p. ej. "Cristina Len" y "Cristina Len en AIEnRUTA");
