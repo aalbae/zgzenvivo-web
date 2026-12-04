@@ -17,6 +17,30 @@
       "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317572"
     },
     {
+      "date": "2026-12-04",
+      "band": "Moncayo Music Fest",
+      "support": "Modorros Band, Del Desierto, DJs Rix&Trix (gratis)",
+      "venue": "Moncayo Music Fest",
+      "time": "20:30",
+      "url": "https://www.aragonmusical.com/agenda/moncayo-music-fest-2026/"
+    },
+    {
+      "date": "2026-12-05",
+      "band": "Moncayo Music Fest",
+      "support": "Superglu, Bakandeya, Manny Calavera, DJ Alvin",
+      "venue": "Moncayo Music Fest",
+      "time": "18:30",
+      "url": "https://www.aragonmusical.com/agenda/moncayo-music-fest-2026/"
+    },
+    {
+      "date": "2026-12-06",
+      "band": "Moncayo Music Fest",
+      "support": "Isla Kume, Las Moskas Retrompeteras, Porretas, DJs Bliko y Lillo",
+      "venue": "Moncayo Music Fest",
+      "time": "19:00",
+      "url": "https://www.aragonmusical.com/agenda/moncayo-music-fest-2026/"
+    },
+    {
       "date": "2026-12-06",
       "band": "Lamara Cruz",
       "support": "",
@@ -44,18 +68,9 @@
     {
       "date": "2026-12-26",
       "band": "¡Cállese Señora! ‘Tributo Siniestro Total’",
-      "support": "",
+      "support": "Dos pases: 12:30 (vermú) y 21:00",
       "venue": "Sala Rock & Blues",
       "time": "12:30",
-      "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
-      "estilo": "Tributo + Punk + Rock"
-    },
-     {
-      "date": "2026-12-26",
-      "band": "¡Cállese Señora! ‘Tributo Siniestro Total’",
-      "support": "",
-      "venue": "Sala Rock & Blues",
-      "time": "21:00",
       "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
       "estilo": "Tributo + Punk + Rock"
     },
@@ -104,15 +119,6 @@
       "estilo": "Thrash + Metal"
     },
     {
-      "date": "2027-05-27",
-      "band": "Lörihen",
-      "support": "",
-      "venue": "Sala Utopía",
-      "time": "20:00",
-      "url": "https://lorihenoficial.com/",
-      "estilo": "Heavy + Metal"
-    },
-    {
       "date": "2027-03-20",
       "band": "The Cruel Intentions",
       "support": "Shotgun Sally",
@@ -120,6 +126,15 @@
       "time": "",
       "url": "https://zaragozaheavy.es/agenda/",
       "estilo": "Hard rock + Glam"
+    },
+    {
+      "date": "2027-05-27",
+      "band": "Lörihen",
+      "support": "",
+      "venue": "Sala Utopía",
+      "time": "20:00",
+      "url": "https://lorihenoficial.com/",
+      "estilo": "Heavy + Metal"
     }
   ],
   "quitar": [
