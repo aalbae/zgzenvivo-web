@@ -172,6 +172,8 @@ function bkey(b){return vkey(String(b||'').replace(/\s+(&|y|and|e|\+)\s+/gi,' ')
 /* en el desplegable de salas, todos los centros cívicos van juntos (en la tarjeta sigue saliendo cuál es) */
 /* sitios con muy pocos conciertos: no salen en el desplegable, pero sus conciertos sí salen en la lista y en el buscador */
 /* sitios de fuera de Zaragoza (solo mira el nombre de la sala, no el del grupo) */
+/* sitios de la provincia que sí salen, pero con su pueblo en vez de "Zaragoza" */
+var PUEBLOS_SALA=[/moncayo/i,'San Martín de la Virgen de Moncayo'];
 var SITIOS_FUERA=/^(espacio )?(el )?clan$|utebo/i;
 var SALAS_OCULTAS=/santa engracia|la muela|fundaci[oó]n ibercaja|plaza (de )?san francisco|moncayo|mayores|convivencia|andador|\bapa\b|colegio|centro comercial|\bparque\b|plaza del castillo|casetas|sal[oó]n de baile|lagata|festival|\bfest\b/i;
 /* además, en el desplegable solo salen los sitios con 2 conciertos o más (los demás se encuentran con el buscador) */
@@ -1214,7 +1216,7 @@ function casiIgual(a,b){if(Math.abs(a.length-b.length)>1)return false;var i=0,j=
     if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++}}
   return d+(a.length-i)+(b.length-j)<=1}
 function setGigs(rows){
-  rows.forEach(function(g){g.venue=agVenue(g.venue);if(!g.man&&isFree(g.band))g.free=1;g.band=g.man?g.band:cleanBand(g.band);if(g._t0===undefined)g._t0=g.time||'';g.time=horaFix(g)||g._t0});  /* _t0: la hora original, por si quitas la puesta a mano */
+  rows.forEach(function(g){g.venue=agVenue(g.venue);if(!g.man&&isFree(g.band))g.free=1;g.band=g.man?g.band:cleanBand(g.band);if(g._t0===undefined)g._t0=g.time||'';g.time=horaFix(g)||g._t0;if(PUEBLOS_SALA[0].test(g.venue||''))g.city=PUEBLOS_SALA[1]});  /* _t0: la hora original, por si quitas la puesta a mano */
   gigs=dedupeVenue(rows.filter(function(g){return !SALAS_FUERA.test([g.venue,g.city,g.band].join(' '))&&!SITIOS_FUERA.test(cleanVenue(g.venue||'').trim())&&!FUERA_TITULOS.test(String(g.band||'').trim())})).sort(function(a,b){
     if(a.date!==b.date)return a.date<b.date?-1:1;
     var f=firstOf(b)-firstOf(a);if(f)return f;
