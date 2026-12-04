@@ -49,6 +49,15 @@
       "url": "https://union25.org/concierto/lamara-cruz-zaragoza-6-diciembre-2026/"
     },
     {
+      "date": "2026-12-06",
+      "band": "Rebrote (Uoho, ex Extremoduro y Platero)",
+      "support": "",
+      "venue": "La Casa del Loco",
+      "time": "20:30",
+      "url": "https://www.entradas.com/event/rebrote-la-casa-del-loco-22465192/",
+      "estilo": "Rock urbano + Hard rock + Metal"
+    },
+    {
       "date": "2026-12-12",
       "band": "Lizzie and the Banshees ‘Tributo Siouxsie and the Banshees’",
       "support": "",
@@ -153,6 +162,10 @@
     {
       "band": "Carlos López-Otín",
       "date": "2026-12-04"
+    },
+    {
+      "band": "Rebrote",
+      "date": "2026-12-06"
     }
   ]
 }
