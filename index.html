@@ -1127,7 +1127,7 @@ function buscaVale(q,texto){
 var BUSCA_NO=/^(el|la|los|las|lo|the|de|del|y|and|en|a)$/,BUSCA_ALIAS={seta:'sala s'};
 function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()}catch(e){}try{admHoraRender()}catch(e){}
   var q=$('#q').value.toLowerCase(),sa=$('#sala').value,cu='next',td=ds(0),ah=ds(30),wd=ahora().getDay(),fi=ds(wd===0||wd>=5?0:5-wd),ff=ds(wd===0?0:7-wd);
-  pisaPrep();var l=gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!pisado(x)&&(cu!=='next30'||x.date<=ah)&&(cu!=='finde'||(x.date>=fi&&x.date<=ff))&&(!sa||salaGrupo(x.venue)===sa)&&(!q||buscaVale(q,x.band+' '+x.support+' '+x.venue+' '+(estOf(x).e||'')))});
+  pisaPrep();var l=gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!pisado(x)&&!noConcierto(x)&&(cu!=='next30'||x.date<=ah)&&(cu!=='finde'||(x.date>=fi&&x.date<=ff))&&(!sa||salaGrupo(x.venue)===sa)&&(!q||buscaVale(q,x.band+' '+x.support+' '+x.venue+' '+(estOf(x).e||'')))});
   var eg=$('#estilo').value,cnt={};l.forEach(function(x){estGrp(x).forEach(function(g){cnt[g]=(cnt[g]||0)+1})});
   estSel(cnt,eg);if(eg)l=l.filter(function(x){return estGrp(x).indexOf(eg)>-1});
   var CARD=function(x,i){
@@ -1315,6 +1315,9 @@ var LOCKEY='zgz_manual',MAN=[],LOC=[],MANQUITAR=[];
 /* "quitar" en manuales.json: conciertos que no deben salir, p. ej. {"band":"Def Con Dos","date":"2027-11-27"} (sin "date" quita todas sus fechas) */
 /* Si un concierto está puesto a mano, manda sobre lo que traigan las fuentes: se ocultan las otras versiones del mismo grupo
    en otra sala el mismo día (cambio de sala) o en otra fecha cercana, hasta 3 días (cambio de fecha). */
+/* Lo que no es un concierto (monólogos, pódcast, títeres, Papá Noel...) no sale, salvo que esté puesto a mano. */
+var NO_CONCIERTO=/mon[oó]logo|\bhumor\b|comedy|stand.?up|p[oó]dcast|t[ií]teres|cuentacuentos|pap[aá] noel|elfa noel|improvisaci[oó]n de movimiento|villancic|zambomba|cabalgata|bel[eé]n viviente|\bclown\b|\bmagia\b|presentaci[oó]n (del |de su )?libro|\bcharla\b|conferencia|\btaller\b/i;
+function noConcierto(x){return !x.man&&NO_CONCIERTO.test((x.band||'')+' '+(x.support||''))}
 var PISA=[];
 function pisaPrep(){PISA=gigs.filter(function(m){return m.man}).map(function(m){return{k:vkey(m.band),d:Date.parse(m.date),date:m.date,v:vkey(m.venue)}}).filter(function(m){return m.k.length>=4})}
 function pisado(x){if(x.man||!PISA.length)return false;var k=vkey(x.band);if(k.length<4)return false;var d=Date.parse(x.date),v=vkey(x.venue);
