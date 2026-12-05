@@ -33,6 +33,15 @@
       "url": "https://www.aragonmusical.com/agenda/moncayo-music-fest-2026/"
     },
     {
+      "date": "2026-12-05",
+      "band": "Orina",
+      "support": "Sin teloneros (Silitia cancela)",
+      "venue": "Sala La Lata de Bombillas",
+      "time": "20:30",
+      "url": "https://www.aragonmusical.com/agenda/orina-silitia/",
+      "estilo": "Punk + Ska + Funk + Pop"
+    },
+    {
       "date": "2026-12-06",
       "band": "Moncayo Music Fest",
       "support": "Isla Kume, Las Moskas Retrompeteras, Porretas, DJs Bliko y Lillo",
@@ -65,6 +74,24 @@
       "time": "",
       "url": "https://union25.org/concierto/lizzie-and-the-banshees-tributo-siouxsie-and-the-banshees-zaragoza-12-diciembre-2026/",
       "estilo": "Tributo + Post-punk"
+    },
+    {
+      "date": "2026-12-18",
+      "band": "Fernandocosta: Amor y Dolor",
+      "support": "",
+      "venue": "Teatro de las Esquinas",
+      "time": "21:00",
+      "url": "https://www.planomato.com/es/zaragoza/p/fernandocosta-amor-y-dolor-zaragoza",
+      "estilo": "Rap + Urbano + Hip-hop"
+    },
+    {
+      "date": "2026-12-19",
+      "band": "Shake-A-Round",
+      "support": "Los Torontos",
+      "venue": "Sala Rock & Blues",
+      "time": "21:00",
+      "url": "https://www.aragonmusical.com/agenda/shake-a-round-los-torontos/",
+      "estilo": "Rock & Roll + Rockabilly + Garage"
     },
     {
       "date": "2026-12-20",
@@ -102,6 +129,15 @@
       "estilo": "Tributo + Blues + Rock"
     },
     {
+      "date": "2027-01-30",
+      "band": "Molan los 90",
+      "support": "",
+      "venue": "Sala Multiusos",
+      "time": "",
+      "url": "https://feverup.com/m/819051",
+      "estilo": "Techno + Pop"
+    },
+    {
       "date": "2027-02-05",
       "band": "Disorder (tributo a System of a Down), Bombtruck (tributo a Rage Against the Machine), Black Horsemen (tributo a Metallica)",
       "support": "",
@@ -117,6 +153,15 @@
       "venue": "Sala Utopía",
       "time": "21:00",
       "url": "https://www.taquilla.com/zaragoza/sala-utopia-zaragoza"
+    },
+    {
+      "date": "2027-02-26",
+      "band": "Error 97",
+      "support": "Capros",
+      "venue": "Sala La Lata de Bombillas",
+      "time": "21:00",
+      "url": "https://conciertos.club/zaragoza/conciertos/130395-error-97-capros",
+      "estilo": "Punk + Rock + Pop punk"
     },
     {
       "date": "2027-03-05",
@@ -137,6 +182,42 @@
       "estilo": "Hard rock + Glam"
     },
     {
+      "date": "2027-03-31",
+      "band": "Barry B",
+      "support": "",
+      "venue": "Sala Oasis",
+      "time": "21:00",
+      "url": "https://www.planomato.com/es/zaragoza/p/barry-b-fortuna-tour-2027-zaragoza",
+      "estilo": "Hip-hop + Rap + Urbano + Reggaetón"
+    },
+    {
+      "date": "2027-04-01",
+      "band": "Barry B",
+      "support": "",
+      "venue": "Sala Oasis",
+      "time": "22:00",
+      "url": "https://www.laganzua.net/conciertos/barry-b-zaragoza-1017624",
+      "estilo": "Hip-hop + Rap + Urbano + Reggaetón"
+    },
+    {
+      "date": "2027-04-22",
+      "band": "Marwán",
+      "support": "",
+      "venue": "Sala Oasis",
+      "time": "22:00",
+      "url": "https://vivezaragoza.es/hoy/evento/marwan",
+      "estilo": "Cantautor"
+    },
+    {
+      "date": "2027-05-21",
+      "band": "Los Punsetes",
+      "support": "",
+      "venue": "Sala Oasis",
+      "time": "22:00",
+      "url": "https://www.laganzua.net/conciertos/los-punsetes-zaragoza-1017886",
+      "estilo": "Indie + Pop + Rock"
+    },
+    {
       "date": "2027-05-27",
       "band": "Lörihen",
       "support": "",
@@ -144,6 +225,33 @@
       "time": "20:00",
       "url": "https://lorihenoficial.com/",
       "estilo": "Heavy + Metal"
+    },
+    {
+      "date": "2027-05-29",
+      "band": "Burning (50 años de Rock)",
+      "support": "",
+      "venue": "Sala Oasis",
+      "time": "22:00",
+      "url": "https://vivezaragoza.es/hoy/evento/burning-50-anos-de-rock",
+      "estilo": "Rock + Rock & Roll"
+    },
+    {
+      "date": "2027-09-25",
+      "band": "Alejandro Astola",
+      "support": "",
+      "venue": "Sala Oasis",
+      "time": "22:00",
+      "url": "https://vivezaragoza.es/hoy/evento/alejandro-astola",
+      "estilo": "Latino + Flamenco + Mestizaje"
+    },
+    {
+      "date": "2027-10-02",
+      "band": "Jarfaiter",
+      "support": "",
+      "venue": "Sala Oasis",
+      "time": "22:00",
+      "url": "https://vivezaragoza.es/hoy/evento/jarfaiter",
+      "estilo": "Electrónica + Hip-hop"
     }
   ],
   "quitar": [
@@ -166,6 +274,18 @@
     {
       "band": "Rebrote (Iñaki Uoho)",
       "date": "2026-12-06"
+    },
+    {
+      "band": "Letrarradio. Grabación en directo del pódcast literario",
+      "date": "2026-12-10"
+    },
+    {
+      "band": "Baile en el laín",
+      "date": "2026-12-10"
+    },
+    {
+      "band": "Marcos Mas y Juako Malavirgen",
+      "date": "2026-12-12"
     }
   ]
 }
