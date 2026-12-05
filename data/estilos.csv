@@ -10,7 +10,7 @@ A Rata,Punk/Indie/Rock,
 ABBA the New Experience,Tributo/Pop,Tributo
 Abbey Road. Tributo a The Beatles,Tributo/Rock/Psicodelia/Rock & Roll,Tributo/Rock/Psicodelia/Rock & Roll
 Abraham Cupeiro,Clásica,Clásica
-"AGA: Condivision, directo",Pop/Alternativo/Electrónica,
+"AGA: Condivision, directo",Electrónica,
 Ainda Nao,,
 Al Safir,Urbano/Hip-hop/Rap/Trap,Urbano/Hip-hop/Rap/Trap
 Alchemy Project. Tributo a Dire Straits,Tributo/Rock,Tributo/Rock
@@ -127,7 +127,7 @@ EL ALTAR DEL HOLOCAUSTO,Metal,Metal
 El Barrio,Flamenco,Flamenco
 El Bis y los Preslis (Blue Christmas),Rock & Roll,
 "El bueno, el feo y el malo",Tributo,Tributo
-El Capitan Elefante,,
+El Capitan Elefante,Pop/Rock,
 El Chojin,Hip-hop/Rap,Hip-hop/Rap
 El Kanka,Cantautor,Cantautor
 El Mesías,Clásica,Clásica
@@ -139,7 +139,7 @@ El Roce de Platero,Tributo,
 El último Pingüino,Pop/Electrónica,
 El Último Tributo. Tributo a El Último de la Fila,Tributo/Rock,Tributo/Rock
 El último vecino,New wave/Pop/Electrónica,New wave/Pop/Electrónica
-Elephant Stone,Indie/Rock/Country/Psicodelia,Indie/Rock/Country/Psicodelia
+Elephant Stone,Psicodelia/Rock,Indie/Rock/Country/Psicodelia
 Elliott Murphy,Rock/Alternativo/Cantautor,Rock/Alternativo/Cantautor
 ELYELLA,Electrónica/Pop/Rock/Indie,Electrónica/Pop/Rock/Indie
 ENCHIRIADIS,Clásica,
@@ -196,7 +196,7 @@ Improvisación de movimiento con música en directo. Junio,,
 Improvisación de movimiento con música en directo. Marzo,,
 Improvisación de movimiento con música en directo. Mayo,,
 Inazio,Urbano/Pop,Urbano/Pop
-INCERTEZA,Cantautor,Cantautor
+INCERTEZA,Rock/Metal/Alternativo,Cantautor
 Índigo,Tributo,Tributo
 Induma,Pop/Rock,
 Inés Y David Angulo,Soul/Jazz/Pop/Rock,
@@ -276,7 +276,7 @@ Mama Ladilla,Rock/Punk/Hardcore,Rock/Punk/Hardcore
 Mandragora Negra,Rock,Rock
 Marco Mezquida,Jazz/Clásica/Flamenco/Pop,Jazz/Clásica/Flamenco/Pop
 Marcos Mas y Juako Malavirgen,,
-Marcú,Indie/Rock,Indie/Rock
+Marcú,Indie/Pop/Rock,Indie/Rock
 María Peláe,Flamenco,Flamenco
 Marina Domínguez,Pop/Cantautor,Pop/Cantautor
 Mario Mas,Flamenco/Mestizaje/Blues,
@@ -327,7 +327,7 @@ Orquesta Sinfónica de Viena,Clásica,Clásica
 Orquesta Sinfónica Reino de Aragón,Clásica,Clásica
 ORQUESTA SINFÓNICA UNIVERSITARIA DE ZARAGOZA,Clásica,Clásica
 Paco Montalvo,Flamenco,Flamenco
-PACO MORENO,Rumba,Rumba
+PACO MORENO,Rumba/Pop/Cumbia/Salsa,Rumba
 Paco Pecado. Inverfest,,
 Pacome Rotondo,,
 Pancho Varona,Cantautor,Cantautor
@@ -383,7 +383,7 @@ Shake-A-Round,Rockabilly,Rockabilly
 Shake-a-round Los Torontos,Rock & Roll/Garage/R&B,Rock & Roll/Garage/R&B
 Sho Hai,Rap/Heavy/Urbano/Hip-hop,Rap/Heavy/Urbano/Hip-hop
 Sienna,Pop/Alternativo/Electrónica,Pop/Alternativo/Electrónica
-SIGILO (PT),Black metal/Metal/Electrónica/Latino,Black metal/Metal/Electrónica/Latino
+SIGILO (PT),Black metal/Metal,Black metal/Metal/Electrónica/Latino
 Siloé. Gira Terrorismo Emocional Deluxe Tour,Indie/Pop,
 Sixstrings,Hard rock,Hard rock
 Sole Giménez,Pop/Jazz,
@@ -416,8 +416,8 @@ The Hanging Stars,Rock/Alternativo,Rock/Alternativo
 The Héroes Experience. Tributo a Héroes del Silencio,Tributo/Rock,Tributo/Rock
 The Jazz Room,Jazz,Jazz
 The Maharajas,Garage/Rock & Roll,Garage/Rock & Roll
-The Monkey Groove,,
-The Monsters,Stoner/Garage/Punk/Rockabilly,Stoner/Garage/Punk/Rockabilly
+The Monkey Groove,Rock/Tributo,
+The Monsters,Garage/Punk/Rockabilly/Rock & Roll,Stoner/Garage/Punk/Rockabilly
 The Muggs,Blues/Rock/Rock & Roll/Garage,Blues/Rock/Rock & Roll/Garage
 The Pink Stones,Country/Folk/Soul/Psicodelia,Country/Folk/Soul/Psicodelia
 The Rapants. Inverfest,Rock/Garage,
@@ -455,7 +455,7 @@ Viva Belgrado,Hardcore/Post-rock,Hardcore/Post-rock
 WARG,Metal/Thrash/Heavy,Metal/Thrash/Heavy
 WIM MERTENS. Inverfest,Clásica,
 Winona Riders,Rock/Psicodelia/Alternativo,Rock/Psicodelia/Alternativo
-Winston,Pop/Rock/Blues/Reggae,Pop/Rock/Blues/Reggae
+Winston,Pop/Rock,Pop/Rock/Blues/Reggae
 Xoel López,Folk/Pop/Rock/Latino,Folk/Pop/Rock/Latino
 Yerai Cortés,Flamenco,Flamenco
 Yo Diablo,Rockabilly/Rock,Rockabilly/Rock
@@ -466,3 +466,4 @@ Zaragoza Xmas Band,Rock/Pop/Soul,
 "Zenith, tributo a Ghost",Tributo/Heavy/Doom/Metal,Tributo/Heavy/Doom/Metal
 Zetazen,Rap/Urbano/Soul/Hip-hop,Rap/Urbano/Soul/Hip-hop
 Cercegada,Rock/Alternativo,
+El Bis y los Preslis · Blue Christmas,Rock & Roll,
