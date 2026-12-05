@@ -1,30 +1,6 @@
 {
   "conciertos": [
     {
-      "date": "2026-11-28",
-      "band": "Paula Dea",
-      "support": "DJ Payas Ranger, DJ Trippyluca",
-      "venue": "CSO Kike Mur",
-      "time": "21:00",
-      "url": "https://zgz.convoca.la/event/aniversario-bielas"
-    },
-    {
-      "date": "2026-11-29",
-      "band": "Jabi Izurieta",
-      "support": "",
-      "venue": "El Fantasma",
-      "time": "",
-      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317572"
-    },
-    {
-      "date": "2026-12-04",
-      "band": "Moncayo Music Fest",
-      "support": "Modorros Band, Del Desierto, DJs Rix&Trix (gratis)",
-      "venue": "Moncayo Music Fest",
-      "time": "20:30",
-      "url": "https://www.aragonmusical.com/agenda/moncayo-music-fest-2026/"
-    },
-    {
       "date": "2026-12-05",
       "band": "Moncayo Music Fest",
       "support": "Superglu, Bakandeya, Manny Calavera, DJ Alvin",
@@ -256,20 +232,8 @@
   ],
   "quitar": [
     {
-      "band": "Macaco",
-      "date": "2026-12-04"
-    },
-    {
-      "band": "EN",
-      "date": "2026-12-02"
-    },
-    {
       "band": "PANCHO VARONA. Inverfest",
       "date": "2027-01-15"
-    },
-    {
-      "band": "Carlos López-Otín",
-      "date": "2026-12-04"
     },
     {
       "band": "Rebrote (Iñaki Uoho)",
@@ -298,6 +262,14 @@
     {
       "band": "Ramiro Vergaz. White Bottom",
       "date": "2026-12-26"
+    },
+    {
+      "band": "La aldea del sol",
+      "date": "2026-12-19"
+    },
+    {
+      "band": "Juan Catalina. Cuentos, títeres y música",
+      "date": "2026-12-19"
     }
   ]
 }
