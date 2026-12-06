@@ -1,23 +1,6 @@
 {
   "conciertos": [
     {
-      "date": "2026-12-05",
-      "band": "Moncayo Music Fest",
-      "support": "Superglu, Bakandeya, Manny Calavera, DJ Alvin",
-      "venue": "Moncayo Music Fest",
-      "time": "18:30",
-      "url": "https://www.aragonmusical.com/agenda/moncayo-music-fest-2026/"
-    },
-    {
-      "date": "2026-12-05",
-      "band": "Orina",
-      "support": "Sin teloneros (Silitia cancela)",
-      "venue": "Sala La Lata de Bombillas",
-      "time": "20:30",
-      "url": "https://www.aragonmusical.com/agenda/orina-silitia/",
-      "estilo": "Punk + Ska + Funk + Pop"
-    },
-    {
       "date": "2026-12-06",
       "band": "Moncayo Music Fest",
       "support": "Isla Kume, Las Moskas Retrompeteras, Porretas, DJs Bliko y Lillo",
@@ -43,6 +26,15 @@
       "estilo": "Rock urbano + Hard rock + Metal"
     },
     {
+      "date": "2026-12-11",
+      "band": "MoliSSesion en eléctrico con Franki",
+      "support": "",
+      "venue": "Moliner 7",
+      "time": "20:00",
+      "url": "https://www.instagram.com/elfantasma.zgz/",
+      "estilo": "Rock + Tributo"
+    },
+    {
       "date": "2026-12-12",
       "band": "Lizzie and the Banshees ‘Tributo Siouxsie and the Banshees’",
       "support": "",
@@ -50,6 +42,24 @@
       "time": "",
       "url": "https://union25.org/concierto/lizzie-and-the-banshees-tributo-siouxsie-and-the-banshees-zaragoza-12-diciembre-2026/",
       "estilo": "Tributo + Post-punk"
+    },
+    {
+      "date": "2026-12-12",
+      "band": "Semohé",
+      "support": "Banda · anticipada 10 €, taquilla 12 €",
+      "venue": "Moliner 7",
+      "time": "20:00",
+      "url": "https://www.instagram.com/elfantasma.zgz/",
+      "estilo": "Cantautor"
+    },
+    {
+      "date": "2026-12-13",
+      "band": "Vermut Molinero con Amor Eléctrico",
+      "support": "Entrada libre / taquilla inversa",
+      "venue": "Moliner 7",
+      "time": "12:30",
+      "url": "https://www.instagram.com/elfantasma.zgz/",
+      "estilo": "Hard rock + Funk + Pop"
     },
     {
       "date": "2026-12-18",
@@ -61,6 +71,15 @@
       "estilo": "Rap + Urbano + Hip-hop"
     },
     {
+      "date": "2026-12-18",
+      "band": "MoliSSesion en eléctrico con Franki",
+      "support": "",
+      "venue": "Moliner 7",
+      "time": "20:00",
+      "url": "https://www.instagram.com/elfantasma.zgz/",
+      "estilo": "Rock + Tributo"
+    },
+    {
       "date": "2026-12-19",
       "band": "Shake-A-Round",
       "support": "Los Torontos",
@@ -70,12 +89,29 @@
       "estilo": "Rock & Roll + Rockabilly + Garage"
     },
     {
+      "date": "2026-12-19",
+      "band": "Induma",
+      "support": "Direi · entrada libre / taquilla inversa",
+      "venue": "Moliner 7",
+      "time": "20:00",
+      "url": "https://www.instagram.com/elfantasma.zgz/",
+      "estilo": "Pop + Rock"
+    },
+    {
       "date": "2026-12-20",
       "band": "Broadway Party",
       "support": "",
       "venue": "Sala López",
       "time": "",
       "url": "https://union25.org/concierto/broadway-party-zaragoza-20-diciembre-2026/"
+    },
+    {
+      "date": "2026-12-20",
+      "band": "Vermut Molinero con NRB (No Real Band)",
+      "support": "Entrada libre / taquilla inversa",
+      "venue": "Moliner 7",
+      "time": "12:00",
+      "url": "https://www.instagram.com/elfantasma.zgz/"
     },
     {
       "date": "2026-12-26",
@@ -94,6 +130,24 @@
       "time": "16:30",
       "url": "https://union25.org/concierto/rock-familia-descubriendo-a-extremoduro-zaragoza-26-diciembre-2026/",
       "estilo": "Tributo + Rock urbano"
+    },
+    {
+      "date": "2026-12-26",
+      "band": "Vermut Molinero con Vertical",
+      "support": "Entrada libre / taquilla inversa",
+      "venue": "Moliner 7",
+      "time": "12:00",
+      "url": "https://www.instagram.com/elfantasma.zgz/",
+      "estilo": "Alternativo + Blues + Jazz"
+    },
+    {
+      "date": "2026-12-27",
+      "band": "Vermut Molinero con Songs Shane Sang",
+      "support": "Entrada libre / taquilla inversa",
+      "venue": "Moliner 7",
+      "time": "12:00",
+      "url": "https://www.instagram.com/elfantasma.zgz/",
+      "estilo": "Tributo + Folk + Celta"
     },
     {
       "date": "2027-01-02",
@@ -311,6 +365,34 @@
     {
       "band": "Fiesta Solidaria BATERISTAS DE ZARAGOZA",
       "date": "2026-12-20"
+    },
+    {
+      "band": "MoliSSesion",
+      "date": "2026-12-11"
+    },
+    {
+      "band": "MoliSSesion",
+      "date": "2026-12-18"
+    },
+    {
+      "band": "El último Pingüino",
+      "date": "2026-12-12"
+    },
+    {
+      "band": "Amor Eléctrico",
+      "date": "2026-12-13"
+    },
+    {
+      "band": "Vertical",
+      "date": "2026-12-26"
+    },
+    {
+      "band": "Songs Shane Sang",
+      "date": "2026-12-27"
+    },
+    {
+      "band": "Ensayo Banda Las Canteras",
+      "date": "2026-12-08"
     }
   ]
 }
