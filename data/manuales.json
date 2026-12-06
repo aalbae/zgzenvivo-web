@@ -72,15 +72,6 @@
   },
   {
    "date": "2026-12-18",
-   "band": "Fernandocosta: Amor y Dolor",
-   "support": "",
-   "venue": "Teatro de las Esquinas",
-   "time": "21:00",
-   "url": "https://www.planomato.com/es/zaragoza/p/fernandocosta-amor-y-dolor-zaragoza",
-   "estilo": "Rap + Urbano + Hip-hop"
-  },
-  {
-   "date": "2026-12-18",
    "band": "MoliSSesion en eléctrico con Franki",
    "support": "",
    "venue": "Moliner 7",
@@ -89,13 +80,13 @@
    "estilo": "Rock + Tributo"
   },
   {
-   "date": "2026-12-19",
-   "band": "Shake-A-Round",
-   "support": "Los Torontos",
-   "venue": "Sala Rock & Blues",
+   "date": "2026-12-18",
+   "band": "Fernandocosta: Amor y Dolor",
+   "support": "",
+   "venue": "Teatro de las Esquinas",
    "time": "21:00",
-   "url": "https://www.aragonmusical.com/agenda/shake-a-round-los-torontos/",
-   "estilo": "Rock & Roll + Rockabilly + Garage"
+   "url": "https://www.planomato.com/es/zaragoza/p/fernandocosta-amor-y-dolor-zaragoza",
+   "estilo": "Rap + Urbano + Hip-hop"
   },
   {
    "date": "2026-12-19",
@@ -105,6 +96,15 @@
    "time": "20:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
    "estilo": "Pop + Rock"
+  },
+  {
+   "date": "2026-12-19",
+   "band": "Shake-A-Round",
+   "support": "Los Torontos",
+   "venue": "Sala Rock & Blues",
+   "time": "21:00",
+   "url": "https://www.aragonmusical.com/agenda/shake-a-round-los-torontos/",
+   "estilo": "Rock & Roll + Rockabilly + Garage"
   },
   {
    "date": "2026-12-20",
@@ -123,6 +123,33 @@
    "url": "https://www.instagram.com/elfantasma.zgz/"
   },
   {
+   "date": "2026-12-20",
+   "band": "Vaqueros Rotos",
+   "support": "Vermut Molinero",
+   "venue": "Moliner 7",
+   "time": "13:00",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317576",
+   "estilo": "Heavy Metal"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Hueco",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Urbano"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Vermut Molinero con Vertical",
+   "support": "Entrada libre / taquilla inversa",
+   "venue": "Moliner 7",
+   "time": "12:00",
+   "url": "https://www.instagram.com/elfantasma.zgz/",
+   "estilo": "Alternativo + Blues + Jazz"
+  },
+  {
    "date": "2026-12-26",
    "band": "¡Cállese Señora! ‘Tributo Siniestro Total’",
    "support": "Dos pases: 12:30 (vermú) y 21:00",
@@ -139,24 +166,6 @@
    "time": "16:30",
    "url": "https://union25.org/concierto/rock-familia-descubriendo-a-extremoduro-zaragoza-26-diciembre-2026/",
    "estilo": "Tributo + Rock urbano"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Vermut Molinero con Vertical",
-   "support": "Entrada libre / taquilla inversa",
-   "venue": "Moliner 7",
-   "time": "12:00",
-   "url": "https://www.instagram.com/elfantasma.zgz/",
-   "estilo": "Alternativo + Blues + Jazz"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Hueco",
-   "support": "",
-   "venue": "Sala Z",
-   "time": "",
-   "url": "https://www.instagram.com/sala_z_/",
-   "estilo": "Urbano"
   },
   {
    "date": "2026-12-27",
@@ -276,21 +285,21 @@
   },
   {
    "date": "2027-04-22",
-   "band": "Marwán",
-   "support": "",
-   "venue": "Sala Oasis",
-   "time": "22:00",
-   "url": "https://vivezaragoza.es/hoy/evento/marwan",
-   "estilo": "Cantautor"
-  },
-  {
-   "date": "2027-04-22",
    "band": "TALCO",
    "support": "«FREEK» Release party + invitados especiales · 25 €",
    "venue": "Teatro de las Esquinas",
    "time": "21:00",
    "url": "https://www.laganzua.net/conciertos/talco-zaragoza-1017181",
    "estilo": "Punk + Ska + Rock"
+  },
+  {
+   "date": "2027-04-22",
+   "band": "Marwán",
+   "support": "",
+   "venue": "Sala Oasis",
+   "time": "22:00",
+   "url": "https://vivezaragoza.es/hoy/evento/marwan",
+   "estilo": "Cantautor"
   },
   {
    "date": "2027-05-21",
@@ -312,21 +321,21 @@
   },
   {
    "date": "2027-05-29",
-   "band": "Burning (50 años de Rock)",
-   "support": "",
-   "venue": "Sala Oasis",
-   "time": "22:00",
-   "url": "https://vivezaragoza.es/hoy/evento/burning-50-anos-de-rock",
-   "estilo": "Rock + Rock & Roll"
-  },
-  {
-   "date": "2027-05-29",
    "band": "Mescalina ‘#80sEnEspañol’",
    "support": "Tributo a Radio Futura, El Último de la Fila y Héroes del Silencio",
    "venue": "Sala López",
    "time": "19:30",
    "url": "https://conciertos.club/zaragoza/conciertos/124159-mescalina",
    "estilo": "Tributo + Rock + New wave"
+  },
+  {
+   "date": "2027-05-29",
+   "band": "Burning (50 años de Rock)",
+   "support": "",
+   "venue": "Sala Oasis",
+   "time": "22:00",
+   "url": "https://vivezaragoza.es/hoy/evento/burning-50-anos-de-rock",
+   "estilo": "Rock + Rock & Roll"
   },
   {
    "date": "2027-09-25",
