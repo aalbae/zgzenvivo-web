@@ -159,6 +159,15 @@
       "estilo": "Tributo + Blues + Rock"
     },
     {
+      "date": "2027-01-16",
+      "band": "Mescalina ‘Tributo Raíz Latina’",
+      "support": "Tributo a Los Rodríguez, Jarabe de Palo y Maná",
+      "venue": "Sala López",
+      "time": "19:00",
+      "url": "https://union25.org/concierto/mescalina-tributo-raiz-latina-zaragoza-16-enero-2027/",
+      "estilo": "Tributo + Rock + Latino"
+    },
+    {
       "date": "2027-01-30",
       "band": "Molan los 90",
       "support": "",
@@ -192,6 +201,15 @@
       "venue": "Sala Utopía",
       "time": "21:00",
       "url": "https://www.taquilla.com/zaragoza/sala-utopia-zaragoza"
+    },
+    {
+      "date": "2027-02-20",
+      "band": "Pignoise",
+      "support": "Gira 20 años de ‘Anunciado en Televisión’ · 37 €",
+      "venue": "Sala Multiusos de Épila",
+      "time": "21:00",
+      "url": "https://conciertos.club/zaragoza/conciertos/128612-pignoise",
+      "estilo": "Pop punk + Pop + Rock"
     },
     {
       "date": "2027-02-26",
@@ -248,6 +266,15 @@
       "estilo": "Cantautor"
     },
     {
+      "date": "2027-04-22",
+      "band": "TALCO",
+      "support": "«FREEK» Release party + invitados especiales · 25 €",
+      "venue": "Teatro de las Esquinas",
+      "time": "21:00",
+      "url": "https://www.laganzua.net/conciertos/talco-zaragoza-1017181",
+      "estilo": "Punk + Ska + Rock"
+    },
+    {
       "date": "2027-05-21",
       "band": "Los Punsetes",
       "support": "",
@@ -273,6 +300,15 @@
       "time": "22:00",
       "url": "https://vivezaragoza.es/hoy/evento/burning-50-anos-de-rock",
       "estilo": "Rock + Rock & Roll"
+    },
+    {
+      "date": "2027-05-29",
+      "band": "Mescalina ‘#80sEnEspañol’",
+      "support": "Tributo a Radio Futura, El Último de la Fila y Héroes del Silencio",
+      "venue": "Sala López",
+      "time": "19:30",
+      "url": "https://conciertos.club/zaragoza/conciertos/124159-mescalina",
+      "estilo": "Tributo + Rock + New wave"
     },
     {
       "date": "2027-09-25",
@@ -393,6 +429,14 @@
     {
       "band": "Ensayo Banda Las Canteras",
       "date": "2026-12-08"
+    },
+    {
+      "band": "Tributo a Los Rodríguez, Jarabe de Palo y Maná",
+      "date": "2027-01-16"
+    },
+    {
+      "band": "Tributo a Radio Futura + El Último de la Fila + Héroes del Silencio",
+      "date": "2027-05-29"
     }
   ]
 }
