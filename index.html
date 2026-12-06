@@ -1103,6 +1103,7 @@ var EGRP=[
  ['Folk / Cantautor / Flamenco',['Folk / Cantautor','Flamenco / Rumba','Folk','Cantautor','Country','Americana','Celta','Flamenco','Copla','Rumba','Mestizaje','Jota','Balkan','Músicas del mundo']],
  ['Rap / Electrónica / Latino',['Rap / Hip-hop','Electrónica','Latino','Rap','Hip-hop','Trap','Reggaetón','Urbano','Techno','House','Drum and bass','Cumbia','Salsa']],
  ['Clásica',['Clásica']],
+ ['Improvisación / Experimental',['Improvisación','Performance','Experimental']],
  ['Tributos / Versiones',['Tributo / Versiones','Tributo']]];
 function estGrp(x){var e=estOf(x).e;if(!e)return[];var o=[];
   String(e).split(' + ').forEach(function(p){p=p.trim();var gs=EGRP.filter(function(r){return r[0]===p||r[1].indexOf(p)>-1}).map(function(r){return r[0]});if(!gs.length)gs=['Otros estilos'];gs.forEach(function(g){if(o.indexOf(g)<0)o.push(g)})});return o}
@@ -1316,7 +1317,7 @@ var LOCKEY='zgz_manual',MAN=[],LOC=[],MANQUITAR=[];
 /* Si un concierto está puesto a mano, manda sobre lo que traigan las fuentes: se ocultan las otras versiones del mismo grupo
    en otra sala el mismo día (cambio de sala) o en otra fecha cercana, hasta 3 días (cambio de fecha). */
 /* Lo que no es un concierto (monólogos, pódcast, títeres, Papá Noel...) no sale, salvo que esté puesto a mano. */
-var NO_CONCIERTO=/mon[oó]logo|\bhumor\b|comedy|stand.?up|p[oó]dcast|t[ií]teres|cuentacuentos|pap[aá] noel|elfa noel|improvisaci[oó]n de movimiento|villancic|\bensayos?\b|zambomba|cabalgata|bel[eé]n viviente|\bclown\b|\bmagia\b|presentaci[oó]n (del |de su )?libro|\bcharla\b|conferencia|\btaller\b/i;
+var NO_CONCIERTO=/mon[oó]logo|\bhumor\b|comedy|stand.?up|p[oó]dcast|t[ií]teres|cuentacuentos|pap[aá] noel|elfa noel|villancic|\bensayos?\b|zambomba|cabalgata|bel[eé]n viviente|\bclown\b|\bmagia\b|presentaci[oó]n (del |de su )?libro|\bcharla\b|conferencia|\btaller\b/i;
 function noConcierto(x){return !x.man&&NO_CONCIERTO.test((x.band||'')+' '+(x.support||''))}
 var CANCELADO=/cancelad|suspendid|aplazad|anulad|cancelled|postponed/i;
 function cancelado(x){return !x.man&&CANCELADO.test((x.band||'')+' '+(x.support||''))}
