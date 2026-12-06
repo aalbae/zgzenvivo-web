@@ -78,15 +78,6 @@
       "url": "https://union25.org/concierto/broadway-party-zaragoza-20-diciembre-2026/"
     },
     {
-      "date": "2026-12-20",
-      "band": "Fiesta Solidaria Bateristas de Zaragoza",
-      "support": "Vermú solidario",
-      "venue": "Sala Creedence",
-      "time": "",
-      "url": "https://creedencesound.com/agenda_creedence/",
-      "estilo": "Rock"
-    },
-    {
       "date": "2026-12-26",
       "band": "¡Cállese Señora! ‘Tributo Siniestro Total’",
       "support": "Dos pases: 12:30 (vermú) y 21:00",
@@ -315,6 +306,10 @@
     },
     {
       "band": "Vermú Solidario",
+      "date": "2026-12-20"
+    },
+    {
+      "band": "Fiesta Solidaria BATERISTAS DE ZARAGOZA",
       "date": "2026-12-20"
     }
   ]
