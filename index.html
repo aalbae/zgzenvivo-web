@@ -1316,7 +1316,7 @@ var LOCKEY='zgz_manual',MAN=[],LOC=[],MANQUITAR=[];
 /* Si un concierto está puesto a mano, manda sobre lo que traigan las fuentes: se ocultan las otras versiones del mismo grupo
    en otra sala el mismo día (cambio de sala) o en otra fecha cercana, hasta 3 días (cambio de fecha). */
 /* Lo que no es un concierto (monólogos, pódcast, títeres, Papá Noel...) no sale, salvo que esté puesto a mano. */
-var NO_CONCIERTO=/mon[oó]logo|\bhumor\b|comedy|stand.?up|p[oó]dcast|t[ií]teres|cuentacuentos|pap[aá] noel|elfa noel|improvisaci[oó]n de movimiento|villancic|zambomba|cabalgata|bel[eé]n viviente|\bclown\b|\bmagia\b|presentaci[oó]n (del |de su )?libro|\bcharla\b|conferencia|\btaller\b/i;
+var NO_CONCIERTO=/mon[oó]logo|\bhumor\b|comedy|stand.?up|p[oó]dcast|t[ií]teres|cuentacuentos|pap[aá] noel|elfa noel|improvisaci[oó]n de movimiento|villancic|\bensayos?\b|zambomba|cabalgata|bel[eé]n viviente|\bclown\b|\bmagia\b|presentaci[oó]n (del |de su )?libro|\bcharla\b|conferencia|\btaller\b/i;
 function noConcierto(x){return !x.man&&NO_CONCIERTO.test((x.band||'')+' '+(x.support||''))}
 var PISA=[];
 function pisaPrep(){PISA=gigs.filter(function(m){return m.man}).map(function(m){return{k:vkey(m.band),d:Date.parse(m.date),date:m.date,v:vkey(m.venue)}}).filter(function(m){return m.k.length>=4})}
