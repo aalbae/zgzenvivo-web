@@ -173,7 +173,7 @@ function bkey(b){return vkey(String(b||'').replace(/\s+(&|y|and|e|\+)\s+/gi,' ')
 /* sitios con muy pocos conciertos: no salen en el desplegable, pero sus conciertos sí salen en la lista y en el buscador */
 /* sitios de fuera de Zaragoza (solo mira el nombre de la sala, no el del grupo) */
 /* sitios de la provincia que sí salen, pero con su pueblo en vez de "Zaragoza" */
-var PUEBLOS_SALA=[/moncayo/i,'San Martín de la Virgen de Moncayo'];
+var PUEBLOS_SALA=[[/moncayo/i,'San Martín de la Virgen de Moncayo'],[/[eéë]pila/i,'Épila']];
 var SITIOS_FUERA=/^(espacio )?(el )?clan$|utebo/i;
 var SALAS_OCULTAS=/santa engracia|la muela|fundaci[oó]n ibercaja|plaza (de )?san francisco|moncayo|mayores|convivencia|andador|\bapa\b|colegio|centro comercial|\bparque\b|plaza del castillo|casetas|sal[oó]n de baile|lagata|festival|\bfest\b/i;
 /* además, en el desplegable solo salen los sitios con 2 conciertos o más (los demás se encuentran con el buscador) */
@@ -184,7 +184,7 @@ function shortVenue(v){v=cleanVenue(v);var c=v.split(/\s[-–—]\s|\s*[\(\[\{,;
 function agVenue(v){
   if(/^\s*(sala de m[uú]sica\.\s*)?sala zeta\s*$/i.test(v||''))return'Sala Z';
   v=String(v||'').replace(/\s+/g,' ').trim();if(!v)return'Por confirmar';
-  var map=[[/rock ?(&|and|n'?) ?blues/i,'Sala Rock & Blues'],[/lata de bombillas y oasis/i,'Sala Oasis'],[/lata de bombillas/i,'Sala La Lata de Bombillas'],[/oasis/i,'Sala Oasis'],[/casa del loco/i,'La Casa del Loco'],[/ley seca|dry law/i,'La Ley Seca'],[/\broze\b/i,'Sala Roze'],[/creedence/i,'Sala Creedence'],[/utop[ií]a/i,'Sala Utopía'],[/estadio.*ibercaja|ibercaja estadio/i,'Estadio Ibercaja'],[/caixa ?forum/i,'CaixaForum'],[/t[uú]nel/i,'El Túnel'],[/^ver descripci[oó]n$/i,'Por confirmar'],[/^auditorio de\.?$/i,'Auditorio de Zaragoza'],[/veintiuno/i,'Sala El Veintiuno'],[/esquinas/i,'Teatro de las Esquinas'],[/multiuso/i,'Sala Multiusos'],[/moliner\s*7/i,'Moliner7 Terraza (Parque Castillo Palomar)'],[/mozart/i,'Sala Mozart'],[/galve/i,'Sala Luis Galve'],[/refugio del cr[aá]pula/i,'El Refugio del Crápula'],[/belushi/i,'Sala Belushi'],[/^teatro principal/i,'Teatro Principal'],[/princesa leonor|^auditorio(\s+de\s+zaragoza)?\s*(\(.*\))?\s*$/i,'Auditorio de Zaragoza'],[/l[oó]pez/i,'Sala López'],[/kike mur/i,'CSO Kike Mur'],[/arrebato/i,'Sala Arrebato'],[/sala z$/i,'Sala Z'],[/zity/i,'Espacio Zity'],[/pabell[oó]n pr[ií]ncipe felipe/i,'Pabellón Príncipe Felipe']];
+  var map=[[/rock ?(&|and|n'?) ?blues/i,'Sala Rock & Blues'],[/lata de bombillas y oasis/i,'Sala Oasis'],[/lata de bombillas/i,'Sala La Lata de Bombillas'],[/oasis/i,'Sala Oasis'],[/casa del loco/i,'La Casa del Loco'],[/ley seca|dry law/i,'La Ley Seca'],[/\broze\b/i,'Sala Roze'],[/creedence/i,'Sala Creedence'],[/utop[ií]a/i,'Sala Utopía'],[/estadio.*ibercaja|ibercaja estadio/i,'Estadio Ibercaja'],[/caixa ?forum/i,'CaixaForum'],[/t[uú]nel/i,'El Túnel'],[/^ver descripci[oó]n$/i,'Por confirmar'],[/^auditorio de\.?$/i,'Auditorio de Zaragoza'],[/veintiuno/i,'Sala El Veintiuno'],[/esquinas/i,'Teatro de las Esquinas'],[/[eéë]pila/i,'Sala Multiusos de Épila'],[/multiuso/i,'Sala Multiusos'],[/moliner\s*7/i,'Moliner7 Terraza (Parque Castillo Palomar)'],[/mozart/i,'Sala Mozart'],[/galve/i,'Sala Luis Galve'],[/refugio del cr[aá]pula/i,'El Refugio del Crápula'],[/belushi/i,'Sala Belushi'],[/^teatro principal/i,'Teatro Principal'],[/princesa leonor|^auditorio(\s+de\s+zaragoza)?\s*(\(.*\))?\s*$/i,'Auditorio de Zaragoza'],[/l[oó]pez/i,'Sala López'],[/kike mur/i,'CSO Kike Mur'],[/arrebato/i,'Sala Arrebato'],[/sala z$/i,'Sala Z'],[/zity/i,'Espacio Zity'],[/pabell[oó]n pr[ií]ncipe felipe/i,'Pabellón Príncipe Felipe']];
   for(var i=0;i<map.length;i++)if(map[i][0].test(v))return map[i][1];
   return cleanVenue(v)}
 var GSTY=[[/hardcore|hxc/i,'Hardcore'],[/post.?punk/i,'Post-punk'],[/punk|oi!|street/i,'Punk'],[/thrash|death|black metal|doom|sludge|metal|heavy|hard rock|speed/i,'Heavy / Metal'],[/stoner|psych|garage|grunge/i,'Stoner / Garage / Psych'],[/reggae|\bdub\b|\bska\b/i,'Reggae / Ska'],[/blues/i,'Blues'],[/rock/i,'Rock'],[/indie|pop|folk|electr|rap|hip.?hop|flamenco|jazz|cl[aá]sic|latino|rumba/i,'Otros estilos']];
@@ -1216,7 +1216,7 @@ function casiIgual(a,b){if(Math.abs(a.length-b.length)>1)return false;var i=0,j=
     if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++}}
   return d+(a.length-i)+(b.length-j)<=1}
 function setGigs(rows){
-  rows.forEach(function(g){g.venue=agVenue(g.venue);if(!g.man&&isFree(g.band))g.free=1;g.band=g.man?g.band:cleanBand(g.band);if(g._t0===undefined)g._t0=g.time||'';g.time=horaFix(g)||g._t0;if(PUEBLOS_SALA[0].test(g.venue||''))g.city=PUEBLOS_SALA[1]});  /* _t0: la hora original, por si quitas la puesta a mano */
+  rows.forEach(function(g){g.venue=agVenue(g.venue);if(!g.man&&isFree(g.band))g.free=1;g.band=g.man?g.band:cleanBand(g.band);if(g._t0===undefined)g._t0=g.time||'';g.time=horaFix(g)||g._t0;PUEBLOS_SALA.forEach(function(p){if(p[0].test(g.venue||''))g.city=p[1]})});  /* _t0: la hora original, por si quitas la puesta a mano */
   gigs=dedupeVenue(rows.filter(function(g){return !SALAS_FUERA.test([g.venue,g.city,g.band].join(' '))&&!SITIOS_FUERA.test(cleanVenue(g.venue||'').trim())&&!FUERA_TITULOS.test(String(g.band||'').trim())})).sort(function(a,b){
     if(a.date!==b.date)return a.date<b.date?-1:1;
     var f=firstOf(b)-firstOf(a);if(f)return f;
