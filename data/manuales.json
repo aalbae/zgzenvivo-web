@@ -1,1 +1,476 @@
-{"conciertos":[{"date":"2026-12-11","band":"MoliSSesion en eléctrico con Franki","support":"","venue":"Moliner 7","time":"20:00","url":"https://www.instagram.com/elfantasma.zgz/","estilo":"Rock + Tributo"},{"date":"2026-12-11","band":"FATAL","support":"Entradas en taquilla","venue":"Sala Arrebato","time":"20:00","url":"https://www.instagram.com/avvarrebato/","estilo":"Rock + Punk"},{"date":"2026-12-12","band":"Lizzie and the Banshees ‘Tributo Siouxsie and the Banshees’","support":"","venue":"La Casa del Loco","time":"","url":"https://union25.org/concierto/lizzie-and-the-banshees-tributo-siouxsie-and-the-banshees-zaragoza-12-diciembre-2026/","estilo":"Tributo + Post-punk"},{"date":"2026-12-12","band":"Semohé","support":"Banda · anticipada 10 €, taquilla 12 €","venue":"Moliner 7","time":"20:00","url":"https://www.instagram.com/elfantasma.zgz/","estilo":"Cantautor"},{"date":"2026-12-13","band":"Vermut Molinero con Amor Eléctrico","support":"Entrada libre / taquilla inversa","venue":"Moliner 7","time":"12:30","url":"https://www.instagram.com/elfantasma.zgz/","estilo":"Hard rock + Funk + Pop"},{"date":"2026-12-17","band":"Zona Z Hip Hop Skillz","support":"","venue":"Sala Z","
+{
+ "conciertos": [
+  {
+   "date": "2026-12-11",
+   "band": "MoliSSesion en eléctrico con Franki",
+   "support": "",
+   "venue": "Moliner 7",
+   "time": "20:00",
+   "url": "https://www.instagram.com/elfantasma.zgz/",
+   "estilo": "Rock + Tributo"
+  },
+  {
+   "date": "2026-12-11",
+   "band": "FATAL",
+   "support": "Entradas en taquilla",
+   "venue": "Sala Arrebato",
+   "time": "20:00",
+   "url": "https://www.instagram.com/avvarrebato/",
+   "estilo": "Rock + Punk"
+  },
+  {
+   "date": "2026-12-12",
+   "band": "Lizzie and the Banshees ‘Tributo Siouxsie and the Banshees’",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "time": "",
+   "url": "https://union25.org/concierto/lizzie-and-the-banshees-tributo-siouxsie-and-the-banshees-zaragoza-12-diciembre-2026/",
+   "estilo": "Tributo + Post-punk"
+  },
+  {
+   "date": "2026-12-12",
+   "band": "Semohé",
+   "support": "Banda · anticipada 10 €, taquilla 12 €",
+   "venue": "Moliner 7",
+   "time": "20:00",
+   "url": "https://www.instagram.com/elfantasma.zgz/",
+   "estilo": "Cantautor"
+  },
+  {
+   "date": "2026-12-13",
+   "band": "Vermut Molinero con Amor Eléctrico",
+   "support": "Entrada libre / taquilla inversa",
+   "venue": "Moliner 7",
+   "time": "12:30",
+   "url": "https://www.instagram.com/elfantasma.zgz/",
+   "estilo": "Hard rock + Funk + Pop"
+  },
+  {
+   "date": "2026-12-17",
+   "band": "Zona Z Hip Hop Skillz",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "21:00",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Rap + Hip-hop + Urbano"
+  },
+  {
+   "date": "2026-12-18",
+   "band": "MoliSSesion en eléctrico con Franki",
+   "support": "",
+   "venue": "Moliner 7",
+   "time": "20:00",
+   "url": "https://www.instagram.com/elfantasma.zgz/",
+   "estilo": "Rock + Tributo"
+  },
+  {
+   "date": "2026-12-18",
+   "band": "Fernandocosta: Amor y Dolor",
+   "support": "",
+   "venue": "Teatro de las Esquinas",
+   "time": "21:00",
+   "url": "https://www.planomato.com/es/zaragoza/p/fernandocosta-amor-y-dolor-zaragoza",
+   "estilo": "Rap + Urbano + Hip-hop"
+  },
+  {
+   "date": "2026-12-19",
+   "band": "Induma",
+   "support": "Direi · entrada libre / taquilla inversa",
+   "venue": "Moliner 7",
+   "time": "20:00",
+   "url": "https://www.instagram.com/elfantasma.zgz/",
+   "estilo": "Pop + Rock"
+  },
+  {
+   "date": "2026-12-19",
+   "band": "Shake-A-Round",
+   "support": "Los Torontos",
+   "venue": "Sala Rock & Blues",
+   "time": "21:00",
+   "url": "https://www.aragonmusical.com/agenda/shake-a-round-los-torontos/",
+   "estilo": "Rock & Roll + Rockabilly + Garage"
+  },
+  {
+   "date": "2026-12-20",
+   "band": "Broadway Party",
+   "support": "",
+   "venue": "Sala López",
+   "time": "",
+   "url": "https://union25.org/concierto/broadway-party-zaragoza-20-diciembre-2026/",
+   "estilo": "Tributo + Pop"
+  },
+  {
+   "date": "2026-12-20",
+   "band": "Vermut Molinero con NRB (No Real Band)",
+   "support": "Entrada libre / taquilla inversa",
+   "venue": "Moliner 7",
+   "time": "12:00",
+   "url": "https://www.instagram.com/elfantasma.zgz/"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Hueco",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Urbano"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Vermut Molinero con Vertical",
+   "support": "Entrada libre / taquilla inversa",
+   "venue": "Moliner 7",
+   "time": "12:00",
+   "url": "https://www.instagram.com/elfantasma.zgz/",
+   "estilo": "Alternativo + Blues + Jazz"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "¡Cállese Señora! ‘Tributo Siniestro Total’",
+   "support": "Dos pases: 12:30 (vermú) y 21:00",
+   "venue": "Sala Rock & Blues",
+   "time": "12:30",
+   "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
+   "estilo": "Tributo + Punk + Rock"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Rock en Familia: Descubriendo a Extremoduro",
+   "support": "",
+   "venue": "Teatro de las Esquinas",
+   "time": "16:30",
+   "url": "https://union25.org/concierto/rock-familia-descubriendo-a-extremoduro-zaragoza-26-diciembre-2026/",
+   "estilo": "Tributo + Rock urbano"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Vermut Molinero con Songs Shane Sang",
+   "support": "Entrada libre / taquilla inversa",
+   "venue": "Moliner 7",
+   "time": "12:00",
+   "url": "https://www.instagram.com/elfantasma.zgz/",
+   "estilo": "Tributo + Folk + Celta"
+  },
+  {
+   "date": "2027-01-02",
+   "band": "THE ERIC CLAPTON EXPERIENCE",
+   "support": "",
+   "venue": "Teatro de las Esquinas",
+   "time": "20:00",
+   "url": "https://www.teatrodelasesquinas.com/es/programacion/c/857-the-eric-clapton-experience.html",
+   "estilo": "Tributo + Blues + Rock"
+  },
+  {
+   "date": "2027-01-16",
+   "band": "Mescalina ‘Tributo Raíz Latina’",
+   "support": "Tributo a Los Rodríguez, Jarabe de Palo y Maná",
+   "venue": "Sala López",
+   "time": "19:00",
+   "url": "https://union25.org/concierto/mescalina-tributo-raiz-latina-zaragoza-16-enero-2027/",
+   "estilo": "Tributo + Rock + Latino"
+  },
+  {
+   "date": "2027-01-30",
+   "band": "Molan los 90",
+   "support": "",
+   "venue": "Sala Multiusos",
+   "time": "",
+   "url": "https://feverup.com/m/819051",
+   "estilo": "Electrónica + Techno + Pop"
+  },
+  {
+   "date": "2027-01-30",
+   "band": "Johnny Dynamite (European Tour)",
+   "support": "Lost Tapes",
+   "venue": "Sala Creedence",
+   "time": "21:00",
+   "url": "https://www.creedencesound.com",
+   "estilo": "Pop + Post-punk + Electrónica + Gótico"
+  },
+  {
+   "date": "2027-02-05",
+   "band": "Festival de Tributos American Rock Stars",
+   "support": "14 €",
+   "venue": "La Casa del Loco",
+   "time": "20:00",
+   "url": "https://www.taquilla.com/entradas/festival-de-tributos-american-rock-punk",
+   "estilo": "Tributo + Rock + Punk"
+  },
+  {
+   "date": "2027-02-05",
+   "band": "Disorder (tributo a System of a Down), Bombtruck (tributo a Rage Against the Machine), Black Horsemen (tributo a Metallica)",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "time": "20:30",
+   "url": "https://www.locozaragozadiscoteca.com/",
+   "estilo": "Tributo + Metal + Alternativo + Hardcore"
+  },
+  {
+   "date": "2027-02-20",
+   "band": "Spino",
+   "support": "Cöntraband",
+   "venue": "Sala Utopía",
+   "time": "21:00",
+   "url": "https://www.taquilla.com/zaragoza/sala-utopia-zaragoza",
+   "estilo": "Metal"
+  },
+  {
+   "date": "2027-02-20",
+   "band": "Pignoise",
+   "support": "Gira 20 años de ‘Anunciado en Televisión’ · 37 €",
+   "venue": "Sala Multiusos de Épila",
+   "time": "21:00",
+   "url": "https://conciertos.club/zaragoza/conciertos/128612-pignoise",
+   "estilo": "Pop punk + Pop + Rock"
+  },
+  {
+   "date": "2027-02-26",
+   "band": "Error 97",
+   "support": "Capros",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "21:00",
+   "url": "https://conciertos.club/zaragoza/conciertos/130395-error-97-capros",
+   "estilo": "Pop punk + Punk + Rock"
+  },
+  {
+   "date": "2027-03-05",
+   "band": "Terminal Violence",
+   "support": "Radity",
+   "venue": "Sala Utopía",
+   "time": "21:30",
+   "url": "https://www.taquilla.com/zaragoza/sala-utopia-zaragoza",
+   "estilo": "Thrash + Metal"
+  },
+  {
+   "date": "2027-03-20",
+   "band": "The Cruel Intentions",
+   "support": "Shotgun Sally",
+   "venue": "Por confirmar",
+   "time": "",
+   "url": "https://zaragozaheavy.es/agenda/",
+   "estilo": "Hard rock + Heavy Metal"
+  },
+  {
+   "date": "2027-03-31",
+   "band": "Barry B",
+   "support": "",
+   "venue": "Sala Oasis",
+   "time": "21:00",
+   "url": "https://www.planomato.com/es/zaragoza/p/barry-b-fortuna-tour-2027-zaragoza",
+   "estilo": "Pop + Rock + Urbano + Punk + Indie"
+  },
+  {
+   "date": "2027-04-01",
+   "band": "Barry B",
+   "support": "",
+   "venue": "Sala Oasis",
+   "time": "22:00",
+   "url": "https://www.laganzua.net/conciertos/barry-b-zaragoza-1017624",
+   "estilo": "Pop + Rock + Urbano + Punk + Indie"
+  },
+  {
+   "date": "2027-04-22",
+   "band": "TALCO",
+   "support": "«FREEK» Release party + invitados especiales · 25 €",
+   "venue": "Teatro de las Esquinas",
+   "time": "21:00",
+   "url": "https://www.laganzua.net/conciertos/talco-zaragoza-1017181",
+   "estilo": "Ska + Punk"
+  },
+  {
+   "date": "2027-04-22",
+   "band": "Marwán",
+   "support": "",
+   "venue": "Sala Oasis",
+   "time": "22:00",
+   "url": "https://vivezaragoza.es/hoy/evento/marwan",
+   "estilo": "Cantautor + Pop"
+  },
+  {
+   "date": "2027-05-14",
+   "band": "Ruïnosa y las Strippers de Rahola",
+   "support": "Sistema de Entretenimiento · Gira Póstuma",
+   "venue": "Sala Roze",
+   "time": "",
+   "url": "https://woutick.com",
+   "estilo": "Punk"
+  },
+  {
+   "date": "2027-05-21",
+   "band": "Los Punsetes",
+   "support": "",
+   "venue": "Sala Oasis",
+   "time": "22:00",
+   "url": "https://www.laganzua.net/conciertos/los-punsetes-zaragoza-1017886",
+   "estilo": "Indie + Pop + Noise rock"
+  },
+  {
+   "date": "2027-05-27",
+   "band": "Lörihen",
+   "support": "",
+   "venue": "Sala Utopía",
+   "time": "20:00",
+   "url": "https://lorihenoficial.com/",
+   "estilo": "Heavy Metal + Power metal"
+  },
+  {
+   "date": "2027-05-29",
+   "band": "Mescalina ‘#80sEnEspañol’",
+   "support": "Tributo a Radio Futura, El Último de la Fila y Héroes del Silencio",
+   "venue": "Sala López",
+   "time": "19:30",
+   "url": "https://conciertos.club/zaragoza/conciertos/124159-mescalina",
+   "estilo": "Tributo + Rock + New wave"
+  },
+  {
+   "date": "2027-05-29",
+   "band": "Burning (50 años de Rock)",
+   "support": "",
+   "venue": "Sala Oasis",
+   "time": "22:00",
+   "url": "https://vivezaragoza.es/hoy/evento/burning-50-anos-de-rock",
+   "estilo": "Rock + Rock & Roll"
+  },
+  {
+   "date": "2027-09-25",
+   "band": "Alejandro Astola",
+   "support": "",
+   "venue": "Sala Oasis",
+   "time": "22:00",
+   "url": "https://vivezaragoza.es/hoy/evento/alejandro-astola",
+   "estilo": "Flamenco + Mestizaje + Rumba"
+  },
+  {
+   "date": "2027-10-02",
+   "band": "Jarfaiter",
+   "support": "",
+   "venue": "Sala Oasis",
+   "time": "22:00",
+   "url": "https://vivezaragoza.es/hoy/evento/jarfaiter",
+   "estilo": "Rap + Hip-hop + Urbano"
+  }
+ ],
+ "quitar": [
+  {
+   "band": "PANCHO VARONA. Inverfest",
+   "date": "2027-01-15"
+  },
+  {
+   "band": "Letrarradio. Grabación en directo del pódcast literario",
+   "date": "2026-12-10"
+  },
+  {
+   "band": "Baile en el laín",
+   "date": "2026-12-10"
+  },
+  {
+   "band": "Marcos Mas y Juako Malavirgen",
+   "date": "2026-12-12"
+  },
+  {
+   "band": "Tubancicos",
+   "date": "2026-12-14"
+  },
+  {
+   "band": "D'Aragón. Jotas",
+   "date": "2026-12-16"
+  },
+  {
+   "band": "Ramiro Vergaz. White Bottom",
+   "date": "2026-12-26"
+  },
+  {
+   "band": "La aldea del sol",
+   "date": "2026-12-19"
+  },
+  {
+   "band": "Juan Catalina. Cuentos, títeres y música",
+   "date": "2026-12-19"
+  },
+  {
+   "band": "Jhonny Mafia",
+   "date": "2027-01-30"
+  },
+  {
+   "band": "Johnny Dynamite and the Bloodsuckers",
+   "date": "2027-01-30"
+  },
+  {
+   "band": "NEW YEAR´S EVE PARTY",
+   "date": "2027-01-01"
+  },
+  {
+   "band": "Party Goodfhader",
+   "date": "2027-01-08"
+  },
+  {
+   "band": "32 Aniversario. Nico X + Santi Almusic",
+   "date": "2026-12-26"
+  },
+  {
+   "band": "Pothamus",
+   "date": "2026-12-16"
+  },
+  {
+   "band": "Vermú Solidario",
+   "date": "2026-12-20"
+  },
+  {
+   "band": "Fiesta Solidaria BATERISTAS DE ZARAGOZA",
+   "date": "2026-12-20"
+  },
+  {
+   "band": "MoliSSesion",
+   "date": "2026-12-11"
+  },
+  {
+   "band": "MoliSSesion",
+   "date": "2026-12-18"
+  },
+  {
+   "band": "El último Pingüino",
+   "date": "2026-12-12"
+  },
+  {
+   "band": "Amor Eléctrico",
+   "date": "2026-12-13"
+  },
+  {
+   "band": "Vertical",
+   "date": "2026-12-26"
+  },
+  {
+   "band": "Songs Shane Sang",
+   "date": "2026-12-27"
+  },
+  {
+   "band": "Ensayo Banda Las Canteras",
+   "date": "2026-12-08"
+  },
+  {
+   "band": "Tributo a Los Rodríguez, Jarabe de Palo y Maná",
+   "date": "2027-01-16"
+  },
+  {
+   "band": "Tributo a Radio Futura + El Último de la Fila + Héroes del Silencio",
+   "date": "2027-05-29"
+  },
+  {
+   "band": "Klack. Tributo a Motorhead",
+   "date": "2026-12-12"
+  },
+  {
+   "band": "Edu Mecanismo",
+   "date": "2026-12-26"
+  },
+  {
+   "band": "Vaqueros Rotos",
+   "date": "2026-12-20"
+  },
+  {
+   "band": "50003 YARD. Ciclo de reggae en la Almozara",
+   "date": "2026-12-12"
+  }
+ ]
+}
