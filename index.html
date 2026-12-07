@@ -1218,7 +1218,7 @@ function casiIgual(a,b){if(Math.abs(a.length-b.length)>1)return false;var i=0,j=
   return d+(a.length-i)+(b.length-j)<=1}
 function setGigs(rows){
   rows.forEach(function(g){g.venue=agVenue(g.venue);if(!g.man&&isFree(g.band))g.free=1;g.band=g.man?g.band:cleanBand(g.band);if(g._t0===undefined)g._t0=g.time||'';g.time=horaFix(g)||g._t0;PUEBLOS_SALA.forEach(function(p){if(p[0].test(g.venue||''))g.city=p[1]})});  /* _t0: la hora original, por si quitas la puesta a mano */
-  gigs=dedupeVenue(rows.filter(function(g){return !SALAS_FUERA.test([g.venue,g.city,g.band].join(' '))&&!SITIOS_FUERA.test(cleanVenue(g.venue||'').trim())&&!FUERA_TITULOS.test(String(g.band||'').trim())})).sort(function(a,b){
+  gigs=dedupeVenue(rows.filter(function(g){return !SALAS_FUERA.test([g.venue,g.city,g.band].join(' '))&&!SITIOS_FUERA.test(cleanVenue(g.venue||'').trim())&&(g.man||!FUERA_TITULOS.test(String(g.band||'').trim()))})).sort(function(a,b){
     if(a.date!==b.date)return a.date<b.date?-1:1;
     var f=firstOf(b)-firstOf(a);if(f)return f;
     var ta=a.time||'99',tb=b.time||'99';return ta<tb?-1:ta>tb?1:0});  /* sin hora, al final del día */
@@ -1341,8 +1341,8 @@ function locRender(){
 function manFetch(u,o){return fetch(u,o).then(function(r){if(!r.ok)throw 0;return r.json()})}
 function loadMan(){return Promise.all([loadMan0(),loadEstCsv()])}
 function loadMan0(){
-  var sinRemoto=false;try{sinRemoto=sessionStorage.getItem('zgzManNo')==='1'}catch(e){}
-  return (sinRemoto?Promise.reject():manFetch(MAN_URL,{cache:'no-cache'})).catch(function(){try{sessionStorage.setItem('zgzManNo','1')}catch(e){}return manFetch('manuales.json?v='+Date.now())}).then(function(d){
+  var sinRemoto=false;  /* antes, si fallaba una vez, se quedaba toda la sesión con el manuales.json viejo: ya no */
+  return (sinRemoto?Promise.reject():manFetch(MAN_URL,{cache:'no-cache'})).catch(function(){return manFetch(MAN_URL+'?v='+Date.now())}).catch(function(){return manFetch('manuales.json?v='+Date.now())}).then(function(d){
     MAN=(Array.isArray(d)?d:d.conciertos)||[];
     MANQUITAR=(!Array.isArray(d)&&Array.isArray(d.quitar))?d.quitar:[];
     MANEST=(!Array.isArray(d)&&d.estilos&&typeof d.estilos==='object')?d.estilos:{};
