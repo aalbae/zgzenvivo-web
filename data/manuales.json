@@ -188,17 +188,6 @@
   },
   {
    "date": "2027-01-16",
-   "band": "Rabel Against the Machine",
-   "support": "Lords of the Riffs",
-   "venue": "La Ley Seca",
-   "time": "",
-   "url": "",
-   "estilo": "Tributo + Metal + Rap",
-   "info": "Tributo a Rage Against the Machine",
-   "gratis": true
-  },
-  {
-   "date": "2027-01-16",
    "band": "Mescalina ‘Tributo Raíz Latina’",
    "support": "",
    "venue": "Sala López",
@@ -206,6 +195,17 @@
    "url": "https://union25.org/concierto/mescalina-tributo-raiz-latina-zaragoza-16-enero-2027/",
    "estilo": "Tributo + Rock + Latino",
    "info": "Tributo a Los Rodríguez, Jarabe de Palo y Maná"
+  },
+  {
+   "date": "2027-01-16",
+   "band": "Rabel Against the Machine",
+   "support": "Lords of the Riff",
+   "venue": "La Ley Seca",
+   "time": "21:00",
+   "url": "",
+   "estilo": "Tributo + Metal + Heavy Metal + Rap",
+   "info": "Tributo a Rage Against the Machine · Lords of the Riff: versiones de Ozzy, Iron Maiden, Dio, Scorpions, Queen y AC/DC",
+   "gratis": true
   },
   {
    "date": "2027-01-30",
