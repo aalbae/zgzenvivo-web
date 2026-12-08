@@ -91,7 +91,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-19,21:00,Los Modos,,Sala La Lata de Bombillas,Pop + Rock + New wave,,agenda,https://www.aragonmusical.com/agenda/los-modos-6/
 2026-12-19,21:00,Blue Brothers Tribute Band,,Sala Z,Tributo,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/317522
 2026-12-19,,Tyrants tributo a Judas Priest,,Sala Utopía,Tributo + Heavy Metal,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/317584
-2026-12-19,,"Flamencuras, con Gavarnie Ensemble",,Centro de Historias,Flamenco,,agenda,https://www.planomato.com/es/zaragoza/p/flamencuras-gavarnie-ensemble-zaragoza
+2026-12-19,,"Flamencuras, con Gavarnie Ensemble",,Centro de Historias,Clásica + Flamenco,,agenda,https://www.planomato.com/es/zaragoza/p/flamencuras-gavarnie-ensemble-zaragoza
 2026-12-19,,"Juan Catalina. Cuentos, títeres y música",,Centro Comercial Independencia (El Caracol),,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/317175
 2026-12-19,,La aldea del sol,,CaixaForum,,,agenda,https://caixaforum.org/es/zaragoza
 2026-12-19,,Contra el Viento + Cuarta Pulgada,,La Ley Seca,Pop + Rock + Indie,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/317511
@@ -141,7 +141,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-28,19:30,Tergal,,La Campana Underground,Jazz + Hip-hop + Electrónica + Reggae,,agenda,https://www.aragonmusical.com/agenda/tergal-3/
 2026-12-28,20:30,Yo Diablo,,Sala Z,Rockabilly + Rock,,agenda,https://www.aragonmusical.com/agenda/yo-diablo/
 2026-12-29,19:30,El Mesías,,Sala Luis Galve,Clásica,,agenda,https://www.planomato.com/es/zaragoza/p/el-mesias-concierto-de-navidad-zaragoza
-2026-12-29,,"Pero, ¿qué me estás cantando?, con Kike Lera",,Centro Cívico Delicias (Almozara),,,agenda,https://www.planomato.com/es/zaragoza/p/pero-que-me-estas-cantando-kike-lera
+2026-12-29,,"Pero, ¿qué me estás cantando?, con Kike Lera",,Centro Cívico Delicias (Almozara),Infantil + Pop + Rock,,agenda,https://www.planomato.com/es/zaragoza/p/pero-que-me-estas-cantando-kike-lera
 2026-12-30,20:00,Eternamente Pablo. Tributo a Pablo Milanés,,Teatro de las Esquinas,Tributo + Cantautor,,agenda,https://conciertos.club/zaragoza/conciertos/123998-eternamente-pablo-tributo-a-pablo-milanes
 2026-12-30,20:30,Clásica Inmersiva,,Sala Mozart,Clásica,,agenda,https://www.aragonmusical.com/agenda/clasica-inmersiva/
 2026-12-30,21:00,El Capitan Elefante,,Sala Creedence,Pop + Rock + Power pop + Indie,,agenda,https://www.aragonmusical.com/agenda/el-capitan-elefante-2/
@@ -226,6 +226,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-01-29,21:00,Los Coringas,,Sala Rock & Blues,Rockabilly + Rock + Rock & Roll,sí,agenda,https://www.aragonmusical.com/agenda/los-coringas-8/
 2027-01-29,22:00,Cupido,,Sala Oasis,Pop + Indie,,agenda,https://www.laganzua.net/conciertos/cupido-zaragoza-1016744
 2027-01-29,,"De Mocedades a El Consorcio, Las canciones de tu vida",,Por confirmar,Pop,,agenda,https://www.taquilla.com/entradas/de-mocedades-a-el-consorcio-las-canciones-de-tu-vida
+2027-01-30,20:00,Molan los 90,,Sala Multiusos,Electrónica + Techno + Pop,,a mano,https://feverup.com/m/819051
 2027-01-30,20:00,Carmen 113,,Sala López,Indie + Pop + Rock,,agenda,https://www.aragonmusical.com/agenda/carmen-113-5/
 2027-01-30,20:00,Shad Demn,Karuma,La Ley Seca,Alternativo + Electrónica,,agenda,https://www.aragonmusical.com/agenda/shad-demn-karuma/
 2027-01-30,20:30,Synchronicity ‘Tributo The Police’,,La Casa del Loco,Tributo + New wave + Rock + Reggae,,agenda,https://union25.org/concierto/synchronicity-tributo-the-police-zaragoza-30-enero-2027/
@@ -233,7 +234,6 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-01-30,21:00,PÖLVORA,,Sala Rock & Blues,Hard rock + Rock,,agenda,https://www.aragonmusical.com/agenda/polvora-6/
 2027-01-30,21:00,Levitants,,Sala La Lata de Bombillas,Post-punk + Gótico + Rock,,agenda,https://www.laganzua.net/conciertos/levitants-zaragoza-1016647
 2027-01-30,22:00,Elyella,,Sala Oasis,Electrónica + Pop + Rock + Indie,,agenda,https://www.laganzua.net/conciertos/elyella-zaragoza-1018904
-2027-01-30,,Molan los 90,,Sala Multiusos,Electrónica + Techno + Pop,,a mano,https://feverup.com/m/819051
 2027-01-30,,SEPULNATION,,Sala Utopía,Tributo + Thrash + Metal,,agenda,https://zaragozaheavy.es/agenda/
 2027-01-31,11:30,Orquesta Sinfónica Csma,,Sala Mozart,Clásica,,agenda,https://www.aragonmusical.com/agenda/orquesta-sinfonica-csma/
 2027-01-31,20:00,Young Fresh Fellows,,Sala Rock & Blues,Power pop + Rock + Indie,,agenda,https://www.laganzua.net/conciertos/young-fresh-fellows-zaragoza-1017875
@@ -324,7 +324,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-02-27,,VALKYRIA,,Sala Utopía,Heavy Metal + Power metal,,agenda,https://zaragozaheavy.es/agenda/
 2027-02-27,,Improvisación de movimiento con música en directo. Febrero,,El Túnel,Improvisación + Performance,,agenda,https://www.zaragoza.es/sede/portal/juventud/info-joven/servicio/equipamiento/4127
 2027-02-27,,Sr. Bizarro,,La Ley Seca,Indie + Rock,,agenda,https://www.jacksonlive.es/concierto/concierto-de-sr-bizarro-en-zaragoza
-2027-02-28,19:00,Jorge Glem,,CaixaForum,,,agenda,https://vivezaragoza.es/hoy/evento/jorge-glem
+2027-02-28,19:00,Jorge Glem,,CaixaForum,Latino + Músicas del mundo + Jazz,,agenda,https://vivezaragoza.es/hoy/evento/jorge-glem
 2027-02-28,21:00,Error 97,Capros,Sala La Lata de Bombillas,Pop punk + Punk + Rock,,agenda,https://union25.org/concierto/error-97-capros-zaragoza-28-febrero-2027/
 2027-03-03,19:30,Orquesta Sinfónica de Amberes,,Auditorio de Zaragoza,Clásica,,agenda,https://vivezaragoza.es/hoy/evento/orquesta-sinfonica-de-amberes
 2027-03-04,20:30,Balkan Paradise Orchestra,,Sala López,Balkan + Folk + Pop + Electrónica,,agenda,https://www.laganzua.net/conciertos/balkan-paradise-orchestra-zaragoza-1016571
@@ -340,6 +340,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-03-06,21:00,Anabel Lee,,Sala La Lata de Bombillas,Pop punk + Indie + Rock,,agenda,https://www.laganzua.net/conciertos/anabel-lee-zaragoza-1017435
 2027-03-06,21:00,Da Igual,,La Casa del Loco,Pop punk + Pop + Rock,,agenda,https://www.planomato.com/es/zaragoza/p/da-igual-que-nos-pille-tocando-tour-zaragoza
 2027-03-06,21:00,Jodie Cash,,Sala Rock & Blues,Rock + Country + Americana,sí,agenda,https://vivezaragoza.es/hoy/evento/jodie-cash
+2027-03-06,,Entrevú se,,Espacio Joven,,,noticia,https://www.enjoyzaragoza.es/entrevu-zaragoza/
 2027-03-10,19:30,LEO DE MARÍA & ZORNITSA ILARIONOVA,,Auditorio de Zaragoza,Clásica,,agenda,https://vivezaragoza.es/hoy/evento/leo-de-maria-zornitsa-ilarionova
 2027-03-10,21:00,Johnny Mafia,,Sala Rock & Blues,Garage + Punk + Indie + Rock,sí,agenda,https://vivezaragoza.es/hoy/evento/johnny-mafia
 2027-03-11,20:00,Las Petunias,,Sala López,Punk + Pop,,agenda,https://www.planomato.com/es/zaragoza/p/concierto-las-petunias-zaragoza
@@ -371,7 +372,6 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-04-01,22:00,Barry B,,Sala Oasis,Pop + Rock + Urbano + Punk + Indie,,a mano,https://www.laganzua.net/conciertos/barry-b-zaragoza-1017624
 2027-04-02,21:00,La Azotea,,Sala La Lata de Bombillas,Rock + Alternativo,,agenda,https://vivezaragoza.es/hoy/evento/la-azotea
 2027-04-02,21:00,Brioles,,Sala Rock & Blues,Rockabilly + Garage + Surf,sí,agenda,https://conciertos.club/zaragoza/conciertos/130338-brioles
-2027-04-02,22:00,Barry B,,Sala Oasis,Pop + Rock + Urbano + Punk,,agenda,https://conciertos.club/zaragoza/conciertos/130638-barry-b
 2027-04-02,,Zetazen,,Sala López,Rap + Urbano + Hip-hop,,agenda,https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248
 2027-04-03,20:30,Holywater,,Sala La Lata de Bombillas,Rock + Alternativo + Hardcore,,agenda,https://conciertos.club/zaragoza/conciertos/130398-holywater
 2027-04-03,21:00,Jessie Lee & The Alchemist,,Sala Rock & Blues,Blues + Rock,sí,agenda,https://vivezaragoza.es/hoy/evento/jessie-lee-the-alchemist
