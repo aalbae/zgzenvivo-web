@@ -20,21 +20,22 @@
   },
   {
    "date": "2026-12-12",
-   "band": "Lizzie and the Banshees ‘Tributo Siouxsie and the Banshees’",
-   "support": "",
-   "venue": "La Casa del Loco",
-   "time": "",
-   "url": "https://union25.org/concierto/lizzie-and-the-banshees-tributo-siouxsie-and-the-banshees-zaragoza-12-diciembre-2026/",
-   "estilo": "Tributo + Post-punk"
-  },
-  {
-   "date": "2026-12-12",
    "band": "Semohé",
    "support": "",
    "venue": "Moliner 7",
    "time": "20:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
    "estilo": "Cantautor"
+  },
+  {
+   "date": "2026-12-12",
+   "band": "Lizzie & The Banshees",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "time": "21:00",
+   "url": "https://conciertos.club/zaragoza/conciertos/115892-lizzy-and-the-banshees-tributo-a-siouxsie-the-banshees",
+   "estilo": "Tributo + Post-punk",
+   "info": "Tributo a Siouxsie and the Banshees"
   },
   {
    "date": "2026-12-13",
@@ -141,21 +142,21 @@
   },
   {
    "date": "2026-12-26",
-   "band": "¡Cállese Señora! ‘Tributo Siniestro Total’ · Noche",
-   "support": "",
-   "venue": "Sala Rock & Blues",
-   "time": "21:00",
-   "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
-   "estilo": "Tributo + Punk + Rock"
-  },
-  {
-   "date": "2026-12-26",
    "band": "Rock en Familia: Descubriendo a Extremoduro",
    "support": "",
    "venue": "Teatro de las Esquinas",
    "time": "16:30",
    "url": "https://union25.org/concierto/rock-familia-descubriendo-a-extremoduro-zaragoza-26-diciembre-2026/",
    "estilo": "Tributo + Rock urbano"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "¡Cállese Señora! ‘Tributo Siniestro Total’ · Noche",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "21:00",
+   "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
+   "estilo": "Tributo + Punk + Rock"
   },
   {
    "date": "2026-12-27",
@@ -499,6 +500,14 @@
   },
   {
    "band": "50003 YARD. Ciclo de reggae en la Almozara",
+   "date": "2026-12-12"
+  },
+  {
+   "band": "Entrevú se",
+   "date": "2027-03-06"
+  },
+  {
+   "band": "Lizzie and the Banshees 'Tributo Siouxsie and the Banshees'",
    "date": "2026-12-12"
   }
  ]
