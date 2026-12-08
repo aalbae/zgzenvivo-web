@@ -12,7 +12,7 @@
   {
    "date": "2026-12-11",
    "band": "FATAL",
-   "support": "Entradas en taquilla",
+   "support": "",
    "venue": "Sala Arrebato",
    "time": "20:00",
    "url": "https://www.instagram.com/avvarrebato/",
@@ -30,7 +30,7 @@
   {
    "date": "2026-12-12",
    "band": "Semohé",
-   "support": "Banda · anticipada 10 €, taquilla 12 €",
+   "support": "",
    "venue": "Moliner 7",
    "time": "20:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
@@ -39,11 +39,12 @@
   {
    "date": "2026-12-13",
    "band": "Vermut Molinero con Amor Eléctrico",
-   "support": "Entrada libre / taquilla inversa",
+   "support": "",
    "venue": "Moliner 7",
    "time": "12:30",
    "url": "https://www.instagram.com/elfantasma.zgz/",
-   "estilo": "Hard rock + Funk + Pop"
+   "estilo": "Hard rock + Funk + Pop",
+   "gratis": true
   },
   {
    "date": "2026-12-17",
@@ -52,7 +53,8 @@
    "venue": "Sala Z",
    "time": "21:00",
    "url": "https://www.instagram.com/sala_z_/",
-   "estilo": "Rap + Hip-hop + Urbano"
+   "estilo": "Rap + Hip-hop + Urbano",
+   "gratis": true
   },
   {
    "date": "2026-12-18",
@@ -75,11 +77,12 @@
   {
    "date": "2026-12-19",
    "band": "Induma",
-   "support": "Direi · entrada libre / taquilla inversa",
+   "support": "Direi",
    "venue": "Moliner 7",
    "time": "20:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
-   "estilo": "Pop + Rock"
+   "estilo": "Pop + Rock",
+   "gratis": true
   },
   {
    "date": "2026-12-19",
@@ -102,10 +105,11 @@
   {
    "date": "2026-12-20",
    "band": "Vermut Molinero con NRB (No Real Band)",
-   "support": "Entrada libre / taquilla inversa",
+   "support": "",
    "venue": "Moliner 7",
    "time": "12:00",
-   "url": "https://www.instagram.com/elfantasma.zgz/"
+   "url": "https://www.instagram.com/elfantasma.zgz/",
+   "gratis": true
   },
   {
    "date": "2026-12-26",
@@ -119,18 +123,28 @@
   {
    "date": "2026-12-26",
    "band": "Vermut Molinero con Vertical",
-   "support": "Entrada libre / taquilla inversa",
+   "support": "",
    "venue": "Moliner 7",
    "time": "12:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
-   "estilo": "Alternativo + Blues + Jazz"
+   "estilo": "Alternativo + Blues + Jazz",
+   "gratis": true
   },
   {
    "date": "2026-12-26",
-   "band": "¡Cállese Señora! ‘Tributo Siniestro Total’",
-   "support": "Dos pases: 12:30 (vermú) y 21:00",
+   "band": "¡Cállese Señora! ‘Tributo Siniestro Total’ · Vermú",
+   "support": "",
    "venue": "Sala Rock & Blues",
    "time": "12:30",
+   "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
+   "estilo": "Tributo + Punk + Rock"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "¡Cállese Señora! ‘Tributo Siniestro Total’ · Noche",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "21:00",
    "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
    "estilo": "Tributo + Punk + Rock"
   },
@@ -146,11 +160,12 @@
   {
    "date": "2026-12-27",
    "band": "Vermut Molinero con Songs Shane Sang",
-   "support": "Entrada libre / taquilla inversa",
+   "support": "",
    "venue": "Moliner 7",
    "time": "12:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
-   "estilo": "Tributo + Folk + Celta"
+   "estilo": "Tributo + Folk + Celta",
+   "gratis": true
   },
   {
    "date": "2027-01-02",
@@ -164,11 +179,12 @@
   {
    "date": "2027-01-16",
    "band": "Mescalina ‘Tributo Raíz Latina’",
-   "support": "Tributo a Los Rodríguez, Jarabe de Palo y Maná",
+   "support": "",
    "venue": "Sala López",
    "time": "19:00",
    "url": "https://union25.org/concierto/mescalina-tributo-raiz-latina-zaragoza-16-enero-2027/",
-   "estilo": "Tributo + Rock + Latino"
+   "estilo": "Tributo + Rock + Latino",
+   "info": "Tributo a Los Rodríguez, Jarabe de Palo y Maná"
   },
   {
    "date": "2027-01-30",
@@ -191,7 +207,7 @@
   {
    "date": "2027-02-05",
    "band": "Festival de Tributos American Rock Stars",
-   "support": "14 €",
+   "support": "",
    "venue": "La Casa del Loco",
    "time": "20:00",
    "url": "https://www.taquilla.com/entradas/festival-de-tributos-american-rock-punk",
@@ -218,7 +234,7 @@
   {
    "date": "2027-02-20",
    "band": "Pignoise",
-   "support": "Gira 20 años de ‘Anunciado en Televisión’ · 37 €",
+   "support": "",
    "venue": "Sala Multiusos de Épila",
    "time": "21:00",
    "url": "https://conciertos.club/zaragoza/conciertos/128612-pignoise",
@@ -272,20 +288,22 @@
   {
    "date": "2027-04-22",
    "band": "Rattlesnakes",
-   "support": "Shadows Over Spain Tour 2027 · Hueso Promociones",
+   "support": "",
    "venue": "Sala Creedence",
    "time": "",
    "url": "https://www.creedencesound.com",
-   "estilo": "Heavy Metal + Metal"
+   "estilo": "Heavy Metal + Metal",
+   "info": "Shadows Over Spain Tour 2027"
   },
   {
    "date": "2027-04-22",
    "band": "TALCO",
-   "support": "«FREEK» Release party + invitados especiales · 25 €",
+   "support": "",
    "venue": "Teatro de las Esquinas",
    "time": "21:00",
    "url": "https://www.laganzua.net/conciertos/talco-zaragoza-1017181",
-   "estilo": "Ska + Punk"
+   "estilo": "Ska + Punk",
+   "info": "Presentación de «FREEK» con invitados especiales"
   },
   {
    "date": "2027-04-22",
@@ -299,11 +317,12 @@
   {
    "date": "2027-05-14",
    "band": "Ruïnosa y las Strippers de Rahola",
-   "support": "Sistema de Entretenimiento · Gira Póstuma",
+   "support": "Sistema de Entretenimiento",
    "venue": "Sala Roze",
    "time": "",
    "url": "https://woutick.com",
-   "estilo": "Punk"
+   "estilo": "Punk",
+   "info": "Gira Póstuma"
   },
   {
    "date": "2027-05-21",
@@ -326,11 +345,12 @@
   {
    "date": "2027-05-29",
    "band": "Mescalina ‘#80sEnEspañol’",
-   "support": "Tributo a Radio Futura, El Último de la Fila y Héroes del Silencio",
+   "support": "",
    "venue": "Sala López",
    "time": "19:30",
    "url": "https://conciertos.club/zaragoza/conciertos/124159-mescalina",
-   "estilo": "Tributo + Rock + New wave"
+   "estilo": "Tributo + Rock + New wave",
+   "info": "Tributo a Radio Futura, El Último de la Fila y Héroes del Silencio"
   },
   {
    "date": "2027-05-29",
