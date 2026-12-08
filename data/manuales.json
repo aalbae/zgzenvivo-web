@@ -178,6 +178,15 @@
    "estilo": "Tributo + Blues + Rock"
   },
   {
+   "date": "2027-01-09",
+   "band": "The Monkey Groove",
+   "support": "",
+   "venue": "Sala Creedence",
+   "time": "19:00",
+   "url": "https://www.creedencesound.com",
+   "estilo": "Rock + Tributo"
+  },
+  {
    "date": "2027-01-16",
    "band": "Mescalina ‘Tributo Raíz Latina’",
    "support": "",
@@ -509,6 +518,13 @@
   {
    "band": "Lizzie and the Banshees 'Tributo Siouxsie and the Banshees'",
    "date": "2026-12-12"
+  },
+  {
+   "band": "Anda que te anda, la andada de los miércoles de Os Andarines"
+  },
+  {
+   "band": "Conciert de The Monkey Groove",
+   "date": "2027-01-09"
   }
  ]
 }
