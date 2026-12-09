@@ -113,6 +113,15 @@
    "gratis": true
   },
   {
+   "date": "2026-12-20",
+   "band": "Vermú Solidario",
+   "support": "",
+   "venue": "Sala Creedence",
+   "time": "12:00",
+   "url": "https://www.creedencesound.com",
+   "info": "Organiza Bateristas de Zaragoza"
+  },
+  {
    "date": "2026-12-26",
    "band": "Hueco",
    "support": "",
@@ -232,7 +241,8 @@
    "venue": "La Casa del Loco",
    "time": "20:00",
    "url": "https://www.taquilla.com/entradas/festival-de-tributos-american-rock-punk",
-   "estilo": "Tributo + Rock + Punk"
+   "estilo": "Tributo + Metal + Rock + Alternativo",
+   "info": "Disorder (tributo a System of a Down), Bombtruck (tributo a Rage Against the Machine) y Black Horsemen (tributo a Metallica)"
   },
   {
    "date": "2027-02-05",
@@ -536,6 +546,14 @@
   {
    "band": "Conciert de The Monkey Groove",
    "date": "2027-01-09"
+  },
+  {
+   "band": "Disorder (tributo a System of a Down), Bombtruck (tributo a Rage Against the Machine), Black Horsemen (tributo a Metallica)",
+   "date": "2027-02-05"
+  },
+  {
+   "band": "Tributo a Los Rodríguez, Jarabe de Palo y Maná",
+   "date": "2027-01-16"
   }
  ]
 }
