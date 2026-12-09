@@ -187,6 +187,16 @@
    "estilo": "Rock + Tributo"
   },
   {
+   "date": "2027-01-09",
+   "band": "Non Servium",
+   "support": "Against You",
+   "venue": "Sala Oasis",
+   "time": "22:00",
+   "url": "https://www.nonservium.net",
+   "estilo": "Oi! + Punk + Hardcore",
+   "info": "Gira «La última bala»"
+  },
+  {
    "date": "2027-01-16",
    "band": "Mescalina ‘Tributo Raíz Latina’",
    "support": "",
@@ -206,6 +216,36 @@
    "estilo": "Tributo + Metal + Heavy Metal + Rap",
    "info": "Tributo a Rage Against the Machine · Lords of the Riff: versiones de Ozzy, Iron Maiden, Dio, Scorpions, Queen y AC/DC",
    "gratis": true
+  },
+  {
+   "date": "2027-01-23",
+   "band": "Recuerdos Locos",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "time": "21:00",
+   "url": "https://www.arenarock.es/evento/el-canto-del-loco-y-dani-martin-homenaje-de-recuerdos-locos/",
+   "estilo": "Tributo + Pop + Rock",
+   "info": "Tributo a El Canto del Loco y Dani Martín"
+  },
+  {
+   "date": "2027-01-29",
+   "band": "Perfecto Miserable",
+   "support": "",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/perfecto-miserable-zaragozafelizfeliz-la-lata-de-bombillas",
+   "info": "Primer pase · Zaragoza Feliz Feliz",
+   "estilo": "Shoegaze + Indie + Rock"
+  },
+  {
+   "date": "2027-01-29",
+   "band": "Perfecto Miserable",
+   "support": "",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "21:30",
+   "url": "https://vivezaragoza.es/hoy/evento/zaragozafelizfeliz-presenta-perfecto-miserable-segundo-pase",
+   "info": "Segundo pase · Zaragoza Feliz Feliz",
+   "estilo": "Shoegaze + Indie + Rock"
   },
   {
    "date": "2027-01-30",
@@ -243,6 +283,16 @@
    "time": "20:30",
    "url": "https://www.locozaragozadiscoteca.com/",
    "estilo": "Tributo + Metal + Alternativo + Hardcore"
+  },
+  {
+   "date": "2027-02-07",
+   "band": "Nadia Sheikh",
+   "support": "Comanche",
+   "venue": "Sala Rock & Blues",
+   "time": "19:30",
+   "url": "https://www.aragonmusical.com/agenda/nadia-sheikh-comanche/",
+   "estilo": "Indie + Pop + Rock + Cantautor",
+   "gratis": true
   },
   {
    "date": "2027-02-20",
@@ -545,6 +595,30 @@
   {
    "band": "Damn Nazion",
    "date": "2027-01-02"
+  },
+  {
+   "band": "El Canto del Loco y Dani Martín ‘Tributo’",
+   "date": "2027-01-23"
+  },
+  {
+   "band": "Recuerdos Locos ‘Tributo Dani Martín, ECDL’",
+   "date": "2027-01-23"
+  },
+  {
+   "band": "Perfecto Miserable en La Lata de Bombillas, primer pase",
+   "date": "2027-01-29"
+  },
+  {
+   "band": "Zaragozafelizfeliz",
+   "date": "2027-01-29"
+  },
+  {
+   "band": "Tributo a Los Rodríguez + Jarabe de Palo + Maná",
+   "date": "2027-01-16"
+  },
+  {
+   "band": "Bateristas De Zaragoza",
+   "date": "2026-12-20"
   }
  ]
 }
