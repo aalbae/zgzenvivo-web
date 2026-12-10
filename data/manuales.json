@@ -47,7 +47,8 @@
       "venue": "Moliner 7",
       "time": "20:00",
       "url": "https://www.instagram.com/elfantasma.zgz/",
-      "estilo": "Cantautor"
+      "estilo": "Cantautor + Pop",
+      "info": "Presenta su disco «El último Pingüino» con banda"
     },
     {
       "date": "2026-12-12",
@@ -703,6 +704,10 @@
     {
       "band": "El Refugio del Crápula",
       "date": "2026-12-11"
+    },
+    {
+      "band": "El último Pingüino",
+      "date": "2026-12-12"
     }
   ]
 }
