@@ -2,6 +2,17 @@
   "conciertos": [
     {
       "date": "2026-12-11",
+      "band": "La huella sonora de los cazadores recolectores",
+      "support": "",
+      "venue": "La Azucarera",
+      "time": "17:00",
+      "url": "https://zaragoza.es/sede/servicio/cultura/evento/316668",
+      "estilo": "Experimental",
+      "info": "Taller de música prehistórica para jóvenes de 14 a 30 años · Gratis, con inscripción",
+      "gratis": true
+    },
+    {
+      "date": "2026-12-11",
       "band": "MoliSSesion en eléctrico con Franki",
       "support": "",
       "venue": "Moliner 7",
@@ -667,10 +678,6 @@
     {
       "band": "Diego El Cigala",
       "date": "2026-12-19"
-    },
-    {
-      "band": "La huella sonora de los cazadores recolectores",
-      "date": "2026-12-11"
     },
     {
       "band": "El Refugio del Crápula",
