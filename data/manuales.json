@@ -30,6 +30,17 @@
       "estilo": "Rock + Punk"
     },
     {
+      "date": "2026-12-11",
+      "band": "FUET!",
+      "support": "",
+      "venue": "Sala Roze",
+      "time": "21:00",
+      "url": "",
+      "estilo": "Hardcore",
+      "aviso": "Aplazado · nueva fecha: 24 de abril",
+      "info": ""
+    },
+    {
       "date": "2026-12-12",
       "band": "Semohé",
       "support": "",
@@ -691,10 +702,6 @@
     },
     {
       "band": "El Refugio del Crápula",
-      "date": "2026-12-11"
-    },
-    {
-      "band": "FUET!",
       "date": "2026-12-11"
     }
   ]
