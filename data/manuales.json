@@ -322,6 +322,17 @@
       "estilo": "Pop punk + Punk + Rock"
     },
     {
+      "date": "2027-02-27",
+      "band": "Improvisación de movimiento con música en directo",
+      "support": "",
+      "venue": "El Túnel",
+      "time": "10:00",
+      "url": "https://vivezaragoza.es/hoy/lugar/el-tunel-centro-de-artes-para-jovenes",
+      "estilo": "Experimental + Danza",
+      "info": "Para jóvenes · Gratis con inscripción previa",
+      "gratis": true
+    },
+    {
       "date": "2027-03-05",
       "band": "Terminal Violence",
       "support": "Radity",
@@ -329,6 +340,17 @@
       "time": "21:30",
       "url": "https://www.taquilla.com/zaragoza/sala-utopia-zaragoza",
       "estilo": "Thrash + Metal"
+    },
+    {
+      "date": "2027-03-20",
+      "band": "Improvisación de movimiento con música en directo",
+      "support": "",
+      "venue": "El Túnel",
+      "time": "10:00",
+      "url": "https://vivezaragoza.es/hoy/lugar/el-tunel-centro-de-artes-para-jovenes",
+      "estilo": "Experimental + Danza",
+      "info": "Para jóvenes · Gratis con inscripción previa",
+      "gratis": true
     },
     {
       "date": "2027-03-20",
@@ -397,6 +419,17 @@
       "info": "Gira Póstuma"
     },
     {
+      "date": "2027-05-15",
+      "band": "Improvisación de movimiento con música en directo",
+      "support": "",
+      "venue": "El Túnel",
+      "time": "10:00",
+      "url": "https://vivezaragoza.es/hoy/lugar/el-tunel-centro-de-artes-para-jovenes",
+      "estilo": "Experimental + Danza",
+      "info": "Para jóvenes · Gratis con inscripción previa",
+      "gratis": true
+    },
+    {
       "date": "2027-05-21",
       "band": "Los Punsetes",
       "support": "",
@@ -432,6 +465,17 @@
       "time": "22:00",
       "url": "https://vivezaragoza.es/hoy/evento/burning-50-anos-de-rock",
       "estilo": "Rock + Rock & Roll"
+    },
+    {
+      "date": "2027-06-19",
+      "band": "Improvisación de movimiento con música en directo",
+      "support": "",
+      "venue": "El Túnel",
+      "time": "10:00",
+      "url": "https://vivezaragoza.es/hoy/lugar/el-tunel-centro-de-artes-para-jovenes",
+      "estilo": "Experimental + Danza",
+      "info": "Para jóvenes · Gratis con inscripción previa",
+      "gratis": true
     },
     {
       "date": "2027-09-25",
