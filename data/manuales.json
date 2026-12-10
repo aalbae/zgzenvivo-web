@@ -420,6 +420,16 @@
       "info": "Shadows Over Spain Tour 2027"
     },
     {
+      "date": "2027-04-24",
+      "band": "FUET!",
+      "support": "",
+      "venue": "Sala Roze",
+      "time": "",
+      "url": "",
+      "estilo": "Hardcore",
+      "info": "Aplazado desde el 11 de diciembre de 2026"
+    },
+    {
       "date": "2027-05-14",
       "band": "Ruïnosa y las Strippers de Rahola",
       "support": "Sistema de Entretenimiento",
@@ -681,6 +691,10 @@
     },
     {
       "band": "El Refugio del Crápula",
+      "date": "2026-12-11"
+    },
+    {
+      "band": "FUET!",
       "date": "2026-12-11"
     }
   ]
