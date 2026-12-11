@@ -139,6 +139,16 @@
     },
     {
       "date": "2026-12-20",
+      "band": "Bateristas De Zaragoza",
+      "support": "",
+      "venue": "Sala Creedence",
+      "time": "12:00",
+      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317559",
+      "estilo": "Rock",
+      "info": "Fiesta solidaria · Vermú"
+    },
+    {
+      "date": "2026-12-20",
       "band": "Broadway Party",
       "support": "",
       "venue": "Sala López",
@@ -221,6 +231,26 @@
       "url": "https://www.instagram.com/elfantasma.zgz/",
       "estilo": "Tributo + Folk + Celta",
       "gratis": true
+    },
+    {
+      "date": "2026-12-30",
+      "band": "El Capitán Elefante",
+      "support": "",
+      "venue": "Sala Creedence",
+      "time": "21:00",
+      "url": "https://www.instagram.com/sala_creedence/",
+      "estilo": "Rock + Indie",
+      "info": "15 años de Sala Creedence 🎂"
+    },
+    {
+      "date": "2026-12-31",
+      "band": "VI Campanadas Clandestinas Creedence",
+      "support": "",
+      "venue": "Sala Creedence",
+      "time": "17:00",
+      "url": "https://www.instagram.com/sala_creedence/",
+      "estilo": "Rock",
+      "info": "Sexta edición"
     },
     {
       "date": "2027-01-02",
@@ -783,10 +813,6 @@
     {
       "band": "Tributo a Los Rodríguez + Jarabe de Palo + Maná",
       "date": "2027-01-16"
-    },
-    {
-      "band": "Bateristas De Zaragoza",
-      "date": "2026-12-20"
     },
     {
       "band": "Diego El Cigala",
