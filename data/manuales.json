@@ -165,12 +165,32 @@
     },
     {
       "date": "2026-12-26",
+      "band": "Múltipla",
+      "support": "",
+      "venue": "Sala La Lata de Bombillas",
+      "time": "19:00",
+      "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
+      "estilo": "",
+      "info": "Primer pase"
+    },
+    {
+      "date": "2026-12-26",
       "band": "¡Cállese Señora! ‘Tributo Siniestro Total’ · Noche",
       "support": "",
       "venue": "Sala Rock & Blues",
       "time": "21:00",
       "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
       "estilo": "Tributo + Punk + Rock"
+    },
+    {
+      "date": "2026-12-26",
+      "band": "Múltipla",
+      "support": "",
+      "venue": "Sala La Lata de Bombillas",
+      "time": "22:00",
+      "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
+      "estilo": "",
+      "info": "Segundo pase · Entradas agotadas"
     },
     {
       "date": "2026-12-26",
@@ -318,6 +338,16 @@
       "gratis": true
     },
     {
+      "date": "2027-02-18",
+      "band": "Ricardo Vicente",
+      "support": "",
+      "venue": "Sala La Lata de Bombillas",
+      "time": "",
+      "url": "https://mutick.com/e/entradas-ricardo-vicente-zaragoza",
+      "estilo": "Indie + Pop + Folk + Cantautor",
+      "info": "Ex Tachenko y La Costa Brava"
+    },
+    {
       "date": "2027-02-20",
       "band": "Spino",
       "support": "Cöntraband",
@@ -354,6 +384,16 @@
       "estilo": "Experimental + Danza",
       "info": "Para jóvenes · Gratis con inscripción previa",
       "gratis": true
+    },
+    {
+      "date": "2027-02-27",
+      "band": "Patronato",
+      "support": "",
+      "venue": "Sala La Lata de Bombillas",
+      "time": "",
+      "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
+      "estilo": "Pop + Rock + Indie",
+      "info": ""
     },
     {
       "date": "2027-03-05",
@@ -762,6 +802,10 @@
     {
       "band": "Esenzia. 10 años de historia",
       "date": "2026-12-28"
+    },
+    {
+      "band": "Error 97",
+      "date": "2027-02-28"
     }
   ]
 }
