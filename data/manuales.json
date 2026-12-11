@@ -377,6 +377,16 @@
     },
     {
       "date": "2027-03-20",
+      "band": "Rata",
+      "support": "",
+      "venue": "Sala López",
+      "time": "20:00",
+      "url": "",
+      "estilo": "Punk + Rock",
+      "info": "Gira Vibra Mahou · Entradas agotadas"
+    },
+    {
+      "date": "2027-03-20",
       "band": "The Cruel Intentions",
       "support": "Shotgun Sally",
       "venue": "Por confirmar",
@@ -401,6 +411,16 @@
       "time": "22:00",
       "url": "https://www.laganzua.net/conciertos/barry-b-zaragoza-1017624",
       "estilo": "Pop + Rock + Urbano + Punk + Indie"
+    },
+    {
+      "date": "2027-04-02",
+      "band": "Dupla",
+      "support": "",
+      "venue": "AVV Arrebato",
+      "time": "",
+      "url": "https://open.spotify.com/artist/5kcrF8TL0L4P4VuzDyRQuU",
+      "estilo": "Electrónica + Rock + Folk + Rap",
+      "info": "Gira «Maskarada» · Dúo de Agurain"
     },
     {
       "date": "2027-04-22",
@@ -430,6 +450,16 @@
       "url": "https://www.creedencesound.com",
       "estilo": "Heavy Metal + Metal",
       "info": "Shadows Over Spain Tour 2027"
+    },
+    {
+      "date": "2027-04-23",
+      "band": "Ana Carla Maza",
+      "support": "",
+      "venue": "Sala Oasis",
+      "time": "22:00",
+      "url": "https://salaoasis.com/events/ana-carla-maza/",
+      "estilo": "Mestizaje + Latino + Jazz + Clásica",
+      "info": ""
     },
     {
       "date": "2027-04-24",
@@ -708,6 +738,26 @@
     {
       "band": "El último Pingüino",
       "date": "2026-12-12"
+    },
+    {
+      "band": "Dani Mateo",
+      "date": "2027-01-16"
+    },
+    {
+      "band": "Ana Carla Maza",
+      "date": "2027-04-24"
+    },
+    {
+      "band": "Dj Symphonic Royal Film Concert Orchestra",
+      "date": "2027-03-20"
+    },
+    {
+      "band": "de música en familia para peques de 0 a 3 años",
+      "date": "2026-12-20"
+    },
+    {
+      "band": "Rata, gira Vibra Mahou",
+      "date": "2027-03-20"
     }
   ]
 }
