@@ -597,6 +597,16 @@
       "time": "22:00",
       "url": "https://vivezaragoza.es/hoy/evento/jarfaiter",
       "estilo": "Rap + Hip-hop + Urbano"
+    },
+    {
+      "date": "2028-05-12",
+      "band": "Hans Zimmer",
+      "support": "",
+      "venue": "Pabellón Príncipe Felipe",
+      "time": "20:00",
+      "url": "",
+      "estilo": "Clásica + Bandas sonoras",
+      "info": "«The World of Hans Zimmer · The Immersive Symphony» · Espectáculo orquestal presentado por Hans Zimmer"
     }
   ],
   "quitar": [
@@ -806,6 +816,10 @@
     {
       "band": "Error 97",
       "date": "2027-02-28"
+    },
+    {
+      "band": "Tennessee",
+      "date": "2027-03-13"
     }
   ]
 }
