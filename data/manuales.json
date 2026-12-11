@@ -640,6 +640,16 @@
       "estilo": "Rap + Hip-hop + Urbano"
     },
     {
+      "date": "2027-12-17",
+      "band": "La Pegatina",
+      "support": "",
+      "venue": "Sala Oasis",
+      "time": "",
+      "url": "https://www.laganzua.net/noticias/32977-la-pegatina-conciertos-en-2027-en-burgos-bilbao-valencia-zaragoza-y-otras-ciudades",
+      "estilo": "Rumba + Ska + Mestizaje",
+      "info": "Gira «Salas del Barrio»"
+    },
+    {
       "date": "2028-05-12",
       "band": "Hans Zimmer",
       "support": "",
@@ -857,6 +867,14 @@
     {
       "band": "Tennessee",
       "date": "2027-03-13"
+    },
+    {
+      "band": "La Pegatina",
+      "date": "2026-12-17"
+    },
+    {
+      "band": "Pothamus",
+      "date": "2026-12-16"
     }
   ]
 }
