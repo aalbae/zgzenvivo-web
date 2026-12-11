@@ -469,9 +469,9 @@ function pmMonths(n){var a=[],d=new Date();d.setDate(1);for(var i=0;i<n;i++){a.p
 /* ---------- Conciertos.club (fichas de sala; aquí está la programación de Sala Z que sale en su Facebook) ---------- */
 /* fichas de sala de conciertos.club/zaragoza/locales/...: 'trozo-de-la-direccion':'Nombre de la sala'. Añade aquí las que te falten */
 var CCLUB={'sala-z':'Sala Z','oasis-club-teatro':'Sala Oasis','rock-blues-cafe':'Sala Rock & Blues','la-lata-de-bombillas':'Sala La Lata de Bombillas','la-ley-seca':'La Ley Seca','la-campana-underground':'La Campana Underground','el-refugio-del-crapula':'El Refugio del Crápula','teatro-de-las-esquinas':'Teatro de las Esquinas','sala-utopia':'Sala Utopía','roze':'Sala Roze','el-corazon-verde':'El Corazón Verde','las-armas':'Las Armas','auditorio-de-zaragoza-sala-multiusos':'Sala Multiusos','sala-multiusos-del-auditorio':'Sala Multiusos','auditorio-de-zaragoza-sala-mozart':'Sala Mozart'};
-function parseCClub(html,sala){
+function parseCClub(html,sala,prov){prov=prov||'zaragoza';var ciudad=prov.charAt(0).toUpperCase()+prov.slice(1),reG=new RegExp('/'+prov+'/conciertos/\\d+-');
   var doc=new DOMParser().parseFromString(String(html).replace(/<br\s*\/?>/gi,' ').replace(/></g,'> <'),'text/html'),out=[],seen={};
-  var isGig=function(h){return /\/zaragoza\/conciertos\/\d+-/.test(h||'')};
+  var isGig=function(h){return reG.test(h||'')};
   [].slice.call(doc.querySelectorAll('a[href]')).forEach(function(a){
     var h=a.getAttribute('href'),title=(a.textContent||'').replace(/\s+/g,' ').trim();
     if(!isGig(h)||!title||/m[aá]s informaci[oó]n|comprar/i.test(title))return;
@@ -485,12 +485,59 @@ function parseCClub(html,sala){
     if(!found)return;
     var tx=found.textContent.replace(/\s+/g,' '),m=tx.match(/(\d{1,2})\/(\d{1,2})\/(20\d{2}|\d{2})/),tm=tx.slice(m.index+m[0].length).match(/\b(\d{1,2}):(\d{2})\b/);
     var y=+m[3];if(y<100)y+=2000;
-    var lv=found.querySelector('a[href*="/locales/"]'),venue=lv?lv.textContent.replace(/\.\s*Zaragoza\s*$/i,'').trim():'';
+    var lv=found.querySelector('a[href*="/locales/"]'),venue=lv?lv.textContent.replace(/\.\s*(Zaragoza|Huesca|Teruel)\s*$/i,'').trim():'';
     var gl=(a.parentNode.textContent||'').replace(/\s+/g,' '),gi=gl.indexOf(title),genre=gi>-1?gl.slice(gi+title.length).replace(/^\s*\/\s*/,'').split(/\s{2,}|\d+[,.]?\d*\s*€|entrada|\s[LMXJVSD]?\d{1,2}\/\d{1,2}\/\d{2,4}|\s\d{1,2}:\d{2}/i)[0].trim():'';
     if(/cl[aá]sica|l[ií]rica|danza|ballet|[oó]pera|zarzuela|infantil|familiar/i.test(genre)||PM_SKIP.test(title)||/cascanueces/i.test(title))return;  /* en el Auditorio también hay clásica y ballet */
     var names=title.split(/\s+\+\s+/).map(function(x){return x.trim()}).filter(Boolean);
     seen[url]=1;
-    out.push({date:iso(y,+m[2],+m[1]),time:tm?pad(tm[1])+':'+tm[2]:'',band:names[0],support:names.slice(1).join(', '),genre:genre.length<40?genre:'',venue:agVenue(venue||sala||'Por confirmar'),city:'Zaragoza',url:url,free:/entrada libre|\bgratis\b|gratuit/i.test(tx)?1:0})});
+    out.push({date:iso(y,+m[2],+m[1]),time:tm?pad(tm[1])+':'+tm[2]:'',band:names[0],support:names.slice(1).join(', '),genre:genre.length<40?genre:'',venue:agVenue(venue||sala||'Por confirmar'),city:ciudad,url:url,free:/entrada libre|\bgratis\b|gratuit/i.test(tx)?1:0})});
+  return out}
+
+/* webs en ISO-8859-1 (la taquilla de La Lata): se leen como bytes y, si no es UTF-8 válido, se decodifican en latin-1 */
+function bytesTxt(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.arrayBuffer().then(function(b){var t=new TextDecoder('utf-8').decode(b);return t.indexOf('�')>-1?new TextDecoder('windows-1252').decode(b):t})}
+function getLatin(u){
+  if(RECOLECTOR){var c=new AbortController(),t=setTimeout(function(){c.abort()},15000);
+    return fetch(u,{signal:c.signal}).then(function(r){clearTimeout(t);return bytesTxt(r)}).catch(function(){clearTimeout(t);return relayFetch(RELAY,u,15000).then(bytesTxt)})}
+  return (RELAYDOWN?relayFetch(RELAY2,u,15000):relayFetch(RELAY,u,6000).catch(function(){RELAYDOWN=true;return relayFetch(RELAY2,u,15000)})).then(bytesTxt)}
+/* ---------- taquilla propia de La Lata de Bombillas (lista sencilla: fecha + título) ---------- */
+var MESL={ene:1,feb:2,mar:3,abr:4,may:5,jun:6,jul:7,ago:8,sep:9,oct:10,nov:11,dic:12};
+function parseLata(html){
+  var doc=new DOMParser().parseFromString(String(html),'text/html'),out=[];
+  [].slice.call(doc.querySelectorAll('article.mkp-ticket-item')).forEach(function(a){
+    var q=function(c){var e=a.querySelector(c);return e?e.textContent.replace(/\s+/g,' ').trim():''};
+    var d=+q('.mkp-ticket-date-monthday'),m=MESL[q('.mkp-ticket-date-month').toLowerCase().slice(0,3)],y=+q('.mkp-ticket-date-year'),t=q('h2');
+    if(!d||!m||!y||!t)return;
+    var hm=t.match(/\b([01]?\d|2[0-3])\s*h\b/i),time=hm?pad(hm[1])+':00':'';
+    var info=/agotad/i.test(a.textContent)?'Entradas agotadas':'';
+    t=t.replace(/\.?\s*(primer|segundo|tercer)\s+pase\.?(\s*\d{1,2}\s*h\.?)?/i,'').replace(/\.?\s*inverfest( zaragoza)?\.?\s*$/i,'').replace(/^zaragozafelizfeliz presenta\s+/i,'').replace(/\s+a favor de .*$/i,'').replace(/[.\s]+$/,'').trim();
+    var names=t.split(/\s+\+\s+/).map(function(x){return x.trim()}).filter(Boolean);
+    var lk=a.querySelector('a[href]'),u=lk?new URL(lk.getAttribute('href'),'https://entradas.lalatadebombillas.es/').href:'https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas';
+    out.push({date:iso(y,m,d),time:time,band:names[0],support:names.slice(1).join(', '),genre:'',venue:'Sala La Lata de Bombillas',city:'Zaragoza',url:u,free:0,info:info})});
+  return out}
+
+/* ---------- Enterticket: su buscador interno (JSON). Se busca "Zaragoza", "Huesca", "Teruel" y los códigos postales de Zaragoza ---------- */
+function enterUrls(){var q=['Zaragoza'];if(RECOLECTOR){q.push('Huesca','Teruel');for(var i=1;i<=22;i++)q.push('500'+pad(i))}
+  var a=[];q.forEach(function(x){a.push('https://www.enterticket.es/api/events?text='+x+'&country=es');if(RECOLECTOR&&x.length<9)a.push('https://www.enterticket.es/api/events?text='+x+'&country=es&page=2')});return a}
+var ENTER_NO=/impro|musical|magia|mon[oó]logo|papá noel|pap[aá] noel|cuentacuentos|freestyle|comedy|humor/i;
+function parseEnter(txt){
+  var j=typeof txt==='string'?JSON.parse(txt):txt,out=[];
+  (j.results||[]).forEach(function(e){
+    var ad=(e.venue&&e.venue.address)||{},prov=String(ad.province||''),cat=String((e.category&&e.category.name)||e.category_name||'');
+    if(!/zaragoza|huesca|teruel/i.test(prov))return;
+    if(!/concierto|festival/i.test(cat))return;
+    var name=String(e.name||'').replace(/\s+/g,' ').trim();if(!name||ENTER_NO.test(name)||PM_SKIP.test(name))return;
+    var sd=String(((e.start_time||e.start_date)||{}).date||''),d=sd.slice(0,10);if(!/^20\d\d-\d\d-\d\d$/.test(d))return;
+    var time=sd.slice(11,16);if(time==='00:00')time='';
+    var art=(e.artists||[]).map(function(a){return String(a.name||a).trim()}).filter(Boolean);
+    var limpio=name.replace(/^concierto\s+(de\s+)?/i,'').split(/\s+[-|–]\s+|\s+en\s+(zaragoza|huesca|teruel|monz[oó]n|barbastro|jaca)\b|\s*\(/i)[0].trim();
+    var band,support;
+    if(/festival/i.test(cat)&&art.length>1){band=limpio;support=art.slice(0,5).join(', ')}
+    else if(art.length){band=art[0];support=art.slice(1).join(', ')}
+    else{band=limpio;support=''}
+    if(band===band.toLowerCase())band=band.replace(/\b\w/g,function(c){return c.toUpperCase()});
+    var city=String(ad.city||prov).trim(),full=String(e.venue.full_address||'');
+    if(/^zaragoza$/i.test(city)&&!/\b50\d{3}\b/.test(full))city='Zaragoza (provincia)';  /* sin código postal: puede ser un pueblo (p. ej. El Barrio en Ejea) */
+    out.push({date:d,time:time,band:band,support:support,genre:'',venue:agVenue(e.venue.name||''),city:city,url:'https://www.enterticket.es/eventos/'+e.slug,free:0})});
   return out}
 
 /* ---------- webs de venta de entradas: leen los datos de evento que estas webs ponen para Google (schema.org) ---------- */
@@ -644,13 +691,16 @@ function loadLive(){
     ['Arena Rock',settle(['https://www.arenarock.es/wp-json/tribe/events/v1/events?per_page=50&start_date='+ds(0)],parseArena)],
     ['Teatro Principal',settle(tpzUrls(),parseTPZ,getDirect).then(function(r){return r.ok?r:settle([TPZ+'/eventos/?ical=1'],parseTPZics,getDirect)})],
     ['Union25',settle(pages(2,function(p){return U25+(p>1?'&page='+p:'')}),parseU25,getDirect)],
+    ['Taquilla · La Lata',settle(['https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas'],parseLata,getLatin)],
+    ['Enterticket',settle(enterUrls(),parseEnter)],
+    ['Conciertos.club · Huesca',settle(['https://conciertos.club/huesca/locales/el-veintiuno'],function(h){return parseCClub(h,'El Veintiuno','huesca')})],
     ['Conciertos.club',Promise.all(Object.keys(CCLUB).map(function(s){return settle(['https://conciertos.club/zaragoza/locales/'+s],function(h){return parseCClub(h,CCLUB[s])})})).then(function(rs){var rows=[];rs.forEach(function(r){rows=rows.concat(r.rows)});return{rows:rows,ok:rs.some(function(r){return r.ok})}})]].concat(
     TICKETS.map(function(t){return[t[0],settle([t[1]],function(h){return parseTickets(h,t[0],t[2])})]}));
   return Promise.all(jobs.map(function(j){return j[1]})).then(function(res){
     var seen={},all=[],st=[],seenA={};AR=[];
     res.forEach(function(r,i){var n=0;r.rows.forEach(function(g){
       if(isFree(g.band))g.free=1;var hn=String(g.band||'').match(/\b(\d{1,2})[:.](\d{2})\s*h?\b/);if(!g.time&&hn&&+hn[1]<24)g.time=pad(hn[1])+':'+hn[2];g.band=cleanBand(g.band);if(!g.date||!g.band||g.date<td)return;
-      var fueraA=/veintiuno|corleone|genius|belchite|\bteruel\b|\bhuesca\b/i.test(g.venue||'');if(fueraA&&/^\s*zaragoza\s*$/i.test(g.city||''))g.city=/teruel/i.test(g.venue)?'Teruel':/belchite/i.test(g.venue)?'Belchite':'Huesca';
+      var fueraA=/veintiuno|corleone|genius|belchite|\bteruel\b|\bhuesca\b/i.test(g.venue||'');if(fueraA&&/^\s*(zaragoza|huesca)\s*$/i.test(g.city||''))g.city=/teruel/i.test(g.venue)?'Teruel':/belchite/i.test(g.venue)?'Belchite':/corleone/i.test(g.venue)?'Sabiñánigo':'Huesca';
       if(fueraA||!/^\s*zaragoza\s*$/i.test(g.city||'')){var ka=g.date+'|'+bkey(g.band)+'|'+(g.city||'');if(!seenA[ka]){seenA[ka]=1;AR.push({date:g.date,time:g.time||'',band:g.band,support:g.support||'',venue:g.venue||'',city:g.city||'',genre:g.genre||'',url:g.url||'',fuente:jobs[i][0]})}return}
       var k=g.date+'|'+bkey(g.band);if(seen[k]){fillGig(seen[k],g);return}seen[k]=g;
       g.estilo=gigStyle(g);all.push(g);n++});
