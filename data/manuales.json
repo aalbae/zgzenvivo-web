@@ -51,16 +51,6 @@
       "info": "Presenta su disco «El último Pingüino» con banda"
     },
     {
-      "date": "2026-12-12",
-      "band": "Lizzie & The Banshees",
-      "support": "",
-      "venue": "La Casa del Loco",
-      "time": "21:00",
-      "url": "https://conciertos.club/zaragoza/conciertos/115892-lizzy-and-the-banshees-tributo-a-siouxsie-the-banshees",
-      "estilo": "Tributo + Post-punk",
-      "info": "Tributo a Siouxsie and the Banshees"
-    },
-    {
       "date": "2026-12-13",
       "band": "Vermut Molinero con Amor Eléctrico",
       "support": "",
@@ -658,6 +648,66 @@
       "url": "",
       "estilo": "Clásica + Bandas sonoras",
       "info": "«The World of Hans Zimmer · The Immersive Symphony» · Espectáculo orquestal presentado por Hans Zimmer"
+    },
+    {
+      "date": "2026-12-17",
+      "band": "Beatriz Gimeno, Luis Romero y Nacho del Río",
+      "support": "",
+      "venue": "Patio de la Infanta",
+      "time": "19:00",
+      "url": "https://vivezaragoza.es/hoy/evento/concierto-benefico-para-la-recuperacion-del-patrimonio-arago",
+      "estilo": "Clásica",
+      "info": "Concierto benéfico para la recuperación del patrimonio aragonés · Lírica con piano · Donativo",
+      "gratis": false,
+      "aviso": ""
+    },
+    {
+      "date": "2027-12-03",
+      "band": "La Fuga",
+      "support": "",
+      "venue": "Sala Multiusos",
+      "time": "21:00",
+      "url": "https://www.enterticket.es/eventos/la-fuga-30-anos-paqui-palla-zaragoza-288342",
+      "estilo": "Rock",
+      "info": "Gira 30 aniversario «P'aquí p'allá» · Solo 8 ciudades",
+      "gratis": false,
+      "aviso": ""
+    },
+    {
+      "date": "2026-12-21",
+      "band": "16º Pequepop",
+      "support": "The Cucumbers Kids",
+      "venue": "Centro Cívico Delicias",
+      "time": "18:00",
+      "url": "https://www.aragonmusical.com/agenda/16o-pequepop-the-cucumbers-kids/",
+      "estilo": "Infantil + Rock",
+      "info": "Para peques de 3 a 12 años y familias · 15 € (mayores de 10) · Menores de 10 gratis donando un juguete",
+      "gratis": false,
+      "aviso": ""
+    },
+    {
+      "date": "2026-12-12",
+      "band": "Klack",
+      "support": "",
+      "venue": "Sala Z",
+      "time": "22:00",
+      "url": "https://conciertos.club/zaragoza/conciertos/125905-klack-tributo-a-motorhead",
+      "estilo": "Tributo + Heavy / Metal",
+      "info": "Tributo a Motörhead",
+      "gratis": false,
+      "aviso": ""
+    },
+    {
+      "date": "2026-12-12",
+      "band": "Sotabosc",
+      "support": "",
+      "venue": "Centro Cívico La Almozara",
+      "time": "16:00",
+      "url": "https://www.aragonmusical.com/agenda/sotabosc/",
+      "estilo": "Reggae / Ska",
+      "info": "Ciclo de reggae 50003 Yard",
+      "gratis": false,
+      "aviso": ""
     }
   ],
   "quitar": [
@@ -883,6 +933,38 @@
     {
       "band": "No Konforme",
       "date": "2027-05-29"
+    },
+    {
+      "band": "Marky Ramone",
+      "date": "2026-12-18"
+    },
+    {
+      "band": "The Jury Experience",
+      "date": "2027-01-10"
+    },
+    {
+      "band": "benéfico para la recuperación del patrimonio aragonés",
+      "date": "2026-12-17"
+    },
+    {
+      "band": "16º Festival Pequepop con The Cucumbers Kids",
+      "date": "2026-12-22"
+    },
+    {
+      "band": "16º Pequepop: The Cucumbers Kids",
+      "date": "2026-12-21"
+    },
+    {
+      "band": "16º Festival Pequepop",
+      "date": "2026-12-22"
+    },
+    {
+      "band": "Lizzie & The Banshees",
+      "date": "2026-12-12"
+    },
+    {
+      "band": "Lizzy and The Banshees",
+      "date": "2026-12-12"
     }
   ]
 }
