@@ -184,7 +184,7 @@ function shortVenue(v){v=cleanVenue(v);var c=v.split(/\s[-–—]\s|\s*[\(\[\{,;
 function agVenue(v){
   if(/^\s*(sala de m[uú]sica\.\s*)?sala zeta\s*$/i.test(v||''))return'Sala Z';
   v=String(v||'').replace(/\s+/g,' ').trim();if(!v)return'Por confirmar';
-  var map=[[/rock ?(&|and|n'?) ?blues/i,'Sala Rock & Blues'],[/lata de bombillas y oasis/i,'Sala Oasis'],[/lata de bombillas/i,'Sala La Lata de Bombillas'],[/oasis/i,'Sala Oasis'],[/casa del loco/i,'La Casa del Loco'],[/ley seca|dry law/i,'La Ley Seca'],[/\broze\b/i,'Sala Roze'],[/creedence/i,'Sala Creedence'],[/utop[ií]a/i,'Sala Utopía'],[/estadio.*ibercaja|ibercaja estadio/i,'Estadio Ibercaja'],[/caixa ?forum/i,'CaixaForum'],[/t[uú]nel/i,'El Túnel'],[/^ver descripci[oó]n$/i,'Por confirmar'],[/^auditorio de\.?$/i,'Auditorio de Zaragoza'],[/veintiuno/i,'Sala El Veintiuno'],[/esquinas/i,'Teatro de las Esquinas'],[/[eéë]pila/i,'Sala Multiusos de Épila'],[/multiuso/i,'Sala Multiusos'],[/moliner\s*7/i,'Moliner7 Terraza (Parque Castillo Palomar)'],[/mozart/i,'Sala Mozart'],[/galve/i,'Sala Luis Galve'],[/refugio del cr[aá]pula/i,'El Refugio del Crápula'],[/belushi/i,'Belushi'],[/^teatro principal/i,'Teatro Principal'],[/princesa leonor|^auditorio(\s+de\s+zaragoza)?\s*(\(.*\))?\s*$/i,'Auditorio de Zaragoza'],[/l[oó]pez/i,'Sala López'],[/kike mur/i,'CSO Kike Mur'],[/arrebato/i,'AVV Arrebato'],[/sala z$/i,'Sala Z'],[/zity/i,'Espacio Zity'],[/pabell[oó]n pr[ií]ncipe felipe/i,'Pabellón Príncipe Felipe']];
+  var map=[[/rock ?(&|and|n'?) ?blues/i,'Sala Rock & Blues'],[/lata de bombillas y oasis/i,'Sala Oasis'],[/lata de bombillas/i,'Sala La Lata de Bombillas'],[/oasis/i,'Sala Oasis'],[/casa del loco/i,'La Casa del Loco'],[/ley seca|dry law/i,'La Ley Seca'],[/\broze\b/i,'Sala Roze'],[/creedence/i,'Sala Creedence'],[/utop[ií]a/i,'Sala Utopía'],[/estadio.*ibercaja|ibercaja estadio/i,'Estadio Ibercaja'],[/caixa ?forum/i,'CaixaForum'],[/t[uú]nel/i,'El Túnel'],[/^ver descripci[oó]n$/i,'Por confirmar'],[/^auditorio de\.?$/i,'Auditorio de Zaragoza'],[/ve[i]?ntiuno/i,'Sala El Veintiuno'],[/esquinas/i,'Teatro de las Esquinas'],[/[eéë]pila/i,'Sala Multiusos de Épila'],[/multiuso/i,'Sala Multiusos'],[/moliner\s*7/i,'Moliner7 Terraza (Parque Castillo Palomar)'],[/mozart/i,'Sala Mozart'],[/galve/i,'Sala Luis Galve'],[/refugio del cr[aá]pula/i,'El Refugio del Crápula'],[/belushi/i,'Belushi'],[/^teatro principal/i,'Teatro Principal'],[/princesa leonor|^auditorio(\s+de\s+zaragoza)?\s*(\(.*\))?\s*$/i,'Auditorio de Zaragoza'],[/l[oó]pez/i,'Sala López'],[/kike mur/i,'CSO Kike Mur'],[/arrebato/i,'AVV Arrebato'],[/sala z$/i,'Sala Z'],[/zity/i,'Espacio Zity'],[/pabell[oó]n pr[ií]ncipe felipe/i,'Pabellón Príncipe Felipe']];
   for(var i=0;i<map.length;i++)if(map[i][0].test(v))return map[i][1];
   return cleanVenue(v)}
 var GSTY=[[/hardcore|hxc/i,'Hardcore'],[/post.?punk/i,'Post-punk'],[/punk|oi!|street/i,'Punk'],[/thrash|death|black metal|doom|sludge|metal|heavy|hard rock|speed/i,'Heavy / Metal'],[/stoner|psych|garage|grunge/i,'Stoner / Garage / Psych'],[/reggae|\bdub\b|\bska\b/i,'Reggae / Ska'],[/blues/i,'Blues'],[/rock/i,'Rock'],[/indie|pop|folk|electr|rap|hip.?hop|flamenco|jazz|cl[aá]sic|latino|rumba/i,'Otros estilos']];
@@ -515,6 +515,22 @@ function parseLata(html){
     out.push({date:iso(y,m,d),time:time,band:names[0],support:names.slice(1).join(', '),genre:'',venue:'Sala La Lata de Bombillas',city:'Zaragoza',url:u,free:0,info:info})});
   return out}
 
+/* ---------- Mutick: páginas por ciudad (/l/zaragoza, /l/huesca, /l/teruel). Los cancelados desaparecen del listado ---------- */
+var MESN={enero:1,febrero:2,marzo:3,abril:4,mayo:5,junio:6,julio:7,agosto:8,septiembre:9,setiembre:9,octubre:10,noviembre:11,diciembre:12};
+function parseMutick(html){
+  var doc=new DOMParser().parseFromString(String(html),'text/html'),out=[];
+  [].slice.call(doc.querySelectorAll('.evento-grid-info')).forEach(function(x){
+    var q=function(c){var e=x.querySelector(c);return e?e.textContent.replace(/\s+/g,' ').trim():''};
+    var f=q('.evento-grid-info-fecha').match(/(\d{1,2})\s+de\s+([a-záéíóú]+)\s*\(?(20\d\d)/i);if(!f)return;
+    var m=MESN[f[2].toLowerCase()];if(!m)return;
+    var t=q('.evento-grid-info-titulo');if(!t||PM_SKIP.test(t)||ENTER_NO.test(t))return;
+    var city=q('.evento-grid-info-ciudad')||'Zaragoza',a=x.querySelector('a[href]');
+    var band=t.replace(/^concierto\s+(de\s+)?/i,'').split(/\s+en\s+(zaragoza|huesca|teruel|sabi[ñn][aá]nigo|jaca|barbastro|monz[oó]n|alca[ñn]iz)\b|\s+[-–|]\s+|\s*\(/i)[0].trim();
+    var trib=t.match(/tributo a ([^-–|(]+)/i);
+    if(band===band.toUpperCase()&&band.length>3)band=band.toLowerCase().replace(/(^|\s)\S/g,function(c){return c.toUpperCase()});
+    out.push({date:iso(+f[3],m,+f[1]),time:'',band:band,support:'',genre:trib?'Tributo':'',venue:agVenue(q('.evento-grid-info-lugar')),city:city,url:a?a.href.replace(/^https?:\/\/[^/]*/,'https://mutick.com'):'https://mutick.com/l/zaragoza',free:0})});
+  return out}
+
 /* ---------- Enterticket: su buscador interno (JSON). Se busca "Zaragoza", "Huesca", "Teruel" y los códigos postales de Zaragoza ---------- */
 function enterUrls(){var q=['Zaragoza'];if(RECOLECTOR){q.push('Huesca','Teruel');for(var i=1;i<=22;i++)q.push('500'+pad(i))}
   var a=[];q.forEach(function(x){a.push('https://www.enterticket.es/api/events?text='+x+'&country=es');if(RECOLECTOR&&x.length<9)a.push('https://www.enterticket.es/api/events?text='+x+'&country=es&page=2')});return a}
@@ -693,6 +709,7 @@ function loadLive(){
     ['Union25',settle(pages(2,function(p){return U25+(p>1?'&page='+p:'')}),parseU25,getDirect)],
     ['Taquilla · La Lata',settle(['https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas'],parseLata,getLatin)],
     ['Enterticket',settle(enterUrls(),parseEnter)],
+    ['Mutick',settle(['https://mutick.com/l/zaragoza','https://mutick.com/l/huesca','https://mutick.com/l/teruel'],parseMutick)],
     ['Conciertos.club · Huesca',settle(['https://conciertos.club/huesca/locales/el-veintiuno'],function(h){return parseCClub(h,'El Veintiuno','huesca')})],
     ['Conciertos.club',Promise.all(Object.keys(CCLUB).map(function(s){return settle(['https://conciertos.club/zaragoza/locales/'+s],function(h){return parseCClub(h,CCLUB[s])})})).then(function(rs){var rows=[];rs.forEach(function(r){rows=rows.concat(r.rows)});return{rows:rows,ok:rs.some(function(r){return r.ok})}})]].concat(
     TICKETS.map(function(t){return[t[0],settle([t[1]],function(h){return parseTickets(h,t[0],t[2])})]}));
