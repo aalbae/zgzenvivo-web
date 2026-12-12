@@ -714,14 +714,22 @@ function loadLive(){
     ['Conciertos.club',Promise.all(Object.keys(CCLUB).map(function(s){return settle(['https://conciertos.club/zaragoza/locales/'+s],function(h){return parseCClub(h,CCLUB[s])})})).then(function(rs){var rows=[];rs.forEach(function(r){rows=rows.concat(r.rows)});return{rows:rows,ok:rs.some(function(r){return r.ok})}})]].concat(
     TICKETS.map(function(t){return[t[0],settle([t[1]],function(h){return parseTickets(h,t[0],t[2])})]}));
   return Promise.all(jobs.map(function(j){return j[1]})).then(function(res){
-    var seen={},all=[],st=[],seenA={};AR=[];
+    var seen={},all=[],st=[],seenA={},ver={};AR=[];VAR=[];FU={};
     res.forEach(function(r,i){var n=0;r.rows.forEach(function(g){
       if(isFree(g.band))g.free=1;var hn=String(g.band||'').match(/\b(\d{1,2})[:.](\d{2})\s*h?\b/);if(!g.time&&hn&&+hn[1]<24)g.time=pad(hn[1])+':'+hn[2];g.band=cleanBand(g.band);if(!g.date||!g.band||g.date<td)return;
       var fueraA=/veintiuno|corleone|genius|belchite|\bteruel\b|\bhuesca\b/i.test(g.venue||'');if(fueraA&&/^\s*(zaragoza|huesca)\s*$/i.test(g.city||''))g.city=/teruel/i.test(g.venue)?'Teruel':/belchite/i.test(g.venue)?'Belchite':/corleone/i.test(g.venue)?'Sabiñánigo':'Huesca';
       if(fueraA||!/^\s*zaragoza\s*$/i.test(g.city||'')){var ka=g.date+'|'+bkey(g.band)+'|'+(g.city||'');if(!seenA[ka]){seenA[ka]=1;AR.push({date:g.date,time:g.time||'',band:g.band,support:g.support||'',venue:g.venue||'',city:g.city||'',genre:g.genre||'',url:g.url||'',fuente:jobs[i][0]})}return}
-      var k=g.date+'|'+bkey(g.band);if(seen[k]){fillGig(seen[k],g);return}seen[k]=g;
+      var k=g.date+'|'+bkey(g.band);(ver[k]=ver[k]||{date:g.date,band:g.band,v:[]}).v.push({f:jobs[i][0],time:g.time||'',venue:g.venue||'',url:g.url||''});  /* todas las versiones, para avisar si las fuentes no coinciden */
+      if(seen[k]){fillGig(seen[k],g);return}seen[k]=g;
       g.estilo=gigStyle(g);all.push(g);n++});
       st.push({n:jobs[i][0],ok:r.ok,c:n})});
+    /* VAR: conciertos que traen dos o más fuentes distintas (para dudas.mjs). FU: lo que aporta cada fuente (total y "solo ella lo tiene") */
+    var mk={},mkd={};(MAN||[]).forEach(function(m){if(m&&m.date&&m.band){mk[m.date+'|'+bkey(m.band)]=1;(mkd[m.date]=mkd[m.date]||[]).push(bkey(m.band))}});
+    var esMan=function(k){if(mk[k])return 1;var p=k.split('|'),b=p[1]||'';return (mkd[p[0]]||[]).some(function(m){return m.length>=4&&b.length>=4&&(m.indexOf(b)===0||b.indexOf(m)===0)})?1:0};  /* los puestos a mano también, aunque los traiga una sola fuente: para ver si han cambiado */
+    Object.keys(ver).forEach(function(k){var x=ver[k],fs={};x.v.forEach(function(v){fs[v.f]=1});var n=Object.keys(fs);
+      n.forEach(function(f){var u=FU[f]=FU[f]||{total:0,solo:0};u.total++;if(n.length===1)u.solo++});
+      var em=esMan(k);if(em)x.man=1;
+      if(n.length>1||em)VAR.push(x)});
     return{rows:all,st:st}})}
 
 
@@ -1220,7 +1228,7 @@ function estVer(cards){
   if(!window.IntersectionObserver){estFit(cards);return}
   if(!EST_IO)EST_IO=new IntersectionObserver(function(es){var v=es.filter(function(e){return e.isIntersecting}).map(function(e){EST_IO.unobserve(e.target);return e.target});if(v.length)estFit(v)},{rootMargin:'800px 0px'});
   cards.forEach(function(c){EST_IO.observe(c)})}
-var AG=[],RS=[],STA=[],STR=[],SAVED=[],hora0='',AR=[];  /* AR: conciertos de fuera de Zaragoza (Aragón), solo para el robot, no salen en la web */
+var AG=[],RS=[],STA=[],STR=[],SAVED=[],hora0='',AR=[],VAR=[],FU={};  /* AR: conciertos de fuera de Zaragoza (Aragón), solo para el robot, no salen en la web */
 /* el mismo concierto puede venir de varias agendas: si una no trae la hora (o teloneros, estilo o enlace) se coge de otra */
 /* enlaces que llevan a la portada de una agenda y no a la ficha del concierto */
 function urlGen(u){return !u||/^https?:\/\/[^\/]+\/?$/.test(u)||/zaragozaheavy\.es\/agenda\/?$|planomato\.com\/es\/zaragoza\/conciertos\/?$|convoca\.la\/?$/.test(u)}
@@ -1338,7 +1346,7 @@ function snapFlow(){
 /* el robot avisa de que ha terminado cuando ya no quedan estilos por buscar (máximo 10 minutos) */
 function recFin(){var t0=Date.now();(function esperar(){
   if((ESTQ.length||ESTRUN)&&Date.now()-t0<15*60e3)return setTimeout(esperar,2000);
-  window.ZGZ_DATOS=JSON.parse(JSON.stringify({t:new Date().toISOString(),AG:AG,RS:RS,STA:STA,STR:STR,ESTC:ESTC,WEB:WEBST,AR:AR}))})()}
+  window.ZGZ_DATOS=JSON.parse(JSON.stringify({t:new Date().toISOString(),AG:AG,RS:RS,STA:STA,STR:STR,ESTC:ESTC,WEB:WEBST,AR:AR,VAR:VAR,FU:FU}))})()}
 function load(){
   if(busy)return;busy=true;
   (ADMIN||RECOLECTOR?Promise.reject():snapFlow()).catch(function(){SNAP=null;return loadDirecto()}).then(function(){busy=false},function(){busy=false})}
