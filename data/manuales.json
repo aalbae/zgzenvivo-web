@@ -744,6 +744,18 @@
       "info": "Recital de piano: tres sonatas de Beethoven · Ciclo de Grandes Solistas Pilar Bayona",
       "gratis": false,
       "aviso": ""
+    },
+    {
+      "date": "2026-12-17",
+      "band": "Los Sara Fontán",
+      "support": "Mejor Sordo",
+      "venue": "AVV Arrebato",
+      "time": "20:00",
+      "url": "https://www.instagram.com/los_sara_fontan/",
+      "estilo": "Experimental + Post-rock",
+      "info": "Violín y batería experimental (Sara Fontán y Edi Pou)",
+      "gratis": false,
+      "aviso": ""
     }
   ],
   "quitar": [
