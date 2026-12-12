@@ -708,6 +708,30 @@
       "info": "Ciclo de reggae 50003 Yard",
       "gratis": false,
       "aviso": ""
+    },
+    {
+      "date": "2027-02-03",
+      "band": "Marina Domínguez",
+      "support": "",
+      "venue": "Sala La Lata de Bombillas",
+      "time": "21:00",
+      "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
+      "estilo": "Pop + Cantautor",
+      "info": "Dos fechas: 3 y 4 de febrero",
+      "gratis": false,
+      "aviso": ""
+    },
+    {
+      "date": "2027-02-04",
+      "band": "Marina Domínguez",
+      "support": "",
+      "venue": "Sala La Lata de Bombillas",
+      "time": "21:00",
+      "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
+      "estilo": "Pop + Cantautor",
+      "info": "Entradas agotadas · Dos fechas: 3 y 4 de febrero",
+      "gratis": false,
+      "aviso": ""
     }
   ],
   "quitar": [
