@@ -732,6 +732,18 @@
       "info": "Entradas agotadas · Dos fechas: 3 y 4 de febrero",
       "gratis": false,
       "aviso": ""
+    },
+    {
+      "date": "2026-12-13",
+      "band": "Brenno Ambrosini",
+      "support": "",
+      "venue": "Sala Mozart",
+      "time": "19:30",
+      "url": "https://zaragozala.com/events/auditorio-de-zaragoza-brenno-ambrosini/",
+      "estilo": "Clásica",
+      "info": "Recital de piano: tres sonatas de Beethoven · Ciclo de Grandes Solistas Pilar Bayona",
+      "gratis": false,
+      "aviso": ""
     }
   ],
   "quitar": [
@@ -750,14 +762,6 @@
     {
       "band": "Marcos Mas y Juako Malavirgen",
       "date": "2026-12-12"
-    },
-    {
-      "band": "Tubancicos",
-      "date": "2026-12-14"
-    },
-    {
-      "band": "D'Aragón. Jotas",
-      "date": "2026-12-16"
     },
     {
       "band": "Ramiro Vergaz. White Bottom",
