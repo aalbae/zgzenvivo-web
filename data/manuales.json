@@ -1,56 +1,6 @@
 {
   "conciertos": [
     {
-      "date": "2026-12-11",
-      "band": "La huella sonora de los cazadores recolectores",
-      "support": "",
-      "venue": "La Azucarera",
-      "time": "17:00",
-      "url": "https://zaragoza.es/sede/servicio/cultura/evento/316668",
-      "estilo": "Experimental",
-      "info": "Taller de música prehistórica para jóvenes de 14 a 30 años · Gratis, con inscripción",
-      "gratis": true
-    },
-    {
-      "date": "2026-12-11",
-      "band": "MoliSSesion en eléctrico con Franki",
-      "support": "",
-      "venue": "Moliner 7",
-      "time": "20:00",
-      "url": "https://www.instagram.com/elfantasma.zgz/",
-      "estilo": "Rock + Tributo"
-    },
-    {
-      "date": "2026-12-11",
-      "band": "FATAL",
-      "support": "",
-      "venue": "AVV Arrebato",
-      "time": "20:00",
-      "url": "https://www.instagram.com/avvarrebato/",
-      "estilo": "Rock + Punk"
-    },
-    {
-      "date": "2026-12-11",
-      "band": "FUET!",
-      "support": "",
-      "venue": "Sala Roze",
-      "time": "21:00",
-      "url": "",
-      "estilo": "Hardcore",
-      "aviso": "Aplazado · nueva fecha: 24 de abril en La Casa del Loco",
-      "info": ""
-    },
-    {
-      "date": "2026-12-12",
-      "band": "Semohé",
-      "support": "",
-      "venue": "Moliner 7",
-      "time": "20:00",
-      "url": "https://www.instagram.com/elfantasma.zgz/",
-      "estilo": "Cantautor + Pop",
-      "info": "Presenta su disco «El último Pingüino» con banda"
-    },
-    {
       "date": "2026-12-13",
       "band": "Vermut Molinero con Amor Eléctrico",
       "support": "",
@@ -674,38 +624,14 @@
       "aviso": ""
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "band": "16º Pequepop",
       "support": "The Cucumbers Kids",
       "venue": "Centro Cívico Delicias",
       "time": "18:00",
-      "url": "https://www.aragonmusical.com/agenda/16o-pequepop-the-cucumbers-kids/",
+      "url": "https://vivezaragoza.es/hoy/evento/16-festival-pequepop",
       "estilo": "Infantil + Rock",
       "info": "Para peques de 3 a 12 años y familias",
-      "gratis": false,
-      "aviso": ""
-    },
-    {
-      "date": "2026-12-12",
-      "band": "Klack",
-      "support": "",
-      "venue": "Sala Z",
-      "time": "22:00",
-      "url": "https://conciertos.club/zaragoza/conciertos/125905-klack-tributo-a-motorhead",
-      "estilo": "Tributo + Heavy / Metal",
-      "info": "Tributo a Motörhead",
-      "gratis": false,
-      "aviso": ""
-    },
-    {
-      "date": "2026-12-12",
-      "band": "Sotabosc",
-      "support": "",
-      "venue": "Centro Cívico La Almozara",
-      "time": "16:00",
-      "url": "https://www.aragonmusical.com/agenda/sotabosc/",
-      "estilo": "Reggae / Ska",
-      "info": "Ciclo de reggae 50003 Yard",
       "gratis": false,
       "aviso": ""
     },
@@ -764,18 +690,6 @@
       "date": "2027-01-15"
     },
     {
-      "band": "Letrarradio. Grabación en directo del pódcast literario",
-      "date": "2026-12-10"
-    },
-    {
-      "band": "Baile en el laín",
-      "date": "2026-12-10"
-    },
-    {
-      "band": "Marcos Mas y Juako Malavirgen",
-      "date": "2026-12-12"
-    },
-    {
       "band": "Ramiro Vergaz. White Bottom",
       "date": "2026-12-26"
     },
@@ -821,15 +735,7 @@
     },
     {
       "band": "MoliSSesion",
-      "date": "2026-12-11"
-    },
-    {
-      "band": "MoliSSesion",
       "date": "2026-12-18"
-    },
-    {
-      "band": "El último Pingüino",
-      "date": "2026-12-12"
     },
     {
       "band": "Amor Eléctrico",
@@ -844,20 +750,12 @@
       "date": "2026-12-27"
     },
     {
-      "band": "Ensayo Banda Las Canteras",
-      "date": "2026-12-08"
-    },
-    {
       "band": "Tributo a Los Rodríguez, Jarabe de Palo y Maná",
       "date": "2027-01-16"
     },
     {
       "band": "Tributo a Radio Futura + El Último de la Fila + Héroes del Silencio",
       "date": "2027-05-29"
-    },
-    {
-      "band": "Klack. Tributo a Motorhead",
-      "date": "2026-12-12"
     },
     {
       "band": "Edu Mecanismo",
@@ -868,16 +766,8 @@
       "date": "2026-12-20"
     },
     {
-      "band": "50003 YARD. Ciclo de reggae en la Almozara",
-      "date": "2026-12-12"
-    },
-    {
       "band": "Entrevú se",
       "date": "2027-03-06"
-    },
-    {
-      "band": "Lizzie and the Banshees 'Tributo Siouxsie and the Banshees'",
-      "date": "2026-12-12"
     },
     {
       "band": "Anda que te anda, la andada de los miércoles de Os Andarines"
@@ -919,14 +809,6 @@
       "date": "2026-12-19"
     },
     {
-      "band": "El Refugio del Crápula",
-      "date": "2026-12-11"
-    },
-    {
-      "band": "El último Pingüino",
-      "date": "2026-12-12"
-    },
-    {
       "band": "Dani Mateo",
       "date": "2027-01-16"
     },
@@ -963,10 +845,6 @@
       "date": "2026-12-17"
     },
     {
-      "band": "Pothamus",
-      "date": "2026-12-16"
-    },
-    {
       "band": "Papá Noel y Elfa Noel. Itinerante. Casetas",
       "date": "2026-12-16"
     },
@@ -987,24 +865,8 @@
       "date": "2026-12-17"
     },
     {
-      "band": "16º Festival Pequepop con The Cucumbers Kids",
-      "date": "2026-12-22"
-    },
-    {
       "band": "16º Pequepop: The Cucumbers Kids",
       "date": "2026-12-21"
-    },
-    {
-      "band": "16º Festival Pequepop",
-      "date": "2026-12-22"
-    },
-    {
-      "band": "Lizzie & The Banshees",
-      "date": "2026-12-12"
-    },
-    {
-      "band": "Lizzy and The Banshees",
-      "date": "2026-12-12"
     },
     {
       "band": "Molan Los 90 Festival Zaragoza",
@@ -1021,6 +883,30 @@
     {
       "band": "Jarfaiter",
       "date": "2027-10-03"
+    },
+    {
+      "band": "16º Pequepop: The Cucumbers Kids",
+      "date": "2026-12-20"
+    },
+    {
+      "band": "16º Festival Pequepop",
+      "date": "2026-12-21"
+    },
+    {
+      "band": "16º Festival Pequepop con The Cucumbers Kids",
+      "date": "2026-12-21"
+    },
+    {
+      "band": "16º Pequepop: The Cucumbers Kids",
+      "date": "2026-12-22"
+    },
+    {
+      "band": "16º Festival Pequepop",
+      "date": "2026-12-22"
+    },
+    {
+      "band": "16º Festival Pequepop con The Cucumbers Kids",
+      "date": "2026-12-22"
     }
   ]
 }
