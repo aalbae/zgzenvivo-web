@@ -111,3 +111,10 @@ h3.tachado{text-decoration:line-through;text-decoration-color:#e8402f;text-decor
 .atajos a:hover,.atajos a:focus-visible{background:var(--ink);color:var(--bg)}
 .pienav{max-width:1100px;margin:0 auto;padding:0 20px;display:block;font-size:13px;line-height:1.7;color:var(--mut)}
 .pienav p{margin:0 0 6px}.pienav a{color:inherit}
+/* Ordenador: la tarjeta bajo el ratón se endereza, crece un poco y se levanta */
+@media (hover:hover) and (pointer:fine){
+.flyer{transition:transform .18s ease,box-shadow .18s ease}
+.flyer:hover,.flyer:focus-within{transform:rotate(0) translate(-3px,-3px) scale(1.03);box-shadow:9px 9px 0 var(--vio);z-index:2}
+.flyer:nth-child(even):hover,.flyer:nth-child(even):focus-within{box-shadow:9px 9px 0 var(--red)}
+}
+@media (prefers-reduced-motion:reduce){.flyer{transition:none}}
