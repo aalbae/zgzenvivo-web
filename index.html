@@ -1277,7 +1277,7 @@ var AG=[],RS=[],STA=[],STR=[],SAVED=[],hora0='',AR=[],VAR=[],FU={};  /* AR: conc
 /* el mismo concierto puede venir de varias agendas: si una no trae la hora (o teloneros, estilo o enlace) se coge de otra */
 /* enlaces que llevan a la portada de una agenda y no a la ficha del concierto */
 function urlGen(u){return !u||/^https?:\/\/[^\/]+\/?$/.test(u)||/zaragozaheavy\.es\/agenda\/?$|planomato\.com\/es\/zaragoza\/conciertos\/?$|convoca\.la\/?$/.test(u)}
-function fillGig(a,b,soloHora){if(!a||!b||a===b)return;if(!a.time&&b.time)a.time=b.time;if(!a.tix&&b.tix)a.tix=b.tix;if(!a.free&&b.free)a.free=1;if(soloHora)return;if(!a.support&&b.support)a.support=b.support;if(!a.genre&&b.genre)a.genre=b.genre;if((urlGen(a.url)||a.news)&&b.url&&!urlGen(b.url)&&!b.news){a.url=b.url;a.news=0}}
+function fillGig(a,b,soloHora){if(!a||!b||a===b)return;if(!a.time&&b.time)a.time=b.time;if(!a.tix&&b.tix)a.tix=b.tix;if(!a.free&&b.free&&!a.man)a.free=1;  /* lo puesto a mano manda: si no lo marcamos gratis, no se vuelve gratis por otra agenda */if(soloHora)return;if(!a.support&&b.support)a.support=b.support;if(!a.genre&&b.genre)a.genre=b.genre;if((urlGen(a.url)||a.news)&&b.url&&!urlGen(b.url)&&!b.news){a.url=b.url;a.news=0}}
 function merge(){var seen={},all=[];manAll().concat(AG,RS).forEach(function(g){var k=g.date+'|'+bkey(g.band);if(g.man&&seen[k]&&seen[k].man&&g.time&&seen[k].time&&g.time!==seen[k].time)k+='|'+g.time;  /* dos pases puestos a mano: dos fichas */
   if(seen[k]){fillGig(seen[k],g);return}seen[k]=g;all.push(g)});
   SAVED.forEach(function(g){fillGig(seen[g.date+'|'+bkey(g.band)],g,1)});  /* y si ninguna agenda en directo la trae, la de la copia guardada */
