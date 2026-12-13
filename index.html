@@ -43,7 +43,7 @@
 </dialog>
 <main>
   <search class="tools">
-    <input id="q" type="search" placeholder="Buscar fecha, grupo o sala (ej. 26 dic)" aria-label="Buscar">
+    <input id="q" type="search" placeholder="Fecha, grupo o sala (26 dic)" aria-label="Buscar">
     <select id="sala" aria-label="Sala"><option value="">Todas las salas</option></select>
     <select id="estilo" aria-label="Estilo"><option value="">Estilo musical</option></select>
   </search>
@@ -509,7 +509,7 @@ function parseLata(html){
     var d=+q('.mkp-ticket-date-monthday'),m=MESL[q('.mkp-ticket-date-month').toLowerCase().slice(0,3)],y=+q('.mkp-ticket-date-year'),t=q('h2');
     if(!d||!m||!y||!t)return;
     var hm=t.match(/\b([01]?\d|2[0-3])\s*h\b/i),time=hm?pad(hm[1])+':00':'';
-    var info=/agotad/i.test(a.textContent)?'Entradas agotadas':'';
+    var info='';  /* nunca 'agotadas': nosotros ofrecemos el concierto */
     t=t.replace(/\.?\s*(primer|segundo|tercer)\s+pase\.?(\s*\d{1,2}\s*h\.?)?/i,'').replace(/\.?\s*inverfest( zaragoza)?\.?\s*$/i,'').replace(/^zaragozafelizfeliz presenta\s+/i,'').replace(/\s+a favor de .*$/i,'').replace(/[.\s]+$/,'').trim();
     var names=t.split(/\s+\+\s+/).map(function(x){return x.trim()}).filter(Boolean);
     var lk=a.querySelector('a[href]'),u=lk?new URL(lk.getAttribute('href'),'https://entradas.lalatadebombillas.es/').href:'https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas';

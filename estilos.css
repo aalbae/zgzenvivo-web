@@ -94,3 +94,4 @@ form{display:grid;gap:10px}label{display:grid;gap:3px;font-size:14px;font-weight
 /* Conciertos aplazados o cancelados (campo "aviso" en manuales.json) */
 .aviso{margin:6px 0 2px;display:inline-block;background:#e8402f;color:#fff;font-weight:700;font-size:.8em;letter-spacing:.03em;padding:3px 8px;border-radius:6px;text-transform:uppercase}
 h3.tachado{text-decoration:line-through;text-decoration-color:#e8402f;text-decoration-thickness:3px;opacity:.7}
+.tools #q{flex:1 1 100%;width:100%;font-size:16px;padding:11px 10px}.tools select{flex:1 1 0}  /* buscador a todo lo ancho, salas y estilos debajo */
