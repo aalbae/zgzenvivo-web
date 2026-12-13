@@ -108,7 +108,7 @@ h3.tachado{text-decoration:line-through;text-decoration-color:#e8402f;text-decor
 
 .atajos{max-width:none;margin:-4px 0 14px;padding:0;display:flex;gap:6px;flex-wrap:wrap}
 .atajos a{font:600 13px "IBM Plex Sans",sans-serif;border:2px solid var(--ink);color:var(--ink);padding:5px 10px;border-radius:2px;text-decoration:none}
-.atajos a:hover,.atajos a:focus-visible{background:var(--ink);color:var(--bg)}
+.atajos a{transition:background .15s,color .15s,border-color .15s}.atajos a:hover,.atajos a:focus-visible{background:var(--ink);color:var(--bg);border-color:var(--vio)}
 .pienav{max-width:1100px;margin:0 auto;padding:0 20px;display:block;font-size:13px;line-height:1.7;color:var(--mut)}
 .pienav p{margin:0 0 6px}.pienav a{color:inherit}
 /* Ordenador: la tarjeta bajo el ratón se endereza, crece un poco y se levanta */
@@ -119,3 +119,5 @@ h3.tachado{text-decoration:line-through;text-decoration-color:#e8402f;text-decor
 }
 @media (prefers-reduced-motion:reduce){.flyer{transition:none}}
 .pre-mas{grid-column:1/-1;margin:4px 0 0}
+@media(max-width:700px){.atajos .solo-pc{display:none}}
+@media(min-width:701px){.atajos{margin:0 0 26px}}
