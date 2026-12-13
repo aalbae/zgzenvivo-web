@@ -151,7 +151,7 @@
       "time": "22:00",
       "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
       "estilo": "",
-      "info": "Segundo pase · Entradas agotadas"
+      "info": "Segundo pase"
     },
     {
       "date": "2026-12-26",
@@ -404,7 +404,7 @@
       "time": "20:00",
       "url": "",
       "estilo": "Punk + Rock",
-      "info": "Gira Vibra Mahou · Entradas agotadas"
+      "info": "Gira Vibra Mahou"
     },
     {
       "date": "2027-03-20",
@@ -655,7 +655,7 @@
       "time": "21:00",
       "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
       "estilo": "Pop + Cantautor",
-      "info": "Entradas agotadas · Dos fechas: 3 y 4 de febrero",
+      "info": "Dos fechas: 3 y 4 de febrero",
       "gratis": false,
       "aviso": ""
     },
@@ -907,6 +907,10 @@
     {
       "band": "16º Festival Pequepop con The Cucumbers Kids",
       "date": "2026-12-22"
+    },
+    {
+      "band": "Sara Montero",
+      "date": "2026-12-20"
     }
   ]
 }
