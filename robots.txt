@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://zgzenvivo.es/sitemap.xml
+Sitemap: https://zgzenvivo.es/sitemap-paginas.xml
