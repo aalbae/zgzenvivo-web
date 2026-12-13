@@ -37,13 +37,13 @@
 <nav><button class="btn" id="theme" type="button" aria-label="Cambiar tema"></button><button class="btn" id="infob" type="button" aria-haspopup="dialog">Info de la web</button></nav>
 <dialog id="infod" aria-labelledby="infot">
   <h2 id="infot" style="font:400 28px Anton,Impact,sans-serif;text-transform:uppercase;margin:0 0 10px">Info de la web</h2>
-  <p style="margin:0 0 12px">Esta página es un trabajo educativo sin ánimo de lucro. Su único objetivo es publicar la agenda más completa de los conciertos de Zaragoza con el fin de promover la cultura musical. Siempre con los principios de respeto, igualdad y solidaridad.</p>
-<p style="margin:0 0 16px;font:400 24px Anton,Impact,sans-serif;text-transform:uppercase">¡Disfruta!</p>
+  <p style="margin:0 0 12px">Esta página nace como un trabajo educativo sin ánimo de lucro, con el fin de publicar la agenda más completa de los conciertos de Zaragoza y promover la cultura musical. Siempre con los principios de respeto, igualdad y solidaridad.</p>
+<p style="margin:0 0 16px;font:400 24px Anton,Impact,sans-serif;text-transform:uppercase">¡Disfruta! ✊</p>
   <footer style="display:flex;align-items:center;gap:12px"><button class="btn main" type="button" id="infox" style="flex:0 0 auto">Cerrar</button><small style="font-size:10.5px;line-height:1.35;color:var(--mut)">© 2026 ZGZ en vivo por Anhell · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="license noopener noreferrer" style="color:inherit">Licencia CC BY-NC-ND 4.0</a>: compártela citando la fuente, sin uso comercial y sin modificarla.</small></footer>
 </dialog>
 <main>
   <search class="tools">
-    <input id="q" type="search" placeholder="Buscar grupo o sala" aria-label="Buscar">
+    <input id="q" type="search" placeholder="Buscar grupo, sala o fecha (26 dic)" aria-label="Buscar">
     <select id="sala" aria-label="Sala"><option value="">Todas las salas</option></select>
     <select id="estilo" aria-label="Estilo"><option value="">Estilo musical</option></select>
   </search>
@@ -717,7 +717,7 @@ function loadLive(){
     var seen={},all=[],st=[],seenA={},ver={};AR=[];VAR=[];FU={};
     res.forEach(function(r,i){var n=0;r.rows.forEach(function(g){
       if(isFree(g.band))g.free=1;var hn=String(g.band||'').match(/\b(\d{1,2})[:.](\d{2})\s*h?\b/);if(!g.time&&hn&&+hn[1]<24)g.time=pad(hn[1])+':'+hn[2];g.band=cleanBand(g.band);if(!g.date||!g.band||g.date<td)return;
-      var fueraA=/veintiuno|corleone|genius|belchite|\bteruel\b|\bhuesca\b/i.test(g.venue||'');if(fueraA&&/^\s*(zaragoza|huesca)\s*$/i.test(g.city||''))g.city=/teruel/i.test(g.venue)?'Teruel':/belchite/i.test(g.venue)?'Belchite':/corleone/i.test(g.venue)?'Sabiñánigo':'Huesca';
+      var fueraA=/veintiuno|corleone|genius|belchite|\bteruel\b|\bhuesca\b|benito moliner/i.test(g.venue||'');if(fueraA&&/^\s*(zaragoza|huesca)\s*$/i.test(g.city||''))g.city=/teruel/i.test(g.venue)?'Teruel':/belchite/i.test(g.venue)?'Belchite':/corleone/i.test(g.venue)?'Sabiñánigo':'Huesca';
       if(fueraA||!/^\s*zaragoza\s*$/i.test(g.city||'')){var ka=g.date+'|'+bkey(g.band)+'|'+(g.city||'');if(!seenA[ka]){seenA[ka]=1;AR.push({date:g.date,time:g.time||'',band:g.band,support:g.support||'',venue:g.venue||'',city:g.city||'',genre:g.genre||'',url:g.url||'',fuente:jobs[i][0]})}return}
       var k=g.date+'|'+bkey(g.band);var vx=(ver[k]=ver[k]||{date:g.date,band:g.band,v:[]}).v,vv={f:jobs[i][0],time:g.time||'',venue:g.venue||'',url:g.url||''};if(!vx.some(function(o){return o.f===vv.f&&o.time===vv.time&&o.venue===vv.venue}))vx.push(vv);  /* todas las versiones, para avisar si las fuentes no coinciden */
       if(seen[k]){fillGig(seen[k],g);return}seen[k]=g;
@@ -1204,9 +1204,24 @@ function buscaVale(q,texto){
     if(w.length<5)return m.w.some(function(x){return x.indexOf(w)===0});  /* palabras cortas (punk, rock, fito): sin adivinar */
     var max=w.length<=8?1:2;return m.w.some(function(x){return x.indexOf(w)===0||buscaDist(w,x,max)<=max||(w.length>=6&&x.length>w.length&&buscaDist(w,x.slice(0,w.length),max)<=max)})})}
 var BUSCA_NO=/^(el|la|los|las|lo|the|de|del|y|and|en|a)$/,BUSCA_ALIAS={seta:'sala s'};
+/* Buscar por fecha: "26 dic", "26 de diciembre", "26/12", "hoy", "mañana", "sábado", "diciembre"... Lo que sobra se busca como texto ("26 dic punk") */
+var BF_MES={ene:1,feb:2,mar:3,abr:4,may:5,jun:6,jul:7,ago:8,sep:9,set:9,oct:10,nov:11,dic:12};
+var BF_DIA={dom:0,lun:1,mar:2,mie:3,jue:4,vie:5,sab:6};
+function buscaFecha(q){
+  var t=' '+q.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ')+' ',hoy=ahora(),y0=hoy.getFullYear(),r=null,m;
+  var fecha=function(d,mes,y){if(!y){y=y0;var c=new Date(y,mes-1,d);if(ds(0)>c.getFullYear()+'-'+pad(c.getMonth()+1)+'-'+pad(c.getDate()))y++}else if(y<100)y+=2000;return y+'-'+pad(mes)+'-'+pad(d)};
+  if((m=t.match(/ (\d{1,2}) ?(?:de )?(ene|feb|mar|abr|may|jun|jul|ago|sep|set|oct|nov|dic)[a-z]*\.?(?: (?:de )?(20\d\d))? /))){var f=fecha(+m[1],BF_MES[m[2]],m[3]&&+m[3]);r=function(x){return x===f}}
+  else if((m=t.match(/ (\d{1,2})[\/\-.](\d{1,2})(?:[\/\-.](\d{2,4}))? /))&&+m[2]>=1&&+m[2]<=12){var f2=fecha(+m[1],+m[2],m[3]&&+m[3]);r=function(x){return x===f2}}
+  else if((m=t.match(/ (pasado manana|hoy|manana|esta noche) /))){var n=m[1]==='hoy'||m[1]==='esta noche'?0:m[1]==='manana'?1:2,f3=ds(n);r=function(x){return x===f3}}
+  else if((m=t.match(/ (?:el |este |proximo )?(lunes|martes|miercoles|jueves|viernes|sabado|domingo) /))){var wd=BF_DIA[m[1].slice(0,3)],k=(wd-hoy.getDay()+7)%7,f4=ds(k);r=function(x){return x===f4}}
+  else if((m=t.match(/^ (?:en )?(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)(?: (?:de )?(20\d\d))? $/))){var me=BF_MES[m[1].slice(0,3)],ya=m[2]?+m[2]:(me<hoy.getMonth()+1?y0+1:y0),pre=ya+'-'+pad(me);r=function(x){return x.slice(0,7)===pre}}
+  if(!r)return{q:q,ok:null};
+  var resto=t.replace(m[0],' ').trim();
+  return{q:resto,ok:r}}
+
 function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()}catch(e){}try{admHoraRender()}catch(e){}
-  var q=$('#q').value.toLowerCase(),sa=$('#sala').value,cu='next',td=ds(0),ah=ds(30),wd=ahora().getDay(),fi=ds(wd===0||wd>=5?0:5-wd),ff=ds(wd===0?0:7-wd);
-  pisaPrep();var l=gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!pisado(x)&&!noConcierto(x)&&!cancelado(x)&&(cu!=='next30'||x.date<=ah)&&(cu!=='finde'||(x.date>=fi&&x.date<=ff))&&(!sa||salaGrupo(x.venue)===sa)&&(!q||buscaVale(q,x.band+' '+x.support+' '+x.venue+' '+(estOf(x).e||'')))});
+  var BF=buscaFecha($('#q').value),q=BF.q.toLowerCase(),sa=$('#sala').value,cu='next',td=ds(0),ah=ds(30),wd=ahora().getDay(),fi=ds(wd===0||wd>=5?0:5-wd),ff=ds(wd===0?0:7-wd);
+  pisaPrep();var l=gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!pisado(x)&&!noConcierto(x)&&!cancelado(x)&&(cu!=='next30'||x.date<=ah)&&(cu!=='finde'||(x.date>=fi&&x.date<=ff))&&(!sa||salaGrupo(x.venue)===sa)&&(!BF.ok||BF.ok(x.date))&&(!q||buscaVale(q,x.band+' '+x.support+' '+x.venue+' '+(estOf(x).e||'')))});
   var eg=$('#estilo').value,cnt={};l.forEach(function(x){estGrp(x).forEach(function(g){cnt[g]=(cnt[g]||0)+1})});
   estSel(cnt,eg);if(eg)l=l.filter(function(x){return estGrp(x).indexOf(eg)>-1});
   var CARD=function(x,i){
