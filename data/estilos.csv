@@ -30,7 +30,7 @@ Ale De'Vo,Pop/Rock/Funk,
 Alejandro Astola,Flamenco/Mestizaje/Rumba,Flamenco/Mestizaje/Rumba
 Alejandro Sanz,Pop/Flamenco/Rumba/Rock,Pop/Flamenco/Rumba/Rock
 Alex Wall,,
-Alison Darwin,Indie/Rock/Alternativo,Indie/Rock/Grunge
+Alison Darwin,Punk/Indie,Indie/Rock/Grunge
 Alizia Maravillas.MikrÓpera,Clásica,Clásica
 Alma Animal,Rock/Alternativo,Rock/Alternativo
 Álvaro De Luna,Pop/Rock,Pop/Rock
@@ -39,7 +39,7 @@ Amanda a Faca,Rock/Folk/R&B,
 Amor Eléctrico,Hard rock/Funk/Pop,
 Amor Líquido,Pop/Punk/Indie,Pop/Punk/Rock/Indie
 Ana Carla Maza,Mestizaje/Latino/Jazz/Clásica,Mestizaje/Latino/Jazz/Clásica
-Anabel Lee,Pop punk/Indie/Rock,Pop punk
+Anabel Lee,Post-punk/Indie,Pop punk
 Andreu Domenech 4Tet,Jazz,
 Andy,Pop/Latino,Reggae
 Aniversario Lesbianapink,Alternativo/Indie/Rock/Punk,
@@ -54,7 +54,7 @@ Axolotes Mexicanos,Indie/Pop/Pop punk/Punk,Indie/Pop/Pop punk/Punk
 Balkan Paradise Orchestra,Balkan/Folk/Pop/Electrónica,Metal/Mestizaje
 Band of Friends. Tributo a Rory Gallagher,Tributo/Blues/Rock,Tributo/Blues/Rock/Folk
 Banda Sinfónica del Conservatorio Superior de Música de Aragón,Clásica,Clásica
-Barry B,Pop/Rock/Urbano/Punk/Indie,Pop/Rock/Urbano/Punk/Indie
+Barry B,Urbano/Pop,Pop/Rock/Urbano/Punk/Indie
 Bateristas De Zaragoza,Rock,Rock
 Beefhead,Rock/Alternativo/Post-punk/Punk,Rock/Alternativo/Post-punk/Punk
 BEGUT. Inverfest,Pop/Indie/Cantautor,
@@ -90,10 +90,10 @@ Carmen Linares,Flamenco,Flamenco
 Carmina Burana Amici Musicae,Clásica,
 CATHERINE RUSSELL,Jazz/Blues,Jazz/Blues
 cecilio g,Trap/Rap/Urbano,Rap/Trap
-Cercegada,Rock/Alternativo,
+Cercegada,Alternativo/Rock,
 Chavi García & Delicious Band,Cantautor,Cantautor
 "CHIAVETTE, una década de paisajes y recorridos sonoros",,
-Chicle,Grunge/Rock/Alternativo,Grunge/Rock
+Chicle,Indie/Pop,Grunge/Rock
 Christmas Blues. Malayer Band,Blues,Blues
 Ciclo Creadoras V. Abriendo Miradas. Música: Esther Vallejo,Folk/Cantautor/Latino,
 Cientocero (tributo a Supersubmarina),Tributo/Indie/Rock/Pop,Tributo/Indie/Rock/Pop
@@ -203,7 +203,7 @@ FUET!,Hardcore,Hardcore
 Funambulista,Pop/Rock,Pop/Indie/Folk/Rock
 "Funk Attack, R de Rumba y Pendejo",Funk/Rumba,Funk/Rumba
 Gara Durán,Pop/Alternativo/Folk/Country,Clásica/Indie/Pop
-Ginebras,Indie/Pop punk/Rock,Rock/Electrónica/Indie
+Ginebras,Indie/Pop,Rock/Electrónica/Indie
 Giulietta Y Federico Canzione Italiane Per Tutti,Pop,
 Giulio Mercati. Concierto de órgano,Clásica,
 "Gracias, Balsa",,
@@ -272,7 +272,7 @@ LA CORREDERA,Rumba/Mestizaje/Flamenco,Rumba/Mestizaje/Flamenco
 La Frontera,Rock/Country/Americana,Rock/Alternativo/Country/Americana
 La Fuga,Rock,Rock
 La Guirlande,Clásica,Clásica
-La Milagrosa,Pop/Post-punk/Indie,Pop/Punk/Post-punk
+La Milagrosa,Indie/Pop,Pop/Punk/Post-punk
 La Pegatina,Rumba/Ska,Rumba/Ska
 La Perra Blanco,Rockabilly/Rock & Roll/Blues,Rock & Roll
 La Séptima Farola,Rock,Rock
@@ -280,10 +280,10 @@ la WDR Funkhausorchester,Clásica,Funk
 Laaza,Pop/Alternativo/Electrónica/Jota,Flamenco
 LÁGRIMAS DE MERMELADA,Garage/Alternativo/Rock,Garage/Alternativo/Rock
 Las Chicas del Soul. Christmas,Soul,Soul
-Las Dianas,Indie/Pop punk/Garage,Indie/Pop punk/Rock
+Las Dianas,Indie/Pop,Indie/Pop punk/Rock
 Las Minas Tour,Flamenco,Flamenco
 LAS NOVIAS,Gótico/Rock,Gótico
-Las Petunias,Punk/Pop,Punk/Pop
+Las Petunias,Pop punk/Post-punk,Punk/Pop
 LAURA MUÑOZ,Pop/R&B,Pop/R&B
 Leif de Leeuw Band. Tributo a The Allman Brothers,Tributo/Blues/Rock/Country,Tributo/Blues/Jazz/Country
 LENDAKARIS MUERTOS,Punk/Hardcore,Punk/Rock
@@ -300,7 +300,7 @@ Los Enemigos,Rock,Rock
 Los Estanques,Pop/Psicodelia/Rock/Progresivo,Pop/Psicodelia/Rock/Progresivo
 "Los Invaders, sesión vermut",Indie/Rock/Electrónica,
 Los Modos,Pop/Rock/New wave,
-Los Punsetes,Indie/Pop/Noise rock,Indie/Pop/Noise rock
+Los Punsetes,Indie/Pop,Indie/Pop/Noise rock
 Los Sara Fontán,Clásica/Post-rock/Electrónica,Experimental/Post-rock
 Los Secretos,Pop/Rock,Rock
 Los Swingin Calaveras,Rock/Rock & Roll/Rockabilly,Rock/Rock & Roll/Alternativo
@@ -389,7 +389,7 @@ Pancho Varona,Cantautor/Rock,Cantautor
 Papá Noel y Elfa Noel. Itinerante. Casetas,,
 Party Goodfhader,,
 Patronato,Pop/Rock/Indie,Pop/Rock/Indie
-Paula Koops,Pop/Pop punk/Indie,Alternativo/Rock/Indie
+Paula Koops,Pop,Alternativo/Rock/Indie
 Pecos,Pop,Pop
 Perfecto Miserable,Indie/Noise pop/Alternativo/Rock,Indie/Noise pop/Alternativo/Rock
 "Perfecto Miserable, con Zaragozafelizfeliz",Indie/Noise pop/Alternativo/Rock,
@@ -399,7 +399,7 @@ PIGNOISE,Pop punk/Pop/Rock,Pop punk/Pop/Rock
 PÖLVORA,Hard rock/Rock,Hard rock/Rock
 Pothamus,Doom,Doom
 Punk Sailor,Punk/Rock,Punk/Rock
-Puño Dragón,Rock/Alternativo/Indie,Rock/Folk/Indie
+Puño Dragón,Rock/Alternativo,Rock/Folk/Indie
 Puro Relajo,Pop/Latino,Mestizaje
 PuroIndie. Tributo al Indie Español,Tributo/Indie/Pop/Rock,Tributo/Indie
 "Querida Amaya..., De Mocedades a el Consorcio",Tributo/Pop,
@@ -408,7 +408,7 @@ Ramiro Vergaz. White Bottom,,
 RATA,Punk/Rock,Punk/Rock
 Rata Blanca,Heavy Metal/Hard rock,Heavy/Metal
 Rattlesnakes,Heavy Metal/Metal,Heavy Metal/Metal
-Razkin,Rock,Rock
+Razkin,Rock/Alternativo,Rock
 Reality,Urbano/Hip-hop/Rap/Trap,Electrónica/Urbano/Hip-hop/Rap
 Rebel Against the Machine,Tributo/Metal/Heavy Metal/Rap,Tributo/Metal/Heavy Metal/Rap
 Recital de Violín y Piano.La Ecuación de Dirac (Lauren y Néstor),Clásica,Clásica
@@ -449,7 +449,7 @@ Sixstrings,Hard rock/Rock,Hard rock
 Sole Giménez,Pop/Jazz,
 Somardas Comedy. Especial Fin de Año,,
 Songs Shane Sang,Tributo/Folk/Celta,
-Sons of Aguirre,Rap/Metal/Hardcore,Rap/Metal/Hip-hop
+Sons of Aguirre,Rap/Metal,Rap/Metal/Hip-hop
 Sotabosc,Reggae/Dub,Reggae / Ska
 Special B-Day con Goza Town Crew,Reggae/Urbano,
 Spino,Metal,Metal
@@ -486,7 +486,7 @@ The Roadhouse,Blues/Rock/Hard rock,Blues/Rock/Hard rock
 The Soulful Trio,Swing/Jazz/Soul,Swing/Jazz/Soul
 The Steepwater Band,Blues/Rock,Blues/Rock
 The Watch Plays Genesis,Tributo/Progresivo/Rock,Tributo
-THESE SMITHS ‘Tributo a The Smiths’,Tributo/Indie/New wave/Post-punk,Tributo/Rock/Alternativo/Indie
+THESE SMITHS ‘Tributo a The Smiths’,Tributo/Indie/New wave,Tributo/Rock/Alternativo/Indie
 Thomas Kretzschmar 4Tet,Jazz,
 Tierra Santa,Heavy Metal/Hard rock/Metal,Rock/Clásica/Heavy/Power metal
 Toifelthal,Heavy Metal/Metal/Clásica,Heavy/Clásica
@@ -534,3 +534,5 @@ Zaragoza Xmas Band,Rock/Pop/Soul,
 "Zenith, tributo a Ghost",Tributo/Heavy Metal/Doom,Tributo/Heavy/Doom/Metal
 Zetazen,Rap/Urbano/Hip-hop,Rap/Urbano/Soul/Hip-hop
 Zona Z Hip Hop Skillz,Rap/Hip-hop/Urbano,Rap/Hip-hop/Urbano
+Vulgaria,Alternativo/Indie,
+Statuas d Sal,Rock/Pop,
