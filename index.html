@@ -16,7 +16,16 @@
 <meta property="og:url" content="https://zgzenvivo.es/">
 <meta property="og:title" content="Conciertos en Zaragoza hoy y esta semana | ZGZ en vivo">
 <meta property="og:description" content="Agenda de conciertos en Zaragoza actualizada cada día: punk, metal, rock, reggae e indie en Sala López, Oasis, Sala Z, Las Armas, Rock &amp; Blues y más.">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://zgzenvivo.es/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZGZ en vivo: todos los conciertos de Zaragoza">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zgzenvivo.es/og.png">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ZGZ en vivo","url":"https://zgzenvivo.es/","logo":"https://zgzenvivo.es/icono-192.png","description":"Agenda sin ánimo de lucro de todos los conciertos de Zaragoza","sameAs":["https://www.instagram.com/zgzenvivo/"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZGZ en vivo","alternateName":"Conciertos en Zaragoza","url":"https://zgzenvivo.es/","inLanguage":"es"}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="estilos.css?v=9">
@@ -50,6 +59,7 @@
   <div id="bfsugw" style="margin:-8px 0 14px"></div>
   <section class="grid" id="list" aria-label="Conciertos" aria-live="polite"><div class="cargando" role="status"><div class="pista"><span class="nota n1">♪</span><span class="nota n2">♫</span><span class="nota n3">♬</span><span class="nota n4">♪</span><span class="nota n5">♫</span><span class="cuerno" aria-hidden="true">🤘</span></div><p>Cargando conciertos…</p></div></section>
 </main>
+<noscript><p style="padding:16px">ZGZ en vivo es la agenda de todos los conciertos de Zaragoza: salas, centros cívicos y festivales, actualizada cada día. Activa JavaScript para ver la lista de conciertos, o síguenos en Instagram: @zgzenvivo.</p></noscript>
 <section class="op" id="opiniones">
   <h2>Tu opinión</h2>
   <p class="note" style="margin:0 0 12px">¿Falta un concierto o una sala? ¿Algo está mal? Cuéntamelo por Instagram o con el formulario.</p>
@@ -125,6 +135,22 @@ var RELAYDOWN=false;
 /* datos ya preparados: un robot de GitHub lee todas las agendas y RSS 4 veces al día y los guarda aquí.
    Los visitantes leen solo este archivo (rápido y sin gastar). Si falla o tiene más de 12 horas, se lee en directo como antes. */
 var DATOS_URL='data/datos.json';
+/* Datos para Google: los próximos conciertos en formato schema.org (MusicEvent), para que puedan salir en el cuadro de "Eventos" del buscador */
+var LD_T=null;
+function ldOff(f){var y=+f.slice(0,4),ul=function(m){var d=new Date(Date.UTC(y,m,31));while(d.getUTCDay())d.setUTCDate(d.getUTCDate()-1);return d.toISOString().slice(0,10)};return f>=ul(2)&&f<ul(9)?'+02:00':'+01:00'}  /* horario de verano en España */
+function ldEventos(){try{
+  var td=ds(0),firma=(SNAP&&SNAP.t||'')+'|'+gigs.length;if(LD_T===firma)return;LD_T=firma;
+  var ev=gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!pisado(x)&&!noConcierto(x)&&!cancelado(x)&&x.venue&&!/confirmar/i.test(x.venue)})
+    .sort(function(a,b){return (a.date+(a.time||'')).localeCompare(b.date+(b.time||''))}).slice(0,80)
+    .map(function(x){var ini=x.date+(x.time?'T'+x.time+':00'+ldOff(x.date):''),per=[x.band].concat(String(x.support||'').split(/\s*,\s*/)).filter(Boolean).slice(0,4);
+      var o={'@type':'MusicEvent',name:x.band+(x.support?' + '+x.support:''),startDate:ini,eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',
+        location:{'@type':'Place',name:x.venue,address:{'@type':'PostalAddress',addressLocality:'Zaragoza',addressRegion:'Aragón',addressCountry:'ES'}},
+        performer:per.map(function(n){return{'@type':'PerformingGroup',name:n}}),image:['https://zgzenvivo.es/og.png'],
+        description:'Concierto de '+x.band+' en '+x.venue+', Zaragoza.',url:/^https?:/.test(x.url||'')?x.url:'https://zgzenvivo.es/'};
+      if(x.free)o.isAccessibleForFree=true;return o});
+  var el=document.getElementById('ld-eventos');if(!el){el=document.createElement('script');el.type='application/ld+json';el.id='ld-eventos';document.head.appendChild(el)}
+  el.textContent=JSON.stringify({'@context':'https://schema.org','@graph':ev});
+}catch(e){}}
 var CARGANDO='<div class="cargando" role="status"><div class="pista"><span class="nota n1">♪</span><span class="nota n2">♫</span><span class="nota n3">♬</span><span class="nota n4">♪</span><span class="nota n5">♫</span><span class="cuerno" aria-hidden="true">🤘</span></div><p>Cargando conciertos…</p></div>';  /* el cuerno que va dejando notas mientras carga */
 var DATOS_MAX=30*3600e3;  /* GitHub a veces retrasa o se salta pasadas del robot: hasta 30 h se usan los datos guardados en vez de tirar del relé */
 /* conciertos, estilos y horas puestos a mano: se leen del repositorio zgz-datos (subirlos ahí no hace desplegar Netlify).
@@ -1230,7 +1256,7 @@ function buscaFecha(q){
   var resto=t.replace(m[0],' ').trim();
   return{q:resto,ok:r,fixed:fixed}}
 
-function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()}catch(e){}try{admHoraRender()}catch(e){}
+function render(){setTimeout(ldEventos,0);EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()}catch(e){}try{admHoraRender()}catch(e){}
   var BF=buscaFecha($('#q').value),q=BF.q.toLowerCase(),sa=$('#sala').value,cu='next',td=ds(0),ah=ds(30),wd=ahora().getDay(),fi=ds(wd===0||wd>=5?0:5-wd),ff=ds(wd===0?0:7-wd);
   pisaPrep();var filtra=function(){return gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!pisado(x)&&!noConcierto(x)&&!cancelado(x)&&(cu!=='next30'||x.date<=ah)&&(cu!=='finde'||(x.date>=fi&&x.date<=ff))&&(!sa||salaGrupo(x.venue)===sa)&&(!BF.ok||BF.ok(x.date))&&(!q||buscaVale(q,x.band+' '+x.support+' '+x.venue+' '+(estOf(x).e||'')))});};
   /* ¿Fecha o grupo? Con número ("26 dic", "26/12") siempre es fecha. Sin número ("mayo", "martes", "marte"): si algún grupo o sala
