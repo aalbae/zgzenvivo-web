@@ -135,22 +135,6 @@ var RELAYDOWN=false;
 /* datos ya preparados: un robot de GitHub lee todas las agendas y RSS 4 veces al día y los guarda aquí.
    Los visitantes leen solo este archivo (rápido y sin gastar). Si falla o tiene más de 12 horas, se lee en directo como antes. */
 var DATOS_URL='data/datos.json';
-/* Datos para Google: los próximos conciertos en formato schema.org (MusicEvent), para que puedan salir en el cuadro de "Eventos" del buscador */
-var LD_T=null;
-function ldOff(f){var y=+f.slice(0,4),ul=function(m){var d=new Date(Date.UTC(y,m,31));while(d.getUTCDay())d.setUTCDate(d.getUTCDate()-1);return d.toISOString().slice(0,10)};return f>=ul(2)&&f<ul(9)?'+02:00':'+01:00'}  /* horario de verano en España */
-function ldEventos(){try{
-  var td=ds(0),firma=(SNAP&&SNAP.t||'')+'|'+gigs.length;if(LD_T===firma)return;LD_T=firma;
-  var ev=gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!pisado(x)&&!noConcierto(x)&&!cancelado(x)&&x.venue&&!/confirmar/i.test(x.venue)})
-    .sort(function(a,b){return (a.date+(a.time||'')).localeCompare(b.date+(b.time||''))}).slice(0,80)
-    .map(function(x){var ini=x.date+(x.time?'T'+x.time+':00'+ldOff(x.date):''),per=[x.band].concat(String(x.support||'').split(/\s*,\s*/)).filter(Boolean).slice(0,4);
-      var o={'@type':'MusicEvent',name:x.band+(x.support?' + '+x.support:''),startDate:ini,eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',
-        location:{'@type':'Place',name:x.venue,address:{'@type':'PostalAddress',addressLocality:'Zaragoza',addressRegion:'Aragón',addressCountry:'ES'}},
-        performer:per.map(function(n){return{'@type':'PerformingGroup',name:n}}),image:['https://zgzenvivo.es/og.png'],
-        description:'Concierto de '+x.band+' en '+x.venue+', Zaragoza.',url:/^https?:/.test(x.url||'')?x.url:'https://zgzenvivo.es/'};
-      if(x.free)o.isAccessibleForFree=true;return o});
-  var el=document.getElementById('ld-eventos');if(!el){el=document.createElement('script');el.type='application/ld+json';el.id='ld-eventos';document.head.appendChild(el)}
-  el.textContent=JSON.stringify({'@context':'https://schema.org','@graph':ev});
-}catch(e){}}
 var CARGANDO='<div class="cargando" role="status"><div class="pista"><span class="nota n1">♪</span><span class="nota n2">♫</span><span class="nota n3">♬</span><span class="nota n4">♪</span><span class="nota n5">♫</span><span class="cuerno" aria-hidden="true">🤘</span></div><p>Cargando conciertos…</p></div>';  /* el cuerno que va dejando notas mientras carga */
 var DATOS_MAX=30*3600e3;  /* GitHub a veces retrasa o se salta pasadas del robot: hasta 30 h se usan los datos guardados en vez de tirar del relé */
 /* conciertos, estilos y horas puestos a mano: se leen del repositorio zgz-datos (subirlos ahí no hace desplegar Netlify).
@@ -1256,7 +1240,7 @@ function buscaFecha(q){
   var resto=t.replace(m[0],' ').trim();
   return{q:resto,ok:r,fixed:fixed}}
 
-function render(){setTimeout(ldEventos,0);EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()}catch(e){}try{admHoraRender()}catch(e){}
+function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()}catch(e){}try{admHoraRender()}catch(e){}
   var BF=buscaFecha($('#q').value),q=BF.q.toLowerCase(),sa=$('#sala').value,cu='next',td=ds(0),ah=ds(30),wd=ahora().getDay(),fi=ds(wd===0||wd>=5?0:5-wd),ff=ds(wd===0?0:7-wd);
   pisaPrep();var filtra=function(){return gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!pisado(x)&&!noConcierto(x)&&!cancelado(x)&&(cu!=='next30'||x.date<=ah)&&(cu!=='finde'||(x.date>=fi&&x.date<=ff))&&(!sa||salaGrupo(x.venue)===sa)&&(!BF.ok||BF.ok(x.date))&&(!q||buscaVale(q,x.band+' '+x.support+' '+x.venue+' '+(estOf(x).e||'')))});};
   /* ¿Fecha o grupo? Con número ("26 dic", "26/12") siempre es fecha. Sin número ("mayo", "martes", "marte"): si algún grupo o sala
@@ -1370,13 +1354,15 @@ function setGigs(rows){
 /* datos de evento para Google (pueden salir como "eventos" en la búsqueda) */
 function madOff(d){var y=+d.slice(0,4);function lastSun(m){var x=new Date(Date.UTC(y,m,31));x.setUTCDate(31-x.getUTCDay());return iso(y,m+1,x.getUTCDate())}return d>=lastSun(2)&&d<lastSun(9)?'+02:00':'+01:00'}
 function seoEvents(){
-  var td=ds(0),ev=gigs.filter(function(g){return g.date>=td&&g.venue&&g.venue!=='Por confirmar'}).slice(0,150).map(function(g){
+  var td=ds(0),ev=gigs.filter(function(g){return g.date>=td&&g.venue&&g.venue!=='Por confirmar'&&!quitado(g)&&!pisado(g)&&!noConcierto(g)&&!cancelado(g)}).slice(0,150).map(function(g){  /* sin lo quitado ni lo cancelado: Google no debe ver conciertos falsos */
     var o={"@type":"MusicEvent",name:g.band+(g.support?' + '+g.support:'')+' en '+shortVenue(g.venue),startDate:g.date+(g.time?'T'+g.time+':00'+madOff(g.date):''),
       eventStatus:"https://schema.org/EventScheduled",eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",
       location:{"@type":"Place",name:cleanVenue(g.venue),address:{"@type":"PostalAddress",addressLocality:g.city||'Zaragoza',addressRegion:'Aragón',addressCountry:'ES'}},
       performer:[g.band].concat(g.support?g.support.split(/\s*,\s*/):[]).filter(Boolean).map(function(n){return{"@type":"MusicGroup",name:n}}),
-      url:g.url&&/^https?:/.test(g.url)?g.url:'https://zgzenvivo.es/'};
-    var e=estOf(g).e;if(e)o.description='Concierto de '+e.toLowerCase()+' en '+shortVenue(g.venue)+', '+(g.city||'Zaragoza')+'.';
+      url:g.url&&/^https?:/.test(g.url)?g.url:'https://zgzenvivo.es/',
+      endDate:g.date+(g.time?'T23:59:00'+madOff(g.date):''),image:['https://zgzenvivo.es/og.png'],organizer:{"@type":"Organization",name:cleanVenue(g.venue),url:'https://zgzenvivo.es/'}};
+    if(g.free)o.isAccessibleForFree=true;
+    var e=estOf(g).e;o.description='Concierto'+(e?' de '+e.toLowerCase():'')+' de '+g.band+' en '+shortVenue(g.venue)+', '+(g.city||'Zaragoza')+'.';
     return o});
   var s=document.getElementById('ldev');if(!s){s=document.createElement('script');s.type='application/ld+json';s.id='ldev';document.head.appendChild(s)}
   s.textContent=JSON.stringify({"@context":"https://schema.org","@graph":ev})}
