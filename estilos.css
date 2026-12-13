@@ -95,3 +95,13 @@ form{display:grid;gap:10px}label{display:grid;gap:3px;font-size:14px;font-weight
 .aviso{margin:6px 0 2px;display:inline-block;background:#e8402f;color:#fff;font-weight:700;font-size:.8em;letter-spacing:.03em;padding:3px 8px;border-radius:6px;text-transform:uppercase}
 h3.tachado{text-decoration:line-through;text-decoration-color:#e8402f;text-decoration-thickness:3px;opacity:.7}
 .tools #q{flex:2 1 340px;min-width:0;font-size:16px;padding:11px 10px}.tools select{flex:1 1 160px}  /* ordenador: buscador ancho y salas/estilos al lado; móvil: el buscador ocupa la fila y los otros dos bajan */
+/* Cargando: el cuerno cruza y va dejando notas */
+.cargando{grid-column:1/-1;text-align:center;padding:40px 0;color:var(--mut)}
+.cargando p{margin:14px 0 0;font:400 22px Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px}
+.pista{position:relative;width:240px;height:70px;margin:0 auto}
+.cuerno{position:absolute;left:0;top:18px;font-size:38px;animation:cuerno 2.4s ease-in-out infinite alternate}
+.nota{position:absolute;top:28px;font-size:24px;color:var(--vio);opacity:0;animation:nota 2.4s ease-out infinite}
+.nota.n1{left:6%;animation-delay:.2s}.nota.n2{left:26%;animation-delay:.6s;color:#e8402f}.nota.n3{left:46%;animation-delay:1s}.nota.n4{left:66%;animation-delay:1.4s;color:#e8402f}.nota.n5{left:84%;animation-delay:1.8s}
+@keyframes cuerno{0%{transform:translateX(0) rotate(-12deg)}50%{transform:translateX(100px) rotate(10deg) translateY(-8px)}100%{transform:translateX(200px) rotate(-12deg)}}
+@keyframes nota{0%{opacity:0;transform:translateY(0) scale(.6)}15%{opacity:1;transform:translateY(-6px) scale(1)}70%{opacity:.6;transform:translateY(-30px) rotate(15deg)}100%{opacity:0;transform:translateY(-44px) rotate(25deg)}}
+@media (prefers-reduced-motion:reduce){.cuerno,.nota{animation:none}.nota{opacity:.7}}

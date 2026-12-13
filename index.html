@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZGZ en vivo","alternateName":"Conciertos en Zaragoza","url":"https://zgzenvivo.es/","inLanguage":"es"}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="estilos.css?v=8">
+<link rel="stylesheet" href="estilos.css?v=9">
 <style>/* hueco reservado para la lista y el aviso de actualización: así nada salta mientras carga */#list{min-height:100vh;align-content:start;align-items:start}.op .opw{display:grid;grid-template-columns:minmax(0,560px) auto auto;justify-content:start;gap:20px 28px;align-items:center}.op .o{font:400 24px Anton,Impact,sans-serif;color:#8b8c94;text-transform:uppercase}.op .ig{display:flex;flex-direction:column;align-items:center;gap:8px;margin:0;text-align:center}.op .igb{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;padding:13px 26px;border-radius:999px;color:#fff;font:600 16px "IBM Plex Sans",sans-serif;text-decoration:none;background:linear-gradient(45deg,#f58529,#dd2a7b 45%,#8134af 75%,#515bd4);box-shadow:0 4px 14px rgba(221,42,123,.3);transition:transform .15s,box-shadow .15s}.op .igb:hover,.op .igb:focus-visible{transform:translateY(-2px);box-shadow:0 6px 18px rgba(221,42,123,.45)}@media(max-width:900px){.op .opw{grid-template-columns:1fr}.op .ig{order:-2}.op .o{text-align:center;order:-1;margin:-8px 0}}#list .sup{font-size:15.5px;color:#2e2f35;font-weight:500}  /* teloneros: algo más grandes y oscuros */#list>.flyer{content-visibility:auto;contain-intrinsic-size:auto 260px}  /* el móvil solo dibuja las tarjetas que se ven */#upd{min-height:1.5em}</style>
 </head>
 <body>
@@ -48,7 +48,7 @@
     <select id="estilo" aria-label="Estilo"><option value="">Estilo musical</option></select>
   </search>
   <div id="bfsugw" style="margin:-8px 0 14px"></div>
-  <section class="grid" id="list" aria-label="Conciertos" aria-live="polite"></section>
+  <section class="grid" id="list" aria-label="Conciertos" aria-live="polite"><div class="cargando" role="status"><div class="pista"><span class="nota n1">♪</span><span class="nota n2">♫</span><span class="nota n3">♬</span><span class="nota n4">♪</span><span class="nota n5">♫</span><span class="cuerno" aria-hidden="true">🤘</span></div><p>Cargando conciertos…</p></div></section>
 </main>
 <section class="op" id="opiniones">
   <h2>Tu opinión</h2>
@@ -125,6 +125,7 @@ var RELAYDOWN=false;
 /* datos ya preparados: un robot de GitHub lee todas las agendas y RSS 4 veces al día y los guarda aquí.
    Los visitantes leen solo este archivo (rápido y sin gastar). Si falla o tiene más de 12 horas, se lee en directo como antes. */
 var DATOS_URL='data/datos.json';
+var CARGANDO='<div class="cargando" role="status"><div class="pista"><span class="nota n1">♪</span><span class="nota n2">♫</span><span class="nota n3">♬</span><span class="nota n4">♪</span><span class="nota n5">♫</span><span class="cuerno" aria-hidden="true">🤘</span></div><p>Cargando conciertos…</p></div>';  /* el cuerno que va dejando notas mientras carga */
 var DATOS_MAX=30*3600e3;  /* GitHub a veces retrasa o se salta pasadas del robot: hasta 30 h se usan los datos guardados en vez de tirar del relé */
 /* conciertos, estilos y horas puestos a mano: se leen del repositorio zgz-datos (subirlos ahí no hace desplegar Netlify).
    Si ahí no están, se usa el manuales.json de la propia web, como antes. */
@@ -730,7 +731,10 @@ function loadLive(){
     Object.keys(ver).forEach(function(k){var x=ver[k],fs={};x.v.forEach(function(v){fs[v.f]=1});var n=Object.keys(fs);
       n.forEach(function(f){var u=FU[f]=FU[f]||{total:0,solo:0};u.total++;if(n.length===1)u.solo++});
       var em=esMan(k);if(em)x.man=1;
-      if(n.length>1||em)VAR.push(x)});
+      if(!(n.length>1||em))return;
+      /* solo se guarda si las fuentes NO coinciden (hora o sala distinta) o si lo tenemos a mano: así datos.json no engorda y la web carga rápido en el móvil */
+      var hs={},vs={};x.v.forEach(function(v){if(v.time)hs[v.time]=1;if(v.venue&&!/confirmar/i.test(v.venue))vs[vkey(v.venue)]=1});
+      if(em||Object.keys(hs).length>1||Object.keys(vs).length>1)VAR.push(x)});
     return{rows:all,st:st}})}
 
 
@@ -1370,7 +1374,7 @@ function snapFlow(){
   return loadSnap().then(function(d){
     if(Date.now()-new Date(d.t).getTime()>DATOS_MAX)throw 0;  /* datos viejos: mejor en directo */
     if(SNAP&&SNAP.t===d.t)return;  /* no hay nada nuevo desde la última vez */
-    if(!gigs.length)$('#list').innerHTML='<p class="empty">Cargando conciertos…</p>';
+    if(!gigs.length)$('#list').innerHTML=CARGANDO;
     SNAP=d;AG=d.AG||[];RS=d.RS||[];STA=d.STA||[];STR=d.STR||[];estMezcla(d.ESTC);
     hora0=new Date(d.t).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
     return man.then(function(){setGigs(merge());showSt(true)})})}
@@ -1386,7 +1390,7 @@ function loadDirecto(){
   return (RECOLECTOR?loadSnap().then(function(d){estMezcla(d.ESTC)}).catch(noop):Promise.resolve()).then(directo)}
 function directo(){
   $('#upd').textContent='Leyendo las agendas en directo…';
-  if(!gigs.length){$('#list').innerHTML='<p class="empty">Cargando conciertos…</p>';
+  if(!gigs.length){$('#list').innerHTML=CARGANDO;
     /* la copia guardada se pinta al momento (también la ve Google); luego se sustituye por la lectura en directo */
     fetch('conciertos.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){SAVED=d.conciertos||[];if(!AG.length&&!RS.length&&SAVED.length)setGigs(SAVED.concat(manAll()))}).catch(noop)}
   return loadMan().then(loadLive).then(function(r){AG=r.rows;STA=r.st;if(AG.length){setGigs(merge());showSt(false)}},function(){})
@@ -1440,7 +1444,12 @@ function pisaPrep(){PISA=gigs.filter(function(m){return m.man}).map(function(m){
 function pisado(x){if(x.man||!PISA.length)return false;var k=vkey(x.band);if(k.length<4)return false;var d=Date.parse(x.date),v=vkey(x.venue);
   return PISA.some(function(m){if(!(k.indexOf(m.k)===0||m.k.indexOf(k)===0))return false;if(m.date===x.date)return m.v!==v;
     if(Math.abs(m.d-d)>3*864e5)return false;return !PISA.some(function(o){return o.k===m.k&&o.date===x.date})})}
-function quitado(x){if(!MANQUITAR.length)return false;var k=vkey(x.band);return MANQUITAR.some(function(q){if(!q)return false;var b=typeof q==='string'?q:q.band;return b&&vkey(b)===k&&(!q.date||q.date===x.date)})}
+/* la lista de quitar se convierte una vez en un índice (antes se recalculaba por cada tarjeta y cada letra: era lo más lento en el móvil) */
+var QIDX=null,QIDXsrc=null,QIDXn=-1;
+function quitado(x){if(!MANQUITAR.length)return false;
+  if(QIDXsrc!==MANQUITAR||QIDXn!==MANQUITAR.length){QIDX={};QIDXsrc=MANQUITAR;QIDXn=MANQUITAR.length;
+    MANQUITAR.forEach(function(q){if(!q)return;var b=typeof q==='string'?q:q.band;if(!b)return;var k=vkey(b),e=QIDX[k]=QIDX[k]||{all:0,d:{}};if(typeof q==='string'||!q.date)e.all=1;else e.d[q.date]=1})}
+  var e=QIDX[x._vk||(x._vk=vkey(x.band))];return !!e&&(e.all===1||!!e.d[x.date])}
 try{LOC=JSON.parse(localStorage.getItem(LOCKEY)||'[]')}catch(e){LOC=[]}
 if(!Array.isArray(LOC))LOC=[];
 function manOk(g){return !!(g&&/^\d{4}-\d{2}-\d{2}$/.test(g.date||'')&&String(g.band||'').trim()&&String(g.venue||'').trim())}
