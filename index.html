@@ -28,20 +28,20 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ZGZ en vivo","url":"https://zgzenvivo.es/","logo":"https://zgzenvivo.es/icono-192.png","description":"Agenda sin ánimo de lucro de todos los conciertos de Zaragoza","sameAs":["https://www.instagram.com/zgzenvivo/"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZGZ en vivo","alternateName":"Conciertos en Zaragoza","url":"https://zgzenvivo.es/","inLanguage":"es"}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="estilos.css?v=11">
+<link rel="stylesheet" href="estilos.css?v=12">
 <style>/* hueco reservado para la lista y el aviso de actualización: así nada salta mientras carga */#list{min-height:100vh;align-content:start;align-items:start}.op .opw{display:grid;grid-template-columns:minmax(0,560px) auto auto;justify-content:start;gap:20px 28px;align-items:center}.op .o{font:400 24px Anton,Impact,sans-serif;color:#8b8c94;text-transform:uppercase}.op .ig{display:flex;flex-direction:column;align-items:center;gap:8px;margin:0;text-align:center}.op .igb{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;padding:13px 26px;border-radius:999px;color:#fff;font:600 16px "IBM Plex Sans",sans-serif;text-decoration:none;background:linear-gradient(45deg,#f58529,#dd2a7b 45%,#8134af 75%,#515bd4);box-shadow:0 4px 14px rgba(221,42,123,.3);transition:transform .15s,box-shadow .15s}.op .igb:hover,.op .igb:focus-visible{transform:translateY(-2px);box-shadow:0 6px 18px rgba(221,42,123,.45)}@media(max-width:900px){.op .opw{grid-template-columns:1fr}.op .ig{order:-2}.op .o{text-align:center;order:-1;margin:-8px 0}}#list .sup{font-size:15.5px;color:#2e2f35;font-weight:500}  /* teloneros: algo más grandes y oscuros */#list>.flyer{content-visibility:auto;contain-intrinsic-size:auto 260px}  /* el móvil solo dibuja las tarjetas que se ven */#upd{min-height:1.5em}</style>
 </head>
 <body>
 <header id="arriba">
   <section class="headrow" aria-label="Portada">
-    <h1>ZGZ<br><span>en vivo</span><small class="by">BY ANHELL</small></h1>
+    <p class="logo" role="img" aria-label="ZGZ en vivo, by Anhell">ZGZ<br><span>en vivo</span><small class="by">BY ANHELL</small></p>
     <aside class="dime" aria-label="Opina">
       <span class="dm t">Si das un concierto<br>y no sales<svg viewBox="0 0 30 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3c6 2 9 8 7 19"/><path d="M9 16l6 7 6-6"/></svg></span>
       <a class="op-link" href="#opiniones">Dímelo</a>
       <span class="dm b"><svg viewBox="0 0 30 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 23c-6-2-9-8-7-19"/><path d="M9 10l6-7 6 6"/></svg>Si quieres<br>contarme algo</span>
     </aside>
   </section>
-  <p class="sub">La agenda más completa de conciertos en salas de Zaragoza</p>
+  <h1 class="sub">Conciertos en Zaragoza hoy y esta semana: la agenda más completa de sus salas</h1>
 </header>
 <nav><button class="btn" id="theme" type="button" aria-label="Cambiar tema"></button><button class="btn" id="infob" type="button" aria-haspopup="dialog">Info de la web</button></nav>
 <dialog id="infod" aria-labelledby="infot">
@@ -58,7 +58,7 @@
   </search>
   <nav class="atajos" aria-label="Atajos"><a href="/conciertos-hoy-zaragoza/">Hoy</a><a href="/conciertos-fin-de-semana-zaragoza/">Este finde</a><a href="/conciertos-esta-semana-zaragoza/">Esta semana</a><a href="/conciertos-gratis-zaragoza/">Gratis</a><a href="/salas/">Salas</a><a href="/estilos/">Estilos</a><a href="/conciertos-zaragoza-por-meses/">Por meses</a></nav>
   <div id="bfsugw" style="margin:-8px 0 14px"></div>
-  <section class="grid" id="list" aria-label="Conciertos" aria-live="polite"><div class="cargando" role="status"><div class="pista"><span class="nota n1">♪</span><span class="nota n2">♫</span><span class="nota n3">♬</span><span class="nota n4">♪</span><span class="nota n5">♫</span><span class="cuerno" aria-hidden="true">🤘</span></div><p>Cargando conciertos…</p></div></section>
+  <section class="grid" id="list" aria-label="Conciertos" aria-live="polite"><!--PORTADA--><div class="cargando" role="status"><div class="pista"><span class="nota n1">♪</span><span class="nota n2">♫</span><span class="nota n3">♬</span><span class="nota n4">♪</span><span class="nota n5">♫</span><span class="cuerno" aria-hidden="true">🤘</span></div><p>Cargando conciertos…</p></div><!--/PORTADA--></section>
 </main>
 <noscript><p style="padding:16px">ZGZ en vivo es la agenda de todos los conciertos de Zaragoza: salas, centros cívicos y festivales, actualizada cada día. Activa JavaScript para ver la lista de conciertos, o síguenos en Instagram: @zgzenvivo.</p></noscript>
 <section class="op" id="opiniones">
@@ -78,7 +78,7 @@
   <p class="ig"><a class="igb" href="https://ig.me/m/zgzenvivo" target="_blank" rel="noopener"><img src="instagram.svg" width="22" height="22" alt="">Escríbeme por Instagram</a><span class="note">@zgzenvivo</span></p>
   </div>
 </section>
-<section class="op" id="adm" hidden>
+<template id="admtpl"><section class="op" id="adm" hidden>
   <h2>Añadir concierto (solo tú)</h2>
   <p class="note" style="margin:0 0 12px">Lo que añadas aquí lo ves tú al instante, en este navegador. Para que lo vea todo el mundo: pulsa "Copiar manuales.json", pégalo en un archivo con ese nombre y súbelo al repositorio zgz-datos de GitHub (no hace desplegar Netlify; se ve en unos 5 minutos).</p>
   <form id="admf" novalidate>
@@ -121,7 +121,7 @@
   <section id="admhl" aria-label="Horas" style="margin:6px 0 14px"></section>
   <p><button class="btn" type="button" id="admc">Copiar manuales.json</button></p>
   <textarea id="admj" readonly aria-label="Contenido de manuales.json" style="width:100%;max-width:560px"></textarea>
-</section>
+</section></template>
 <a class="up" id="up" href="#arriba" aria-label="Volver arriba"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5"/><path d="M5 11l7-7 7 7"/></svg>Arriba</a>
 <footer class="pie">
 <nav class="pienav" aria-label="Más formas de buscar conciertos"><p><strong>Cuándo:</strong> <a href="/conciertos-hoy-zaragoza/">Conciertos hoy en Zaragoza</a> · <a href="/conciertos-fin-de-semana-zaragoza/">Este fin de semana</a> · <a href="/conciertos-esta-semana-zaragoza/">Esta semana</a> · <a href="/conciertos-zaragoza-por-meses/">Por meses</a> · <a href="/conciertos-gratis-zaragoza/">Conciertos gratis</a></p><p><strong>Estilos:</strong> <a href="/estilo/punk-hardcore-zaragoza/">Punk y hardcore</a> · <a href="/estilo/heavy-metal-zaragoza/">Heavy y metal</a> · <a href="/estilo/rock-zaragoza/">Rock, garage y rockabilly</a> · <a href="/estilo/pop-indie-zaragoza/">Pop e indie</a> · <a href="/estilo/reggae-ska-zaragoza/">Reggae y ska</a> · <a href="/estilo/blues-soul-jazz-zaragoza/">Blues, soul y jazz</a> · <a href="/estilo/folk-cantautor-flamenco-zaragoza/">Folk, cantautor y flamenco</a> · <a href="/estilo/rap-electronica-zaragoza/">Rap y electrónica</a> · <a href="/estilo/clasica-zaragoza/">Clásica</a> · <a href="/estilo/infantil-zaragoza/">Infantil</a> · <a href="/estilo/experimental-zaragoza/">Experimental</a> · <a href="/estilo/tributos-zaragoza/">Tributos y versiones</a></p><p><strong>Salas:</strong> <a href="/salas/">Todas las salas de conciertos de Zaragoza</a></p></nav>
@@ -167,6 +167,7 @@ var ADMIN=(function(){var k=new URLSearchParams(location.search).get('admin');if
   try{if(ok)history.replaceState(null,'',location.pathname+'?admin=1'+location.hash)}catch(e){}  /* la clave no se queda en la barra de direcciones */
   return ok||(k==='1'&&sessionStorage.getItem('zgz_adm')===ADMINHASH)})();
 try{if(ADMIN)sessionStorage.setItem('zgz_adm',ADMINHASH)}catch(e){}
+if(ADMIN){var ADMT=document.getElementById('admtpl');if(ADMT)ADMT.replaceWith(ADMT.content.cloneNode(true))}  /* el panel solo existe para ti */
 var $=function(s){return document.querySelector(s)},enc=encodeURIComponent;
 if(ADMIN)$('#src').hidden=false;
 function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -1388,7 +1389,7 @@ function snapFlow(){
   return loadSnap().then(function(d){
     if(Date.now()-new Date(d.t).getTime()>DATOS_MAX)throw 0;  /* datos viejos: mejor en directo */
     if(SNAP&&SNAP.t===d.t)return;  /* no hay nada nuevo desde la última vez */
-    if(!gigs.length)$('#list').innerHTML=CARGANDO;
+    if(!gigs.length&&!$('#list .flyer'))$('#list').innerHTML=CARGANDO;
     SNAP=d;AG=d.AG||[];RS=d.RS||[];STA=d.STA||[];STR=d.STR||[];estMezcla(d.ESTC);
     hora0=new Date(d.t).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
     return man.then(function(){setGigs(merge());showSt(true)})})}
@@ -1404,7 +1405,7 @@ function loadDirecto(){
   return (RECOLECTOR?loadSnap().then(function(d){estMezcla(d.ESTC)}).catch(noop):Promise.resolve()).then(directo)}
 function directo(){
   $('#upd').textContent='Leyendo las agendas en directo…';
-  if(!gigs.length){$('#list').innerHTML=CARGANDO;
+  if(!gigs.length){if(!$('#list .flyer'))$('#list').innerHTML=CARGANDO;
     /* la copia guardada se pinta al momento (también la ve Google); luego se sustituye por la lectura en directo */
     fetch('conciertos.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){SAVED=d.conciertos||[];if(!AG.length&&!RS.length&&SAVED.length)setGigs(SAVED.concat(manAll()))}).catch(noop)}
   return loadMan().then(loadLive).then(function(r){AG=r.rows;STA=r.st;if(AG.length){setGigs(merge());showSt(false)}},function(){})
