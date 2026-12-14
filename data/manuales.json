@@ -392,6 +392,18 @@
    "info": "Ex Tachenko y La Costa Brava"
   },
   {
+   "date": "2027-02-19",
+   "band": "Vulgaria",
+   "support": "",
+   "venue": "Sala Creedence",
+   "time": "19:00",
+   "url": "https://www.creedencesound.com",
+   "estilo": "Alternativo + Indie",
+   "info": "",
+   "gratis": false,
+   "aviso": ""
+  },
+  {
    "date": "2027-02-20",
    "band": "Pignoise",
    "support": "",
@@ -532,7 +544,7 @@
    "band": "Rattlesnakes",
    "support": "",
    "venue": "Sala Creedence",
-   "time": "",
+   "time": "19:00",
    "url": "https://www.creedencesound.com",
    "estilo": "Heavy Metal + Metal",
    "info": "Shadows Over Spain Tour 2027"
