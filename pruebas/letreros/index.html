@@ -22,9 +22,9 @@ h1{font:500 16px "IBM Plex Sans",sans-serif;color:var(--mut);margin:12px 0}h1 b{
 </style>
 <header class="top">
 <a class="marca" href="#">ZGZ<span>en vivo</span></a>
-<p class="aviso">Página de pruebas: no es la web. Conciertos reales del 16 al 20 de diciembre: 7 con su cartel oficial, 8 con el cartel del mes de su sala (Sala Z, Creedence, La Ley Seca) y 9 con "cartel nuestro". Toca un cartel para verlo en grande.</p>
+<p class="aviso">Página de pruebas: no es la web. Conciertos reales del 16 al 20 de diciembre: 7 con su cartel oficial, 8 con el cartel del mes de su sala (Sala Z, Creedence, La Ley Seca) y 9 con "cartel nuestro". En el ordenador, pasa el ratón y el cartel se despliega; en el móvil, tócalo para verlo en grande.</p>
 <div class="modos" role="group" aria-label="Formato">
-<button id="mA" aria-pressed="true">A · Cartel al lado</button><button id="mB" aria-pressed="false">B · Franja arriba</button><button id="mC" aria-pressed="false">C · Sin carteles (como ahora)</button>
+<button id="mA" aria-pressed="false">A · Cartel al lado</button><button id="mB" aria-pressed="true">B · Franja arriba</button><button id="mC" aria-pressed="false">C · Sin carteles (como ahora)</button>
 </div>
 <h1><b>Esta semana</b> 24 conciertos en Zaragoza</h1>
 </header>
@@ -44,7 +44,9 @@ h1{font:500 16px "IBM Plex Sans",sans-serif;color:var(--mut);margin:12px 0}h1 b{
 .A .flyer{grid-template-columns:96px 1fr;align-items:start}
 .A .cart{width:96px;height:120px}
 /* B: franja arriba */
-.B .cart{height:150px;margin:-14px -14px 0}
+.B .cart{height:150px;margin:-14px -14px 0;transition:height .35s ease;overflow:hidden}
+@media (hover:hover) and (pointer:fine){.B .flyer:hover .cart{height:var(--full,420px)}.B .flyer:hover{transform:rotate(0);z-index:2}}
+.B .cart img{transition:object-position .35s}.B .flyer:hover .cart img{object-position:center top}
 .B .cart img{object-position:center 25%}
 /* C: sin */
 .C .cart{display:none}
@@ -56,7 +58,7 @@ h3{font:400 22px/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:6p
 .sala{font-weight:600;margin:0}.meta{color:#6b6b73;margin:0;font-size:14px}
 .links{display:flex;gap:12px;margin-top:8px;font-size:14px;font-weight:600}.links a{color:var(--cink)}
 </style>
-<main class="grid A" id="grid"></main>
+<main class="grid B" id="grid"></main>
 <style>
 dialog{border:0;padding:0;background:transparent;max-width:min(94vw,700px);max-height:92vh}
 dialog::backdrop{background:rgba(10,10,12,.9)}
@@ -80,6 +82,10 @@ g.addEventListener('click',e=>{const b=e.target.closest('.cart');if(!b)return;co
 document.getElementById('cerrar').onclick=()=>dlg.close();
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 const bs=['A','B','C'];bs.forEach(m=>document.getElementById('m'+m).onclick=()=>{g.className='grid '+m;bs.forEach(x=>document.getElementById('m'+x).setAttribute('aria-pressed',x===m))});
+const fit=()=>g.querySelectorAll('.cart').forEach(b=>{const im=b.querySelector('img');const w=b.clientWidth||b.parentNode.clientWidth;if(im&&im.naturalWidth)b.style.setProperty('--full',Math.round(w*im.naturalHeight/im.naturalWidth)+'px');else b.style.setProperty('--full',Math.round(w*1.25)+'px')});
+g.querySelectorAll('.cart img').forEach(im=>im.complete?0:im.addEventListener('load',fit));fit();addEventListener('resize',fit);
+bs.forEach(m=>document.getElementById('m'+m).addEventListener('click',()=>setTimeout(fit,50)));
+
 }
 </script>
 </body></html>
