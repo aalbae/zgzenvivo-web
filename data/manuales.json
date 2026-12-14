@@ -96,6 +96,16 @@
    "estilo": "Rock & Roll + Rockabilly + Garage"
   },
   {
+   "date": "2026-12-19",
+   "band": "Ffr0m",
+   "support": "Bloodstein",
+   "venue": "AVV Arrebato",
+   "time": "20:30",
+   "url": "",
+   "estilo": "",
+   "info": ""
+  },
+  {
    "date": "2026-12-20",
    "band": "Bateristas De Zaragoza",
    "support": "",
@@ -214,6 +224,16 @@
    "estilo": "Tributo + Punk + Rock"
   },
   {
+   "date": "2026-12-26",
+   "band": "Aniversario Lesbianapink",
+   "support": "Santo Bujero, No Ainhoa",
+   "venue": "CSO Kike Mur",
+   "time": "17:00",
+   "url": "https://zgz.convoca.la/event/aniversario-lesbianapink",
+   "estilo": "",
+   "info": "Jornada desde las 17:00 · Santo Bujero 20:00 · No Ainhoa 21:30"
+  },
+  {
    "date": "2026-12-27",
    "band": "Vermut Molinero con Songs Shane Sang",
    "support": "",
@@ -270,6 +290,26 @@
    "time": "19:00",
    "url": "https://www.creedencesound.com",
    "estilo": "Rock + Tributo"
+  },
+  {
+   "date": "2027-01-15",
+   "band": "Axolotes Mexicanos",
+   "support": "Amante Laffón",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "20:30",
+   "url": "https://www.laganzua.net/conciertos/axolotes-mexicanos-zaragoza-1018577",
+   "estilo": "",
+   "info": ""
+  },
+  {
+   "date": "2027-01-15",
+   "band": "Mama Ladilla",
+   "support": "Paquillo Noseasuste",
+   "venue": "Sala Rock & Blues",
+   "time": "21:00",
+   "url": "https://www.aragonmusical.com/agenda/mama-ladilla-4/",
+   "estilo": "",
+   "info": ""
   },
   {
    "date": "2027-01-16",
@@ -408,7 +448,7 @@
   {
    "date": "2027-02-12",
    "band": "Memocracia",
-   "support": "",
+   "support": "La Misa del Gallo",
    "venue": "Sala Roze",
    "time": "20:00",
    "url": "",
@@ -456,7 +496,7 @@
    "band": "Pignoise",
    "support": "",
    "venue": "Sala Multiusos",
-   "time": "",
+   "time": "21:00",
    "url": "https://conciertos.club/zaragoza/conciertos/128612-pignoise",
    "estilo": "Pop punk + Pop + Rock"
   },
@@ -501,6 +541,16 @@
    "info": "⚠️ Posible reubicación: la Sala Roze ha dejado de hacer conciertos. Confirma la sala antes de ir",
    "gratis": false,
    "aviso": ""
+  },
+  {
+   "date": "2027-02-26",
+   "band": "BIHOTZA",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "time": "21:30",
+   "url": "https://www.planomato.com/es/zaragoza/p/bihotza-la-casa-del-loco-zaragoza",
+   "estilo": "",
+   "info": ""
   },
   {
    "date": "2027-02-27",
@@ -560,7 +610,7 @@
    "band": "Rata",
    "support": "",
    "venue": "Sala López",
-   "time": "20:00",
+   "time": "20:30",
    "url": "",
    "estilo": "Punk + Rock",
    "info": "Gira Vibra Mahou"
@@ -662,6 +712,16 @@
    "url": "",
    "estilo": "Hardcore",
    "info": "Aplazado desde el 11 de diciembre de 2026 · Puertas 20:30"
+  },
+  {
+   "date": "2027-04-24",
+   "band": "Mala Gestión",
+   "support": "",
+   "venue": "Sala Oasis",
+   "time": "22:00",
+   "url": "https://www.laganzua.net/conciertos/mala-gestion-zaragoza-1019358",
+   "estilo": "Punk + Rock",
+   "info": ""
   },
   {
    "date": "2027-04-30",
