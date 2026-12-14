@@ -406,6 +406,18 @@
    "gratis": true
   },
   {
+   "date": "2027-02-12",
+   "band": "Memocracia",
+   "support": "",
+   "venue": "Sala Roze",
+   "time": "20:00",
+   "url": "",
+   "estilo": "",
+   "info": "⚠️ Posible reubicación: la Sala Roze ha dejado de hacer conciertos. Confirma la sala antes de ir",
+   "gratis": false,
+   "aviso": ""
+  },
+  {
    "date": "2027-02-18",
    "band": "Ricardo Vicente",
    "support": "",
@@ -424,6 +436,18 @@
    "url": "https://www.creedencesound.com",
    "estilo": "Alternativo + Indie",
    "info": "",
+   "gratis": false,
+   "aviso": ""
+  },
+  {
+   "date": "2027-02-19",
+   "band": "Punk Sailor",
+   "support": "",
+   "venue": "Sala Roze",
+   "time": "",
+   "url": "",
+   "estilo": "",
+   "info": "⚠️ Posible reubicación: la Sala Roze ha dejado de hacer conciertos. Confirma la sala antes de ir",
    "gratis": false,
    "aviso": ""
   },
@@ -467,6 +491,18 @@
    "estilo": "Pop punk + Punk + Rock"
   },
   {
+   "date": "2027-02-26",
+   "band": "Neverland Bari",
+   "support": "",
+   "venue": "Sala Roze",
+   "time": "",
+   "url": "",
+   "estilo": "",
+   "info": "⚠️ Posible reubicación: la Sala Roze ha dejado de hacer conciertos. Confirma la sala antes de ir",
+   "gratis": false,
+   "aviso": ""
+  },
+  {
    "date": "2027-02-27",
    "band": "Improvisación de movimiento con música en directo",
    "support": "",
@@ -495,6 +531,18 @@
    "time": "21:30",
    "url": "https://www.taquilla.com/zaragoza/sala-utopia-zaragoza",
    "estilo": "Thrash + Metal"
+  },
+  {
+   "date": "2027-03-19",
+   "band": "Chicle",
+   "support": "",
+   "venue": "Sala Roze",
+   "time": "",
+   "url": "",
+   "estilo": "",
+   "info": "⚠️ Posible reubicación: la Sala Roze ha dejado de hacer conciertos. Confirma la sala antes de ir",
+   "gratis": false,
+   "aviso": ""
   },
   {
    "date": "2027-03-20",
@@ -553,6 +601,18 @@
    "url": "https://open.spotify.com/artist/5kcrF8TL0L4P4VuzDyRQuU",
    "estilo": "Electrónica + Rock + Folk + Rap",
    "info": "Gira «Maskarada» · Dúo de Agurain"
+  },
+  {
+   "date": "2027-04-16",
+   "band": "Un pingüino en mi ascensor",
+   "support": "",
+   "venue": "Sala Roze",
+   "time": "21:00",
+   "url": "",
+   "estilo": "",
+   "info": "⚠️ Posible reubicación: la Sala Roze ha dejado de hacer conciertos. Confirma la sala antes de ir",
+   "gratis": false,
+   "aviso": ""
   },
   {
    "date": "2027-04-22",
@@ -623,7 +683,7 @@
    "time": "",
    "url": "https://woutick.com",
    "estilo": "Punk",
-   "info": "Gira Póstuma"
+   "info": "Gira Póstuma · ⚠️ Posible reubicación: la Sala Roze ha dejado de hacer conciertos. Confirma la sala antes de ir"
   },
   {
    "date": "2027-05-15",
@@ -672,6 +732,18 @@
    "url": "https://conciertos.club/zaragoza/conciertos/124159-mescalina",
    "estilo": "Tributo + Rock + New wave",
    "info": "Tributo a Radio Futura, El Último de la Fila y Héroes del Silencio"
+  },
+  {
+   "date": "2027-05-29",
+   "band": "No Konforme",
+   "support": "Laura Dsk",
+   "venue": "Sala Z",
+   "time": "20:30",
+   "url": "https://www.enterticket.es/eventos/concierto-de-no-konforme-laura-dsk-en-zaragoza-159309",
+   "estilo": "Punk + Rock",
+   "info": "Nueva sala: estaba anunciado en la Sala Roze, que ha dejado de hacer conciertos (confirmado por la banda)",
+   "gratis": false,
+   "aviso": ""
   },
   {
    "date": "2027-06-19",
@@ -895,10 +967,6 @@
    "date": "2026-12-16"
   },
   {
-   "band": "No Konforme",
-   "date": "2027-05-29"
-  },
-  {
    "band": "Marky Ramone",
    "date": "2026-12-18"
   },
@@ -965,6 +1033,18 @@
   {
    "band": "Cyril Kamer",
    "date": "2026-12-14"
+  },
+  {
+   "band": "No Konforme",
+   "date": "2027-03-05"
+  },
+  {
+   "band": "No Konforme + Laura Dsk",
+   "date": "2027-03-05"
+  },
+  {
+   "band": "LAURA DSK",
+   "date": "2027-03-05"
   }
  ]
 }
