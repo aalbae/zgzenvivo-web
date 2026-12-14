@@ -22,7 +22,7 @@ h1{font:500 16px "IBM Plex Sans",sans-serif;color:var(--mut);margin:12px 0}h1 b{
 </style>
 <header class="top">
 <a class="marca" href="#">ZGZ<span>en vivo</span></a>
-<p class="aviso">Página de pruebas: no es la web. Conciertos reales del 16 al 20 de diciembre: 7 con su cartel oficial, 8 con el cartel del mes de su sala (Sala Z, Creedence, La Ley Seca) y 9 con "cartel nuestro". En el ordenador, pasa el ratón y el cartel se despliega; en el móvil, tócalo para verlo en grande.</p>
+<p class="aviso">Página de pruebas: no es la web. Conciertos reales del 16 al 20 de diciembre: 7 con su cartel oficial, 8 con el cartel del mes de su sala (Sala Z, Creedence, La Ley Seca) y 9 sin cartel (en la franja B quedan como ahora; en A llevan el "cartel nuestro"). En el ordenador, pasa el ratón y el cartel se despliega; en el móvil, tócalo para verlo en grande.</p>
 <div class="modos" role="group" aria-label="Formato">
 <button id="mA" aria-pressed="false">A · Cartel al lado</button><button id="mB" aria-pressed="true">B · Franja arriba</button><button id="mC" aria-pressed="false">C · Sin carteles (como ahora)</button>
 </div>
@@ -45,11 +45,13 @@ h1{font:500 16px "IBM Plex Sans",sans-serif;color:var(--mut);margin:12px 0}h1 b{
 .A .cart{width:96px;height:120px}
 /* B: franja arriba */
 .B .cart{height:150px;margin:-14px -14px 0;transition:height .35s ease;overflow:hidden}
-@media (hover:hover) and (pointer:fine){.B .flyer:hover .cart{height:var(--full,420px)}.B .flyer:hover{transform:rotate(0);z-index:2}}
-.B .cart img{transition:object-position .35s}.B .flyer:hover .cart img{object-position:center top}
+@media (hover:hover) and (pointer:fine){.B .flyer:hover .cart{height:var(--full,420px);transition:height .4s ease .5s}.B .flyer:hover{transform:rotate(0);z-index:2;transition:transform .2s .5s}}
+.B .cart img{transition:object-position .35s}.B .flyer:hover .cart img{object-position:center top;transition:object-position .4s .5s}
 .B .cart img{object-position:center 25%}
 /* C: sin */
 .C .cart{display:none}
+.B .cart.sin{display:none}
+@media (max-width:600px){.B .cart{height:110px}}
 .dia{font:600 12px "IBM Plex Sans",sans-serif;text-transform:uppercase;color:#6b6b73;letter-spacing:.03em}
 .fecha{font:400 34px/1 Anton,Impact,sans-serif;text-transform:uppercase}
 .est{position:absolute;top:12px;right:12px;font:400 11px Anton,Impact,sans-serif;text-transform:uppercase;background:#efe6c8;padding:2px 6px;transform:rotate(3deg)}
@@ -76,7 +78,7 @@ const C=[{"d": "Miércoles", "f": "16 DIC", "g": "D'Aragón · Jotas", "s": "Pla
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const nuestro=(c,k)=>`<span class="nuestro${k%2?' f2':''}"><span>${esc(c.d)} ${esc(c.f)}</span><b class="${c.g.split(' · ')[0].length>8?'larga':''}">${esc(c.g.split(' · ')[0])}</b><small>${esc(c.s)}</small></span>`;
 const g=document.getElementById('grid');
-g.innerHTML=C.map((c,k)=>`<article class="flyer${k%2?' f2':''}"><button class="cart" data-k="${k}" aria-label="Ver cartel de ${esc(c.g)} en grande">${c.p?`<img src="${IM[c.i]}" alt="${esc(c.p)}" loading="lazy"><span class="prog">${esc(c.p)}</span>`:c.i?`<img src="${IM[c.i]}" alt="Cartel de ${esc(c.g)}" loading="lazy">`:nuestro(c,k)}<span class="lupa">🔍</span></button><div><div class="dia">${esc(c.d)}</div><div class="fecha">${esc(c.f)}</div><span class="est">${esc(c.e)}</span><h3>${esc(c.g)}</h3><p class="sala">${esc(c.s)}</p><p class="meta">Zaragoza · ${esc(c.h)}</p><div class="links"><a href="#">Entradas ↗</a><a href="#">Ficha</a><a href="#">YouTube</a></div></div></article>`).join('');
+g.innerHTML=C.map((c,k)=>`<article class="flyer${k%2?' f2':''}"><button class="cart${c.i?'':' sin'}" data-k="${k}" aria-label="Ver cartel de ${esc(c.g)} en grande">${c.p?`<img src="${IM[c.i]}" alt="${esc(c.p)}" loading="lazy"><span class="prog">${esc(c.p)}</span>`:c.i?`<img src="${IM[c.i]}" alt="Cartel de ${esc(c.g)}" loading="lazy">`:nuestro(c,k)}<span class="lupa">🔍</span></button><div><div class="dia">${esc(c.d)}</div><div class="fecha">${esc(c.f)}</div><span class="est">${esc(c.e)}</span><h3>${esc(c.g)}</h3><p class="sala">${esc(c.s)}</p><p class="meta">Zaragoza · ${esc(c.h)}</p><div class="links"><a href="#">Entradas ↗</a><a href="#">Ficha</a><a href="#">YouTube</a></div></div></article>`).join('');
 const dlg=document.getElementById('dlg'),dc=document.getElementById('dlgc');
 g.addEventListener('click',e=>{const b=e.target.closest('.cart');if(!b)return;const c=C[+b.dataset.k];dc.innerHTML=c.i?`<img src="${IM[c.i]}" alt="${esc(c.p||('Cartel de '+c.g))}">`:nuestro(c,+b.dataset.k);try{dlg.showModal()}catch(_){dlg.setAttribute('open','')}});
 document.getElementById('cerrar').onclick=()=>dlg.close();
