@@ -1,6 +1,17 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-16",
+   "band": "Giulio Mercati. Concierto de órgano",
+   "support": "",
+   "venue": "Basílica de Santa Engracia",
+   "time": "19:30",
+   "url": "https://www.planomato.com/es/zaragoza/p/giulio-mercati-concierto-organo-zaragoza",
+   "estilo": "Clásica",
+   "info": "XIII Ciclo Internacional de Órgano · Entrada libre hasta completar aforo",
+   "gratis": true
+  },
+  {
    "date": "2026-12-17",
    "band": "Concierto benéfico por el patrimonio aragonés",
    "support": "",
@@ -27,12 +38,13 @@
   {
    "date": "2026-12-17",
    "band": "Zona Z Hip Hop Skillz",
-   "support": "",
+   "support": "Kanem, DJ Cecuene",
    "venue": "Sala Z",
    "time": "21:00",
    "url": "https://www.instagram.com/sala_z_/",
    "estilo": "Rap + Hip-hop + Urbano",
-   "gratis": true
+   "gratis": true,
+   "info": "Show de Kanem, sesión boom bap de DJ Cecuene y micro abierto (21:00 a 0:00)"
   },
   {
    "date": "2026-12-18",
@@ -82,7 +94,7 @@
    "time": "21:00",
    "url": "https://www.instagram.com/sala_z_/",
    "estilo": "Tributo + Blues + Soul",
-   "info": "Con invitación",
+   "info": "Con invitación · La Sala Z sortea invitaciones en su Instagram",
    "gratis": false,
    "aviso": ""
   },
