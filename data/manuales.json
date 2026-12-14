@@ -66,6 +66,18 @@
   },
   {
    "date": "2026-12-19",
+   "band": "Blue Brothers Tribute Band",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "21:00",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Tributo + Blues + Soul",
+   "info": "Con invitación",
+   "gratis": false,
+   "aviso": ""
+  },
+  {
+   "date": "2026-12-19",
    "band": "Induma",
    "support": "Direi",
    "venue": "Moliner 7",
