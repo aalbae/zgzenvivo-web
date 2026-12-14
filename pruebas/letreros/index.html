@@ -24,7 +24,7 @@ h1{font:500 16px "IBM Plex Sans",sans-serif;color:var(--mut);margin:12px 0}h1 b{
 <a class="marca" href="#">ZGZ<span>en vivo</span></a>
 <p class="aviso">Página de pruebas: no es la web. Conciertos reales del 16 al 27 de diciembre: 33 con su cartel oficial, 8 con el cartel del mes de su sala (Sala Z, Creedence, La Ley Seca) y 10 sin cartel (en B llevan una franjita con el logo de la sala, o una nota si no lo tenemos). En el ordenador, pasa el ratón y el cartel se despliega; en el móvil, tócalo para verlo en grande.</p>
 <div class="modos" role="group" aria-label="Formato">
-<button id="mA" aria-pressed="false">A · Cartel al lado</button><button id="mB" aria-pressed="true">B · Franja arriba</button><button id="mC" aria-pressed="false">C · Franja grande (medio cartel)</button>
+<button id="mA" aria-pressed="false">A · Cartel al lado</button><button id="mB" aria-pressed="true">B · Franja arriba</button><button id="mC" aria-pressed="false">C · Franja fina (se ve poco)</button>
 </div>
 <h1><b>Próximos días</b> 51 conciertos en Zaragoza</h1>
 </header>
@@ -78,10 +78,10 @@ h3{font:400 22px/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:6p
 .sala{font-weight:600;margin:0}.meta{color:#6b6b73;margin:0;font-size:14px}
 .links{display:flex;gap:12px;margin-top:8px;font-size:14px;font-weight:600}.links a{color:var(--cink)}
 
-.C2 .cart,.C2.B .mini{height:220px}
-.C2 .cart img{object-position:center top}
-@media (hover:hover) and (pointer:fine){.B.C2 .flyer.baja:hover{margin-bottom:calc(220px - var(--full,420px))}}
-@media (max-width:600px){.C2 .cart,.C2.B .mini{height:170px}}
+.C2 .cart,.C2.B .mini{height:90px}
+.C2 .cart img{object-position:center 30%}.C2.B .mini{flex-direction:row;gap:12px}.C2.B .mini .lg{width:44px;height:44px}.C2.B .mini .tx small,.C2.B .mini .tx>span{display:none}.C2.B .mini .tx b{font-size:28px}
+@media (hover:hover) and (pointer:fine){.B.C2 .flyer.baja:hover{margin-bottom:calc(90px - var(--full,420px))}}
+@media (max-width:600px){.C2 .cart,.C2.B .mini{height:72px}}
 </style>
 <main class="grid B" id="grid"></main>
 <style>
