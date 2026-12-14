@@ -44,9 +44,9 @@ h1{font:500 16px "IBM Plex Sans",sans-serif;color:var(--mut);margin:12px 0}h1 b{
 .A .flyer{grid-template-columns:96px 1fr;align-items:start}
 .A .cart{width:96px;height:120px}
 /* B: franja arriba */
-.B .cart{height:150px;margin:-14px -14px 0;transition:height .35s ease;overflow:hidden}
-@media (hover:hover) and (pointer:fine){.B .flyer:hover .cart{height:var(--full,420px);transition:height .4s ease .5s}.B .flyer:hover{transform:rotate(0);z-index:2;transition:transform .2s .5s}}
-.B .cart img{transition:object-position .35s}.B .flyer:hover .cart img{object-position:center top;transition:object-position .4s .5s}
+.B .cart{height:150px;margin:-14px -14px 0;overflow:hidden}
+@media (hover:hover) and (pointer:fine){.B .cart:not(.sin){overflow:visible;z-index:3}.B .cart img{position:absolute;left:0;bottom:0;width:100%;height:100%;transition:height .3s ease}.B .flyer:hover .cart img{height:var(--full,420px);transition:height .4s ease .5s;box-shadow:0 -6px 18px rgba(0,0,0,.5)}.B .cart.abajo img{top:0;bottom:auto}.B .flyer:hover .cart .prog,.B .flyer:hover .cart .lupa{z-index:2}.B .flyer:hover{transform:rotate(0);z-index:2;transition:transform .2s .5s}}
+.B .flyer:hover .cart img{object-position:center top}
 .B .cart img{object-position:center 25%}
 /* C: sin */
 .C .cart{display:none}
@@ -97,6 +97,10 @@ dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 const bs=['A','B','C'];bs.forEach(m=>document.getElementById('m'+m).onclick=()=>{g.className='grid '+m;bs.forEach(x=>document.getElementById('m'+x).setAttribute('aria-pressed',x===m))});
 const fit=()=>g.querySelectorAll('.cart').forEach(b=>{const im=b.querySelector('img');const w=b.clientWidth||b.parentNode.clientWidth;if(im&&im.naturalWidth)b.style.setProperty('--full',Math.round(w*im.naturalHeight/im.naturalWidth)+'px');else b.style.setProperty('--full',Math.round(w*1.25)+'px')});
 g.querySelectorAll('.cart img').forEach(im=>im.complete?0:im.addEventListener('load',fit));fit();addEventListener('resize',fit);
+g.addEventListener('mouseover',e=>{const f=e.target.closest('.flyer');if(!f||f.contains(e.relatedTarget)||!g.classList.contains('A'))return;const b=f.querySelector('.cart:not(.sin)');if(!b)return;const r=b.getBoundingClientRect(),k=2.6,W=r.width*k,H=r.height*k;const izq=r.left-W+r.width>=8,abajo=r.top+H<=innerHeight-8;b.style.transformOrigin=(izq?'right':'left')+' '+(abajo?'top':'bottom')});
+
+g.addEventListener('mouseover',e=>{const f=e.target.closest('.flyer');if(!f||f.contains(e.relatedTarget))return;const b=f.querySelector('.B .cart:not(.sin)');if(!b)return;const r=b.getBoundingClientRect(),full=parseFloat(b.style.getPropertyValue('--full'))||420,arriba=r.bottom,abajo=innerHeight-r.top;b.classList.toggle('abajo',arriba<full&&abajo>arriba)});
+
 bs.forEach(m=>document.getElementById('m'+m).addEventListener('click',()=>setTimeout(fit,50)));
 
 }
