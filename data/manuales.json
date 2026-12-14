@@ -201,6 +201,17 @@
    "aviso": ""
   },
   {
+   "date": "2026-12-25",
+   "band": "Zamaika",
+   "support": "Rude Wagon",
+   "venue": "Sala Creedence",
+   "time": "23:00",
+   "url": "https://www.instagram.com/sala_creedence/",
+   "estilo": "Reggae + Rap + Electrónica",
+   "info": "Rude Wagon · Demolition Sound Machine: reggae dancehall, rap, jungle y UK",
+   "gratis": true
+  },
+  {
    "date": "2026-12-26",
    "band": "Hueco",
    "support": "",
@@ -1148,6 +1159,10 @@
   {
    "band": "LAURA DSK",
    "date": "2027-03-05"
+  },
+  {
+   "band": "The Steepwater Band",
+   "date": "2027-02-06"
   }
  ]
 }
