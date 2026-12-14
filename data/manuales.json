@@ -124,11 +124,23 @@
    "aviso": ""
   },
   {
+   "date": "2026-12-25",
+   "band": "Jam del Zorro",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "21:00",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Blues + Funk + Rock + Reggae",
+   "info": "Jam session",
+   "gratis": true,
+   "aviso": ""
+  },
+  {
    "date": "2026-12-26",
    "band": "Hueco",
    "support": "",
    "venue": "Sala Z",
-   "time": "",
+   "time": "19:30",
    "url": "https://www.instagram.com/sala_z_/",
    "estilo": "Urbano"
   },
@@ -587,7 +599,7 @@
    "time": "",
    "url": "https://www.instagram.com/umbra_oficial/",
    "estilo": "Heavy",
-   "info": "¡Primicia! Fecha anunciada por la banda en una entrevista · Presentación de «Renacer»",
+   "info": "¡Primicia! Sacado de una entrevista a la banda: lo seguimos y lo confirmaremos · Presentación de «Renacer»",
    "gratis": false,
    "aviso": ""
   },
