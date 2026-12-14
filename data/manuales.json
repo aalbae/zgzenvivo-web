@@ -1,39 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-13",
-   "band": "Brenno Ambrosini",
-   "support": "",
-   "venue": "Sala Mozart",
-   "time": "19:30",
-   "url": "https://zaragozala.com/events/auditorio-de-zaragoza-brenno-ambrosini/",
-   "estilo": "Clásica",
-   "info": "Recital de piano: tres sonatas de Beethoven · Ciclo de Grandes Solistas Pilar Bayona",
-   "gratis": false,
-   "aviso": ""
-  },
-  {
-   "date": "2026-12-13",
-   "band": "Sesión de escucha de folclore aragonés: rudeza y delicadeza, con Jorge Casasnovas",
-   "support": "",
-   "venue": "El Túnel",
-   "time": "18:30",
-   "url": "https://vivezaragoza.es/hoy/lugar/el-tunel-centro-de-artes-para-jovenes",
-   "estilo": "Folk",
-   "info": "Para jóvenes",
-   "gratis": true
-  },
-  {
-   "date": "2026-12-13",
-   "band": "Vermut Molinero con Amor Eléctrico",
-   "support": "",
-   "venue": "Moliner 7",
-   "time": "12:30",
-   "url": "https://www.instagram.com/elfantasma.zgz/",
-   "estilo": "Hard rock + Funk + Pop",
-   "gratis": true
-  },
-  {
    "date": "2026-12-17",
    "band": "Concierto benéfico por el patrimonio aragonés",
    "support": "",
@@ -66,6 +33,18 @@
    "url": "https://www.instagram.com/sala_z_/",
    "estilo": "Rap + Hip-hop + Urbano",
    "gratis": true
+  },
+  {
+   "date": "2026-12-18",
+   "band": "Fernandocosta",
+   "support": "",
+   "venue": "Teatro de las Esquinas",
+   "time": "21:00",
+   "url": "https://www.planomato.com/es/zaragoza/p/fernandocosta-amor-y-dolor-zaragoza",
+   "estilo": "Rap + Urbano",
+   "info": "Gira «Amor y Dolor»",
+   "gratis": false,
+   "aviso": ""
   },
   {
    "date": "2026-12-18",
@@ -569,6 +548,18 @@
    "info": "Presentación de «FREEK» con invitados especiales"
   },
   {
+   "date": "2027-04-22",
+   "band": "TALCO",
+   "support": "Au d'astí",
+   "venue": "Teatro de las Esquinas",
+   "time": "",
+   "url": "",
+   "estilo": "Ska + Punk",
+   "info": "",
+   "gratis": false,
+   "aviso": ""
+  },
+  {
    "date": "2027-04-23",
    "band": "Ana Carla Maza",
    "support": "",
@@ -762,10 +753,6 @@
    "date": "2026-12-18"
   },
   {
-   "band": "Amor Eléctrico",
-   "date": "2026-12-13"
-  },
-  {
    "band": "Vertical",
    "date": "2026-12-26"
   },
@@ -935,6 +922,10 @@
   {
    "band": "Sara Montero",
    "date": "2026-12-20"
+  },
+  {
+   "band": "Absolutely",
+   "date": "2027-03-14"
   }
  ]
 }
