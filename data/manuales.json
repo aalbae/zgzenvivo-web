@@ -540,24 +540,12 @@
   {
    "date": "2027-04-22",
    "band": "TALCO",
-   "support": "",
-   "venue": "Teatro de las Esquinas",
-   "time": "21:00",
-   "url": "https://www.laganzua.net/conciertos/talco-zaragoza-1017181",
-   "estilo": "Ska + Punk",
-   "info": "Presentación de «FREEK» con invitados especiales"
-  },
-  {
-   "date": "2027-04-22",
-   "band": "TALCO",
    "support": "Au d'astí",
    "venue": "Teatro de las Esquinas",
    "time": "",
-   "url": "",
+   "url": "https://www.laganzua.net/conciertos/talco-zaragoza-1017181",
    "estilo": "Ska + Punk",
-   "info": "",
-   "gratis": false,
-   "aviso": ""
+   "info": "Presentación de «FREEK» con invitados especiales"
   },
   {
    "date": "2027-04-23",
