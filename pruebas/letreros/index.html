@@ -22,9 +22,9 @@ h1{font:500 16px "IBM Plex Sans",sans-serif;color:var(--mut);margin:12px 0}h1 b{
 </style>
 <header class="top">
 <a class="marca" href="#">ZGZ<span>en vivo</span></a>
-<p class="aviso">Página de pruebas: no es la web. <b>Nuevo: D · Cartel abajo</b> (fecha arriba, estilo a la derecha, cartel al pie). Conciertos reales del 16 al 27 de diciembre: 33 con su cartel oficial, 8 con el cartel del mes de su sala (Sala Z, Creedence, La Ley Seca) y 10 sin cartel (en B llevan una franjita con el logo de la sala, o una nota si no lo tenemos). En el ordenador, pasa el ratón y el cartel se despliega; en el móvil, tócalo para verlo en grande.</p>
+<p class="aviso">Página de pruebas: no es la web. <b>Nuevo: E · Cartelico abajo al lado</b> (fecha y nombre arriba; abajo el cartel pequeño con la sala y los enlaces al lado). Conciertos reales del 16 al 27 de diciembre: 33 con su cartel oficial, 8 con el cartel del mes de su sala (Sala Z, Creedence, La Ley Seca) y 10 sin cartel (en B llevan una franjita con el logo de la sala, o una nota si no lo tenemos). En el ordenador, pasa el ratón y el cartel se despliega; en el móvil, tócalo para verlo en grande.</p>
 <div class="modos" role="group" aria-label="Formato">
-<button id="mA" aria-pressed="false">A · Cartel al lado</button><button id="mD" aria-pressed="true">D · Cartel abajo</button><button id="mB" aria-pressed="false">B · Franja arriba</button><button id="mC" aria-pressed="false">C · Franja fina (se ve poco)</button>
+<button id="mE" aria-pressed="true">E · Cartelico abajo al lado</button><button id="mA" aria-pressed="false">A · Cartel al lado</button><button id="mD" aria-pressed="false">D · Cartel abajo</button><button id="mB" aria-pressed="false">B · Franja arriba</button><button id="mC" aria-pressed="false">C · Franja fina (se ve poco)</button>
 </div>
 <h1><b>Próximos días</b> 51 conciertos en Zaragoza</h1>
 </header>
@@ -88,7 +88,7 @@ h3{font-size:27px;line-height:1}
 .links{flex-wrap:wrap;gap:6px 14px}
 /* D: cartel abajo */
 .D .flyer{display:flex;flex-direction:column;gap:12px}
-.D .flyer>div:last-child{order:1}.D .cart,.D .mini{order:2}
+.D .flyer>.txt{order:1}.D .cart,.D .mini{order:2}
 .D .cart{height:200px;margin:0 -14px -14px;overflow:hidden}
 .D .cart img{object-position:center top}
 .D .cart.sin{display:none}
@@ -101,8 +101,18 @@ h3{font-size:27px;line-height:1}
 .D .flyer:hover .cart:not(.foto) img{height:var(--full,420px);transition:height .4s ease .5s;box-shadow:0 8px 18px rgba(0,0,0,.5)}
 .D .cart.sube:not(.foto) img{top:auto;bottom:0}
 .D .flyer:hover{transform:rotate(0);z-index:4;transition:transform .2s .5s}}
+
+/* E: cartelico abajo, al lado de sala y enlaces */
+.E .flyer{display:grid;grid-template-columns:96px 1fr;grid-template-areas:"cab cab" "cart pie";gap:10px 14px;align-items:start}
+.E .txt{display:contents}.E .cab{grid-area:cab}.E .pie{grid-area:pie;align-self:center}
+.E .cart,.E .mini{grid-area:cart;width:96px;height:120px}
+.E .cart.sin{display:none}
+.E .mini{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:var(--red);color:#fff;text-align:center;position:relative;overflow:hidden}
+.E .f2 .mini{background:var(--vio)}.E .mini .lg{width:40px;height:40px}.E .mini .tx>span{display:none}.E .mini .tx b{font-size:22px}.E .mini .tx small{font-size:11px}.E .mini .lg.nota{font-size:22px}.E .mini:before,.E .mini:after{display:none}
+.E .pie .links{flex-direction:column;gap:4px;margin-top:6px}
+@media (hover:hover) and (pointer:fine){.E .cart{transition:transform .35s ease;z-index:1}.E .flyer:hover .cart:not(.sin):not(.foto){transform:scale(2.6);transition:transform .4s ease .5s;z-index:5;box-shadow:6px 6px 0 rgba(0,0,0,.45)}.E .flyer:hover{z-index:4;transform:rotate(0)}}
 </style>
-<main class="grid D" id="grid"></main>
+<main class="grid E" id="grid"></main>
 <style>
 dialog{border:0;padding:0;background:transparent;max-width:min(94vw,700px);max-height:92vh}
 dialog::backdrop{background:rgba(10,10,12,.9)}
@@ -122,15 +132,15 @@ const nom=g=>g.split(' · ')[0].split(' + ')[0].replace(/^Vermut Molinero con /,
 const yt=c=>'"'+nom(c.g)+'" '+String(c.e||'').replace(/\//g,' ')+(/tributo/i.test(c.g+c.e)?'':' banda');
 const nuestro=(c,k)=>`<span class="nuestro${k%2?' f2':''}"><span>${esc(c.d)} ${esc(c.f)}</span><b class="${c.g.split(' · ')[0].length>8?'larga':''}">${esc(c.g.split(' · ')[0])}</b><small>${esc(c.s)}</small></span>`;
 const g=document.getElementById('grid');
-g.innerHTML=C.map((c,k)=>`<article class="flyer${k%2?' f2':''}"><button class="cart${c.i?'':' sin'}${c.foto?' foto':''}" data-k="${k}" aria-label="Ver cartel de ${esc(c.g)} en grande">${c.p?`<img src="${IM[c.i]}" alt="${esc(c.p)}" loading="lazy"><span class="prog">${esc(c.p)}</span>`:c.i?`<img src="${IM[c.i]}" alt="Cartel de ${esc(c.g)}" loading="lazy">`:nuestro(c,k)}<span class="lupa">🔍</span></button>${c.i?'':`<div class="mini">${LG[c.s]?`<i class="lg" style="background-image:url(${LG[c.s]})"></i>`:`<i class="lg nota">🎵</i>`}<span class="tx"><small>${esc(c.d)}</small><b>${esc(c.f)}</b><span>${esc(c.s)}</span></span></div>`}<div><div class="dia">${esc(c.d)}</div><div class="fecha">${esc(c.f)}</div><span class="est">${esc(c.e)}</span><h3>${esc(c.g)}</h3><p class="sala"><a class="map" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.s+', Zaragoza')}" target="_blank" rel="noopener" aria-label="Ver ${esc(c.s)} en el mapa">📍 ${esc(c.s)}</a></p><p class="meta">Zaragoza${c.h?' · '+esc(c.h):''}</p><div class="links"><a href="#">Entradas ↗</a><a href="#" title="Reseña, noticias y disco">Info de ${esc(nom(c.g))}</a><a href="https://www.youtube.com/results?search_query=${encodeURIComponent(yt(c))}" target="_blank" rel="noopener">▶ ${esc(nom(c.g))} en YouTube</a></div></div></article>`).join('');
+g.innerHTML=C.map((c,k)=>`<article class="flyer${k%2?' f2':''}"><button class="cart${c.i?'':' sin'}${c.foto?' foto':''}" data-k="${k}" aria-label="Ver cartel de ${esc(c.g)} en grande">${c.p?`<img src="${IM[c.i]}" alt="${esc(c.p)}" loading="lazy"><span class="prog">${esc(c.p)}</span>`:c.i?`<img src="${IM[c.i]}" alt="Cartel de ${esc(c.g)}" loading="lazy">`:nuestro(c,k)}<span class="lupa">🔍</span></button>${c.i?'':`<div class="mini">${LG[c.s]?`<i class="lg" style="background-image:url(${LG[c.s]})"></i>`:`<i class="lg nota">🎵</i>`}<span class="tx"><small>${esc(c.d)}</small><b>${esc(c.f)}</b><span>${esc(c.s)}</span></span></div>`}<div class="txt"><div class="cab"><div class="dia">${esc(c.d)}</div><div class="fecha">${esc(c.f)}</div><span class="est">${esc(c.e)}</span><h3>${esc(c.g)}</h3></div><div class="pie"><p class="sala"><a class="map" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.s+', Zaragoza')}" target="_blank" rel="noopener" aria-label="Ver ${esc(c.s)} en el mapa">📍 ${esc(c.s)}</a></p><p class="meta">Zaragoza${c.h?' · '+esc(c.h):''}</p><div class="links"><a href="#">Entradas ↗</a><a href="#" title="Reseña, noticias y disco">Info de ${esc(nom(c.g))}</a><a href="https://www.youtube.com/results?search_query=${encodeURIComponent(yt(c))}" target="_blank" rel="noopener">▶ ${esc(nom(c.g))} en YouTube</a></div></div></div></article>`).join('');
 const dlg=document.getElementById('dlg'),dc=document.getElementById('dlgc');
 g.addEventListener('click',e=>{const b=e.target.closest('.cart');if(!b)return;const c=C[+b.dataset.k];if(c.foto)return;dc.innerHTML=c.i?`<img src="${IM[c.i]}" alt="${esc(c.p||('Cartel de '+c.g))}">`:nuestro(c,+b.dataset.k);try{dlg.showModal()}catch(_){dlg.setAttribute('open','')}});
 document.getElementById('cerrar').onclick=()=>dlg.close();
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-const bs=['A','D','B','C'];bs.forEach(m=>document.getElementById('m'+m).onclick=()=>{g.className='grid '+(m==='C'?'B C2':m);bs.forEach(x=>document.getElementById('m'+x).setAttribute('aria-pressed',x===m))});
+const bs=['E','A','D','B','C'];bs.forEach(m=>document.getElementById('m'+m).onclick=()=>{g.className='grid '+(m==='C'?'B C2':m);bs.forEach(x=>document.getElementById('m'+x).setAttribute('aria-pressed',x===m))});
 const fit=()=>g.querySelectorAll('.cart').forEach(b=>{const im=b.querySelector('img');const w=b.clientWidth||b.parentNode.clientWidth;if(b.classList.contains('foto'))b.style.setProperty('--full',b.clientHeight+'px');else if(im&&im.naturalWidth)b.style.setProperty('--full',Math.round(w*im.naturalHeight/im.naturalWidth)+'px');else b.style.setProperty('--full',Math.round(w*1.25)+'px')});
 g.querySelectorAll('.cart img').forEach(im=>im.complete?0:im.addEventListener('load',fit));fit();addEventListener('resize',fit);
-g.addEventListener('mouseover',e=>{const f=e.target.closest('.flyer');if(!f||f.contains(e.relatedTarget)||!g.classList.contains('A'))return;const b=f.querySelector('.cart:not(.sin)');if(!b)return;const r=b.getBoundingClientRect(),k=2.6,W=r.width*k,H=r.height*k;const izq=r.left-W+r.width>=8,abajo=r.top+H<=innerHeight-8;b.style.transformOrigin=(izq?'right':'left')+' '+(abajo?'top':'bottom')});
+g.addEventListener('mouseover',e=>{const f=e.target.closest('.flyer');if(!f||f.contains(e.relatedTarget)||!(g.classList.contains('A')||g.classList.contains('E')))return;const b=f.querySelector('.cart:not(.sin)');if(!b)return;const r=b.getBoundingClientRect(),k=2.6,W=r.width*k,H=r.height*k;const izq=r.left-W+r.width>=8,abajo=r.top+H<=innerHeight-8;b.style.transformOrigin=(izq?'right':'left')+' '+(abajo?'top':'bottom')});
 
 g.addEventListener('mouseover',e=>{const f=e.target.closest('.flyer');if(!f||f.contains(e.relatedTarget))return;const b=f.querySelector('.B .cart:not(.sin):not(.foto)');if(!b)return;const r=b.getBoundingClientRect(),full=parseFloat(b.style.getPropertyValue('--full'))||420,arriba=r.bottom,abajo=innerHeight-r.top;const baja=arriba<full&&abajo>arriba;b.classList.remove('abajo');f.classList.toggle('baja',baja);f.style.setProperty('--full',full+'px')});
 
