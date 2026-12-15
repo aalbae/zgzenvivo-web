@@ -127,20 +127,18 @@ h3{font-size:27px;line-height:1}
 .E .cart,.E .mini{grid-row:3 / span 2;align-self:start}
 .E .est{position:absolute;top:12px;right:12px}
 
-/* colores de prueba: las 3 primeras verde; el resto, un color cada una */
-.flyer::after{position:absolute;right:8px;bottom:6px;font:600 10px "IBM Plex Sans",sans-serif;color:rgba(22,22,26,.6);pointer-events:none}
-.flyer:nth-child(-n+3)::after{content:"Verde césped"}
-.flyer:nth-child(11n+4){--card:#e8bfcc}.flyer:nth-child(11n+4)::after{content:"Rosa palo"}
-.flyer:nth-child(11n+5){--card:#dc9ab3}.flyer:nth-child(11n+5)::after{content:"Rosa chicle apagado"}
-.flyer:nth-child(11n+6){--card:#c9a6cf}.flyer:nth-child(11n+6)::after{content:"Malva"}
-.flyer:nth-child(11n+7){--card:#b9a7e0}.flyer:nth-child(11n+7)::after{content:"Lavanda"}
-.flyer:nth-child(11n+8){--card:#dccff0}.flyer:nth-child(11n+8)::after{content:"Lila claro"}
-.flyer:nth-child(11n+9){--card:#a98bc9}.flyer:nth-child(11n+9)::after{content:"Morado suave"}
-.flyer:nth-child(11n+10){--card:#c97a93}.flyer:nth-child(11n+10)::after{content:"Frambuesa apagado"}
-.flyer:nth-child(11n+11){--card:#f0bfa0}.flyer:nth-child(11n+11)::after{content:"Melocotón"}
-.flyer:nth-child(11n+12){--card:#e3cd86}.flyer:nth-child(11n+12)::after{content:"Mostaza suave"}
-.flyer:nth-child(11n+13){--card:#a3c9c6}.flyer:nth-child(11n+13)::after{content:"Turquesa apagado"}
-.flyer:nth-child(11n+14){--card:#f2efe6}.flyer:nth-child(11n+14)::after{content:"Crema (el de antes)"}
+/* colores al tresbolillo: cada tarjeta uno */
+.flyer:nth-child(11n+1){--card:#a9bf8c}
+.flyer:nth-child(11n+2){--card:#e8bfcc}
+.flyer:nth-child(11n+3){--card:#dc9ab3}
+.flyer:nth-child(11n+4){--card:#c9a6cf}
+.flyer:nth-child(11n+5){--card:#b9a7e0}
+.flyer:nth-child(11n+6){--card:#dccff0}
+.flyer:nth-child(11n+7){--card:#a98bc9}
+.flyer:nth-child(11n+8){--card:#c97a93}
+.flyer:nth-child(11n+9){--card:#f0bfa0}
+.flyer:nth-child(11n+10){--card:#e3cd86}
+.flyer:nth-child(11n+11){--card:#a3c9c6}
 </style>
 <main class="grid E" id="grid"></main>
 <style>
