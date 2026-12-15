@@ -22,7 +22,7 @@ h1{font:500 16px "IBM Plex Sans",sans-serif;color:var(--mut);margin:12px 0}h1 b{
 </style>
 <header class="top">
 <a class="marca" href="#">ZGZ<span>en vivo</span></a>
-<p class="aviso">Página de pruebas: no es la web. <b>Nuevo: E · Cartelico abajo al lado</b> (fecha y nombre arriba; abajo el cartel pequeño con la sala y los enlaces al lado). Conciertos reales del 16 al 27 de diciembre: 33 con su cartel oficial, 8 con el cartel del mes de su sala (Sala Z, Creedence, La Ley Seca) y 10 sin cartel (en B llevan una franjita con el logo de la sala, o una nota si no lo tenemos). En el ordenador, pasa el ratón y el cartel se despliega; en el móvil, tócalo para verlo en grande.</p>
+<p class="aviso">Página de pruebas: no es la web. <b>Nuevo: E · Cartelico abajo al lado</b> (fecha arriba; debajo el cartel pequeño y a su derecha el nombre, la sala y los enlaces). Conciertos reales del 16 al 27 de diciembre: 33 con su cartel oficial, 8 con el cartel del mes de su sala (Sala Z, Creedence, La Ley Seca) y 10 sin cartel (en B llevan una franjita con el logo de la sala, o una nota si no lo tenemos). En el ordenador, pasa el ratón y el cartel se despliega; en el móvil, tócalo para verlo en grande.</p>
 <div class="modos" role="group" aria-label="Formato">
 <button id="mE" aria-pressed="true">E · Cartelico abajo al lado</button><button id="mA" aria-pressed="false">A · Cartel al lado</button><button id="mD" aria-pressed="false">D · Cartel abajo</button><button id="mB" aria-pressed="false">B · Franja arriba</button><button id="mC" aria-pressed="false">C · Franja fina (se ve poco)</button>
 </div>
@@ -118,6 +118,14 @@ h3{font-size:27px;line-height:1}
 .E .pie{align-self:stretch;display:flex;flex-direction:column;justify-content:center;min-height:120px}
 .E .pie .sala{font-size:15px;line-height:1.25}
 .E .pie .links{flex-direction:row;flex-wrap:wrap;gap:4px 14px;margin-top:8px}
+
+/* E v2: fecha arriba; debajo cartel y, a su derecha, nombre + sala + enlaces */
+.E .flyer{grid-template-columns:96px 1fr;grid-template-areas:"dia dia" "fec fec" "cart nom" "cart pie";gap:0 16px;align-items:start}
+.E .cab{display:contents}.E .dia{grid-area:dia}.E .fecha{grid-area:fec;margin-bottom:10px}
+.E h3{grid-area:nom;margin:0 0 4px;font-size:24px}
+.E .pie{grid-area:pie;min-height:0;display:block;align-self:start}
+.E .cart,.E .mini{grid-row:3 / span 2;align-self:start}
+.E .est{position:absolute;top:12px;right:12px}
 </style>
 <main class="grid E" id="grid"></main>
 <style>
