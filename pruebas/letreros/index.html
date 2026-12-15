@@ -4,7 +4,7 @@
 <meta name="claude:search" content="Página de pruebas para ver cómo quedan los carteles de los conciertos en las tarjetas de la agenda ZGZ en vivo. Cada tarjeta lleva el cartel en pequeño y al tocarlo se abre en grande; los conciertos sin cartel llevan un cartel hecho con los colores de la web. Se puede cambiar entre dos formatos.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#16161a;--ink:#f2efe6;--card:#f2efe6;--cink:#16161a;--mut:#8a8a93;--red:#e8402f;--vio:#8b5cf6}
+:root{color-scheme:dark;--bg:#16161a;--ink:#f2efe6;--card:#a9bf8c;--cink:#16161a;--mut:#8a8a93;--red:#e8402f;--vio:#8b5cf6}
 :root[data-theme=light]{--bg:#efece4;--ink:#16161a}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans",sans-serif;overflow-x:clip}
@@ -70,7 +70,7 @@ h1{font:500 16px "IBM Plex Sans",sans-serif;color:var(--mut);margin:12px 0}h1 b{
 .mini:before,.mini:after{content:"♪ ♫";position:absolute;top:50%;transform:translateY(-50%) rotate(-10deg);font-size:24px;opacity:.22;letter-spacing:6px;pointer-events:none}.mini:before{left:10px}.mini:after{right:10px;transform:translateY(-50%) rotate(10deg)}
 
 @media (max-width:600px){.B .cart{height:110px}}
-.dia{font:600 12px "IBM Plex Sans",sans-serif;text-transform:uppercase;color:#6b6b73;letter-spacing:.03em}
+.dia{font:600 12px "IBM Plex Sans",sans-serif;text-transform:uppercase;color:#3a4630;letter-spacing:.03em}
 .fecha{font:400 34px/1 Anton,Impact,sans-serif;text-transform:uppercase}
 .est{position:absolute;top:12px;right:12px;font:400 11px Anton,Impact,sans-serif;text-transform:uppercase;background:#efe6c8;padding:2px 6px;transform:rotate(3deg)}
 .A .est{position:static;display:inline-block;margin-top:4px}
@@ -113,7 +113,7 @@ h3{font-size:27px;line-height:1}
 @media (hover:hover) and (pointer:fine){.E .cart{transition:transform .35s ease;z-index:1}.E .flyer:hover .cart:not(.sin):not(.foto){transform:scale(2.6);transition:transform .4s ease .5s;z-index:5;box-shadow:6px 6px 0 rgba(0,0,0,.45)}.E .flyer:hover{z-index:4;transform:rotate(0)}}
 
 .pin{color:var(--red);vertical-align:-2px;margin-right:3px}
-.meta{color:#55555c}
+.meta{color:#3a4630}
 .E .flyer{grid-template-columns:96px 1fr;gap:10px 16px}
 .E .pie{align-self:stretch;display:flex;flex-direction:column;justify-content:center;min-height:120px}
 .E .pie .sala{font-size:15px;line-height:1.25}
@@ -126,6 +126,21 @@ h3{font-size:27px;line-height:1}
 .E .pie{grid-area:pie;min-height:0;display:block;align-self:start}
 .E .cart,.E .mini{grid-row:3 / span 2;align-self:start}
 .E .est{position:absolute;top:12px;right:12px}
+
+/* colores de prueba: las 3 primeras verde; el resto, un color cada una */
+.flyer::after{position:absolute;right:8px;bottom:6px;font:600 10px "IBM Plex Sans",sans-serif;color:rgba(22,22,26,.6);pointer-events:none}
+.flyer:nth-child(-n+3)::after{content:"Verde césped"}
+.flyer:nth-child(11n+4){--card:#e8bfcc}.flyer:nth-child(11n+4)::after{content:"Rosa palo"}
+.flyer:nth-child(11n+5){--card:#dc9ab3}.flyer:nth-child(11n+5)::after{content:"Rosa chicle apagado"}
+.flyer:nth-child(11n+6){--card:#c9a6cf}.flyer:nth-child(11n+6)::after{content:"Malva"}
+.flyer:nth-child(11n+7){--card:#b9a7e0}.flyer:nth-child(11n+7)::after{content:"Lavanda"}
+.flyer:nth-child(11n+8){--card:#dccff0}.flyer:nth-child(11n+8)::after{content:"Lila claro"}
+.flyer:nth-child(11n+9){--card:#a98bc9}.flyer:nth-child(11n+9)::after{content:"Morado suave"}
+.flyer:nth-child(11n+10){--card:#c97a93}.flyer:nth-child(11n+10)::after{content:"Frambuesa apagado"}
+.flyer:nth-child(11n+11){--card:#f0bfa0}.flyer:nth-child(11n+11)::after{content:"Melocotón"}
+.flyer:nth-child(11n+12){--card:#e3cd86}.flyer:nth-child(11n+12)::after{content:"Mostaza suave"}
+.flyer:nth-child(11n+13){--card:#a3c9c6}.flyer:nth-child(11n+13)::after{content:"Turquesa apagado"}
+.flyer:nth-child(11n+14){--card:#f2efe6}.flyer:nth-child(11n+14)::after{content:"Crema (el de antes)"}
 </style>
 <main class="grid E" id="grid"></main>
 <style>
