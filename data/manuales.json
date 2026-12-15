@@ -12,6 +12,17 @@
    "gratis": true
   },
   {
+   "date": "2026-12-16",
+   "band": "D'Aragón. Jotas",
+   "support": "",
+   "venue": "Plaza del Pilar",
+   "time": "18:00",
+   "url": "https://vivezaragoza.es/hoy/evento/daragon-jotas",
+   "estilo": "Folk",
+   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
+   "gratis": true
+  },
+  {
    "date": "2026-12-17",
    "band": "Concierto benéfico por el patrimonio aragonés",
    "support": "",
@@ -45,6 +56,17 @@
    "estilo": "Rap + Hip-hop + Urbano",
    "gratis": true,
    "info": "Show de Kanem, sesión boom bap de DJ Cecuene y micro abierto (21:00 a 0:00)"
+  },
+  {
+   "date": "2026-12-17",
+   "band": "Open Piano. Trío Elián",
+   "support": "",
+   "venue": "Centro Cívico Universidad",
+   "time": "19:00",
+   "url": "https://www.aragonmusical.com/agenda/open-piano-trio-elian/",
+   "estilo": "Clásica",
+   "info": "Gratis · Puede requerir recoger invitación antes",
+   "gratis": true
   },
   {
    "date": "2026-12-18",
@@ -97,6 +119,50 @@
    "info": ""
   },
   {
+   "date": "2026-12-18",
+   "band": "Dúo Cumaños",
+   "support": "",
+   "venue": "Plaza San Francisco",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/duo-cumanos",
+   "estilo": "",
+   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
+   "gratis": true
+  },
+  {
+   "date": "2026-12-18",
+   "band": "Flamenco al-aire",
+   "support": "",
+   "venue": "Plaza del Pilar",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/flamenco-al-aire",
+   "estilo": "Flamenco",
+   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
+   "gratis": true
+  },
+  {
+   "date": "2026-12-18",
+   "band": "Las Chicas del Soul. Christmas",
+   "support": "",
+   "venue": "Fundación Ibercaja Actur",
+   "time": "19:00",
+   "url": "https://www.planomato.com/es/zaragoza/p/las-chicas-del-soul-christmas",
+   "estilo": "Soul",
+   "info": "Gratis · Puede requerir recoger invitación antes",
+   "gratis": true
+  },
+  {
+   "date": "2026-12-18",
+   "band": "Versiones Imposibles con Melus & Velilla",
+   "support": "",
+   "venue": "Biblioteca Pública de Casetas",
+   "time": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318130",
+   "estilo": "Tributo",
+   "info": "Gratis · Puede requerir recoger invitación antes",
+   "gratis": true
+  },
+  {
    "date": "2026-12-19",
    "band": "Blue Brothers Tribute Band",
    "support": "",
@@ -134,7 +200,7 @@
    "venue": "AVV Arrebato",
    "time": "20:30",
    "url": "",
-   "estilo": "",
+   "estilo": "Indie + Post-punk",
    "info": ""
   },
   {
@@ -146,6 +212,28 @@
    "url": "https://www.aragonmusical.com/agenda/tako-mallazo/",
    "estilo": "Rock + Rock urbano",
    "info": "La Muela Fest 100% Aragón · Entrada libre · Después, verbena con Da Igual y DJs Alex&Giro y Coloma",
+   "gratis": true
+  },
+  {
+   "date": "2026-12-19",
+   "band": "Inés y David Angulo En directo",
+   "support": "",
+   "venue": "Centro Cívico Estación del Norte",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/concierto-ines-y-david-angulo-en-directo",
+   "estilo": "Tributo",
+   "info": "Gratis · Puede requerir recoger invitación antes",
+   "gratis": true
+  },
+  {
+   "date": "2026-12-19",
+   "band": "Flamencuras",
+   "support": "",
+   "venue": "Centro de Historias",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/flamencuras",
+   "estilo": "Clásica",
+   "info": "Gratis · Puede requerir recoger invitación antes",
    "gratis": true
   },
   {
@@ -177,6 +265,39 @@
    "gratis": true
   },
   {
+   "date": "2026-12-20",
+   "band": "Bladimir Ros . Presentación disco Canciones de Invierno",
+   "support": "",
+   "venue": "Centro Cívico Teodoro Sánchez Punter",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/bladimir-ros-presentacion-disco-canciones-de-invierno",
+   "estilo": "Rock + Folk + Mestizaje",
+   "info": "Gratis · Puede requerir recoger invitación antes",
+   "gratis": true
+  },
+  {
+   "date": "2026-12-21",
+   "band": "Yuri Ramos. Música irresistible",
+   "support": "",
+   "venue": "Plaza San Pedro Nolasco",
+   "time": "17:30",
+   "url": "https://vivezaragoza.es/hoy/evento/yuri-ramos-musica-irresistible-2026-12-21",
+   "estilo": "Salsa + Rumba",
+   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
+   "gratis": true
+  },
+  {
+   "date": "2026-12-21",
+   "band": "Selezz. Frecuencia Única",
+   "support": "",
+   "venue": "Plaza del Pilar",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/selezz-frecuencia-unica",
+   "estilo": "Urbano + Reggaetón",
+   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
+   "gratis": true
+  },
+  {
    "date": "2026-12-22",
    "band": "16º Pequepop",
    "support": "The Cucumbers Kids",
@@ -187,6 +308,17 @@
    "info": "Para peques de 3 a 12 años y familias",
    "gratis": false,
    "aviso": ""
+  },
+  {
+   "date": "2026-12-24",
+   "band": "Viki And The Christmas Jazz Band",
+   "support": "",
+   "venue": "Andador Ignacio Menaya Reinoso. Almozara",
+   "time": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317929",
+   "estilo": "Jazz",
+   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
+   "gratis": true
   },
   {
    "date": "2026-12-25",
@@ -207,7 +339,7 @@
    "venue": "Sala Creedence",
    "time": "23:00",
    "url": "https://www.instagram.com/sala_creedence/",
-   "estilo": "Reggae + Rap + Electrónica",
+   "estilo": "Reggae",
    "info": "Rude Wagon · Demolition Sound Machine: reggae dancehall, rap, jungle y UK",
    "gratis": true
   },
@@ -288,6 +420,28 @@
    "info": "Jornada desde las 17:00 · Santo Bujero 20:00 · No Ainhoa 21:30"
   },
   {
+   "date": "2026-12-26",
+   "band": "Yuri Ramos. Música Irresistible",
+   "support": "",
+   "venue": "Centro Comercial Independencia El Caracol",
+   "time": "",
+   "url": "https://www.planomato.com/es/zaragoza/p/yuri-ramos-musica-irresistible",
+   "estilo": "Salsa + Rumba",
+   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
+   "gratis": true
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Gratis · Puede requerir recoger invitación antes",
+   "gratis": true
+  },
+  {
    "date": "2026-12-27",
    "band": "Vermut Molinero con Songs Shane Sang",
    "support": "",
@@ -295,6 +449,28 @@
    "time": "12:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
    "estilo": "Tributo + Folk + Celta",
+   "gratis": true
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Tote. El Entreverao",
+   "support": "",
+   "venue": "Plaza del Pilar",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/tote-el-entreverao",
+   "estilo": "Rumba",
+   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
+   "gratis": true
+  },
+  {
+   "date": "2026-12-29",
+   "band": "Pero, ¿qué me estás cantando?, con Kike Lera",
+   "support": "",
+   "venue": "Centro Cívico Delicias (Almozara)",
+   "time": "",
+   "url": "https://www.planomato.com/es/zaragoza/p/pero-que-me-estas-cantando-kike-lera",
+   "estilo": "Infantil + Pop + Rock",
+   "info": "Gratis · Puede requerir recoger invitación antes",
    "gratis": true
   },
   {
@@ -306,6 +482,17 @@
    "url": "https://www.instagram.com/sala_creedence/",
    "estilo": "Rock + Indie",
    "info": "15 años de Sala Creedence 🎂"
+  },
+  {
+   "date": "2026-12-30",
+   "band": "Yuri Ramos. Música Irresistible",
+   "support": "",
+   "venue": "Parque de los Incrédulos",
+   "time": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317180",
+   "estilo": "Salsa + Rumba",
+   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
+   "gratis": true
   },
   {
    "date": "2026-12-31",
@@ -1145,10 +1332,6 @@
    "date": "2027-03-14"
   },
   {
-   "band": "Cyril Kamer",
-   "date": "2026-12-14"
-  },
-  {
    "band": "No Konforme",
    "date": "2027-03-05"
   },
@@ -1163,6 +1346,10 @@
   {
    "band": "The Steepwater Band",
    "date": "2027-02-06"
+  },
+  {
+   "band": "Fashion Pet Christmas de Zaragoza",
+   "date": "2026-12-19"
   }
  ]
 }
