@@ -64,9 +64,7 @@
    "venue": "Centro Cívico Universidad",
    "time": "19:00",
    "url": "https://www.aragonmusical.com/agenda/open-piano-trio-elian/",
-   "estilo": "Clásica",
-   "info": "Gratis · Puede requerir recoger invitación antes",
-   "gratis": true
+   "estilo": "Clásica"
   },
   {
    "date": "2026-12-18",
@@ -147,9 +145,7 @@
    "venue": "Fundación Ibercaja Actur",
    "time": "19:00",
    "url": "https://www.planomato.com/es/zaragoza/p/las-chicas-del-soul-christmas",
-   "estilo": "Soul",
-   "info": "Gratis · Puede requerir recoger invitación antes",
-   "gratis": true
+   "estilo": "Soul"
   },
   {
    "date": "2026-12-18",
@@ -161,6 +157,17 @@
    "estilo": "Tributo",
    "info": "Gratis · Puede requerir recoger invitación antes",
    "gratis": true
+  },
+  {
+   "date": "2026-12-18",
+   "band": "Christmas Blues. Malayer Band",
+   "support": "",
+   "venue": "Centro Cívico Río Ebro (Actur)",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/concierto-christmas-blues-malayer-band",
+   "estilo": "Blues",
+   "gratis": true,
+   "info": "Gratis con invitación (recogerla en el centro cívico)"
   },
   {
    "date": "2026-12-19",
@@ -182,7 +189,8 @@
    "time": "20:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
    "estilo": "Pop + Rock",
-   "gratis": true
+   "gratis": true,
+   "info": "Entrada libre · Taquilla inversa"
   },
   {
    "date": "2026-12-19",
@@ -191,7 +199,9 @@
    "venue": "Sala Rock & Blues",
    "time": "21:00",
    "url": "https://www.aragonmusical.com/agenda/shake-a-round-los-torontos/",
-   "estilo": "Rock & Roll + Rockabilly + Garage"
+   "estilo": "Rock & Roll + Rockabilly + Garage",
+   "gratis": true,
+   "info": "Acceso libre"
   },
   {
    "date": "2026-12-19",
@@ -221,9 +231,7 @@
    "venue": "Centro Cívico Estación del Norte",
    "time": "19:00",
    "url": "https://vivezaragoza.es/hoy/evento/concierto-ines-y-david-angulo-en-directo",
-   "estilo": "Tributo",
-   "info": "Gratis · Puede requerir recoger invitación antes",
-   "gratis": true
+   "estilo": "Tributo"
   },
   {
    "date": "2026-12-19",
@@ -262,7 +270,8 @@
    "venue": "Moliner 7",
    "time": "12:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
-   "gratis": true
+   "gratis": true,
+   "info": "Entrada libre · Taquilla inversa"
   },
   {
    "date": "2026-12-20",
@@ -271,9 +280,7 @@
    "venue": "Centro Cívico Teodoro Sánchez Punter",
    "time": "19:00",
    "url": "https://vivezaragoza.es/hoy/evento/bladimir-ros-presentacion-disco-canciones-de-invierno",
-   "estilo": "Rock + Folk + Mestizaje",
-   "info": "Gratis · Puede requerir recoger invitación antes",
-   "gratis": true
+   "estilo": "Rock + Folk + Mestizaje"
   },
   {
    "date": "2026-12-21",
@@ -296,6 +303,17 @@
    "estilo": "Urbano + Reggaetón",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
    "gratis": true
+  },
+  {
+   "date": "2026-12-21",
+   "band": "CHIAVETTE, una década de paisajes y recorridos sonoros",
+   "support": "",
+   "venue": "Refectorio de Santo Domingo (CDAMAZ)",
+   "time": "",
+   "url": "https://www.planomato.com/es/zaragoza/p/chiavette-una-decada-de-paisajes-y-recorridos-sonoros",
+   "estilo": "",
+   "gratis": true,
+   "info": "Entrada libre"
   },
   {
    "date": "2026-12-22",
@@ -437,9 +455,7 @@
    "venue": "Centro Cívico la Almozara",
    "time": "17:00",
    "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
-   "estilo": "Funk + Rumba",
-   "info": "Gratis · Puede requerir recoger invitación antes",
-   "gratis": true
+   "estilo": "Funk + Rumba"
   },
   {
    "date": "2026-12-27",
@@ -449,7 +465,8 @@
    "time": "12:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
    "estilo": "Tributo + Folk + Celta",
-   "gratis": true
+   "gratis": true,
+   "info": "Entrada libre · Taquilla inversa"
   },
   {
    "date": "2026-12-27",
@@ -469,9 +486,7 @@
    "venue": "Centro Cívico Delicias (Almozara)",
    "time": "",
    "url": "https://www.planomato.com/es/zaragoza/p/pero-que-me-estas-cantando-kike-lera",
-   "estilo": "Infantil + Pop + Rock",
-   "info": "Gratis · Puede requerir recoger invitación antes",
-   "gratis": true
+   "estilo": "Infantil + Pop + Rock"
   },
   {
    "date": "2026-12-30",
@@ -514,6 +529,28 @@
    "estilo": "Tributo + Blues + Rock"
   },
   {
+   "date": "2027-01-04",
+   "band": "Recital de Violín y Piano.La Ecuación de Dirac (Lauren y Néstor)",
+   "support": "",
+   "venue": "Centro Cívico Río Ebro (Actur)",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/recital-de-violin-y-pianola-ecuacion-de-dirac-lauren-y-nesto",
+   "estilo": "Clásica",
+   "gratis": true,
+   "info": "Gratis con invitación (recogerla en el centro cívico)"
+  },
+  {
+   "date": "2027-01-08",
+   "band": "Lobo Andrade",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "21:00",
+   "url": "https://www.aragonmusical.com/agenda/lobo-andrade-2/",
+   "estilo": "Indie + Post-punk",
+   "info": "Entrada libre",
+   "gratis": true
+  },
+  {
    "date": "2027-01-09",
    "band": "Non Servium",
    "support": "Against You",
@@ -530,7 +567,9 @@
    "venue": "Sala Creedence",
    "time": "19:00",
    "url": "https://www.creedencesound.com",
-   "estilo": "Rock + Tributo"
+   "estilo": "Rock + Tributo",
+   "gratis": true,
+   "info": "Entrada libre · Taquilla inversa"
   },
   {
    "date": "2027-01-15",
@@ -572,6 +611,17 @@
    "estilo": "Tributo + Metal + Heavy Metal + Rap",
    "info": "Tributo a Rage Against the Machine · Lords of the Riff: versiones de Ozzy, Iron Maiden, Dio, Scorpions, Queen y AC/DC",
    "gratis": true
+  },
+  {
+   "date": "2027-01-16",
+   "band": "Incerteza",
+   "support": "",
+   "venue": "Sala Creedence",
+   "time": "21:00",
+   "url": "https://www.aragonmusical.com/agenda/incerteza/",
+   "estilo": "Rock + Metal + Alternativo",
+   "gratis": true,
+   "info": "Entrada libre · Taquilla inversa"
   },
   {
    "date": "2027-01-17",
@@ -1360,6 +1410,18 @@
   {
    "band": "Fashion Pet Christmas de Zaragoza",
    "date": "2026-12-19"
+  },
+  {
+   "band": "horas. El humor de Javier Segarra",
+   "date": "2026-12-18"
+  },
+  {
+   "band": "Somardas Comedy. Especial Fin de Año",
+   "date": "2026-12-27"
+  },
+  {
+   "band": "Somardas Comedy. Especial Fin de Año",
+   "date": "2027-01-03"
   }
  ]
 }
