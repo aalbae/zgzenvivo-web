@@ -1,7 +1,4 @@
 fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
-2026-12-14,19:30,Camerata Virtuosi,,Sala Luis Galve,Clásica,,agenda,https://www.aragonmusical.com/agenda/camerata-virtuosi/
-2026-12-14,22:00,Cyril Kamer,,Sala Oasis,Trap + Urbano + Hip-hop,,agenda,https://conciertos.club/zaragoza/conciertos/123949-cyril-kamer
-2026-12-14,,Tubancicos,,Plaza del Pilar,,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/317046
 2026-12-16,18:00,D'Aragón. Jotas,,Plaza del Pilar,Folk,,agenda,https://vivezaragoza.es/hoy/evento/daragon-jotas
 2026-12-16,18:00,Papá Noel y Elfa Noel. Itinerante. Casetas,,Plaza del Castillo (Casetas),,,agenda,https://vivezaragoza.es/hoy/evento/papa-noel-y-elfa-noel-itinerante-casetas
 2026-12-16,19:30,Giulio Mercati. Concierto de órgano,,Basílica de Santa Engracia,Clásica,sí,a mano,https://www.planomato.com/es/zaragoza/p/giulio-mercati-concierto-organo-zaragoza
@@ -31,6 +28,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-18,,Cristian Varela,,Reset Club,Techno + Electrónica,,a mano,https://www.taquilla.com/entradas/cristian-varela
 2026-12-18,,Marky Ramone,,La Casas del Loco,Punk + Rock,,agenda,https://www.planomato.com/es/zaragoza/p/concierto-marky-ramone-zaragoza
 2026-12-18,,Versiones Imposibles con Melus & Velilla,,Biblioteca Pública de Casetas,Tributo,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/318130
+2026-12-19,11:00,Fashion Pet Christmas de Zaragoza,,Auditorio de Zaragoza,,,agenda,https://vivezaragoza.es/hoy/evento/fashion-pet-christmas-de-zaragoza
 2026-12-19,19:00,"Doctor Bailongo Y Los Hipertensos, De Zri Kin Magis",,El Refugio del Crápula,Blues + Folk,,agenda,https://www.aragonmusical.com/agenda/doctor-bailongo-y-los-hipertensos-de-zri-kin-magis/
 2026-12-19,19:00,Inés y David Angulo En directo,,Centro Cívico Estación del Norte,Tributo,,agenda,https://vivezaragoza.es/hoy/evento/concierto-ines-y-david-angulo-en-directo
 2026-12-19,19:00,Flamencuras,,Centro de Historias,Flamenco,,agenda,https://vivezaragoza.es/hoy/evento/flamencuras
@@ -51,6 +49,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-19,,"Juan Catalina. Cuentos, títeres y música",,Centro Comercial Independencia (El Caracol),,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/317175
 2026-12-19,,La aldea del sol,,CaixaForum,,,agenda,https://caixaforum.org/es/zaragoza
 2026-12-19,,ARDE ZARAGOZA,,La Casa del Loco,Rock,,agenda,https://www.locozaragozadiscoteca.com/
+2026-12-20,11:00,de música en familia para peques de 0 a 3 años,,Educando Contigo,,,agenda,https://vivezaragoza.es/hoy/evento/manana-de-musica-en-familia-para-peques-de-0-a-3-anos
 2026-12-20,12:00,Bateristas De Zaragoza,,Sala Creedence,Rock,,a mano,https://www.zaragoza.es/sede/servicio/cultura/evento/317559
 2026-12-20,12:00,Vermut Molinero con NRB (No Real Band),,Moliner7 Terraza (Parque Castillo Palomar),,sí,a mano,https://www.instagram.com/elfantasma.zgz/
 2026-12-20,12:00,Orquesta Escuela,,Sala Luis Galve,Clásica,,agenda,https://www.aragonmusical.com/agenda/orquesta-escuela-10-anos-tocando-y-luchando/
@@ -76,6 +75,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-25,19:00,Giulietta Y Federico Canzione Italiane Per Tutti,,El Refugio del Crápula,Pop,,agenda,https://www.aragonmusical.com/agenda/giulietta-y-federico-canzione-italiane-per-tutti/
 2026-12-25,21:00,Jam del Zorro,,Sala Z,Blues + Funk + Rock + Reggae,sí,a mano,https://www.instagram.com/sala_z_/
 2026-12-25,21:00,El Practicante,,Sala Rock & Blues,Pop + Rock + Rock & Roll,sí,agenda,https://www.aragonmusical.com/agenda/el-practicante/
+2026-12-25,23:00,Zamaika,Rude Wagon,Sala Creedence,Reggae + Rap + Electrónica,sí,a mano,https://www.instagram.com/sala_creedence/
 2026-12-26,12:00,Vermut Molinero con Vertical,,Moliner7 Terraza (Parque Castillo Palomar),Alternativo + Blues + Jazz,sí,a mano,https://www.instagram.com/elfantasma.zgz/
 2026-12-26,12:00,Ramiro Vergaz. White Bottom,,Andador Ignacio Menaya Reinoso. Almozara,,,agenda,https://vivezaragoza.es/hoy/evento/ramiro-vergaz-white-bottom
 2026-12-26,12:30,¡Cállese Señora! ‘Tributo Siniestro Total’ · Vermú,,Sala Rock & Blues,Tributo + Punk + Rock,,a mano,https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/
@@ -131,7 +131,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-01-08,21:00,Corazn,Banda Invitada Sorpresa,Sala La Lata de Bombillas,Indie + Alternativo + Pop,,agenda,https://www.aragonmusical.com/agenda/corazn-banda-invitada-sorpresa/
 2027-01-08,21:00,Damn Nazion,,Sala Creedence,Garage + Punk + Rock,,agenda,https://www.aragonmusical.com/agenda/damn-nazion/
 2027-01-08,21:00,Lobo Andrade,,Sala Rock & Blues,Indie + Post-punk,,agenda,https://www.aragonmusical.com/agenda/lobo-andrade-2/
-2027-01-08,21:00,IRON MAÑOS- Tributo a IRON MAIDEN,,La Casa del Loco,Tributo + Heavy,,agenda,https://www.arenarock.es/evento/iron-manos-tributo-a-iron-maiden-4/
+2027-01-08,21:00,IRON MAÑOS- Tributo a IRON MAIDEN,,La Casa del Loco,Tributo + Heavy,,agenda,https://vivezaragoza.es/hoy/evento/iron-manos-tributo-a-iron-maiden
 2027-01-08,,Party Goodfhader,,Sala Creedence,,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/317566
 2027-01-09,19:00,The Monkey Groove,,Sala Creedence,Rock + Tributo,,a mano,https://www.aragonmusical.com/agenda/the-monkey-groove/
 2027-01-09,20:00,Drugos,,Sala López,Rock + Rock & Roll,,agenda,https://www.laganzua.net/conciertos/drugos-zaragoza-1018167
@@ -167,6 +167,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-01-16,21:30,Sho Hai,,Sala Multiusos,Rap + Hip-hop,,agenda,https://www.laganzua.net/conciertos/sho-hai-zaragoza-1018130
 2027-01-16,,The Jazz Room,,Hïde Club,Jazz,,agenda,https://www.planomato.com/es/zaragoza/p/the-jazz-room-tributo-frank-sinatra-louis-armstrong-zaragoza
 2027-01-17,20:00,Jd Harmo Quartet,,Sala Rock & Blues,Blues + Soul + Jazz,sí,agenda,https://www.aragonmusical.com/agenda/jd-harmo-quartet/
+2027-01-19,20:00,EL CASCANUECES – BALLET DE KIEV,,Auditorio de Zaragoza,,,agenda,https://vivezaragoza.es/hoy/evento/el-cascanueces-ballet-de-kiev
 2027-01-20,20:00,Blues Del Mediterráneo,,Teatro de las Esquinas,Blues,,agenda,https://www.aragonmusical.com/agenda/blues-del-mediterraneo/
 2027-01-21,21:00,The Pink Stones,Restos,Sala Rock & Blues,Country + Folk + Psicodelia,,agenda,https://www.aragonmusical.com/agenda/the-pink-stones-restos/
 2027-01-22,20:15,Cientocero (tributo a Supersubmarina),,Sala López,Tributo + Indie + Rock + Pop,,agenda,https://vivezaragoza.es/hoy/evento/cientocero-tributo-supersubmarina
@@ -188,6 +189,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-01-24,18:30,Malwina Masternak & Gradus,,Sala Mozart,Jazz + Folk,,agenda,https://www.aragonmusical.com/agenda/malwina-masternak-gradus/
 2027-01-24,20:00,Pacome Rotondo Música Pacome Rotondo,,Sala Rock & Blues,,sí,agenda,https://vivezaragoza.es/hoy/evento/pacome-rotondo
 2027-01-24,,Matt Elliott,,Centro Cívico Delicias,Folk + Cantautor,,a mano,
+2027-01-25,19:30,El negro misterio,,Auditorio de Zaragoza,,,agenda,https://vivezaragoza.es/hoy/evento/el-negro-misterio
 2027-01-25,20:00,Las Minas Tour,,Teatro Principal,Flamenco,,agenda,https://www.planomato.com/es/zaragoza/p/las-minas-tour-zaragoza
 2027-01-27,19:30,Orquesta Sinfónica de Viena,,Auditorio de Zaragoza,Clásica,,agenda,https://vivezaragoza.es/hoy/evento/orquesta-sinfonica-de-viena
 2027-01-28,21:00,El Bueno el Feo y el Malo Música El Bueno el Feo y el Malo,,Sala Rock & Blues,,sí,agenda,https://vivezaragoza.es/hoy/evento/el-bueno-el-feo-y-el-malo
@@ -317,8 +319,8 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-02-28,21:00,Error 97,Capros,Sala La Lata de Bombillas,Pop punk + Punk + Rock,,agenda,https://union25.org/concierto/error-97-capros-zaragoza-28-febrero-2027/
 2027-03-03,19:30,Orquesta Sinfónica de Amberes,,Auditorio de Zaragoza,Clásica,,agenda,https://vivezaragoza.es/hoy/evento/orquesta-sinfonica-de-amberes
 2027-03-04,20:30,Balkan Paradise Orchestra,,Sala López,Balkan + Folk + Pop + Electrónica,,agenda,https://www.laganzua.net/conciertos/balkan-paradise-orchestra-zaragoza-1016571
+2027-03-04,21:00,Diego 900,,Sala Oasis,Urbano + Hip-hop + Rap + R&B,,agenda,https://www.laganzua.net/conciertos/diego-900-zaragoza-1019398
 2027-03-04,21:00,Leif de Leeuw Band. Tributo a The Allman Brothers,,Sala Rock & Blues,Tributo + Blues + Rock + Country,,agenda,https://conciertos.club/zaragoza/conciertos/130687-leif-de-leeuw-band-tributo-a-the-allman-brothers
-2027-03-04,,Diego 900,,Sala Oasis,Urbano + Hip-hop + Rap + R&B,,agenda,https://www.laganzua.net/conciertos/diego-900-zaragoza-1019398
 2027-03-05,20:30,No Konforme,Laura Dsk,Sala Roze,Hardcore + Punk,,agenda,https://conciertos.club/zaragoza/conciertos/129065-no-konforme-laura-dsk
 2027-03-05,21:00,Alison Darwin,Supercremalleras,Sala La Lata de Bombillas,Punk + Indie,,agenda,https://union25.org/concierto/alison-darwin-supercremalleras-zaragoza-5-marzo-2027/
 2027-03-05,21:00,The Cinelli Brothers,,Sala Rock & Blues,Soul + Blues,,agenda,https://vivezaragoza.es/hoy/evento/the-cinelli-brothers
