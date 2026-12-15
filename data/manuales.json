@@ -695,6 +695,17 @@
       "aviso": ""
     },
     {
+      "date": "2027-01-28",
+      "band": "Música de El Bueno, el Feo y el Malo",
+      "support": "",
+      "venue": "Sala Rock & Blues",
+      "time": "21:00",
+      "url": "https://vivezaragoza.es/hoy/evento/el-bueno-el-feo-y-el-malo",
+      "estilo": "",
+      "info": "",
+      "gratis": true
+    },
+    {
       "date": "2027-01-29",
       "band": "Perfecto Miserable",
       "support": "",
@@ -932,6 +943,17 @@
       "time": "21:30",
       "url": "https://www.taquilla.com/zaragoza/sala-utopia-zaragoza",
       "estilo": "Thrash + Metal"
+    },
+    {
+      "date": "2027-03-14",
+      "band": "Banda Sinfónica del CSMA",
+      "support": "",
+      "venue": "Auditorio de Zaragoza",
+      "time": "11:30",
+      "url": "https://vivezaragoza.es/hoy/evento/banda-sinfonica-del-conservatorio-superior-de-musica-de-arag",
+      "estilo": "Clásica",
+      "info": "Conservatorio Superior de Música de Aragón",
+      "gratis": false
     },
     {
       "date": "2027-03-19",
@@ -1175,6 +1197,17 @@
       "info": "Nueva sala: estaba anunciado en la Sala Roze, que ha dejado de hacer conciertos (confirmado por la banda)",
       "gratis": false,
       "aviso": ""
+    },
+    {
+      "date": "2027-06-02",
+      "band": "Rubén Lorenzo y Cuarteto ONE",
+      "support": "",
+      "venue": "Auditorio de Zaragoza",
+      "time": "19:30",
+      "url": "https://vivezaragoza.es/hoy/evento/ruben-lorenzo-cuarteto-de-la-orquesta-nacional-de-espana",
+      "estilo": "Clásica",
+      "info": "Cuarteto de la Orquesta Nacional de España",
+      "gratis": false
     },
     {
       "date": "2027-06-19",
@@ -1492,6 +1525,18 @@
     {
       "band": "Somardas Comedy. Especial Fin de Año",
       "date": "2027-01-03"
+    },
+    {
+      "band": "El Bueno el Feo y el Malo Música",
+      "date": "2027-01-28"
+    },
+    {
+      "band": "Banda Sinfónica del Conservatorio Superior",
+      "date": "2027-03-14"
+    },
+    {
+      "band": "Rubén Lorenzo y el Cuarteto de la Orquesta",
+      "date": "2027-06-02"
     }
   ]
 }
