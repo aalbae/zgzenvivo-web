@@ -575,12 +575,12 @@
     {
       "date": "2027-01-08",
       "band": "SÖT",
-      "support": "Secuestra",
+      "support": "Secuestro",
       "venue": "AVV Arrebato",
       "time": "20:00",
       "url": "",
       "estilo": "Punk",
-      "info": "Punk oscuro desde Cataluña · Secuestra, punk de Zaragoza"
+      "info": "Punk oscuro desde Cataluña · Secuestro, punk de Zaragoza"
     },
     {
       "date": "2027-01-09",
@@ -706,14 +706,25 @@
       "aviso": ""
     },
     {
+      "date": "2027-01-25",
+      "band": "Grupo Enigma",
+      "support": "",
+      "venue": "Sala Luis Galve (Auditorio)",
+      "time": "19:30",
+      "url": "https://vivezaragoza.es/hoy/evento/el-negro-misterio",
+      "estilo": "Clásica + Contemporánea",
+      "info": "«El negro misterio» · Música contemporánea con estreno de Josué Moreno",
+      "gratis": false
+    },
+    {
       "date": "2027-01-28",
-      "band": "Música de El Bueno el Feo y el Malo",
+      "band": "El Bueno el Feo y el Malo (versiones)",
       "support": "",
       "venue": "Sala Rock & Blues",
       "time": "21:00",
       "url": "https://vivezaragoza.es/hoy/evento/el-bueno-el-feo-y-el-malo",
-      "estilo": "",
-      "info": "",
+      "estilo": "Versiones",
+      "info": "Grupo de versiones",
       "gratis": true
     },
     {
@@ -1223,6 +1234,28 @@
       "gratis": true
     },
     {
+      "date": "2027-09-03",
+      "band": "Vive Latino Festival",
+      "support": "",
+      "venue": "Explanada del Recinto Expo",
+      "time": "",
+      "url": "https://www.laganzua.net/conciertos/vive-latino-festival-2027-zaragoza-1019434",
+      "estilo": "Indie + Latino + Rock",
+      "info": "Primera jornada (3 y 4 de septiembre)",
+      "gratis": false
+    },
+    {
+      "date": "2027-09-04",
+      "band": "Vive Latino Festival",
+      "support": "",
+      "venue": "Explanada del Recinto Expo",
+      "time": "",
+      "url": "https://www.laganzua.net/conciertos/vive-latino-festival-2027-zaragoza-1019434",
+      "estilo": "Indie + Latino + Rock",
+      "info": "Segunda jornada (3 y 4 de septiembre)",
+      "gratis": false
+    },
+    {
       "date": "2027-09-25",
       "band": "Alejandro Astola",
       "support": "",
@@ -1547,6 +1580,22 @@
     {
       "band": "Freestyle World Tour",
       "date": "2027-02-13"
+    },
+    {
+      "band": "Actuación del Dúo Cumaños",
+      "date": "2026-12-18"
+    },
+    {
+      "band": "EL CASCANUECES",
+      "date": "2027-01-19"
+    },
+    {
+      "band": "El negro misterio",
+      "date": "2027-01-25"
+    },
+    {
+      "band": "Vive Latino 2027",
+      "date": "2027-09-04"
     }
   ]
 }
