@@ -1,7 +1,7 @@
 fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-16,18:00,D'Aragón. Jotas,,Plaza del Pilar,Folk,sí,a mano,https://vivezaragoza.es/hoy/evento/daragon-jotas
 2026-12-16,19:30,Giulio Mercati. Concierto de órgano,,Basílica de Santa Engracia,Clásica,sí,a mano,https://www.planomato.com/es/zaragoza/p/giulio-mercati-concierto-organo-zaragoza
-2026-12-16,21:00,Pothamus,,Sala Creedence,Doom,,agenda,https://www.planomato.com/es/zaragoza/p/concierto-pothamus-zaragoza
+2026-12-16,,Pothamus,,Sala Creedence,Doom,,agenda,https://www.planomato.com/es/zaragoza/p/concierto-pothamus-zaragoza
 2026-12-16,,Papá Noel y Elfa Noel. Itinerante. Casetas,,Plaza del Castillo (Casetas),,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/317960
 2026-12-17,19:00,Concierto benéfico por el patrimonio aragonés,,Patio de la Infanta,Clásica,,a mano,https://vivezaragoza.es/hoy/evento/concierto-benefico-para-la-recuperacion-del-patrimonio-arago
 2026-12-17,19:00,Open Piano. Trío Elián,,Centro Cívico Universidad,Clásica,,a mano,https://www.aragonmusical.com/agenda/open-piano-trio-elian/
@@ -20,10 +20,10 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-18,20:00,LÁGRIMAS DE MERMELADA,Los Furtivos,La Casa del Loco,Garage + Alternativo + Rock,,agenda,https://localentradas.entradas.plus/entradas/es/evento?idEvento=22386
 2026-12-18,20:30,The Fall Of Atlantis,"Bank, Sevendays",Sala Utopía,Metalcore,,a mano,https://www.aragonmusical.com/agenda/the-fall-of-atlantis-bank/
 2026-12-18,21:00,Fernandocosta: Amor y Dolor,,Teatro de las Esquinas,Rap + Urbano + Hip-hop,,a mano,https://www.planomato.com/es/zaragoza/p/fernandocosta-amor-y-dolor-zaragoza
+2026-12-18,21:00,Chavi García & Delicious Band,,La Ley Seca,Cantautor,,agenda,https://www.aragonmusical.com/agenda/chavi-garcia-delicious-band-3/
 2026-12-18,21:00,Entreveradas,,El Corazón Verde,Folk,,agenda,https://www.aragonmusical.com/agenda/entreveradas-2/
 2026-12-18,21:00,Relojes,,Sala Z,Hard rock + Progresivo + Rock,,agenda,https://www.aragonmusical.com/agenda/relojes/
 2026-12-18,21:00,Sex Museum,,Sala Rock & Blues,Rock + Garage + Hard rock + Psicodelia,,agenda,https://www.aragonmusical.com/agenda/sex-museum-4/
-2026-12-18,21:00,Chavi García & Delicious Band,,La Ley Seca,Cantautor,,agenda,https://www.planomato.com/es/zaragoza/p/concierto-chavi-garcia-delicious-band-zaragoza
 2026-12-18,21:00,Hija de la Luna. Tributo a Mecano,,Sala Mozart,Tributo + New wave + Pop,,agenda,https://conciertos.club/zaragoza/conciertos/130448-hija-de-la-luna-tributo-a-mecano
 2026-12-18,22:00,Copacabana,,Sala Oasis,Tributo + Indie + Pop,,agenda,https://www.aragonmusical.com/agenda/copacabana-13/
 2026-12-18,23:30,Cristian Varela,"Casanova, Charlie Braun, Brian Remii, Rosmundo",Reset Club,Techno + Electrónica,,a mano,https://www.taquilla.com/entradas/cristian-varela
@@ -37,7 +37,6 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-19,20:00,Induma,Direi,Moliner7 Terraza (Parque Castillo Palomar),Pop + Rock,sí,a mano,https://www.instagram.com/elfantasma.zgz/
 2026-12-19,20:00,Delacueva,,Sala López,Pop + Rock,,agenda,https://www.laganzua.net/conciertos/delacueva-zaragoza-1015250
 2026-12-19,20:00,Diego el Cigala - Aurora,,Palacio de Congresos de Zaragoza,Flamenco + Latino + Salsa,,agenda,https://www.feriazaragoza.es/evento/diego-cigala-aurora-2026
-2026-12-19,20:00,espejo Willowisp,El Bosque,El Túnel,Rock + Pop + Indie + Alternativo,sí,agenda,https://vivezaragoza.es/hoy/evento/concierto-espejo-willowisp-el-bosque
 2026-12-19,20:30,Ffr0m,Bloodstein,AVV Arrebato,Indie + Post-punk,,a mano,
 2026-12-19,21:00,Blue Brothers Tribute Band,,Sala Z,Tributo + Blues + Soul,,a mano,https://www.instagram.com/sala_z_/
 2026-12-19,21:00,Shake-A-Round,Los Torontos,Sala Rock & Blues,Rock & Roll + Rockabilly + Garage,sí,a mano,https://www.aragonmusical.com/agenda/shake-a-round-los-torontos/
@@ -46,6 +45,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-19,21:00,Cristian Baquero,,El Corazón Verde,Pop + Cantautor,,agenda,https://www.aragonmusical.com/agenda/cristian-baquero-3/
 2026-12-19,21:00,Depedro,,Teatro de las Esquinas,Indie + Folk + Alternativo + Rock,,agenda,https://www.aragonmusical.com/agenda/depedro-14/
 2026-12-19,21:00,El Bis y los Preslis · Blue Christmas,,Sala Creedence,Rock & Roll,,agenda,https://vivezaragoza.es/hoy/evento/el-bis-y-los-preslis-blue-christmas-sala-creedence
+2026-12-19,21:00,Espejo Willowisp,El Bosque,El Túnel,Rock + Pop + Indie + Alternativo,sí,agenda,https://www.aragonmusical.com/agenda/espejo-willowisp-el-bosque/
 2026-12-19,21:00,Los Modos,,Sala La Lata de Bombillas,Pop + Rock + New wave,,agenda,https://www.aragonmusical.com/agenda/los-modos-6/
 2026-12-19,21:00,Contra el Viento,Cuarta Pulgada,La Ley Seca,Pop + Rock + Indie,,agenda,https://vivezaragoza.es/hoy/evento/contra-el-viento-cuarta-pulgada
 2026-12-19,,"Juan Catalina. Cuentos, títeres y música",,Centro Comercial Independencia (El Caracol),,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/317175
@@ -57,7 +57,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-20,12:00,Orquesta Escuela,,Sala Luis Galve,Clásica,,agenda,https://www.aragonmusical.com/agenda/orquesta-escuela-10-anos-tocando-y-luchando/
 2026-12-20,13:00,Vaqueros Rotos,,Moliner7 Terraza (Parque Castillo Palomar),Heavy Metal,,agenda,https://vivezaragoza.es/hoy/evento/vaqueros-rotos
 2026-12-20,17:00,Broadway Party,,Sala López,Tributo + Pop,,a mano,https://union25.org/concierto/broadway-party-zaragoza-20-diciembre-2026/
-2026-12-20,18:00,The Christmas Jazz Band. Viki Lafuente,,Centro Cívico La Almozara,Jazz,sí,agenda,https://www.planomato.com/es/zaragoza/p/the-christmas-jazz-band-viki-lafuente
+2026-12-20,18:00,The Christmas Jazz Band. Viki Lafuente,,Centro Cívico la Almozara,Jazz,sí,agenda,https://www.aragonmusical.com/agenda/the-christmas-jazz-band-viki-lafuente/
 2026-12-20,18:00,copla de Sara Montero,,Centro de Convivencia para Mayores Rey Fernando (Actur),,sí,agenda,https://www.planomato.com/es/zaragoza/p/concierto-copla-sara-montero-actur
 2026-12-20,19:00,Bladimir Ros . Presentación disco Canciones de Invierno,,Centro Cívico Teodoro Sánchez Punter,Rock + Folk + Mestizaje,,a mano,https://vivezaragoza.es/hoy/evento/bladimir-ros-presentacion-disco-canciones-de-invierno
 2026-12-20,19:00,Cercegada,,Sala Creedence,Alternativo + Rock,,agenda,https://www.aragonmusical.com/agenda/cercegada-2/
@@ -267,8 +267,8 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-02-12,21:00,True Strays,,Sala Rock & Blues,Rock + Americana + Blues,sí,agenda,https://www.aragonmusical.com/agenda/true-strays/
 2027-02-12,22:00,Carlangas en Inverfest Zaragoza,,Sala Oasis,,,agenda,https://www.planomato.com/es/zaragoza/p/carlangas-inverfest-zaragoza-2027
 2027-02-13,13:00,"Los Invaders, sesión vermut",,Sala La Lata de Bombillas,Indie + Rock + Electrónica,,agenda,https://vivezaragoza.es/hoy/evento/los-invaders-sesion-vermut
-2027-02-13,19:45,STREAMER,Redshark,Sala Utopía,Heavy Metal,,agenda,https://www.aragonmusical.com/agenda/streamer-redshark/
-2027-02-13,20:00,Antoñito Molina,,Sala Mozart,Pop + Cantautor,,agenda,https://www.aragonmusical.com/agenda/antonito-molina/
+2027-02-13,19:45,STREAMER,REDSHARK,Sala Utopía,Heavy Metal,,agenda,https://www.taquilla.com/zaragoza/sala-utopia-zaragoza
+2027-02-13,20:00,Antoñito Molina,,Auditorio de Zaragoza,Pop + Cantautor,,agenda,https://vivezaragoza.es/hoy/evento/antonito-molina
 2027-02-13,21:00,STANDSTILL. Inverfest,,Teatro de las Esquinas,,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/317638
 2027-02-13,21:00,El Último Vecino,,Sala La Lata de Bombillas,New wave + Pop + Electrónica,,agenda,https://www.planomato.com/es/zaragoza/p/el-ultimo-vecino-la-lata-de-bombillas
 2027-02-13,21:00,O´Funk´illo,,La Casa del Loco,Funk + Rock + Metal + Flamenco,,agenda,https://vivezaragoza.es/hoy/evento/ofunkillo
@@ -320,6 +320,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-02-26,21:00,Vértize,,Sala Utopía,Rock urbano + Hard rock,,agenda,https://www.planomato.com/es/zaragoza/p/vertize-delta-tour-2026-27-sala-utopia-zaragoza
 2027-02-26,21:00,The Cherry Boppers & Patricia Reckless,,Sala Rock & Blues,Jazz + Soul,sí,agenda,https://vivezaragoza.es/hoy/evento/the-cherry-boppers-patricia-reckless
 2027-02-26,21:00,Adam Cohen,,Auditorio de Zaragoza,Cantautor + Rock,,a mano,https://feverup.com/m/796837
+2027-02-26,21:00,Leonard Cohen,,Auditorio de Zaragoza,Folk + Cantautor + Rock,,agenda,https://union25.org/concierto/leonard-cochen-zaragoza-26-febrero-2027/
 2027-02-26,21:30,BIHOTZA,,La Casa del Loco,Punk + Rock + Ska,,a mano,https://www.planomato.com/es/zaragoza/p/bihotza-la-casa-del-loco-zaragoza
 2027-02-27,10:00,Improvisación de movimiento con música en directo,,El Túnel,Experimental + Danza,sí,a mano,https://vivezaragoza.es/hoy/lugar/el-tunel-centro-de-artes-para-jovenes
 2027-02-27,18:30,"Iber Rock Zaragoza, tributos a Extremoduro y Marea",,Sala López,Tributo + Rock urbano + Rock,,agenda,https://vivezaragoza.es/hoy/evento/iber-rock-zaragoza-tributos-a-extremoduro-y-marea-sala-lopez
