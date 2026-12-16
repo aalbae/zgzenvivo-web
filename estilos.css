@@ -160,6 +160,7 @@ h3.tachado{text-decoration:line-through;text-decoration-color:#e8402f;text-decor
   .gE .cart{transition:transform .35s ease}
   .gE .cart:hover{transform:scale(2.6);transition:transform .4s ease .5s;z-index:5;box-shadow:6px 6px 0 rgba(0,0,0,.45)}
   .gE .flyer:has(.cart:hover){z-index:4;transform:rotate(0)}
+  #list>.flyer:has(.cart:hover){content-visibility:visible}  /* si no, el cartel ampliado se corta en el borde de la tarjeta */
 }
 dialog.cartel{border:0;padding:0;background:transparent;max-width:min(94vw,700px);max-height:94vh;overflow:visible}
 dialog.cartel::backdrop{background:rgba(10,10,12,.9)}
