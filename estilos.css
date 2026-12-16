@@ -121,3 +121,52 @@ h3.tachado{text-decoration:line-through;text-decoration-color:#e8402f;text-decor
 .pre-mas{grid-column:1/-1;margin:4px 0 0}
 @media(max-width:700px){.atajos .solo-pc{display:none}}
 @media(min-width:701px){.atajos{margin:0 0 26px}}
+
+/* ===== Tarjetas con cartel (formato E, dic 2026) ===== */
+.gE{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));align-items:stretch}
+.gE .flyer{display:flex;flex-direction:column;min-height:212px;padding:14px;color:var(--cardink)}
+.gE .flyer:nth-child(11n+1){--card:#e8bfcc}.gE .flyer:nth-child(11n+2){--card:#a3c9c6}.gE .flyer:nth-child(11n+3){--card:#e3cd86}
+.gE .flyer:nth-child(11n+4){--card:#b9a7e0}.gE .flyer:nth-child(11n+5){--card:#a9bf8c}.gE .flyer:nth-child(11n+6){--card:#c97a93}
+.gE .flyer:nth-child(11n+7){--card:#dccff0}.gE .flyer:nth-child(11n+8){--card:#f0bfa0}.gE .flyer:nth-child(11n+9){--card:#c9a6cf}
+.gE .flyer:nth-child(11n+10){--card:#dc9ab3}.gE .flyer:nth-child(11n+11){--card:#a98bc9}
+.gE .flyer .date{font-size:34px}.gE .flyer .date small{color:#3a4630;font-size:12px;text-transform:uppercase}
+.gE .flyer .dhead{margin-bottom:8px}
+.gE .cart,.gE .mini{position:absolute;left:14px;top:76px;width:96px;height:120px;z-index:1}
+.gE .cart{border:0;padding:0;background:#16161a;cursor:zoom-in;display:block}
+.gE .cart img{display:block;width:100%;height:100%;object-fit:cover}
+.gE .cart .lupa{position:absolute;right:3px;bottom:3px;background:rgba(22,22,26,.78);color:#fff;font:600 11px "IBM Plex Sans",sans-serif;padding:1px 5px;border-radius:2px}
+.gE .cart .prog,.gE .cart.foto:after{position:absolute;left:0;right:0;bottom:0;background:rgba(22,22,26,.85);color:#fff;font:600 10px/1.2 "IBM Plex Sans",sans-serif;padding:3px 5px;text-align:left}
+.gE .cart.foto:after{content:'Foto del grupo';right:auto}
+.gE .cart .prog+.lupa,.gE .cart.foto .lupa{top:3px;bottom:auto}
+.gE .mini{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--red);color:#fff;text-align:center;font:400 13px/1 Anton,Impact,sans-serif;text-transform:uppercase}
+.gE .flyer:nth-child(even) .mini{background:var(--vio)}
+.gE .mini i{font-style:normal;font-size:24px}.gE .mini b{font:400 22px/1 Anton,Impact,sans-serif}
+.gE .flyer h3,.gE .flyer .sup,.gE .flyer .pie,.gE .flyer .aviso{margin-left:112px}
+.gE .flyer h3{margin-top:-12px;margin-bottom:4px;font-size:24px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.2;padding-top:2px}
+.gE .flyer h3.dos{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.08;margin-top:-28px;position:relative;z-index:1}
+.gE .flyer h3.dos.nosube{margin-top:0}
+.gE .flyer h3.nosube{margin-top:0}
+.gE .sup{margin-bottom:3px;font:600 13px "IBM Plex Sans",sans-serif;color:#3a4630;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gE .sup.info{font-style:italic;font-weight:500}
+.gE .pie{flex:1;display:flex;flex-direction:column}
+.gE .venue{font-size:15px;line-height:1.25}
+.gE .venue .mapa{color:inherit;text-decoration:none;border-bottom:2px solid var(--red)}.gE .venue .mapa:hover{color:var(--red)}
+.gE .venue .pin{color:var(--red);vertical-align:-2px;margin-right:3px}
+.gE .meta{color:#3a4630}
+.gE .links{margin-top:auto;padding-top:8px;flex-wrap:nowrap;white-space:nowrap;gap:14px;font-size:14px}
+.gE .links.corto .yt-l{display:none}.gE .ytlogo{vertical-align:-3px;margin-right:4px}.gE .links.corto .ytlogo{margin-right:0;width:26px;height:19px}
+.gE .flyer .gratis{font-weight:700;color:#14532d}
+@media (hover:hover) and (pointer:fine){
+  .gE .cart{transition:transform .35s ease}
+  .gE .cart:hover{transform:scale(2.6);transition:transform .4s ease .5s;z-index:5;box-shadow:6px 6px 0 rgba(0,0,0,.45)}
+  .gE .flyer:has(.cart:hover){z-index:4;transform:rotate(0)}
+}
+dialog.cartel{border:0;padding:0;background:transparent;max-width:min(94vw,700px);max-height:94vh;overflow:visible}
+dialog.cartel::backdrop{background:rgba(10,10,12,.9)}
+dialog.cartel img{display:block;max-width:100%;max-height:84vh;margin:auto;box-shadow:8px 8px 0 var(--red)}
+dialog.cartel p{color:#fff;text-align:center;font:600 14px "IBM Plex Sans",sans-serif;margin:10px 0 0}
+dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sans",sans-serif;background:var(--ink);color:var(--bg);border:0;padding:10px 18px;min-height:44px;cursor:pointer}
+.fcartel{float:right;width:min(40%,340px);margin:0 0 16px 22px}.fcartel img{display:block;width:100%;height:auto;box-shadow:6px 6px 0 var(--red)}.fcartel figcaption{font-size:13px;color:var(--mut);margin-top:8px}
+@media(max-width:620px){.fcartel{float:none;width:auto;max-width:420px;margin:0 auto 18px}}
+.gE .venue .mapa,.gE .venue .mapa:visited{color:var(--cardink)}.gE h3 a{color:inherit}
+.pg .gE h3{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;font-size:22px;line-height:1.1}
