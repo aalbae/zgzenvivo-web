@@ -171,3 +171,12 @@ dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sa
 @media(max-width:620px){.fcartel{float:none;width:auto;max-width:420px;margin:0 auto 18px}}
 .gE .venue .mapa,.gE .venue .mapa:visited{color:var(--cardink)}.gE h3 a{color:inherit}
 .pg .gE h3{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;font-size:22px;line-height:1.1}
+/* páginas de hoy, gratis, semana…: mismas tarjetas que la portada en el móvil (mismo ancho, YouTube solo con el logo) */
+@media(max-width:480px){.pg .gE{margin:0 4px}.pg .gE .yt-l{display:none}.pg .gE .ytlogo{margin-right:0;width:26px;height:19px}}
+/* GRATIS arriba, entre la fecha y el estilo */
+.gE .dhead{align-items:flex-start}
+.gE .gratis-t{flex:0 0 auto;margin:6px auto 0 10px;background:#1f7a3a;color:#fff;font:400 13px/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:4px 8px 3px;border-radius:2px;transform:rotate(-3deg);box-shadow:2px 2px 0 rgba(0,0,0,.35)}
+.gE .dhead .gratis-t+.est{margin-left:0}
+.gE .flyer:has(.gratis-t) h3.dos:not(.nosube){margin-top:-6px}
+.gE .gratis-t{max-width:150px;white-space:normal;text-align:center;line-height:1.08}
+@media(max-width:420px){.gE .gratis-t{max-width:128px;font-size:12px;padding:4px 6px 3px}}

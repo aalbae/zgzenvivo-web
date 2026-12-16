@@ -28,7 +28,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ZGZ en vivo","url":"https://zgzenvivo.es/","logo":"https://zgzenvivo.es/icono-192.png","description":"Agenda sin ánimo de lucro de todos los conciertos de Zaragoza","sameAs":["https://www.instagram.com/zgzenvivo/"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZGZ en vivo","alternateName":"Conciertos en Zaragoza","url":"https://zgzenvivo.es/","inLanguage":"es"}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="estilos.css?v=18">
+<link rel="stylesheet" href="estilos.css?v=21">
 <style>/* hueco reservado para la lista y el aviso de actualización: así nada salta mientras carga */#list{min-height:100vh;align-content:start;align-items:start}.op .opw{display:grid;grid-template-columns:minmax(0,560px) auto auto;justify-content:start;gap:20px 28px;align-items:center}.op .o{font:400 24px Anton,Impact,sans-serif;color:#8b8c94;text-transform:uppercase}.op .ig{display:flex;flex-direction:column;align-items:center;gap:8px;margin:0;text-align:center}.op .igb{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;padding:13px 26px;border-radius:999px;color:#fff;font:600 16px "IBM Plex Sans",sans-serif;text-decoration:none;background:linear-gradient(45deg,#f58529,#dd2a7b 45%,#8134af 75%,#515bd4);box-shadow:0 4px 14px rgba(221,42,123,.3);transition:transform .15s,box-shadow .15s}.op .igb:hover,.op .igb:focus-visible{transform:translateY(-2px);box-shadow:0 6px 18px rgba(221,42,123,.45)}@media(max-width:900px){.op .opw{grid-template-columns:1fr}.op .ig{order:-2}.op .o{text-align:center;order:-1;margin:-8px 0}}#list .sup{font-size:15.5px;color:#2e2f35;font-weight:500}  /* teloneros: algo más grandes y oscuros */#list>.flyer{content-visibility:auto;contain-intrinsic-size:auto 260px}  /* el móvil solo dibuja las tarjetas que se ven */#upd{min-height:1.5em}</style>
 </head>
 <body>
@@ -152,7 +152,7 @@ function cargaCarteles(){
   return Promise.all([j('carteles/carteles.json'),j('data/carteles_web.json'),j('data/fichas.json')]).then(function(r){
     (r[0]||[]).forEach(function(e){(CART[e.f]=CART[e.f]||[]).push(e)});
     var w=r[1]||{};for(var k in w){var p=k.split('|');if(p.length<2||!w[k]||!w[k].img)continue;(CWEB[p[0]]=CWEB[p[0]]||[]).push({k:ck(p[1]).slice(0,14),u:w[k].img,t:'web'})}
-    FICHAS=r[2]||{};CART_OK=true;try{if(gigs&&gigs.length)render()}catch(e){}})}
+    FICHAS=r[2]||{};CART_OK=true;try{if(gigs&&gigs.length&&!document.querySelector('#list .cart'))render()}catch(e){}})}
 function cartBusca(lista,k){if(!lista)return null;var i,e;
   for(i=0;i<lista.length;i++)if(lista[i].k===k.slice(0,14))return lista[i];
   if(k.length<5)return null;
@@ -162,6 +162,16 @@ function cartDe(x){if(x.news)return null;var k=ck(x.band),c=cartBusca(CART[x.dat
 function cartSrc(e,grande){return e.i?'carteles/'+(grande?'g':'m')+'/'+e.i+'.jpg':e.u}
 var TICKETERA=/entradium|taquilla\.com|enterticket|feverup|fourvenues|dice\.fm|ticketmaster|entradas\.com|mutick|woutick|tickety|entradas\.plus|elcorteingles|ibercaja\.es|janto|lalatadebombillas|salaoasis|salalopez|jacksonlive|arenarock|sweetcaroline|creedencesound|notikumi|thelastseat|entrance|ticketswap|wegow|giglon|aragontickets|kultur/i;
 function entradasDe(x){return x.tix||(TICKETERA.test(x.url||'')?x.url:tix(x))}
+
+/* "Gratis" + info sin repetir: si la info ya dice "Gratis con…" va solo esa línea (en verde);
+   si dice "Entrada libre / Acceso libre / Entrada gratuita" se quita ese trozo porque ya pone "Gratis" */
+/* la etiqueta verde de arriba: "Gratis" o "Gratis con invitación / taquilla inversa / consumición mínima / inscripción previa" */
+function gratisCond(x){var m=String(x.info||'').match(/gratis\s+con\s+[^·]+/i);return m?'Gratis '+m[0].replace(/^gratis\s+/i,'').trim().toLowerCase():'Gratis'}
+function gratisInfo(x){var inf=String(x.info||'');
+  /* la info sin lo que ya dice la etiqueta (gratis, entrada libre…); con teloneros no se pone (la tarjeta crece) */
+  if(x.free)inf=inf.split(' · ').filter(function(t){return!/^\s*(entrada|acceso)\s+(libre|gratuita|gratis)\b|^\s*gratis\s+con\b/i.test(t)}).join(' · ');
+  if(x.support)inf='';
+  return inf?'<p class="sup info" title="'+esc(inf)+'">'+esc(inf)+'</p>':''}
 function nomCorto(b){return String(b||'').split(/ · | \+ /)[0].replace(/^Vermut Molinero con /i,'').trim()}
 function infoDe(x){var k=ck(x.band),f=FICHAS[x.date+'|'+k];if(!f&&k.length>=6)for(var z in FICHAS){if(z.slice(0,11)===x.date+'|'){var q=z.slice(11);if(q.length>=6&&(q.indexOf(k.slice(0,9))===0||k.indexOf(q.slice(0,9))===0)){f=FICHAS[z];break}}}if(f)return{u:f,ficha:1};
   return{u:'https://www.google.com/search?q='+enc(isTrib(x)?'"'+nomCorto(x.band)+'" banda tributo':nomCorto(x.band)+' grupo musical noticias')}}
@@ -1216,7 +1226,7 @@ function estTag(x){var r=estOf(x);
    muy lento en el móvil); ahora mide todas de golpe, ajusta todas de golpe, y solo repasa las que aún no caben */
 function estFit(cards){
   var hs=(cards?cards.map(function(c){return c.querySelector&&c.querySelector('.dhead')}).filter(Boolean):[].slice.call(document.querySelectorAll('.flyer .dhead'))).map(function(hd){return{t:hd.querySelector('.est'),d:hd.querySelector('.date'),hd:hd}}).filter(function(x){return x.t&&x.d});
-  hs.forEach(function(x){x.av=x.hd.clientWidth-x.d.offsetWidth-10});                       /* 1 lectura */
+  hs.forEach(function(x){var g=x.hd.querySelector('.gratis-t');x.av=x.hd.clientWidth-x.d.offsetWidth-10-(g?g.offsetWidth+10:0)});                       /* 1 lectura */
   hs.forEach(function(x){x.t.style.maxWidth=Math.max(40,x.av)+'px';x.t.style.fontSize='11.5px'}); /* 1 escritura */
   hs.forEach(function(x){x.sw=x.t.scrollWidth;x.cw=x.t.clientWidth});                       /* 1 lectura */
   var mal=hs.filter(function(x){return x.sw>x.cw+1});
@@ -1304,11 +1314,11 @@ function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()
     var d=new Date(x.date+'T12:00');
     var c=cartDe(x),nm=nomCorto(x.band),inf=infoDe(x),car;
     if(c){var lab=c.t==='prog'?c.p:c.t==='foto'?'Foto del grupo de '+x.band:'Cartel de '+x.band;
-      car='<button type="button" class="cart'+(c.t==='foto'?' foto':'')+'" data-g="'+esc(cartSrc(c,1))+'"'+(c.t==='prog'?' data-p="'+esc(c.p)+'"':'')+' aria-label="'+esc(lab)+' (ver en grande)"><img src="'+esc(cartSrc(c,0))+'" alt="'+esc(lab)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest(\'.flyer\').classList.add(\'sincartel\');this.parentNode.outerHTML=\'<div class=mini aria-hidden=true><i>🎵</i><b>'+d.getDate()+' '+MES[d.getMonth()]+'</b></div>\'">'+(c.t==='prog'?'<span class="prog">'+esc(c.p)+'</span>':'')+'<span class="lupa" aria-hidden="true">🔍</span></button>'}
+      car='<button type="button" class="cart'+(c.t==='foto'?' foto':'')+'" data-g="'+esc(cartSrc(c,1))+'"'+(c.t==='prog'?' data-p="'+esc(c.p)+'"':'')+' aria-label="'+esc(lab)+' (ver en grande)"><img src="'+esc(cartSrc(c,0))+'" alt="'+esc(lab)+'"'+(i<8?' fetchpriority="high"':' loading="lazy"')+' decoding="async" referrerpolicy="no-referrer" onerror="this.closest(\'.flyer\').classList.add(\'sincartel\');this.parentNode.outerHTML=\'<div class=mini aria-hidden=true><i>🎵</i><b>'+d.getDate()+' '+MES[d.getMonth()]+'</b></div>\'">'+(c.t==='prog'?'<span class="prog">'+esc(c.p)+'</span>':'')+'<span class="lupa" aria-hidden="true">🔍</span></button>'}
     else car='<div class="mini" aria-hidden="true"><i>🎵</i><b>'+d.getDate()+' '+MES[d.getMonth()]+'</b>'+esc(shortVenue(x.venue)).slice(0,22)+'</div>';
-    return'<article class="flyer'+(c?'':' sincartel')+'"><header class="dhead"><time class="date" datetime="'+esc(x.date+(x.time?'T'+x.time:''))+'"><small>'+DIA[d.getDay()]+'</small>'+d.getDate()+' '+MES[d.getMonth()]+'</time>'+estTag(x)+'</header>'+car
+    return'<article class="flyer'+(c?'':' sincartel')+'"><header class="dhead"><time class="date" datetime="'+esc(x.date+(x.time?'T'+x.time:''))+'"><small>'+DIA[d.getDay()]+'</small>'+d.getDate()+' '+MES[d.getMonth()]+'</time>'+(x.free?'<span class="gratis-t">'+esc(gratisCond(x))+'</span>':'')+estTag(x)+'</header>'+car
     +'<h3'+(x.aviso?' class="tachado"':'')+' title="'+esc(x.band)+'">'+esc(x.band)+'</h3>'
-    +(x.support?'<p class="sup">+ '+esc(x.support)+'</p>':'')+(x.free?'<p class="sup gratis">Gratis</p>':'')+(x.info?'<p class="sup info" title="'+esc(x.info)+'">'+esc(x.info)+'</p>':'')+(x.aviso?'<p class="sup aviso">'+esc(x.aviso)+'</p>':'')
+    +(x.support?'<p class="sup">+ '+esc(x.support)+'</p>':'')+gratisInfo(x)+(x.aviso?'<p class="sup aviso">'+esc(x.aviso)+'</p>':'')
     +'<div class="pie"><p class="venue" title="'+esc(x.venue)+'">'+(cleanVenue(x.venue)!=='Por confirmar'?'<a class="mapa" href="'+esc(mapUrl(x))+'" target="_blank" rel="noopener" title="Ver en Google Maps">'+PINR+esc(shortVenue(x.venue))+'</a>':esc(shortVenue(x.venue)))+'</p><p class="meta">'+esc(x.city)+(x.time?' · <time>'+esc(x.time)+'</time>':'')+'</p>'
     +'<footer class="links"><a href="'+esc(entradasDe(x))+'" target="_blank" rel="noopener nofollow" title="'+(x.tix||TICKETERA.test(x.url||'')?'Ir a la web de venta':'Buscar dónde comprar')+'">Entradas ↗</a>'
     +'<a href="'+esc(inf.u)+'"'+(inf.ficha?'':' target="_blank" rel="noopener"')+' title="Más sobre '+esc(nm)+'">Info</a>'
@@ -1604,7 +1614,8 @@ if(ADMIN){
 }
 /* botón de volver arriba: aparece al bajar */
 (function(){var u=$('#up');function chk(){u.classList.toggle('on',window.scrollY>500)}window.addEventListener('scroll',chk,{passive:true});chk()})();
-cargaCarteles();load();
+/* primero los carteles (máx. 1,5 s) y luego la agenda: así las tarjetas salen ya con su cartel y no se redibujan */
+var CART_P=cargaCarteles();Promise.race([CART_P,new Promise(function(r){setTimeout(r,1500)})]).then(function(){load()});
 setInterval(load,15*60*1000);
 </script>
 <script src="https://web3forms.com/client/script.js" async defer></script>
