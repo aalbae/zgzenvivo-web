@@ -562,6 +562,16 @@
       "gratis": false
     },
     {
+      "date": "2027-01-05",
+      "band": "Noche de Reyes con Leo Susana",
+      "support": "",
+      "venue": "Moliner 7",
+      "time": "21:00",
+      "url": "https://vivezaragoza.es/hoy/evento/noche-de-reyes-con-leo-susana",
+      "estilo": "Rock + Blues + Folk",
+      "info": ""
+    },
+    {
       "date": "2027-01-08",
       "band": "+d Maná, tributo a Maná",
       "support": "",
@@ -699,10 +709,10 @@
       "band": "Recuerdos Locos",
       "support": "",
       "venue": "La Casa del Loco",
-      "time": "21:00",
+      "time": "21:30",
       "url": "https://www.arenarock.es/evento/el-canto-del-loco-y-dani-martin-homenaje-de-recuerdos-locos/",
       "estilo": "Tributo + Pop + Rock",
-      "info": "Tributo a El Canto del Loco y Dani Martín"
+      "info": "Homenaje a El Canto del Loco y Dani Martín"
     },
     {
       "date": "2027-01-24",
@@ -1611,6 +1621,14 @@
     {
       "band": "'+ de Maná",
       "date": "2027-01-08"
+    },
+    {
+      "band": "Grabación en directo de un episodio del pódcast Letrarradio",
+      "date": "2026-12-18"
+    },
+    {
+      "band": "Improvisación de movimiento con música en directo",
+      "date": "2027-02-27"
     }
   ]
 }
