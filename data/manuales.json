@@ -563,6 +563,17 @@
     },
     {
       "date": "2027-01-08",
+      "band": "+d Maná, tributo a Maná",
+      "support": "",
+      "venue": "Teatro de las Esquinas",
+      "time": "21:00",
+      "url": "https://union25.org/concierto/mana-tributo-mana-zaragoza-8-enero-2027/",
+      "estilo": "Tributo + Pop + Rock",
+      "info": "",
+      "gratis": false
+    },
+    {
+      "date": "2027-01-08",
       "band": "Lobo Andrade",
       "support": "",
       "venue": "Sala Rock & Blues",
@@ -1596,6 +1607,10 @@
     {
       "band": "Vive Latino 2027",
       "date": "2027-09-04"
+    },
+    {
+      "band": "'+ de Maná",
+      "date": "2027-01-08"
     }
   ]
 }
