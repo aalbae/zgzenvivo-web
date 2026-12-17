@@ -158,7 +158,7 @@ function cartBusca(lista,k){if(!lista)return null;var i,e;
   if(k.length<5)return null;
   for(i=0;i<lista.length;i++){e=lista[i];if(e.k.length>=5&&(k.indexOf(e.k.slice(0,9))===0||e.k.indexOf(k.slice(0,9))===0))return e}
   return null}
-function cartDe(x){if(x.news)return null;var k=ck(x.band),c=cartBusca(CART[x.date],k);if(c)return c.t==='no'?null:c;return cartBusca(CWEB[x.date],k)}  /* t:'no' = el del robot está mal */
+function cartDe(x){if(x.news)return null;var k=ck(x.band),c=cartBusca(CART[x.date],k),w=cartBusca(CWEB[x.date],k);if(c&&c.t==='no')return null;if(c&&c.t==='propia'&&w)return w;return c||w}  /* propia = tarjeta nuestra: gana el cartel oficial aprobado */  /* t:'no' = el del robot está mal */
 function cartSrc(e,grande){return e.i?'carteles/'+(grande?'g':'m')+'/'+e.i+'.jpg':(grande&&e.ug?e.ug:e.u)}  /* los del robot: guardados en data/carteles (m y g) */
 var TICKETERA=/entradium|taquilla\.com|enterticket|feverup|fourvenues|dice\.fm|ticketmaster|entradas\.com|mutick|woutick|tickety|entradas\.plus|elcorteingles|ibercaja\.es|janto|lalatadebombillas|salaoasis|salalopez|jacksonlive|arenarock|sweetcaroline|creedencesound|notikumi|thelastseat|entrance|ticketswap|wegow|giglon|aragontickets|kultur/i;
 function entradasDe(x){return x.tix||(TICKETERA.test(x.url||'')?x.url:tix(x))}
