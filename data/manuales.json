@@ -583,6 +583,17 @@
   },
   {
    "date": "2027-01-09",
+   "band": "Crowded",
+   "support": "Perfect Blue",
+   "venue": "Sala Utopía",
+   "time": "21:00",
+   "url": "",
+   "estilo": "Metal/Hardcore",
+   "info": "",
+   "gratis": false
+  },
+  {
+   "date": "2027-01-09",
    "band": "Les Conches Velasques",
    "support": "Bladimir Ros",
    "venue": "Sala La Lata de Bombillas",
@@ -630,6 +641,17 @@
    "url": "https://www.aragonmusical.com/agenda/mama-ladilla-4/",
    "estilo": "",
    "info": ""
+  },
+  {
+   "date": "2027-01-15",
+   "band": "Sixstrings",
+   "support": "Prekator",
+   "venue": "Sala Utopía",
+   "time": "21:30",
+   "url": "https://ticketandroll.com",
+   "estilo": "Hard rock + Heavy rock",
+   "info": "Sixstrings (Barcelona) y Prekator (Zaragoza)",
+   "gratis": false
   },
   {
    "date": "2027-01-16",
@@ -832,6 +854,17 @@
    "aviso": ""
   },
   {
+   "date": "2027-02-14",
+   "band": "The Bronson",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "12:30",
+   "url": "",
+   "estilo": "Funk/Rock/Disco",
+   "info": "Vermut",
+   "gratis": true
+  },
+  {
    "date": "2027-02-18",
    "band": "Ricardo Vicente",
    "support": "",
@@ -856,12 +889,12 @@
   {
    "date": "2027-02-19",
    "band": "Vulgaria",
-   "support": "",
+   "support": "Beefhead",
    "venue": "Sala Creedence",
    "time": "19:00",
-   "url": "https://www.creedencesound.com",
+   "url": "https://linktr.ee/estoesvulgaria",
    "estilo": "Alternativo + Indie",
-   "info": "",
+   "info": "Gira \"II\" 2027",
    "gratis": false,
    "aviso": ""
   },
@@ -953,8 +986,20 @@
    "support": "Radity",
    "venue": "Sala Utopía",
    "time": "21:30",
-   "url": "https://www.taquilla.com/zaragoza/sala-utopia-zaragoza",
-   "estilo": "Thrash + Metal"
+   "url": "https://entradium.com",
+   "estilo": "Thrash + Metal",
+   "info": "Thrash Brotherhood Tour"
+  },
+  {
+   "date": "2027-03-11",
+   "band": "The Sewergrooves",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "",
+   "url": "https://bomberbooking.com",
+   "estilo": "Garage rock + Rock and roll",
+   "info": "Gira de presentación de su nuevo disco",
+   "gratis": false
   },
   {
    "date": "2027-03-14",
@@ -1004,10 +1049,11 @@
    "date": "2027-03-20",
    "band": "The Cruel Intentions",
    "support": "Shotgun Sally",
-   "venue": "Por confirmar",
-   "time": "",
-   "url": "https://zaragozaheavy.es/agenda/",
-   "estilo": "Hard rock + Heavy Metal"
+   "venue": "Centro Cívico Delicias",
+   "time": "18:30",
+   "url": "https://entradium.com/es/events/the-cruel-intentions-shotgun-sally",
+   "estilo": "Hard rock + Heavy Metal",
+   "info": "Organiza El Batallador (Asociación Cultural Rock) · Apertura de puertas 18:30"
   },
   {
    "date": "2027-03-21",
@@ -1303,28 +1349,6 @@
    "url": "",
    "estilo": "Clásica + Bandas sonoras",
    "info": "«The World of Hans Zimmer · The Immersive Symphony» · Espectáculo orquestal presentado por Hans Zimmer"
-  },
-  {
-   "date": "2027-01-09",
-   "band": "Crowded",
-   "support": "Perfect Blue",
-   "venue": "Sala Utopía",
-   "time": "21:00",
-   "url": "",
-   "estilo": "Metal/Hardcore",
-   "info": "",
-   "gratis": false
-  },
-  {
-   "date": "2027-02-14",
-   "band": "The Bronson",
-   "support": "",
-   "venue": "Sala Rock & Blues",
-   "time": "12:30",
-   "url": "",
-   "estilo": "Funk/Rock/Disco",
-   "info": "Vermut",
-   "gratis": true
   }
  ],
  "quitar": [
