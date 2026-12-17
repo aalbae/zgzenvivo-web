@@ -180,3 +180,21 @@ dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sa
 .gE .flyer:has(.gratis-t) h3.dos:not(.nosube){margin-top:-6px}
 .gE .gratis-t{max-width:150px;white-space:normal;text-align:center;line-height:1.08}
 @media(max-width:420px){.gE .gratis-t{max-width:128px;font-size:12px;padding:4px 6px 3px}}
+/* ficha: botones con los colores del logo; lo importante arriba y "más conciertos" separado */
+.pg .acciones{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px;align-items:center}
+.pg .acciones a,.pg .acciones span{display:inline-flex;align-items:center;gap:7px;min-height:46px;padding:0 18px;font:400 19px/1 Anton,Impact,sans-serif;letter-spacing:.03em;text-transform:uppercase;text-decoration:none;border:0}
+.pg .acciones .b-entradas{background:var(--red);color:#fff;box-shadow:4px 4px 0 #fff}
+.pg .acciones .b-gratis{background:#1f7a3a;color:#fff;box-shadow:4px 4px 0 #fff;transform:rotate(-2deg)}
+.pg .acciones .b-info{background:#fff;color:#16161a;box-shadow:4px 4px 0 var(--red)}
+.pg .acciones .b-mapa,.pg .acciones .b-yt{background:transparent;color:var(--ink);border:2px solid var(--ink);font:600 15px 'IBM Plex Sans',sans-serif;text-transform:none;letter-spacing:0;min-height:42px;padding:0 14px}
+.pg .acciones .b-mapa .pin{color:var(--red);width:18px;height:18px}
+.pg .acciones .b-yt .ytlogo{width:24px;height:17px;margin:0}
+.pg .acciones a:hover{transform:translate(-1px,-1px)}
+.pg .ficha~h2{margin-top:48px}
+/* Entrada: en la tabla de datos, tamaño normal (botón rojo "Entradas ↗" o etiqueta verde "Gratis") */
+.pg dd .b-entradas,.pg dd .b-gratis{display:inline-block;padding:5px 12px 4px;font:400 16px/1.1 Anton,Impact,sans-serif;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;color:#fff}
+.pg dd .b-entradas{background:var(--red);box-shadow:3px 3px 0 #fff}.pg dd .b-entradas:hover{transform:translate(-1px,-1px)}
+.pg dd .b-gratis{background:#1f7a3a;box-shadow:3px 3px 0 #fff;transform:rotate(-2deg)}
+/* Más info igual que Cómo llegar y YouTube: lo único en rojo de la ficha es ENTRADAS */
+.pg .acciones .b-info{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none;font:600 15px 'IBM Plex Sans',sans-serif;text-transform:none;letter-spacing:0;min-height:42px;padding:0 14px}
+.pg .acciones .b-info .mas{flex:0 0 auto}
