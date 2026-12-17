@@ -198,3 +198,6 @@ dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sa
 /* Más info igual que Cómo llegar y YouTube: lo único en rojo de la ficha es ENTRADAS */
 .pg .acciones .b-info{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none;font:600 15px 'IBM Plex Sans',sans-serif;text-transform:none;letter-spacing:0;min-height:42px;padding:0 14px}
 .pg .acciones .b-info .mas{flex:0 0 auto}
+/* ficha: en el ordenador el cartel sube a la altura del título; en el móvil va debajo del título */
+.fcartel.movil{display:none}
+@media(max-width:620px){.fcartel:not(.movil){display:none}.fcartel.movil{display:block}}
