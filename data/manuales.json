@@ -1314,6 +1314,17 @@
    "estilo": "Metal/Hardcore",
    "info": "",
    "gratis": false
+  },
+  {
+   "date": "2027-02-14",
+   "band": "The Bronson",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "12:30",
+   "url": "",
+   "estilo": "Funk/Rock/Disco",
+   "info": "Vermut",
+   "gratis": true
   }
  ],
  "quitar": [
