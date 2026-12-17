@@ -193,7 +193,7 @@ dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sa
 .pg .ficha~h2{margin-top:48px}
 /* Entrada: en la tabla de datos, tamaño normal (botón rojo "Entradas ↗" o etiqueta verde "Gratis") */
 .pg dd .b-entradas,.pg dd .b-gratis{display:inline-block;padding:5px 12px 4px;font:400 16px/1.1 Anton,Impact,sans-serif;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;color:#fff}
-.pg dd .b-entradas{background:#9e9eff;color:#16161a;box-shadow:3px 3px 0 #000}.pg dd .b-entradas:hover{transform:translate(-1px,-1px)}
+.pg dd .b-entradas{background:#9e9eff;color:#16161a;border:2px solid var(--red);box-shadow:none}.pg dd .b-entradas:hover{transform:translate(-1px,-1px)}
 .pg dd .b-gratis{background:#1f7a3a;box-shadow:3px 3px 0 #fff;transform:rotate(-2deg)}
 /* Más info igual que Cómo llegar y YouTube: lo único en rojo de la ficha es ENTRADAS */
 .pg .acciones .b-info{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none;font:600 15px 'IBM Plex Sans',sans-serif;text-transform:none;letter-spacing:0;min-height:42px;padding:0 14px}
