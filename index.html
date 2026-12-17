@@ -193,7 +193,7 @@ var PINR='<svg class="pin" viewBox="0 0 24 24" width="15" height="15" aria-hidde
     try{D.showModal()}catch(e){D.setAttribute('open','')}});
   document.getElementById('cartx').onclick=function(){D.close()};D.addEventListener('click',function(ev){if(ev.target===D)D.close()});
   L.addEventListener('mouseover',function(ev){var b=ev.target.closest&&ev.target.closest('.cart');if(!b||b.contains(ev.relatedTarget))return;
-    var r=b.getBoundingClientRect(),k=2.6,W=r.width*k,H=r.height*k;/* crece hacia la izquierda si cabe (así no tapa los datos del concierto); si no, hacia la derecha */b.style.transformOrigin=(r.right-W>=8?'right':'left')+' '+(r.top+H<=innerHeight-8?'top':'bottom')})})();
+    var r=b.getBoundingClientRect(),k=2.6,W=r.width*k,H=r.height*k,dy=H-r.height;/* hacia la izquierda si cabe (no tapa los datos), si no a la derecha; hacia arriba si cabe (no tapa la tarjeta de abajo), si no centrado o hacia abajo */b.style.transformOrigin=(r.right-W>=8?'right':'left')+' '+(r.top-dy>=8?'bottom':(r.top-dy/2>=8&&r.bottom+dy/2<=innerHeight-8?'center':'top'))})})();
 
 var RECOLECTOR=/[?&]recolector=1/.test(location.search);  /* modo del robot: lee todo en directo y deja el resultado preparado */
 var SNAP=null;
