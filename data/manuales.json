@@ -411,7 +411,7 @@
    "band": "Yuri Ramos. Música Irresistible",
    "support": "",
    "venue": "Centro Comercial Independencia El Caracol",
-   "time": "",
+   "time": "12:00",
    "url": "https://www.planomato.com/es/zaragoza/p/yuri-ramos-musica-irresistible",
    "estilo": "Salsa + Rumba",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
@@ -461,10 +461,11 @@
    "date": "2026-12-29",
    "band": "Pero, ¿qué me estás cantando?, con Kike Lera",
    "support": "",
-   "venue": "Centro Cívico Delicias (Almozara)",
-   "time": "",
-   "url": "https://www.planomato.com/es/zaragoza/p/pero-que-me-estas-cantando-kike-lera",
-   "estilo": "Infantil + Pop + Rock"
+   "venue": "Centro Cívico Delicias",
+   "time": "18:00",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316558",
+   "estilo": "Infantil + Pop + Rock",
+   "gratis": false
   },
   {
    "date": "2026-12-30",
@@ -481,7 +482,7 @@
    "band": "Yuri Ramos. Música Irresistible",
    "support": "",
    "venue": "Parque de los Incrédulos",
-   "time": "",
+   "time": "12:00",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317180",
    "estilo": "Salsa + Rumba",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
@@ -1661,9 +1662,36 @@
   {
    "band": "EL SELU",
    "date": "2027-02-18"
+  },
+  {
+   "band": "Diego el Cigala - Aurora",
+   "date": "2026-12-19"
+  },
+  {
+   "band": "Grabación en directo de un episodio del pódcast Letrarradio y presentación de su primera temporada",
+   "date": "2026-12-18"
+  },
+  {
+   "band": "EL CASCANUECES – BALLET DE KIEV",
+   "date": "2027-01-19"
+  },
+  {
+   "band": "Viki And The Christmas Jazz Band, en el Actur",
+   "date": "2026-12-26"
+  },
+  {
+   "band": "32 Aniversario. Nico X",
+   "date": "2026-12-26"
   }
  ],
  "horas": {
-  "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00"
+  "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
+  "2026-12-17|asociaciondegospeldearagon": "18:00",
+  "2026-12-23|zaragozaxmasband": "20:00",
+  "2026-12-26|yuriramosmusicairresistible": "12:00",
+  "2026-12-30|yuriramosmusicairresistible": "12:00",
+  "2026-12-26|vikiandthechristmasjazzband": "17:30",
+  "2026-12-28|exhibiciondecante": "17:00",
+  "2027-03-14|bandasinfonicadelconservatoriosuperiordemusicadearagon": "11:30"
  }
 }
