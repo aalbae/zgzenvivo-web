@@ -201,3 +201,9 @@ dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sa
 /* ficha: en el ordenador el cartel sube a la altura del título; en el móvil va debajo del título */
 .fcartel.movil{display:none}
 @media(max-width:620px){.fcartel:not(.movil){display:none}.fcartel.movil{display:block}}
+/* pestañas Hoy/Finde/Semana/Gratis/Salas: tarjetas algo más compactas que en la portada */
+.pg .gE .date{font-size:28px;line-height:28px}.pg .gE h3{font-size:18px;line-height:1.12}.pg .gE .venue{font-size:14px}.pg .gE .meta,.pg .gE .links a{font-size:13px}.pg .gE .sup{font-size:12px}
+/* botón Inicio de las migas: más grande y llamativo */
+.pg .migas a:first-child{display:inline-block;margin:4px 6px 4px 0;padding:5px 14px;background:var(--red);color:#fff;font-family:Anton,Impact,sans-serif;font-size:16px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;box-shadow:3px 3px 0 var(--vio);transition:transform .15s}
+.pg .migas a:first-child::before{content:"← "}
+.pg .migas a:first-child:hover{transform:translate(-1px,-1px)}
