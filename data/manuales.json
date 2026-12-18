@@ -1,50 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-17",
-   "band": "Concierto benéfico por el patrimonio aragonés",
-   "support": "",
-   "venue": "Patio de la Infanta",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/concierto-benefico-para-la-recuperacion-del-patrimonio-arago",
-   "estilo": "Clásica",
-   "info": "Lírica con piano · Real Academia de Bellas Artes de San Luis · Para restaurar el retablo del Pilar de Mora de Rubielos",
-   "gratis": false,
-   "aviso": ""
-  },
-  {
-   "date": "2026-12-17",
-   "band": "Los Sara Fontán",
-   "support": "Mejor Sordo",
-   "venue": "AVV Arrebato",
-   "time": "20:00",
-   "url": "https://www.instagram.com/los_sara_fontan/",
-   "estilo": "Experimental + Post-rock",
-   "info": "Violín y batería experimental (Sara Fontán y Edi Pou)",
-   "gratis": false,
-   "aviso": ""
-  },
-  {
-   "date": "2026-12-17",
-   "band": "Open Piano. Trío Elián",
-   "support": "",
-   "venue": "Centro Cívico Universidad",
-   "time": "19:00",
-   "url": "https://www.aragonmusical.com/agenda/open-piano-trio-elian/",
-   "estilo": "Clásica"
-  },
-  {
-   "date": "2026-12-17",
-   "band": "Zona Z Hip Hop Skillz",
-   "support": "Kanem, DJ Cecuene",
-   "venue": "Sala Z",
-   "time": "21:00",
-   "url": "https://www.instagram.com/sala_z_/",
-   "estilo": "Rap + Hip-hop + Urbano",
-   "gratis": true,
-   "info": "Show de Kanem, sesión boom bap de DJ Cecuene y micro abierto (21:00 a 0:00)"
-  },
-  {
    "date": "2026-12-18",
    "band": "Christmas Blues. Malayer Band",
    "support": "",
@@ -72,7 +28,7 @@
    "venue": "Plaza San Francisco",
    "time": "19:00",
    "url": "https://vivezaragoza.es/hoy/evento/duo-cumanos",
-   "estilo": "",
+   "estilo": "Latino + Pop + Rock",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
    "gratis": true
   },
@@ -258,18 +214,19 @@
    "time": "12:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
    "gratis": true,
-   "info": "Gratis con consumición mínima"
+   "info": "Gratis con taquilla inversa",
+   "estilo": "Tributo + Pop + Rock"
   },
   {
    "date": "2026-12-21",
    "band": "CHIAVETTE, una década de paisajes y recorridos sonoros",
    "support": "",
    "venue": "Refectorio de Santo Domingo (CDAMAZ)",
-   "time": "",
+   "time": "19:00",
    "url": "https://www.planomato.com/es/zaragoza/p/chiavette-una-decada-de-paisajes-y-recorridos-sonoros",
-   "estilo": "",
+   "estilo": "Clásica + Música antigua",
    "gratis": true,
-   "info": "Entrada libre"
+   "info": "Entrada libre · Apertura de puertas 18:30"
   },
   {
    "date": "2026-12-21",
@@ -403,8 +360,9 @@
    "venue": "Moliner 7",
    "time": "12:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
-   "estilo": "Alternativo + Blues + Jazz",
-   "gratis": true
+   "estilo": "Tributo + Pop + Rock",
+   "gratis": true,
+   "info": "Gratis con taquilla inversa"
   },
   {
    "date": "2026-12-26",
@@ -453,7 +411,7 @@
    "venue": "Moliner 7",
    "time": "12:00",
    "url": "https://www.instagram.com/elfantasma.zgz/",
-   "estilo": "Tributo + Folk + Celta",
+   "estilo": "Tributo + Pop + Rock",
    "gratis": true,
    "info": "Gratis con taquilla inversa"
   },
@@ -652,6 +610,28 @@
    "url": "https://ticketandroll.com",
    "estilo": "Hard rock + Heavy rock",
    "info": "Sixstrings (Barcelona) y Prekator (Zaragoza)",
+   "gratis": false
+  },
+  {
+   "date": "2027-01-16",
+   "band": "Ciclo 50003 YARD",
+   "support": "Quiet Horns powered by Skank45",
+   "venue": "Centro Cívico La Almozara",
+   "time": "16:00",
+   "url": "https://vivezaragoza.es/hoy/evento/ciclo-50003-yard-reggae-en-la-almozara-quiet-horns",
+   "estilo": "Reggae",
+   "info": "Ciclo de reggae en la Almozara",
+   "gratis": false
+  },
+  {
+   "date": "2027-01-16",
+   "band": "EL ROCE DE PLATERO Una noche con Fito y Platero y tú",
+   "support": "Herizo",
+   "venue": "La Casa del Loco",
+   "time": "21:30",
+   "url": "https://www.arenarock.es/evento/una-noche-con-fito-y-platero-y-tu/",
+   "estilo": "Tributo + Rock",
+   "info": "Tributo a Fito y Platero y Tú",
    "gratis": false
   },
   {
@@ -877,6 +857,17 @@
   },
   {
    "date": "2027-02-19",
+   "band": "El Niño de la Hipoteca",
+   "support": "Guiu Cortés",
+   "venue": "Sala Belushi",
+   "time": "22:00",
+   "url": "https://www.ticketandroll.com",
+   "estilo": "Cantautor + Rock + Mestizaje",
+   "info": "El Niño de la Hipoteca vs Guiu Cortés",
+   "gratis": false
+  },
+  {
+   "date": "2027-02-19",
    "band": "Punk Sailor",
    "support": "",
    "venue": "Sala Roze",
@@ -996,7 +987,7 @@
    "band": "The Sewergrooves",
    "support": "",
    "venue": "Sala Z",
-   "time": "",
+   "time": "21:30",
    "url": "https://bomberbooking.com",
    "estilo": "Garage rock + Rock and roll",
    "info": "Gira de presentación de su nuevo disco",
@@ -1500,20 +1491,12 @@
    "date": "2027-03-13"
   },
   {
-   "band": "La Pegatina",
-   "date": "2026-12-17"
-  },
-  {
    "band": "Marky Ramone",
    "date": "2026-12-18"
   },
   {
    "band": "The Jury Experience",
    "date": "2027-01-10"
-  },
-  {
-   "band": "benéfico para la recuperación del patrimonio aragonés",
-   "date": "2026-12-17"
   },
   {
    "band": "16º Pequepop: The Cucumbers Kids",
@@ -1682,6 +1665,34 @@
   {
    "band": "32 Aniversario. Nico X",
    "date": "2026-12-26"
+  },
+  {
+   "band": "La Oreja de Van Gogh",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Malú",
+   "date": "2027-01-23"
+  },
+  {
+   "band": "Deltonia Brew",
+   "date": "2027-01-23"
+  },
+  {
+   "band": "copla de Sara Montero",
+   "date": "2026-12-20"
+  },
+  {
+   "band": "Ramiro Vergaz. White Bottom",
+   "date": "2026-12-26"
+  },
+  {
+   "band": "Ramiro Vergaz. White Bottom en Casetas",
+   "date": "2026-12-26"
+  },
+  {
+   "band": "Vaqueros Rotos",
+   "date": "2026-12-20"
   }
  ],
  "horas": {
@@ -1692,6 +1703,7 @@
   "2026-12-30|yuriramosmusicairresistible": "12:00",
   "2026-12-26|vikiandthechristmasjazzband": "17:30",
   "2026-12-28|exhibiciondecante": "17:00",
-  "2027-03-14|bandasinfonicadelconservatoriosuperiordemusicadearagon": "11:30"
+  "2027-03-14|bandasinfonicadelconservatoriosuperiordemusicadearagon": "11:30",
+  "2027-01-02|aliziamaravillasmikropera": "18:00"
  }
 }
