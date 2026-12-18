@@ -179,6 +179,8 @@ function ytDe(x){var e=(estOf(x).e||'').replace(/[\/+]/g,' ');return'https://www
 /* nombres: si no caben en una línea se encogen; si siguen sin caber, suben al lado de la fecha y van en dos líneas */
 function ajustaNom(cards){(cards||[]).forEach(function(c){var h=c.querySelector&&c.querySelector('h3');if(!h)return;
   h.style.fontSize='';h.classList.remove('dos','nosube');var f=parseFloat(getComputedStyle(h).fontSize);
+  /* de un salto a la medida aproximada (antes bajaba de 1 en 1 y cada paso obligaba a recolocar toda la página) */
+  var sw=h.scrollWidth,cw=h.clientWidth;if(sw>cw+1&&f>20){f=Math.max(20,Math.floor(f*cw/sw));h.style.fontSize=f+'px'}
   while(h.scrollWidth>h.clientWidth+1&&f>20){f-=1;h.style.fontSize=f+'px'}
   if(h.scrollWidth>h.clientWidth+1){h.classList.add('dos');h.style.fontSize='';f=parseFloat(getComputedStyle(h).fontSize);
     var fe=c.querySelector('.date'),rg=document.createRange();rg.selectNodeContents(fe);if(rg.getBoundingClientRect().right+8>h.getBoundingClientRect().left)h.classList.add('nosube');
@@ -1327,13 +1329,22 @@ function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()
 /* pinta primero las tarjetas que se ven (y ajusta sus etiquetas antes de enseñarlas) y el resto por tandas pequeñas:
    así la web responde al momento al escribir o filtrar, sobre todo en el móvil */
 var RTOK=0;
-function pintar(l,F){var el=$('#list'),tok=++RTOK,N=16,P=30,H={slice:function(a,b){return l.slice(a,b).map(function(x,j){return F(x,a+j)})},length:l.length};
+function pintar(l,F){var el=$('#list'),tok=++RTOK,N=innerWidth<700?8:16,P=20,H={slice:function(a,b){return l.slice(a,b).map(function(x,j){return F(x,a+j)})},length:l.length};
+  if(PINTA_IO){PINTA_IO.disconnect();PINTA_IO=null}
   if(!H.length){el.innerHTML='<p class="empty">No hay conciertos con ese filtro.</p>';return}
   el.innerHTML=H.slice(0,N).join('');estFit([].slice.call(el.children));ajustaNom([].slice.call(el.children));
-  var i=N,luego=window.requestIdleCallback?function(f){requestIdleCallback(f,{timeout:120})}:function(f){setTimeout(f,16)};
-  (function mas(){if(tok!==RTOK||i>=H.length)return;
+  var i=N,luego=function(f){setTimeout(function(){window.requestIdleCallback?requestIdleCallback(f,{timeout:400}):f()},40)};
+  /* el resto se pinta por tandas SOLO cuando bajas y te vas acercando al final (antes se pintaban las ~470 de golpe
+     al cargar y el móvil se quedaba unos segundos sin dejar escribir) */
+  function mas(){if(tok!==RTOK||i>=H.length)return;
     var antes=el.children.length;el.insertAdjacentHTML('beforeend',H.slice(i,i+P).join(''));
-    estVer([].slice.call(el.children,antes));i+=P;luego(mas)})()}
+    estVer([].slice.call(el.children,antes));i+=P;vigila()}
+  function vigila(){if(tok!==RTOK||i>=H.length)return;var u=el.lastElementChild;if(!u)return;
+    if(!window.IntersectionObserver){luego(mas);return}
+    if(!PINTA_IO)PINTA_IO=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){PINTA_IO.disconnect();luego(mas)}},{rootMargin:'1500px 0px'});
+    PINTA_IO.disconnect();PINTA_IO.observe(u)}
+  setTimeout(vigila,250)}
+var PINTA_IO=null;
 /* las etiquetas de estilo de las tarjetas de más abajo se ajustan cuando van a aparecer en pantalla, no todas de golpe */
 var EST_IO=null;
 function estVer(cards){
@@ -1419,14 +1430,17 @@ function casiIgual(a,b){if(Math.abs(a.length-b.length)>1)return false;var i=0,j=
   return d+(a.length-i)+(b.length-j)<=1}
 function setGigs(rows){
   rows.forEach(function(g){g.venue=agVenue(g.venue);if(!g.man&&isFree(g.band))g.free=1;g.band=g.man?g.band:cleanBand(g.band);if(g._t0===undefined)g._t0=g.time||'';g.time=horaFix(g)||g._t0;PUEBLOS_SALA.forEach(function(p){if(p[0].test(g.venue||''))g.city=p[1]})});  /* _t0: la hora original, por si quitas la puesta a mano */
-  gigs=dedupeVenue(rows.filter(function(g){return !SALAS_FUERA.test([g.venue,g.city,g.band].join(' '))&&!SITIOS_FUERA.test(cleanVenue(g.venue||'').trim())&&(g.man||!FUERA_TITULOS.test(String(g.band||'').trim()))})).sort(function(a,b){
+  gigs=dedupeVenue(rows.filter(function(g){return (g.man||!SALAS_FUERA.test([g.venue,g.city,g.band].join(' ')))&&!SITIOS_FUERA.test(cleanVenue(g.venue||'').trim())&&(g.man||!FUERA_TITULOS.test(String(g.band||'').trim()))})).sort(function(a,b){
     if(a.date!==b.date)return a.date<b.date?-1:1;
     var f=firstOf(b)-firstOf(a);if(f)return f;
     var ta=a.time||'99',tb=b.time||'99';return ta<tb?-1:ta>tb?1:0});  /* sin hora, al final del día */
   var nSala={};gigs.forEach(function(g){if(g.date>=ds(0)){var k=salaGrupo(g.venue);nSala[k]=(nSala[k]||0)+1}});
   var vs=uniq('venue',salaGrupo).filter(function(s){return !SALAS_OCULTAS.test(s)&&(nSala[s]||0)>=SALAS_MIN});SALAS_FIJAS.forEach(function(s){if(vs.indexOf(s)<0)vs.push(s)});
   vs.sort(function(a,b){return a.localeCompare(b)});
-  fillSel('#sala',vs,'Todas las salas');render();estQueue();try{seoEvents()}catch(e){}}
+  fillSel('#sala',vs,'Todas las salas');render();
+  /* lo que no se ve (estilos que faltan, datos para Google) va después, para que la web responda nada más pintar */
+  clearTimeout(SG_T);SG_T=setTimeout(function(){estQueue();try{seoEvents()}catch(e){}},1500)}
+var SG_T;
 /* datos de evento para Google (pueden salir como "eventos" en la búsqueda) */
 function madOff(d){var y=+d.slice(0,4);function lastSun(m){var x=new Date(Date.UTC(y,m,31));x.setUTCDate(31-x.getUTCDay());return iso(y,m+1,x.getUTCDate())}return d>=lastSun(2)&&d<lastSun(9)?'+02:00':'+01:00'}
 function seoEvents(){
@@ -1530,7 +1544,7 @@ var CANCELADO=/cancelad|suspendid|aplazad|anulad|cancelled|postponed/i;
 function cancelado(x){return !x.man&&CANCELADO.test((x.band||'')+' '+(x.support||''))}
 var PISA=[];
 function pisaPrep(){PISA=gigs.filter(function(m){return m.man}).map(function(m){return{k:vkey(m.band),d:Date.parse(m.date),date:m.date,v:vkey(m.venue)}}).filter(function(m){return m.k.length>=4})}
-function pisado(x){if(x.man||!PISA.length)return false;var k=vkey(x.band);if(k.length<4)return false;var d=Date.parse(x.date),v=vkey(x.venue);
+function pisado(x){if(x.man||!PISA.length)return false;if(x._pb!==x.band){x._pb=x.band;x._pk=vkey(x.band)}var k=x._pk;if(k.length<4)return false;if(x._pvv!==x.venue){x._pvv=x.venue;x._pv=vkey(x.venue)}var d=Date.parse(x.date),v=x._pv;
   return PISA.some(function(m){if(!(k.indexOf(m.k)===0||m.k.indexOf(k)===0))return false;if(m.date===x.date)return m.v!==v;
     if(Math.abs(m.d-d)>3*864e5)return false;return !PISA.some(function(o){return o.k===m.k&&o.date===x.date})})}
 /* la lista de quitar se convierte una vez en un índice (antes se recalculaba por cada tarjeta y cada letra: era lo más lento en el móvil) */
