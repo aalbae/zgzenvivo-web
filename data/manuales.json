@@ -117,6 +117,26 @@
   },
   {
    "date": "2026-12-19",
+   "band": "David Angulo",
+   "support": "Inés Angulo",
+   "venue": "Centro Cívico Estación del Norte",
+   "time": "19:00",
+   "url": "https://union25.org/concierto/david-angulo-ines-angulo-zaragoza-19-diciembre-2026/",
+   "estilo": "Cantautor + Folk + Pop"
+  },
+  {
+   "date": "2026-12-19",
+   "band": "Doctor Bailongo y Los Hipertensos",
+   "support": "",
+   "venue": "El Refugio del Crápula",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/doctor-bailongo-y-los-hipertensos-el-r",
+   "estilo": "Blues + R&B",
+   "info": "",
+   "gratis": false
+  },
+  {
+   "date": "2026-12-19",
    "band": "Ffr0m",
    "support": "Bloodstein",
    "venue": "AVV Arrebato",
@@ -146,15 +166,6 @@
    "estilo": "Pop + Rock",
    "gratis": true,
    "info": "Gratis con taquilla inversa"
-  },
-  {
-   "date": "2026-12-19",
-   "band": "Inés y David Angulo En directo",
-   "support": "",
-   "venue": "Centro Cívico Estación del Norte",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/concierto-ines-y-david-angulo-en-directo",
-   "estilo": "Tributo"
   },
   {
    "date": "2026-12-19",
@@ -1697,6 +1708,274 @@
   {
    "band": "EL ROCE DE PLATERO Una noche con Fito y Platero y tú",
    "date": "2027-01-16"
+  },
+  {
+   "band": "Inés y David Angulo En directo",
+   "date": "2026-12-19"
+  },
+  {
+   "band": "La Casa Azul",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Enrique Bunbury",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Doctor Bailongo y Los Hipertensos Música Doctor Bailongo y Los Hipertensos",
+   "date": "2026-12-19"
+  },
+  {
+   "band": "Ácido Pantera",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Bunbury",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Enrique Bunbury",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Cora Yako",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Caifanes",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Carmen Sánchez Viamonte",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Delacueva",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Carlos Ares",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Edén Muñoz",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "El Festín de León Benavente",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "León Benavente",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "El Zar",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Elefantes",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Fobia",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Jorge Drexler",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Juanjo Bona",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "La Bien Querida",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "La Casa Azul",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "La Paloma",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "La La Love You",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "La Oreja de Van Gogh",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Los Zigarros",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Moenia",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Natalia Lacunza",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Ona Mafalda",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Pablo Estallo",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Puño Dragón",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "R de Rumba & Porcel",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Shego",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Vetusta Morla",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Vega",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Yago y Los Olvidados",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Zaharave",
+   "date": "2027-09-03"
+  },
+  {
+   "band": "Ácido Pantera",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Bunbury",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Cora Yako",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Caifanes",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Carmen Sánchez Viamonte",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Delacueva",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Carlos Ares",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Edén Muñoz",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "El Festín de León Benavente",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "León Benavente",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "El Zar",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Elefantes",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Fobia",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Jorge Drexler",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Juanjo Bona",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "La Bien Querida",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "La Paloma",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "La La Love You",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Los Zigarros",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Moenia",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Natalia Lacunza",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Ona Mafalda",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Pablo Estallo",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Puño Dragón",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "R de Rumba & Porcel",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Shego",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Vetusta Morla",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Vega",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Yago y Los Olvidados",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "Zaharave",
+   "date": "2027-09-04"
   }
  ],
  "horas": {
