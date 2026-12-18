@@ -209,3 +209,10 @@ dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sa
 .pg .migas a:first-child{display:inline-block;margin:4px 6px 4px 0;padding:5px 14px;background:var(--red);color:#fff;font-family:Anton,Impact,sans-serif;font-size:16px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;box-shadow:3px 3px 0 var(--vio);transition:transform .15s}
 .pg .migas a:first-child::before{content:"← "}
 .pg .migas a:first-child:hover{transform:translate(-1px,-1px)}
+
+/* botones Entradas e Info de las tarjetas: rojos con sombra negra (como botones de verdad) */
+.gE .links{gap:10px;align-items:center}
+.gE .links a{display:inline-block;background:var(--red);color:#fff!important;text-decoration:none;padding:5px 12px;font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.05em;text-transform:uppercase;font-size:14px;line-height:1.2;box-shadow:3px 3px 0 #16161a;transition:transform .12s}
+@media(hover:hover){.gE .links a:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #16161a}}
+.gE .links a:focus-visible{outline:2px solid #16161a;outline-offset:2px}
+.pg .gE .links a{font-size:13px}
