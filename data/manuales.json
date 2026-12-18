@@ -625,13 +625,13 @@
   },
   {
    "date": "2027-01-16",
-   "band": "EL ROCE DE PLATERO Una noche con Fito y Platero y tú",
+   "band": "El Roce de Platero",
    "support": "Herizo",
    "venue": "La Casa del Loco",
    "time": "21:30",
    "url": "https://www.arenarock.es/evento/una-noche-con-fito-y-platero-y-tu/",
    "estilo": "Tributo + Rock",
-   "info": "Tributo a Fito y Platero y Tú",
+   "info": "Una noche con Fito y Platero y Tú",
    "gratis": false
   },
   {
@@ -1693,6 +1693,10 @@
   {
    "band": "Vaqueros Rotos",
    "date": "2026-12-20"
+  },
+  {
+   "band": "EL ROCE DE PLATERO Una noche con Fito y Platero y tú",
+   "date": "2027-01-16"
   }
  ],
  "horas": {
