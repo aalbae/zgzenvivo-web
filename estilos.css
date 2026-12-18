@@ -26,7 +26,9 @@ body>header{padding:28px 20px 8px;max-width:1100px;margin:auto}
 .up{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;justify-content:center;width:54px;height:54px;background:var(--red);color:#fff;border:3px solid var(--ink);border-radius:2px;text-decoration:none;font:400 13px/1 Anton,Impact,sans-serif;letter-spacing:.06em;flex-direction:column;box-shadow:4px 4px 0 var(--vio);transform:rotate(-4deg);opacity:0;pointer-events:none;transition:opacity .25s,transform .15s}
 .up svg{width:22px;height:22px}
 .up.on{opacity:1;pointer-events:auto}
-.up:hover{transform:rotate(3deg) scale(1.08)}
+@media(hover:hover){.up:hover{transform:rotate(3deg) scale(1.08)}}
+/* móvil: el botón de subir más pequeño y bien metido en la pantalla (sin giro al tocarlo, que lo sacaba por el borde) */
+@media(max-width:600px){.up{width:48px;height:48px;right:max(12px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font-size:12px}.up svg{width:19px;height:19px}}
 @media(max-width:520px){.headrow{gap:8px}.dime{margin-right:12px}.dime .dm{font-size:10.5px}.dime .dm svg{width:22px;height:18px}.op-link{font-size:11px;padding:3px 7px 2px;box-shadow:2px 2px 0 var(--vio)}.logo{font-size:clamp(48px,12vw,68px)}}
 .logo{font:400 clamp(56px,13vw,132px)/.88 Anton,Impact,sans-serif;margin:0;text-transform:uppercase;letter-spacing:.01em}
 .logo .by{font:400 clamp(14px,2.6vw,22px)/1 Anton,Impact,sans-serif;white-space:nowrap;display:inline-block;letter-spacing:.12em;margin-left:.6em;vertical-align:baseline;opacity:.85}
