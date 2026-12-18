@@ -41,6 +41,7 @@
 <url><loc>https://zgzenvivo.es/sala/plaza-del-castillo-casetas/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/centro-civico-tio-jorge/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/pabellon-pedro-sancho/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+<url><loc>https://zgzenvivo.es/sala/explanada-del-recinto-expo/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-rock-y-blues/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-oasis/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/auditorio-de-zaragoza/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
@@ -63,15 +64,14 @@
 <url><loc>https://zgzenvivo.es/sala/avv-arrebato/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/el-tunel/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/centro-civico-delicias/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
-<url><loc>https://zgzenvivo.es/sala/la-campana-underground/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/plaza-del-pilar/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/centro-civico-la-almozara/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+<url><loc>https://zgzenvivo.es/sala/la-campana-underground/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/caixaforum/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/estadio-ibercaja/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/centro-civico-rio-ebro-actur/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/fundacion-ibercaja-actur/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/el-refugio-del-crapula/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
-<url><loc>https://zgzenvivo.es/sala/explanada-del-recinto-expo/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/salas/</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
 <url><loc>https://zgzenvivo.es/estilo/punk-hardcore-zaragoza/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/estilo/heavy-metal-zaragoza/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
@@ -552,9 +552,7 @@
 <url><loc>https://zgzenvivo.es/concierto/no-konforme-sala-z-2027-05-29/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/cristian-varela-reset-club-2026-12-18/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/ffr0m-avv-arrebato-2026-12-19/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/copla-de-sara-montero-centro-de-convivencia-para-mayores-rey-fernando-actur-2026-12-20/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/zamaika-sala-creedence-2026-12-25/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/ramiro-vergaz-white-bottom-en-casetas-plaza-del-castillo-casetas-2026-12-26/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/exhibicion-de-cante-centro-civico-tio-jorge-2026-12-28/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/pero-que-me-estas-cantando-con-kike-lera-centro-civico-delicias-2026-12-29/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/vii-campanadas-clandestinas-creedence-sala-creedence-2026-12-31/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
@@ -577,10 +575,8 @@
 <url><loc>https://zgzenvivo.es/concierto/terry-blue-sala-creedence-2027-01-22/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/funambulista-inverfest-teatro-de-las-esquinas-2027-01-22/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/la-bien-querida-inverfest-sala-oasis-2027-01-22/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/deltonia-brew-la-campana-underground-2027-01-23/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/xoel-lopez-en-inverfest-zaragoza-teatro-de-las-esquinas-2027-01-23/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/la-milagrosa-inverfest-sala-oasis-2027-01-23/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/malu-pabellon-pedro-sancho-2027-01-23/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/grupo-enigma-sala-luis-galve-2027-01-25/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/el-bueno-el-feo-y-el-malo-versiones-sala-rock-y-blues-2027-01-28/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/the-levitants-la-lata-de-bombillas-2027-01-30/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
@@ -618,7 +614,6 @@
 <url><loc>https://zgzenvivo.es/concierto/ruben-lorenzo-y-cuarteto-one-auditorio-de-zaragoza-2027-06-02/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/chiara-oliver-sala-mozart-2027-06-11/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/vive-latino-festival-explanada-del-recinto-expo-2027-09-03/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/la-oreja-de-van-gogh-explanada-del-recinto-expo-2027-09-04/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/javi-medina-sala-oasis-2027-09-17/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/samurai-sala-oasis-2028-03-10/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 </urlset>
