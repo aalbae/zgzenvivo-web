@@ -1308,13 +1308,13 @@
   },
   {
    "date": "2028-05-12",
-   "band": "Hans Zimmer",
+   "band": "The World of Hans Zimmer – The Immersive Symphony",
    "support": "",
    "venue": "Pabellón Príncipe Felipe",
    "time": "20:00",
    "url": "",
    "estilo": "Clásica + Bandas sonoras",
-   "info": "«The World of Hans Zimmer · The Immersive Symphony» · Espectáculo orquestal presentado por Hans Zimmer"
+   "info": "Espectáculo orquestal presentado por Hans Zimmer"
   }
  ],
  "quitar": [
@@ -1931,6 +1931,10 @@
   {
    "band": "JOAQUÍN HERNÁNDEZ",
    "date": "2027-04-03"
+  },
+  {
+   "band": "Hans Zimmer",
+   "date": "2028-05-12"
   }
  ],
  "horas": {
