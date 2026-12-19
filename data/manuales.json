@@ -172,7 +172,7 @@
   },
   {
    "support": "",
-   "gratis": false,
+   "gratis": true,
    "info": "",
    "date": "2026-12-23",
    "band": "Mediterráneos",
@@ -180,6 +180,17 @@
    "time": "17:30",
    "url": "https://www.planomato.com/es/zaragoza/p/mediterraneos-actuacion-musical-zaragoza",
    "estilo": "Versiones + Pop + Rock"
+  },
+  {
+   "date": "2026-12-23",
+   "band": "Angie. Tributo a las grandes canciones de la música",
+   "support": "",
+   "venue": "Centro de Convivencia para Mayores Francisco de Goya",
+   "time": "18:00",
+   "url": "https://vivezaragoza.es/hoy/evento/tributo-grandes-canciones-de-la-musica-angie",
+   "estilo": "Tributo",
+   "info": "Gratis con invitación",
+   "gratis": true
   },
   {
    "date": "2026-12-24",
@@ -194,7 +205,7 @@
   },
   {
    "support": "",
-   "gratis": false,
+   "gratis": true,
    "info": "",
    "date": "2026-12-24",
    "band": "Mediterráneos",
