@@ -215,3 +215,6 @@ dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sa
 @media(hover:hover){.gE .links a:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #16161a}}
 .gE .links a:focus-visible{outline:2px solid #16161a;outline-offset:2px}
 .pg .gE .links a{font-size:13px}
+
+/* pestañas: las tarjetas no se estiran a la altura de la de al lado (como en la portada: nombre, sala y botones juntos) */
+.pg .gE.grid{align-items:start}
