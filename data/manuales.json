@@ -171,6 +171,17 @@
    "aviso": ""
   },
   {
+   "support": "",
+   "gratis": false,
+   "info": "",
+   "date": "2026-12-23",
+   "band": "Mediterráneos",
+   "venue": "Calle Chimeneas (Arrabal)",
+   "time": "17:30",
+   "url": "https://www.planomato.com/es/zaragoza/p/mediterraneos-actuacion-musical-zaragoza",
+   "estilo": "Versiones + Pop + Rock"
+  },
+  {
    "date": "2026-12-24",
    "band": "Viki And The Christmas Jazz Band",
    "support": "",
@@ -180,6 +191,17 @@
    "estilo": "Jazz",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
    "gratis": true
+  },
+  {
+   "support": "",
+   "gratis": false,
+   "info": "",
+   "date": "2026-12-24",
+   "band": "Mediterráneos",
+   "venue": "Centro Cívico Torrero",
+   "time": "12:00",
+   "url": "https://www.planomato.com/es/zaragoza/p/concierto-mediterraneos-zaragoza",
+   "estilo": "Versiones + Pop + Rock"
   },
   {
    "date": "2026-12-25",
@@ -330,7 +352,7 @@
    "venue": "1796 Lithocirkuit",
    "time": "19:00",
    "url": "",
-   "estilo": "Experimental",
+   "estilo": "Experimental + Poesía sonora",
    "info": "Concierto para piano desafinado y voz expandida",
    "gratis": false
   },
@@ -519,6 +541,17 @@
    "url": "https://www.aragonmusical.com/agenda/mama-ladilla-4/",
    "estilo": "",
    "info": ""
+  },
+  {
+   "support": "",
+   "gratis": false,
+   "info": "",
+   "date": "2027-01-15",
+   "band": "Hot Hands",
+   "venue": "El Corazón Verde",
+   "time": "21:00",
+   "url": "https://www.aragonmusical.com/agenda/hot-hands-16/",
+   "estilo": "Blues"
   },
   {
    "date": "2027-01-15",
@@ -1884,12 +1917,20 @@
    "date": "2027-09-04"
   },
   {
-   "band": "Tako",
-   "date": "2026-12-19"
-  },
-  {
    "band": "Edu Mecanismo",
    "date": "2026-12-26"
+  },
+  {
+   "band": "The Moorland",
+   "date": "2026-12-26"
+  },
+  {
+   "band": "NO REAL BAND",
+   "date": "2026-12-20"
+  },
+  {
+   "band": "JOAQUÍN HERNÁNDEZ",
+   "date": "2027-04-03"
   }
  ],
  "horas": {
@@ -1900,6 +1941,7 @@
   "2026-12-26|vikiandthechristmasjazzband": "17:30",
   "2026-12-28|exhibiciondecante": "17:00",
   "2027-03-14|bandasinfonicadelconservatoriosuperiordemusicadearagon": "11:30",
-  "2027-01-02|aliziamaravillasmikropera": "18:00"
+  "2027-01-02|aliziamaravillasmikropera": "18:00",
+  "2027-01-30|saratoga": "19:30"
  }
 }
