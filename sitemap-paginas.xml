@@ -61,8 +61,8 @@
 <url><loc>https://zgzenvivo.es/sala/sala-creedence/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-mozart/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-utopia/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
-<url><loc>https://zgzenvivo.es/sala/sala-z/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-multiusos/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://zgzenvivo.es/sala/sala-z/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/teatro-principal/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/la-ley-seca/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-luis-galve/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
@@ -130,6 +130,7 @@
 <url><loc>https://zgzenvivo.es/concierto/flamencuras-centro-de-historias-2026-12-19/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/induma-moliner7-terraza-parque-castillo-palomar-2026-12-19/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/delacueva-sala-lopez-2026-12-19/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/tako-auditorio-de-la-muela-2026-12-19/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/espejo-willowisp-el-tunel-2026-12-19/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/shake-a-round-sala-rock-y-blues-2026-12-19/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/tyrants-tributo-a-judas-priest-sala-utopia-2026-12-19/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
@@ -559,12 +560,10 @@
 <url><loc>https://zgzenvivo.es/concierto/david-angulo-centro-civico-estacion-del-norte-2026-12-19/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/doctor-bailongo-y-los-hipertensos-el-refugio-del-crapula-2026-12-19/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/ffr0m-avv-arrebato-2026-12-19/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/no-real-band-el-fantasma-2026-12-20/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/mediterraneos-varios-lugares-2026-12-23/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/angie-tributo-a-las-grandes-canciones-de-la-musica-centro-de-convivencia-para-mayores-francisco-de-goya-2026-12-23/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/mediterraneos-centro-civico-torrero-2026-12-24/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/zamaika-sala-creedence-2026-12-25/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/the-moorland-sala-z-2026-12-26/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/gustavo-gimenez-e-ignacio-falcon-1796-lithocirkuit-2026-12-27/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/exhibicion-de-cante-centro-civico-tio-jorge-2026-12-28/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/pero-que-me-estas-cantando-con-kike-lera-centro-civico-delicias-2026-12-29/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
@@ -622,7 +621,6 @@
 <url><loc>https://zgzenvivo.es/concierto/the-cruel-intentions-centro-civico-delicias-2027-03-20/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/nacho-sarria-sala-rock-y-blues-2027-03-20/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/doom-noo-yelbek-sala-creedence-2027-03-21/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/joaquin-hernandez-sala-creedence-2027-04-03/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/mercedes-canas-buscando-el-sol-tour-la-casa-del-loco-2027-04-09/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/la-126-la-lata-de-bombillas-2027-04-24/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/mia-berlin-la-lata-de-bombillas-2027-04-29/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
