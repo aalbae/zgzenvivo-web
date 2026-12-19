@@ -1,121 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-18",
-   "band": "Christmas Blues. Malayer Band",
-   "support": "",
-   "venue": "Centro Cívico Río Ebro (Actur)",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/concierto-christmas-blues-malayer-band",
-   "estilo": "Blues",
-   "gratis": true,
-   "info": "Gratis con invitación"
-  },
-  {
-   "date": "2026-12-18",
-   "band": "Cristian Varela",
-   "support": "Casanova, Charlie Braun, Brian Remii, Rosmundo",
-   "venue": "Reset Club",
-   "time": "23:30",
-   "url": "https://www.taquilla.com/entradas/cristian-varela",
-   "estilo": "Techno + Electrónica",
-   "info": ""
-  },
-  {
-   "date": "2026-12-18",
-   "band": "Dúo Cumaños",
-   "support": "",
-   "venue": "Plaza San Francisco",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/duo-cumanos",
-   "estilo": "Latino + Pop + Rock",
-   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
-   "gratis": true
-  },
-  {
-   "date": "2026-12-18",
-   "band": "Fernandocosta",
-   "support": "",
-   "venue": "Teatro de las Esquinas",
-   "time": "21:00",
-   "url": "https://www.planomato.com/es/zaragoza/p/fernandocosta-amor-y-dolor-zaragoza",
-   "estilo": "Rap + Urbano",
-   "info": "Gira «Amor y Dolor»",
-   "gratis": false,
-   "aviso": ""
-  },
-  {
-   "date": "2026-12-18",
-   "band": "Fernandocosta: Amor y Dolor",
-   "support": "",
-   "venue": "Teatro de las Esquinas",
-   "time": "21:00",
-   "url": "https://www.planomato.com/es/zaragoza/p/fernandocosta-amor-y-dolor-zaragoza",
-   "estilo": "Rap + Urbano + Hip-hop"
-  },
-  {
-   "date": "2026-12-18",
-   "band": "Flamenco al-aire",
-   "support": "",
-   "venue": "Plaza del Pilar",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/flamenco-al-aire",
-   "estilo": "Flamenco",
-   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
-   "gratis": true
-  },
-  {
-   "date": "2026-12-18",
-   "band": "Las Chicas del Soul. Christmas",
-   "support": "",
-   "venue": "Fundación Ibercaja Actur",
-   "time": "19:00",
-   "url": "https://www.planomato.com/es/zaragoza/p/las-chicas-del-soul-christmas",
-   "estilo": "Soul"
-  },
-  {
-   "date": "2026-12-18",
-   "band": "MoliSSesion en eléctrico con Franki",
-   "support": "",
-   "venue": "Moliner 7",
-   "time": "20:00",
-   "url": "https://www.instagram.com/elfantasma.zgz/",
-   "estilo": "Rock + Tributo"
-  },
-  {
-   "date": "2026-12-18",
-   "band": "The Fall Of Atlantis",
-   "support": "Bank, Sevendays",
-   "venue": "Sala Utopía",
-   "time": "20:30",
-   "url": "https://www.aragonmusical.com/agenda/the-fall-of-atlantis-bank/",
-   "estilo": "Metalcore",
-   "info": ""
-  },
-  {
-   "date": "2026-12-18",
-   "band": "Versiones Imposibles con Melus & Velilla",
-   "support": "",
-   "venue": "Biblioteca Pública de Casetas",
-   "time": "18:00",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318130",
-   "estilo": "Tributo",
-   "info": "Entrada libre",
-   "gratis": true
-  },
-  {
-   "date": "2026-12-19",
-   "band": "Blue Brothers Tribute Band",
-   "support": "",
-   "venue": "Sala Z",
-   "time": "21:00",
-   "url": "https://www.instagram.com/sala_z_/",
-   "estilo": "Tributo + Blues + Soul",
-   "info": "Con invitación · La Sala Z sortea invitaciones en su Instagram",
-   "gratis": false,
-   "aviso": ""
-  },
-  {
    "date": "2026-12-19",
    "band": "David Angulo",
    "support": "Inés Angulo",
@@ -134,16 +19,6 @@
    "estilo": "Blues + R&B",
    "info": "",
    "gratis": false
-  },
-  {
-   "date": "2026-12-19",
-   "band": "Ffr0m",
-   "support": "Bloodstein",
-   "venue": "AVV Arrebato",
-   "time": "20:30",
-   "url": "",
-   "estilo": "Indie + Post-punk",
-   "info": ""
   },
   {
    "date": "2026-12-19",
@@ -169,6 +44,28 @@
   },
   {
    "date": "2026-12-19",
+   "band": "Ffr0m",
+   "support": "Bloodstein",
+   "venue": "AVV Arrebato",
+   "time": "20:30",
+   "url": "",
+   "estilo": "Indie + Post-punk",
+   "info": ""
+  },
+  {
+   "date": "2026-12-19",
+   "band": "Blue Brothers Tribute Band",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "21:00",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Tributo + Blues + Soul",
+   "info": "Con invitación · La Sala Z sortea invitaciones en su Instagram",
+   "gratis": false,
+   "aviso": ""
+  },
+  {
+   "date": "2026-12-19",
    "band": "Shake-A-Round",
    "support": "Los Torontos",
    "venue": "Sala Rock & Blues",
@@ -191,6 +88,15 @@
   },
   {
    "date": "2026-12-20",
+   "band": "Broadway Party",
+   "support": "",
+   "venue": "Sala López",
+   "time": "",
+   "url": "https://union25.org/concierto/broadway-party-zaragoza-20-diciembre-2026/",
+   "estilo": "Tributo + Pop"
+  },
+  {
+   "date": "2026-12-20",
    "band": "Bateristas De Zaragoza",
    "support": "",
    "venue": "Sala Creedence",
@@ -198,24 +104,6 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317559",
    "estilo": "Rock",
    "info": "Fiesta solidaria · Vermú"
-  },
-  {
-   "date": "2026-12-20",
-   "band": "Bladimir Ros . Presentación disco Canciones de Invierno",
-   "support": "",
-   "venue": "Centro Cívico Teodoro Sánchez Punter",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/bladimir-ros-presentacion-disco-canciones-de-invierno",
-   "estilo": "Rock + Folk + Mestizaje"
-  },
-  {
-   "date": "2026-12-20",
-   "band": "Broadway Party",
-   "support": "",
-   "venue": "Sala López",
-   "time": "",
-   "url": "https://union25.org/concierto/broadway-party-zaragoza-20-diciembre-2026/",
-   "estilo": "Tributo + Pop"
   },
   {
    "date": "2026-12-20",
@@ -227,6 +115,26 @@
    "gratis": true,
    "info": "Gratis con taquilla inversa",
    "estilo": "Tributo + Pop + Rock"
+  },
+  {
+   "date": "2026-12-20",
+   "band": "Bladimir Ros . Presentación disco Canciones de Invierno",
+   "support": "",
+   "venue": "Centro Cívico Teodoro Sánchez Punter",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/bladimir-ros-presentacion-disco-canciones-de-invierno",
+   "estilo": "Rock + Folk + Mestizaje"
+  },
+  {
+   "date": "2026-12-21",
+   "band": "Yuri Ramos. Música irresistible",
+   "support": "",
+   "venue": "Plaza San Pedro Nolasco",
+   "time": "17:30",
+   "url": "https://vivezaragoza.es/hoy/evento/yuri-ramos-musica-irresistible-2026-12-21",
+   "estilo": "Salsa + Rumba",
+   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
+   "gratis": true
   },
   {
    "date": "2026-12-21",
@@ -247,17 +155,6 @@
    "time": "19:00",
    "url": "https://vivezaragoza.es/hoy/evento/selezz-frecuencia-unica",
    "estilo": "Urbano + Reggaetón",
-   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
-   "gratis": true
-  },
-  {
-   "date": "2026-12-21",
-   "band": "Yuri Ramos. Música irresistible",
-   "support": "",
-   "venue": "Plaza San Pedro Nolasco",
-   "time": "17:30",
-   "url": "https://vivezaragoza.es/hoy/evento/yuri-ramos-musica-irresistible-2026-12-21",
-   "estilo": "Salsa + Rumba",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
    "gratis": true
   },
@@ -309,63 +206,6 @@
   },
   {
    "date": "2026-12-26",
-   "band": "Aniversario Lesbianapink",
-   "support": "Santo Bujero, No Ainhoa",
-   "venue": "CSO Kike Mur",
-   "time": "17:00",
-   "url": "https://zgz.convoca.la/event/aniversario-lesbianapink",
-   "estilo": "",
-   "info": "Jornada desde las 17:00 · Santo Bujero 20:00 · No Ainhoa 21:30"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Funk Attack, R de Rumba y Pendejo",
-   "support": "",
-   "venue": "Centro Cívico la Almozara",
-   "time": "17:00",
-   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
-   "estilo": "Funk + Rumba"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Hueco",
-   "support": "",
-   "venue": "Sala Z",
-   "time": "19:30",
-   "url": "https://www.instagram.com/sala_z_/",
-   "estilo": "Urbano"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Múltipla",
-   "support": "",
-   "venue": "Sala La Lata de Bombillas",
-   "time": "19:00",
-   "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
-   "estilo": "",
-   "info": "Primer pase"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Múltipla",
-   "support": "",
-   "venue": "Sala La Lata de Bombillas",
-   "time": "22:00",
-   "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
-   "estilo": "",
-   "info": "Segundo pase"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Rock en Familia: Descubriendo a Extremoduro",
-   "support": "",
-   "venue": "Teatro de las Esquinas",
-   "time": "16:30",
-   "url": "https://union25.org/concierto/rock-familia-descubriendo-a-extremoduro-zaragoza-26-diciembre-2026/",
-   "estilo": "Tributo + Rock urbano"
-  },
-  {
-   "date": "2026-12-26",
    "band": "Vermut Molinero con Vertical",
    "support": "",
    "venue": "Moliner 7",
@@ -388,6 +228,62 @@
   },
   {
    "date": "2026-12-26",
+   "band": "¡Cállese Señora! ‘Tributo Siniestro Total’ · Vermú",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "12:30",
+   "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
+   "estilo": "Tributo + Punk + Rock"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Rock en Familia: Descubriendo a Extremoduro",
+   "support": "",
+   "venue": "Teatro de las Esquinas",
+   "time": "16:30",
+   "url": "https://union25.org/concierto/rock-familia-descubriendo-a-extremoduro-zaragoza-26-diciembre-2026/",
+   "estilo": "Tributo + Rock urbano"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Aniversario Lesbianapink",
+   "support": "Santo Bujero, No Ainhoa",
+   "venue": "CSO Kike Mur",
+   "time": "17:00",
+   "url": "https://zgz.convoca.la/event/aniversario-lesbianapink",
+   "estilo": "",
+   "info": "Jornada desde las 17:00 · Santo Bujero 20:00 · No Ainhoa 21:30"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Múltipla",
+   "support": "",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "19:00",
+   "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
+   "estilo": "",
+   "info": "Primer pase"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Hueco",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "19:30",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Urbano"
+  },
+  {
+   "date": "2026-12-26",
    "band": "¡Cállese Señora! ‘Tributo Siniestro Total’ · Noche",
    "support": "",
    "venue": "Sala Rock & Blues",
@@ -397,23 +293,13 @@
   },
   {
    "date": "2026-12-26",
-   "band": "¡Cállese Señora! ‘Tributo Siniestro Total’ · Vermú",
+   "band": "Múltipla",
    "support": "",
-   "venue": "Sala Rock & Blues",
-   "time": "12:30",
-   "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
-   "estilo": "Tributo + Punk + Rock"
-  },
-  {
-   "date": "2026-12-27",
-   "band": "Tote. El Entreverao",
-   "support": "",
-   "venue": "Plaza del Pilar",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/tote-el-entreverao",
-   "estilo": "Rumba",
-   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
-   "gratis": true
+   "venue": "Sala La Lata de Bombillas",
+   "time": "22:00",
+   "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
+   "estilo": "",
+   "info": "Segundo pase"
   },
   {
    "date": "2026-12-27",
@@ -427,6 +313,17 @@
    "info": "Gratis con taquilla inversa"
   },
   {
+   "date": "2026-12-27",
+   "band": "Tote. El Entreverao",
+   "support": "",
+   "venue": "Plaza del Pilar",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/tote-el-entreverao",
+   "estilo": "Rumba",
+   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
+   "gratis": true
+  },
+  {
    "date": "2026-12-29",
    "band": "Pero, ¿qué me estás cantando?, con Kike Lera",
    "support": "",
@@ -438,16 +335,6 @@
   },
   {
    "date": "2026-12-30",
-   "band": "El Capitán Elefante",
-   "support": "",
-   "venue": "Sala Creedence",
-   "time": "21:00",
-   "url": "https://www.instagram.com/sala_creedence/",
-   "estilo": "Rock + Indie",
-   "info": "15 años de Sala Creedence 🎂"
-  },
-  {
-   "date": "2026-12-30",
    "band": "Yuri Ramos. Música Irresistible",
    "support": "",
    "venue": "Parque de los Incrédulos",
@@ -456,6 +343,16 @@
    "estilo": "Salsa + Rumba",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
    "gratis": true
+  },
+  {
+   "date": "2026-12-30",
+   "band": "El Capitán Elefante",
+   "support": "",
+   "venue": "Sala Creedence",
+   "time": "21:00",
+   "url": "https://www.instagram.com/sala_creedence/",
+   "estilo": "Rock + Indie",
+   "info": "15 años de Sala Creedence 🎂"
   },
   {
    "date": "2026-12-31",
@@ -481,7 +378,7 @@
    "band": "Toifelthal",
    "support": "Neonato",
    "venue": "Sala Utopía",
-   "time": "20:00",
+   "time": "21:00",
    "url": "https://www.instagram.com/toifelthal/p/Df2mmGdo6V0/",
    "estilo": "Heavy Metal",
    "info": "",
@@ -521,6 +418,16 @@
   },
   {
    "date": "2027-01-08",
+   "band": "SÖT",
+   "support": "Secuestro",
+   "venue": "AVV Arrebato",
+   "time": "20:00",
+   "url": "",
+   "estilo": "Punk",
+   "info": "Punk oscuro desde Cataluña · Secuestro, punk de Zaragoza"
+  },
+  {
+   "date": "2027-01-08",
    "band": "+d Maná, tributo a Maná",
    "support": "",
    "venue": "Teatro de las Esquinas",
@@ -542,14 +449,24 @@
    "gratis": true
   },
   {
-   "date": "2027-01-08",
-   "band": "SÖT",
-   "support": "Secuestro",
-   "venue": "AVV Arrebato",
-   "time": "20:00",
-   "url": "",
-   "estilo": "Punk",
-   "info": "Punk oscuro desde Cataluña · Secuestro, punk de Zaragoza"
+   "date": "2027-01-09",
+   "band": "Les Conches Velasques",
+   "support": "Bladimir Ros",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "",
+   "url": "https://entradas.lalatadebombillas.es",
+   "estilo": "Indie"
+  },
+  {
+   "date": "2027-01-09",
+   "band": "The Monkey Groove",
+   "support": "",
+   "venue": "Sala Creedence",
+   "time": "19:00",
+   "url": "https://www.creedencesound.com",
+   "estilo": "Rock + Tributo",
+   "gratis": true,
+   "info": "Gratis con taquilla inversa"
   },
   {
    "date": "2027-01-09",
@@ -564,15 +481,6 @@
   },
   {
    "date": "2027-01-09",
-   "band": "Les Conches Velasques",
-   "support": "Bladimir Ros",
-   "venue": "Sala La Lata de Bombillas",
-   "time": "",
-   "url": "https://entradas.lalatadebombillas.es",
-   "estilo": "Indie"
-  },
-  {
-   "date": "2027-01-09",
    "band": "Non Servium",
    "support": "Against You",
    "venue": "Sala Oasis",
@@ -580,17 +488,6 @@
    "url": "https://www.nonservium.net",
    "estilo": "Oi! + Punk + Hardcore",
    "info": "Gira «La última bala»"
-  },
-  {
-   "date": "2027-01-09",
-   "band": "The Monkey Groove",
-   "support": "",
-   "venue": "Sala Creedence",
-   "time": "19:00",
-   "url": "https://www.creedencesound.com",
-   "estilo": "Rock + Tributo",
-   "gratis": true,
-   "info": "Gratis con taquilla inversa"
   },
   {
    "date": "2027-01-15",
@@ -625,6 +522,15 @@
   },
   {
    "date": "2027-01-16",
+   "band": "Los Malinches",
+   "support": "",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "",
+   "url": "https://entradas.lalatadebombillas.es",
+   "estilo": "Rock"
+  },
+  {
+   "date": "2027-01-16",
    "band": "Ciclo 50003 YARD",
    "support": "Quiet Horns powered by Skank45",
    "venue": "Centro Cívico La Almozara",
@@ -636,14 +542,13 @@
   },
   {
    "date": "2027-01-16",
-   "band": "El Roce de Platero",
-   "support": "Herizo",
-   "venue": "La Casa del Loco",
-   "time": "21:30",
-   "url": "https://www.arenarock.es/evento/una-noche-con-fito-y-platero-y-tu/",
-   "estilo": "Tributo + Rock",
-   "info": "Una noche con Fito y Platero y Tú",
-   "gratis": false
+   "band": "Mescalina ‘Tributo Raíz Latina’",
+   "support": "",
+   "venue": "Sala López",
+   "time": "19:00",
+   "url": "https://union25.org/concierto/mescalina-tributo-raiz-latina-zaragoza-16-enero-2027/",
+   "estilo": "Tributo + Rock + Latino",
+   "info": "Tributo a Los Rodríguez, Jarabe de Palo y Maná"
   },
   {
    "date": "2027-01-16",
@@ -658,25 +563,6 @@
   },
   {
    "date": "2027-01-16",
-   "band": "Los Malinches",
-   "support": "",
-   "venue": "Sala La Lata de Bombillas",
-   "time": "",
-   "url": "https://entradas.lalatadebombillas.es",
-   "estilo": "Rock"
-  },
-  {
-   "date": "2027-01-16",
-   "band": "Mescalina ‘Tributo Raíz Latina’",
-   "support": "",
-   "venue": "Sala López",
-   "time": "19:00",
-   "url": "https://union25.org/concierto/mescalina-tributo-raiz-latina-zaragoza-16-enero-2027/",
-   "estilo": "Tributo + Rock + Latino",
-   "info": "Tributo a Los Rodríguez, Jarabe de Palo y Maná"
-  },
-  {
-   "date": "2027-01-16",
    "band": "Rebel Against the Machine",
    "support": "Lords of the Riff",
    "venue": "La Ley Seca",
@@ -685,6 +571,17 @@
    "estilo": "Tributo + Metal + Heavy Metal + Rap",
    "info": "Tributo a Rage Against the Machine · Lords of the Riff: versiones de Ozzy, Iron Maiden, Dio, Scorpions, Queen y AC/DC",
    "gratis": true
+  },
+  {
+   "date": "2027-01-16",
+   "band": "El Roce de Platero",
+   "support": "Herizo",
+   "venue": "La Casa del Loco",
+   "time": "21:30",
+   "url": "https://www.arenarock.es/evento/una-noche-con-fito-y-platero-y-tu/",
+   "estilo": "Tributo + Rock",
+   "info": "Una noche con Fito y Platero y Tú",
+   "gratis": false
   },
   {
    "date": "2027-01-17",
@@ -762,21 +659,21 @@
   },
   {
    "date": "2027-01-30",
-   "band": "Johnny Dynamite (European Tour)",
-   "support": "Lost Tapes",
-   "venue": "Sala Creedence",
-   "time": "21:00",
-   "url": "https://www.creedencesound.com",
-   "estilo": "Pop + Post-punk + Electrónica + Gótico"
-  },
-  {
-   "date": "2027-01-30",
    "band": "Molan los 90",
    "support": "",
    "venue": "Sala Multiusos",
    "time": "",
    "url": "https://feverup.com/m/819051",
    "estilo": "Electrónica + Techno + Pop"
+  },
+  {
+   "date": "2027-01-30",
+   "band": "Johnny Dynamite (European Tour)",
+   "support": "Lost Tapes",
+   "venue": "Sala Creedence",
+   "time": "21:00",
+   "url": "https://www.creedencesound.com",
+   "estilo": "Pop + Post-punk + Electrónica + Gótico"
   },
   {
    "date": "2027-02-03",
@@ -814,6 +711,16 @@
   },
   {
    "date": "2027-02-07",
+   "band": "Nadia Sheikh",
+   "support": "Comanche",
+   "venue": "Sala Rock & Blues",
+   "time": "19:30",
+   "url": "https://www.aragonmusical.com/agenda/nadia-sheikh-comanche/",
+   "estilo": "Indie + Pop + Rock + Cantautor",
+   "gratis": true
+  },
+  {
+   "date": "2027-02-07",
    "band": "Jazz Inmersivo",
    "support": "",
    "venue": "Auditorio de Zaragoza",
@@ -822,16 +729,6 @@
    "estilo": "Jazz",
    "info": "Concierto de música en vivo y luz · Clásicos de Armstrong, Sinatra, Ella Fitzgerald, Ellington, Jobim y Piazzolla",
    "gratis": false
-  },
-  {
-   "date": "2027-02-07",
-   "band": "Nadia Sheikh",
-   "support": "Comanche",
-   "venue": "Sala Rock & Blues",
-   "time": "19:30",
-   "url": "https://www.aragonmusical.com/agenda/nadia-sheikh-comanche/",
-   "estilo": "Indie + Pop + Rock + Cantautor",
-   "gratis": true
   },
   {
    "date": "2027-02-12",
@@ -868,17 +765,6 @@
   },
   {
    "date": "2027-02-19",
-   "band": "El Niño de la Hipoteca",
-   "support": "Guiu Cortés",
-   "venue": "Sala Belushi",
-   "time": "22:00",
-   "url": "https://www.ticketandroll.com",
-   "estilo": "Cantautor + Rock + Mestizaje",
-   "info": "El Niño de la Hipoteca vs Guiu Cortés",
-   "gratis": false
-  },
-  {
-   "date": "2027-02-19",
    "band": "Punk Sailor",
    "support": "",
    "venue": "Sala Roze",
@@ -902,6 +788,17 @@
    "aviso": ""
   },
   {
+   "date": "2027-02-19",
+   "band": "El Niño de la Hipoteca",
+   "support": "Guiu Cortés",
+   "venue": "Sala Belushi",
+   "time": "22:00",
+   "url": "https://www.ticketandroll.com",
+   "estilo": "Cantautor + Rock + Mestizaje",
+   "info": "El Niño de la Hipoteca vs Guiu Cortés",
+   "gratis": false
+  },
+  {
    "date": "2027-02-20",
    "band": "Pignoise",
    "support": "",
@@ -921,6 +818,29 @@
   },
   {
    "date": "2027-02-26",
+   "band": "Neverland Bari",
+   "support": "",
+   "venue": "Sala Roze",
+   "time": "",
+   "url": "",
+   "estilo": "",
+   "info": "⚠️ Posible reubicación: la Sala Roze ha dejado de hacer conciertos. Confirma la sala antes de ir",
+   "gratis": false,
+   "aviso": ""
+  },
+  {
+   "date": "2027-02-26",
+   "band": "Catherine Russell",
+   "support": "",
+   "venue": "Sala Luis Galve",
+   "time": "20:00",
+   "url": "https://vivezaragoza.es/hoy/evento/catherine-russell",
+   "estilo": "Jazz + Swing + Blues",
+   "info": "Ciclo Clásicos del Jazz",
+   "gratis": false
+  },
+  {
+   "date": "2027-02-26",
    "band": "Adam Cohen",
    "support": "",
    "venue": "Auditorio de Zaragoza",
@@ -933,16 +853,6 @@
   },
   {
    "date": "2027-02-26",
-   "band": "BIHOTZA",
-   "support": "",
-   "venue": "La Casa del Loco",
-   "time": "21:30",
-   "url": "https://www.planomato.com/es/zaragoza/p/bihotza-la-casa-del-loco-zaragoza",
-   "estilo": "",
-   "info": ""
-  },
-  {
-   "date": "2027-02-26",
    "band": "Error 97",
    "support": "Capros",
    "venue": "Sala La Lata de Bombillas",
@@ -952,15 +862,23 @@
   },
   {
    "date": "2027-02-26",
-   "band": "Neverland Bari",
+   "band": "BIHOTZA",
    "support": "",
-   "venue": "Sala Roze",
-   "time": "",
-   "url": "",
+   "venue": "La Casa del Loco",
+   "time": "21:30",
+   "url": "https://www.planomato.com/es/zaragoza/p/bihotza-la-casa-del-loco-zaragoza",
    "estilo": "",
-   "info": "⚠️ Posible reubicación: la Sala Roze ha dejado de hacer conciertos. Confirma la sala antes de ir",
-   "gratis": false,
-   "aviso": ""
+   "info": ""
+  },
+  {
+   "date": "2027-02-27",
+   "band": "Patronato",
+   "support": "",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "",
+   "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
+   "estilo": "Pop + Rock + Indie",
+   "info": ""
   },
   {
    "date": "2027-02-27",
@@ -972,16 +890,6 @@
    "estilo": "Experimental + Danza",
    "info": "Para jóvenes · Gratis con inscripción previa",
    "gratis": true
-  },
-  {
-   "date": "2027-02-27",
-   "band": "Patronato",
-   "support": "",
-   "venue": "Sala La Lata de Bombillas",
-   "time": "",
-   "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
-   "estilo": "Pop + Rock + Indie",
-   "info": ""
   },
   {
    "date": "2027-03-05",
@@ -1040,16 +948,6 @@
   },
   {
    "date": "2027-03-20",
-   "band": "Rata",
-   "support": "",
-   "venue": "Sala López",
-   "time": "20:30",
-   "url": "",
-   "estilo": "Punk + Rock",
-   "info": "Gira Vibra Mahou"
-  },
-  {
-   "date": "2027-03-20",
    "band": "The Cruel Intentions",
    "support": "Shotgun Sally",
    "venue": "Centro Cívico Delicias",
@@ -1057,6 +955,16 @@
    "url": "https://entradium.com/es/events/the-cruel-intentions-shotgun-sally",
    "estilo": "Hard rock + Heavy Metal",
    "info": "Organiza El Batallador (Asociación Cultural Rock) · Apertura de puertas 18:30"
+  },
+  {
+   "date": "2027-03-20",
+   "band": "Rata",
+   "support": "",
+   "venue": "Sala López",
+   "time": "20:30",
+   "url": "",
+   "estilo": "Punk + Rock",
+   "info": "Gira Vibra Mahou"
   },
   {
    "date": "2027-03-21",
@@ -1110,12 +1018,13 @@
   },
   {
    "date": "2027-04-22",
-   "band": "Marwán",
-   "support": "",
-   "venue": "Sala Oasis",
-   "time": "22:00",
-   "url": "https://vivezaragoza.es/hoy/evento/marwan",
-   "estilo": "Cantautor + Pop"
+   "band": "TALCO",
+   "support": "Au d'astí",
+   "venue": "Teatro de las Esquinas",
+   "time": "",
+   "url": "https://www.laganzua.net/conciertos/talco-zaragoza-1017181",
+   "estilo": "Ska + Punk",
+   "info": "Presentación de «FREEK» con invitados especiales"
   },
   {
    "date": "2027-04-22",
@@ -1129,13 +1038,12 @@
   },
   {
    "date": "2027-04-22",
-   "band": "TALCO",
-   "support": "Au d'astí",
-   "venue": "Teatro de las Esquinas",
-   "time": "",
-   "url": "https://www.laganzua.net/conciertos/talco-zaragoza-1017181",
-   "estilo": "Ska + Punk",
-   "info": "Presentación de «FREEK» con invitados especiales"
+   "band": "Marwán",
+   "support": "",
+   "venue": "Sala Oasis",
+   "time": "22:00",
+   "url": "https://vivezaragoza.es/hoy/evento/marwan",
+   "estilo": "Cantautor + Pop"
   },
   {
    "date": "2027-04-23",
@@ -1230,15 +1138,6 @@
   },
   {
    "date": "2027-05-29",
-   "band": "Burning (50 años de Rock)",
-   "support": "",
-   "venue": "Sala Oasis",
-   "time": "22:00",
-   "url": "https://vivezaragoza.es/hoy/evento/burning-50-anos-de-rock",
-   "estilo": "Rock + Rock & Roll"
-  },
-  {
-   "date": "2027-05-29",
    "band": "Mescalina ‘#80sEnEspañol’",
    "support": "",
    "venue": "Sala López",
@@ -1258,6 +1157,15 @@
    "info": "Nueva sala: estaba anunciado en la Sala Roze, que ha dejado de hacer conciertos (confirmado por la banda)",
    "gratis": false,
    "aviso": ""
+  },
+  {
+   "date": "2027-05-29",
+   "band": "Burning (50 años de Rock)",
+   "support": "",
+   "venue": "Sala Oasis",
+   "time": "22:00",
+   "url": "https://vivezaragoza.es/hoy/evento/burning-50-anos-de-rock",
+   "estilo": "Rock + Rock & Roll"
   },
   {
    "date": "2027-06-02",
@@ -1399,10 +1307,6 @@
    "date": "2026-12-20"
   },
   {
-   "band": "MoliSSesion",
-   "date": "2026-12-18"
-  },
-  {
    "band": "Vertical",
    "date": "2026-12-26"
   },
@@ -1502,10 +1406,6 @@
    "date": "2027-03-13"
   },
   {
-   "band": "Marky Ramone",
-   "date": "2026-12-18"
-  },
-  {
    "band": "The Jury Experience",
    "date": "2027-01-10"
   },
@@ -1582,10 +1482,6 @@
    "date": "2026-12-19"
   },
   {
-   "band": "horas. El humor de Javier Segarra",
-   "date": "2026-12-18"
-  },
-  {
    "band": "Somardas Comedy. Especial Fin de Año",
    "date": "2026-12-27"
   },
@@ -1614,10 +1510,6 @@
    "date": "2027-02-13"
   },
   {
-   "band": "Actuación del Dúo Cumaños",
-   "date": "2026-12-18"
-  },
-  {
    "band": "EL CASCANUECES",
    "date": "2027-01-19"
   },
@@ -1632,10 +1524,6 @@
   {
    "band": "'+ de Maná",
    "date": "2027-01-08"
-  },
-  {
-   "band": "Grabación en directo de un episodio del pódcast Letrarradio",
-   "date": "2026-12-18"
   },
   {
    "band": "Improvisación de movimiento con música en directo",
@@ -1660,10 +1548,6 @@
   {
    "band": "Diego el Cigala - Aurora",
    "date": "2026-12-19"
-  },
-  {
-   "band": "Grabación en directo de un episodio del pódcast Letrarradio y presentación de su primera temporada",
-   "date": "2026-12-18"
   },
   {
    "band": "EL CASCANUECES – BALLET DE KIEV",
@@ -1980,7 +1864,6 @@
  ],
  "horas": {
   "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
-  "2026-12-17|asociaciondegospeldearagon": "18:00",
   "2026-12-23|zaragozaxmasband": "20:00",
   "2026-12-26|yuriramosmusicairresistible": "12:00",
   "2026-12-30|yuriramosmusicairresistible": "12:00",
