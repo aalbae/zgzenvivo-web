@@ -218,3 +218,5 @@ dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sa
 
 /* pestañas: las tarjetas no se estiran a la altura de la de al lado (como en la portada: nombre, sala y botones juntos) */
 .pg .gE.grid{align-items:start}
+/* fichas en pantalla grande: página algo más estrecha y cartel más grande, para que no quede alargado */
+@media(min-width:900px){.pg:has(.ficha){max-width:1020px}.fcartel{width:min(44%,440px);margin:6px 0 18px 32px}.ficha dl{font-size:18px}}
