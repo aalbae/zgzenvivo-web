@@ -60,8 +60,8 @@
    "time": "21:00",
    "url": "https://www.instagram.com/sala_z_/",
    "estilo": "Tributo + Blues + Soul",
-   "info": "Con invitación · La Sala Z sortea invitaciones en su Instagram",
-   "gratis": false,
+   "info": "Gratis con invitación",
+   "gratis": true,
    "aviso": ""
   },
   {
@@ -1886,6 +1886,10 @@
   {
    "band": "Tako",
    "date": "2026-12-19"
+  },
+  {
+   "band": "Edu Mecanismo",
+   "date": "2026-12-26"
   }
  ],
  "horas": {
