@@ -324,11 +324,22 @@
    "gratis": true
   },
   {
+   "date": "2026-12-27",
+   "band": "Gustavo Giménez e Ignacio Falcón",
+   "support": "",
+   "venue": "1796 Lithocirkuit",
+   "time": "19:00",
+   "url": "",
+   "estilo": "Experimental",
+   "info": "Concierto para piano desafinado y voz expandida",
+   "gratis": false
+  },
+  {
    "date": "2026-12-29",
    "band": "Pero, ¿qué me estás cantando?, con Kike Lera",
    "support": "",
    "venue": "Centro Cívico Delicias",
-   "time": "18:00",
+   "time": "18:30",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316558",
    "estilo": "Infantil + Pop + Rock",
    "gratis": false
@@ -815,6 +826,17 @@
    "time": "21:00",
    "url": "https://www.taquilla.com/zaragoza/sala-utopia-zaragoza",
    "estilo": "Metal"
+  },
+  {
+   "date": "2027-02-21",
+   "band": "She Can't Afford Mascara",
+   "support": "Surströmming",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "19:00",
+   "url": "https://entradium.com",
+   "estilo": "Post-punk + Darkwave",
+   "info": "Difusión Sónica presenta",
+   "gratis": false
   },
   {
    "date": "2027-02-26",
