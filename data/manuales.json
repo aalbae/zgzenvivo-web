@@ -452,7 +452,7 @@
    "band": "Cosimo & The Hot Coals",
    "support": "",
    "venue": "Sala Rock & Blues",
-   "time": "19:30",
+   "time": "21:00",
    "url": "https://www.rockandbluescafe.com/conciertos/cosimo-the-hot-coals-en-zaragoza-13-01-2027/",
    "estilo": "Swing + Hot jazz",
    "info": "",
@@ -715,7 +715,7 @@
    "band": "Memocracia",
    "support": "La Misa del Gallo",
    "venue": "Sala Roze",
-   "time": "20:00",
+   "time": "21:00",
    "url": "",
    "estilo": "",
    "info": "⚠️ Posible reubicación: la Sala Roze ha dejado de hacer conciertos. Confirma la sala antes de ir",
@@ -738,7 +738,7 @@
    "band": "Total Eclipse",
    "support": "",
    "venue": "Sala Luis Galve",
-   "time": "20:00",
+   "time": "19:30",
    "url": "https://www.aragonmusical.com/agenda/total-eclipse/",
    "estilo": "Clásica contemporánea + Experimental",
    "info": "Programa en torno a Klaus Nomi",
@@ -1939,6 +1939,10 @@
   {
    "band": "La aldea del sol",
    "date": "2027-01-02"
+  },
+  {
+   "band": "Broadway Party",
+   "date": "2026-12-20"
   }
  ],
  "horas": {
@@ -1952,6 +1956,10 @@
   "2027-01-02|aliziamaravillasmikropera": "18:00",
   "2027-01-30|saratoga": "19:30",
   "2027-01-03|elmanteldenoa": "19:30",
-  "2027-03-19|deaceroantologiaderobeextremoduro": "22:30"
+  "2027-03-19|deaceroantologiaderobeextremoduro": "22:30",
+  "2027-01-15|violinisticas": "19:00",
+  "2027-01-15|panchovarona": "20:00",
+  "2027-01-31|odiseafilmsymphonyorchestra": "18:30",
+  "2027-02-06|sienna": "20:30"
  }
 }
