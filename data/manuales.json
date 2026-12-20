@@ -990,6 +990,17 @@
    "info": "EU Tour 2027"
   },
   {
+   "support": "",
+   "info": "Organiza Neverland Concerts",
+   "gratis": false,
+   "date": "2027-03-21",
+   "band": "Roser",
+   "venue": "Teatro de las Esquinas",
+   "time": "18:30",
+   "url": "https://www.teatrodelasesquinas.com/",
+   "estilo": "Pop + Electrónica"
+  },
+  {
    "date": "2027-03-31",
    "band": "Barry B",
    "support": "",
@@ -1099,6 +1110,17 @@
    "info": "¡Primicia! Sacado de una entrevista a la banda: lo seguimos y lo confirmaremos · Presentación de «Renacer»",
    "gratis": false,
    "aviso": ""
+  },
+  {
+   "support": "",
+   "info": "",
+   "gratis": false,
+   "date": "2027-05-01",
+   "band": "Diego Ramos. Tributo a Julio Iglesias",
+   "venue": "Sala Mozart",
+   "time": "20:30",
+   "url": "https://auditoriozaragoza.com/programacion/diego-ramos-homenaje-a-julio-iglesias/",
+   "estilo": "Tributo + Pop + Latino"
   },
   {
    "date": "2027-05-14",
@@ -1929,6 +1951,7 @@
   "2027-03-14|bandasinfonicadelconservatoriosuperiordemusicadearagon": "11:30",
   "2027-01-02|aliziamaravillasmikropera": "18:00",
   "2027-01-30|saratoga": "19:30",
-  "2027-01-03|elmanteldenoa": "19:30"
+  "2027-01-03|elmanteldenoa": "19:30",
+  "2027-03-19|deaceroantologiaderobeextremoduro": "22:30"
  }
 }
