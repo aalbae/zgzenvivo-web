@@ -1,92 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-19",
-   "band": "David Angulo",
-   "support": "Inés Angulo",
-   "venue": "Centro Cívico Estación del Norte",
-   "time": "19:00",
-   "url": "https://union25.org/concierto/david-angulo-ines-angulo-zaragoza-19-diciembre-2026/",
-   "estilo": "Cantautor + Folk + Pop"
-  },
-  {
-   "date": "2026-12-19",
-   "band": "Doctor Bailongo y Los Hipertensos",
-   "support": "",
-   "venue": "El Refugio del Crápula",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/doctor-bailongo-y-los-hipertensos-el-r",
-   "estilo": "Blues + R&B",
-   "info": "",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-19",
-   "band": "Flamencuras",
-   "support": "",
-   "venue": "Centro de Historias",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/flamencuras",
-   "estilo": "Clásica",
-   "info": "Gratis con invitación",
-   "gratis": true
-  },
-  {
-   "date": "2026-12-19",
-   "band": "Induma",
-   "support": "Direi",
-   "venue": "Moliner 7",
-   "time": "20:00",
-   "url": "https://www.instagram.com/elfantasma.zgz/",
-   "estilo": "Pop + Rock",
-   "gratis": true,
-   "info": "Gratis con taquilla inversa"
-  },
-  {
-   "date": "2026-12-19",
-   "band": "Ffr0m",
-   "support": "Bloodstein",
-   "venue": "AVV Arrebato",
-   "time": "20:30",
-   "url": "",
-   "estilo": "Indie + Post-punk",
-   "info": ""
-  },
-  {
-   "date": "2026-12-19",
-   "band": "Blue Brothers Tribute Band",
-   "support": "",
-   "venue": "Sala Z",
-   "time": "21:00",
-   "url": "https://www.instagram.com/sala_z_/",
-   "estilo": "Tributo + Blues + Soul",
-   "info": "Gratis con invitación",
-   "gratis": true,
-   "aviso": ""
-  },
-  {
-   "date": "2026-12-19",
-   "band": "Shake-A-Round",
-   "support": "Los Torontos",
-   "venue": "Sala Rock & Blues",
-   "time": "21:00",
-   "url": "https://www.aragonmusical.com/agenda/shake-a-round-los-torontos/",
-   "estilo": "Rock & Roll + Rockabilly + Garage",
-   "gratis": true,
-   "info": "Acceso libre"
-  },
-  {
-   "date": "2026-12-19",
-   "band": "Tako",
-   "support": "Mallazo, Da Igual",
-   "venue": "Auditorio de La Muela",
-   "time": "21:00",
-   "url": "https://www.aragonmusical.com/agenda/tako-mallazo/",
-   "estilo": "Rock + Rock urbano",
-   "info": "La Muela Fest 100% Aragón · Entrada libre · Después, verbena con Da Igual y DJs Alex&Giro y Coloma",
-   "gratis": true
-  },
-  {
    "date": "2026-12-20",
    "band": "Broadway Party",
    "support": "",
@@ -807,6 +721,17 @@
    "estilo": "Funk/Rock/Disco",
    "info": "Vermut",
    "gratis": true
+  },
+  {
+   "date": "2027-02-15",
+   "band": "Total Eclipse",
+   "support": "",
+   "venue": "Sala Luis Galve",
+   "time": "20:00",
+   "url": "https://www.aragonmusical.com/agenda/total-eclipse/",
+   "estilo": "Clásica contemporánea + Experimental",
+   "info": "Programa en torno a Klaus Nomi",
+   "gratis": false
   },
   {
    "date": "2027-02-18",
@@ -1957,6 +1882,7 @@
   "2026-12-28|exhibiciondecante": "17:00",
   "2027-03-14|bandasinfonicadelconservatoriosuperiordemusicadearagon": "11:30",
   "2027-01-02|aliziamaravillasmikropera": "18:00",
-  "2027-01-30|saratoga": "19:30"
+  "2027-01-30|saratoga": "19:30",
+  "2027-01-03|elmanteldenoa": "19:30"
  }
 }
