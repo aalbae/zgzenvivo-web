@@ -430,9 +430,9 @@
    "date": "2027-01-09",
    "band": "Crowded",
    "support": "Perfect Blue",
-   "venue": "Sala Utopía",
+   "venue": "Sala Creedence",
    "time": "21:00",
-   "url": "",
+   "url": "https://www.aragonmusical.com/agenda/crowded-perfect-blue/",
    "estilo": "Metal/Hardcore",
    "info": "",
    "gratis": false
@@ -1871,6 +1871,18 @@
   {
    "band": "Hans Zimmer",
    "date": "2028-05-12"
+  },
+  {
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk",
+   "date": "2026-12-26"
+  },
+  {
+   "band": "Jimmy J. Moore",
+   "date": "2026-12-20"
+  },
+  {
+   "band": "Ensayo Banda del Canal",
+   "date": "2026-12-23"
   }
  ],
  "horas": {
