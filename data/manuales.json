@@ -448,6 +448,17 @@
    "info": "Gira «La última bala»"
   },
   {
+   "date": "2027-01-13",
+   "band": "Cosimo & The Hot Coals",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "19:30",
+   "url": "https://www.rockandbluescafe.com/conciertos/cosimo-the-hot-coals-en-zaragoza-13-01-2027/",
+   "estilo": "Swing + Hot jazz",
+   "info": "",
+   "gratis": false
+  },
+  {
    "date": "2027-01-15",
    "band": "Axolotes Mexicanos",
    "support": "Amante Laffón",
@@ -532,13 +543,13 @@
   },
   {
    "date": "2027-01-16",
-   "band": "Rebel Against the Machine",
-   "support": "Lords of the Riff",
+   "band": "Lords of the Riff",
+   "support": "Rebel Against the Machine",
    "venue": "La Ley Seca",
    "time": "21:00",
    "url": "",
-   "estilo": "Tributo + Metal + Heavy Metal + Rap",
-   "info": "Tributo a Rage Against the Machine · Lords of the Riff: versiones de Ozzy, Iron Maiden, Dio, Scorpions, Queen y AC/DC",
+   "estilo": "Rock + Metal + Tributo",
+   "info": "Versiones de Ozzy, Iron Maiden, Dio, Scorpions, Queen y AC/DC · Abre Rebel Against the Machine (tributo a Rage Against the Machine)",
    "gratis": true
   },
   {
@@ -1883,6 +1894,18 @@
   {
    "band": "Ensayo Banda del Canal",
    "date": "2026-12-23"
+  },
+  {
+   "band": "Cosimo and the Hot Coils",
+   "date": "2027-01-13"
+  },
+  {
+   "band": "La aldea del sol",
+   "date": "2026-12-23"
+  },
+  {
+   "band": "La aldea del sol",
+   "date": "2027-01-02"
   }
  ],
  "horas": {
