@@ -890,7 +890,7 @@
    "date": "2027-03-14",
    "band": "Banda Sinfónica del CSMA",
    "support": "",
-   "venue": "Auditorio de Zaragoza",
+   "venue": "Sala Mozart",
    "time": "11:30",
    "url": "https://vivezaragoza.es/hoy/evento/banda-sinfonica-del-conservatorio-superior-de-musica-de-arag",
    "estilo": "Clásica",
@@ -1167,7 +1167,7 @@
    "date": "2027-06-02",
    "band": "Rubén Lorenzo y Cuarteto ONE",
    "support": "",
-   "venue": "Auditorio de Zaragoza",
+   "venue": "Sala Luis Galve",
    "time": "19:30",
    "url": "https://vivezaragoza.es/hoy/evento/ruben-lorenzo-cuarteto-de-la-orquesta-nacional-de-espana",
    "estilo": "Clásica",
@@ -1305,6 +1305,306 @@
    "time": "22:00",
    "url": "https://auditoriozaragoza.com/programacion/sfdk/",
    "estilo": "Rap + Hip-hop",
+   "info": ""
+  },
+  {
+   "date": "2027-01-02",
+   "band": "Grupo Elegía y Capilla de Música del Pilar – Concierto de Año Nuevo",
+   "support": "",
+   "venue": "Centro Cívico Estación del Norte",
+   "time": "18:00",
+   "url": "",
+   "estilo": "Clásica + Coral",
+   "info": ""
+  },
+  {
+   "date": "2027-01-02",
+   "band": "CantaJuego",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "16:30",
+   "url": "https://www.songkick.com/concerts/43465563-cantajuego-at-auditorio-de-zaragoza?utm_medium=organic&utm_source=microformat",
+   "estilo": "Pop",
+   "info": ""
+  },
+  {
+   "date": "2027-01-27",
+   "band": "Orquesta Sinfónica de Viena",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://entradas.ibercaja.es/compra/orquesta-sinfonica-de-viena/TGC2627_08/",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-01-29",
+   "band": "Querida Amaya..., De Mocedades a el Consorcio",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "20:00",
+   "url": "https://entradas.ibercaja.es/compra/querida-amaya-de-mocedades-a-el-consorcio/CNS27/",
+   "estilo": "Tributo + Pop",
+   "info": ""
+  },
+  {
+   "date": "2027-02-09",
+   "band": "Royal Concertgebouw Orchestra",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://entradas.ibercaja.es/compra/royal-concertgebouw-orchestra/TGC2627_09/",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-02-20",
+   "band": "Belén Aguilera",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "21:00",
+   "url": "https://www.planomato.com/es/zaragoza/p/concierto-belen-aguilera-zaragoza",
+   "estilo": "Pop + Urbano",
+   "info": ""
+  },
+  {
+   "date": "2027-02-21",
+   "band": "Orquesta Reino Aragón",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "11:30",
+   "url": "https://vivezaragoza.es/hoy/evento/orquesta-reino-aragon",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-03-03",
+   "band": "Orquesta Sinfónica de Amberes",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://entradas.ibercaja.es/compra/orquesta-sinfonica-de-amberes/TGC2627_11/",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-03-07",
+   "band": "Orquesta Sinfónica Ciudad de Zaragoza",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "11:30",
+   "url": "https://vivezaragoza.es/hoy/evento/orquesta-sinfonica-ciudad-de-zaragoza",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-03-10",
+   "band": "LEO DE MARÍA & ZORNITSA ILARIONOVA",
+   "support": "",
+   "venue": "Sala Luis Galve",
+   "time": "19:30",
+   "url": "https://entradas.ibercaja.es/compra/leo-de-maria-zornitsa-ilarionova/SFZ2627-07/",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-03-12",
+   "band": "Tennessee",
+   "support": "",
+   "venue": "Sala Luis Galve",
+   "time": "21:00",
+   "url": "https://vivezaragoza.es/hoy/evento/tennessee-gira-45-aniversario",
+   "estilo": "Rockabilly",
+   "info": ""
+  },
+  {
+   "date": "2027-03-15",
+   "band": "Al Ayre Español",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://vivezaragoza.es/hoy/evento/al-ayre-espanol-2027-03-15",
+   "estilo": "Clásica + Barroca",
+   "info": ""
+  },
+  {
+   "date": "2027-04-06",
+   "band": "Netherlands Philharmonic Orchestra",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://entradas.ibercaja.es/compra/netherlands-philharmonic-orchestra/TGC2627_13/",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-04-07",
+   "band": "ARNAU TOMÁS",
+   "support": "",
+   "venue": "Sala Luis Galve",
+   "time": "18:30",
+   "url": "https://vivezaragoza.es/hoy/evento/arnau-tomas",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-04-19",
+   "band": "PHILHARMONISCHES STREICHQUINTETT BERLIN (PSB)",
+   "support": "",
+   "venue": "Sala Luis Galve",
+   "time": "19:30",
+   "url": "https://vivezaragoza.es/hoy/evento/philharmonisches-streichquintett-berlin-psb",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-04-21",
+   "band": "Berner Symphonieorchester",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://vivezaragoza.es/hoy/evento/berner-symphonieorchester",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-05-05",
+   "band": "Cuarteto Szymanowski",
+   "support": "",
+   "venue": "Sala Luis Galve",
+   "time": "19:30",
+   "url": "https://vivezaragoza.es/hoy/evento/cuarteto-szymanowsk",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-05-15",
+   "band": "Abraham Cupeiro",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "",
+   "url": "https://www.taquilla.com/entradas/abraham-cupeiro",
+   "estilo": "Folk + Clásica + Músicas del mundo",
+   "info": ""
+  },
+  {
+   "date": "2027-05-17",
+   "band": "English Chamber Orchestra",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://entradas.ibercaja.es/compra/english-chamber-orchestra/TGC2627_15/",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-05-23",
+   "band": "MusicAeterna",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://entradas.ibercaja.es/compra/musicaeterna/TGC2627_16/",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-06-03",
+   "band": "Federico Albanese - The Blue Hour",
+   "support": "",
+   "venue": "Sala Luis Galve",
+   "time": "20:00",
+   "url": "https://entradas.ibercaja.es/compra/federico-albanese-the-blue-hour/ALBBH/",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-06-22",
+   "band": "Orquesta Sinfónica Reino de Aragón",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://vivezaragoza.es/hoy/evento/orquesta-sinfonica-reino-de-aragon",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Morricone y 100 años de cine",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "estilo": "Clásica + Bandas sonoras",
+   "info": ""
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Gran Concierto de Año Nuevo – Orquesta Sinfónica Ciudad de Zaragoza",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:00",
+   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-01-10",
+   "band": "Joven Orquesta y Coro de Bandas Sonoras",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "11:30",
+   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "estilo": "Clásica + Bandas sonoras",
+   "info": ""
+  },
+  {
+   "date": "2027-01-10",
+   "band": "Viena en Año Nuevo: Vienna Salon Orchestra y Orquesta de Cámara Iberoamericana",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:00",
+   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-02-07",
+   "band": "Solistas y Coro Sinfónico Amici Musicae",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "",
+   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "estilo": "Clásica + Coral",
+   "info": ""
+  },
+  {
+   "date": "2027-03-21",
+   "band": "Orquesta Reino de Aragón y Coro Amici Musicae",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "",
+   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "estilo": "Clásica + Coral",
+   "info": ""
+  },
+  {
+   "date": "2027-05-29",
+   "band": "Una noche con los 3 tenores",
+   "support": "",
+   "venue": "Auditorio de Zaragoza",
+   "time": "",
+   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "estilo": "Clásica + Ópera",
+   "info": ""
+  },
+  {
+   "date": "2026-12-28",
+   "band": "Esenzia. 10 años de historia",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "estilo": "Jota + Folk",
    "info": ""
   }
  ],
@@ -1910,6 +2210,26 @@
   {
    "band": "RetroGamer Zaragoza",
    "date": "2026-12-29"
+  },
+  {
+   "band": "El Barrio",
+   "date": "2027-09-04"
+  },
+  {
+   "band": "BELQU Festival de música urbana",
+   "date": "2027-02-06"
+  },
+  {
+   "band": "Somardas Comedy. Especial Fin de Año",
+   "date": "2026-12-27"
+  },
+  {
+   "band": "Somardas Comedy. Especial Fin de Año",
+   "date": "2027-01-03"
+  },
+  {
+   "band": "Banda Sinfónica del Conservatorio Superior de Música de Aragón",
+   "date": "2027-03-14"
   }
  ],
  "horas": {
@@ -1932,6 +2252,7 @@
   "2027-03-11|elliottmurphy": "20:30",
   "2027-03-13|sonsofaguirre": "22:00",
   "2027-03-13|itacaband": "21:00",
-  "2027-02-18|rupatrupa": "21:00"
+  "2027-02-18|rupatrupa": "21:00",
+  "2027-02-02|wimmertensinverfest": "20:00"
  }
 }
