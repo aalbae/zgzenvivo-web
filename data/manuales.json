@@ -1,45 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-20",
-   "band": "Broadway Party",
-   "support": "",
-   "venue": "Sala López",
-   "time": "",
-   "url": "https://union25.org/concierto/broadway-party-zaragoza-20-diciembre-2026/",
-   "estilo": "Tributo + Pop"
-  },
-  {
-   "date": "2026-12-20",
-   "band": "Bateristas De Zaragoza",
-   "support": "",
-   "venue": "Sala Creedence",
-   "time": "12:00",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317559",
-   "estilo": "Rock",
-   "info": "Fiesta solidaria · Vermú"
-  },
-  {
-   "date": "2026-12-20",
-   "band": "Vermut Molinero con NRB (No Real Band)",
-   "support": "",
-   "venue": "Moliner 7",
-   "time": "12:00",
-   "url": "https://www.instagram.com/elfantasma.zgz/",
-   "gratis": true,
-   "info": "Gratis con taquilla inversa",
-   "estilo": "Tributo + Pop + Rock"
-  },
-  {
-   "date": "2026-12-20",
-   "band": "Bladimir Ros . Presentación disco Canciones de Invierno",
-   "support": "",
-   "venue": "Centro Cívico Teodoro Sánchez Punter",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/bladimir-ros-presentacion-disco-canciones-de-invierno",
-   "estilo": "Rock + Folk + Mestizaje"
-  },
-  {
    "date": "2026-12-21",
    "band": "Yuri Ramos. Música irresistible",
    "support": "",
@@ -1295,6 +1256,46 @@
    "url": "",
    "estilo": "Clásica + Bandas sonoras",
    "info": "Espectáculo orquestal presentado por Hans Zimmer"
+  },
+  {
+   "date": "2026-12-21",
+   "band": "Orquesta Laudística Harmonía – Concierto de Navidad",
+   "support": "",
+   "venue": "Sala Luis Galve",
+   "time": "19:00",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316974",
+   "estilo": "Clásica + Navidad",
+   "info": ""
+  },
+  {
+   "date": "2026-12-21",
+   "band": "Concierto de Navidad (AV José Oto)",
+   "support": "",
+   "venue": "Centro Cívico Distrito 14 (La Jota)",
+   "time": "18:00",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318186",
+   "estilo": "Navidad",
+   "info": ""
+  },
+  {
+   "date": "2027-01-22",
+   "band": "Quentin Gas & Los Zíngaros",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "21:00",
+   "url": "",
+   "estilo": "Rock + Flamenco + Psicodelia",
+   "info": ""
+  },
+  {
+   "date": "2027-02-23",
+   "band": "WDR Funkhausorchester",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://www.planomato.com/es/zaragoza/p/concierto-wdr-funkhausorchester",
+   "estilo": "Clásica + Jazz + Swing",
+   "info": ""
   }
  ],
  "quitar": [
@@ -1308,10 +1309,6 @@
   },
   {
    "band": "La aldea del sol"
-  },
-  {
-   "band": "Juan Catalina. Cuentos, títeres y música",
-   "date": "2026-12-19"
   },
   {
    "band": "Jhonny Mafia",
@@ -1334,14 +1331,6 @@
    "date": "2026-12-26"
   },
   {
-   "band": "Vermú Solidario",
-   "date": "2026-12-20"
-  },
-  {
-   "band": "Fiesta Solidaria BATERISTAS DE ZARAGOZA",
-   "date": "2026-12-20"
-  },
-  {
    "band": "Vertical",
    "date": "2026-12-26"
   },
@@ -1360,10 +1349,6 @@
   {
    "band": "Edu Mecanismo",
    "date": "2026-12-26"
-  },
-  {
-   "band": "Vaqueros Rotos",
-   "date": "2026-12-20"
   },
   {
    "band": "Entrevú se",
@@ -1405,10 +1390,6 @@
    "date": "2027-01-16"
   },
   {
-   "band": "Diego El Cigala",
-   "date": "2026-12-19"
-  },
-  {
    "band": "Dani Mateo",
    "date": "2027-01-16"
   },
@@ -1419,10 +1400,6 @@
   {
    "band": "Dj Symphonic Royal Film Concert Orchestra",
    "date": "2027-03-20"
-  },
-  {
-   "band": "de música en familia para peques de 0 a 3 años",
-   "date": "2026-12-20"
   },
   {
    "band": "Rata, gira Vibra Mahou",
@@ -1465,10 +1442,6 @@
    "date": "2027-10-03"
   },
   {
-   "band": "16º Pequepop: The Cucumbers Kids",
-   "date": "2026-12-20"
-  },
-  {
    "band": "16º Festival Pequepop",
    "date": "2026-12-21"
   },
@@ -1487,10 +1460,6 @@
   {
    "band": "16º Festival Pequepop con The Cucumbers Kids",
    "date": "2026-12-22"
-  },
-  {
-   "band": "Sara Montero",
-   "date": "2026-12-20"
   },
   {
    "band": "Absolutely",
@@ -1511,10 +1480,6 @@
   {
    "band": "The Steepwater Band",
    "date": "2027-02-06"
-  },
-  {
-   "band": "Fashion Pet Christmas de Zaragoza",
-   "date": "2026-12-19"
   },
   {
    "band": "Somardas Comedy. Especial Fin de Año",
@@ -1565,10 +1530,6 @@
    "date": "2027-02-27"
   },
   {
-   "band": "ARDE ZARAGOZA",
-   "date": "2026-12-19"
-  },
-  {
    "band": "Leonard Cohen",
    "date": "2027-02-26"
   },
@@ -1579,10 +1540,6 @@
   {
    "band": "EL SELU",
    "date": "2027-02-18"
-  },
-  {
-   "band": "Diego el Cigala - Aurora",
-   "date": "2026-12-19"
   },
   {
    "band": "EL CASCANUECES – BALLET DE KIEV",
@@ -1609,10 +1566,6 @@
    "date": "2027-01-23"
   },
   {
-   "band": "copla de Sara Montero",
-   "date": "2026-12-20"
-  },
-  {
    "band": "Ramiro Vergaz. White Bottom",
    "date": "2026-12-26"
   },
@@ -1621,16 +1574,8 @@
    "date": "2026-12-26"
   },
   {
-   "band": "Vaqueros Rotos",
-   "date": "2026-12-20"
-  },
-  {
    "band": "EL ROCE DE PLATERO Una noche con Fito y Platero y tú",
    "date": "2027-01-16"
-  },
-  {
-   "band": "Inés y David Angulo En directo",
-   "date": "2026-12-19"
   },
   {
    "band": "La Casa Azul",
@@ -1639,10 +1584,6 @@
   {
    "band": "Enrique Bunbury",
    "date": "2027-09-04"
-  },
-  {
-   "band": "Doctor Bailongo y Los Hipertensos Música Doctor Bailongo y Los Hipertensos",
-   "date": "2026-12-19"
   },
   {
    "band": "Ácido Pantera",
@@ -1905,10 +1846,6 @@
    "date": "2026-12-26"
   },
   {
-   "band": "NO REAL BAND",
-   "date": "2026-12-20"
-  },
-  {
    "band": "JOAQUÍN HERNÁNDEZ",
    "date": "2027-04-03"
   },
@@ -1919,10 +1856,6 @@
   {
    "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk",
    "date": "2026-12-26"
-  },
-  {
-   "band": "Jimmy J. Moore",
-   "date": "2026-12-20"
   },
   {
    "band": "Ensayo Banda del Canal",
@@ -1941,8 +1874,12 @@
    "date": "2027-01-02"
   },
   {
-   "band": "Broadway Party",
-   "date": "2026-12-20"
+   "band": "Navidad",
+   "date": "2026-12-21"
+  },
+  {
+   "band": "la WDR Funkhausorchester",
+   "date": "2027-02-23"
   }
  ],
  "horas": {
