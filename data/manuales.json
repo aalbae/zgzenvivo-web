@@ -72,7 +72,7 @@
    "band": "Viki And The Christmas Jazz Band",
    "support": "",
    "venue": "Andador Ignacio Menaya Reinoso. Almozara",
-   "time": "",
+   "time": "12:00",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317929",
    "estilo": "Jazz",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
@@ -2307,6 +2307,8 @@
   "2027-03-13|itacaband": "21:00",
   "2027-02-18|rupatrupa": "21:00",
   "2027-02-02|wimmertensinverfest": "20:00",
-  "2027-02-20|lehendakarismuertos": "21:00"
+  "2027-02-20|lehendakarismuertos": "21:00",
+  "2027-01-25|lasminastour": "20:00",
+  "2026-12-24|vikiandthechristmasjazzband": "12:00"
  }
 }
