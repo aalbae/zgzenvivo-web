@@ -925,7 +925,7 @@
    "band": "The Cruel Intentions",
    "support": "Shotgun Sally",
    "venue": "Centro Cívico Delicias",
-   "time": "18:30",
+   "time": "19:00",
    "url": "https://entradium.com/es/events/the-cruel-intentions-shotgun-sally",
    "estilo": "Hard rock + Heavy Metal",
    "info": "Organiza El Batallador (Asociación Cultural Rock) · Apertura de puertas 18:30"
@@ -966,7 +966,7 @@
    "band": "Barry B",
    "support": "",
    "venue": "Sala Oasis",
-   "time": "21:00",
+   "time": "22:00",
    "url": "https://www.planomato.com/es/zaragoza/p/barry-b-fortuna-tour-2027-zaragoza",
    "estilo": "Urbano + Pop"
   },
@@ -975,7 +975,7 @@
    "band": "Barry B",
    "support": "",
    "venue": "Sala Oasis",
-   "time": "22:00",
+   "time": "21:00",
    "url": "https://www.laganzua.net/conciertos/barry-b-zaragoza-1017624",
    "estilo": "Urbano + Pop"
   },
@@ -1295,6 +1295,16 @@
    "time": "19:30",
    "url": "https://www.planomato.com/es/zaragoza/p/concierto-wdr-funkhausorchester",
    "estilo": "Clásica + Jazz + Swing",
+   "info": ""
+  },
+  {
+   "date": "2027-05-07",
+   "band": "SFDK",
+   "support": "",
+   "venue": "Sala Multiusos",
+   "time": "22:00",
+   "url": "https://auditoriozaragoza.com/programacion/sfdk/",
+   "estilo": "Rap + Hip-hop",
    "info": ""
   }
  ],
@@ -1880,6 +1890,18 @@
   {
    "band": "la WDR Funkhausorchester",
    "date": "2027-02-23"
+  },
+  {
+   "band": "Mda",
+   "date": "2027-04-05"
+  },
+  {
+   "band": "Amor Líquido",
+   "date": "2027-04-10"
+  },
+  {
+   "band": "Universo Makina Zaragoza",
+   "date": "2027-04-03"
   }
  ],
  "horas": {
@@ -1897,6 +1919,10 @@
   "2027-01-15|violinisticas": "19:00",
   "2027-01-15|panchovarona": "20:00",
   "2027-01-31|odiseafilmsymphonyorchestra": "18:30",
-  "2027-02-06|sienna": "20:30"
+  "2027-02-06|sienna": "20:30",
+  "2027-02-18|mujeres": "21:00",
+  "2027-03-11|elliottmurphy": "20:30",
+  "2027-03-13|sonsofaguirre": "22:00",
+  "2027-03-13|itacaband": "21:00"
  }
 }
