@@ -1902,6 +1902,14 @@
   {
    "band": "Universo Makina Zaragoza",
    "date": "2027-04-03"
+  },
+  {
+   "band": "Ensayo Banda Las Canteras",
+   "date": "2026-12-22"
+  },
+  {
+   "band": "RetroGamer Zaragoza",
+   "date": "2026-12-29"
   }
  ],
  "horas": {
@@ -1923,6 +1931,7 @@
   "2027-02-18|mujeres": "21:00",
   "2027-03-11|elliottmurphy": "20:30",
   "2027-03-13|sonsofaguirre": "22:00",
-  "2027-03-13|itacaband": "21:00"
+  "2027-03-13|itacaband": "21:00",
+  "2027-02-18|rupatrupa": "21:00"
  }
 }
