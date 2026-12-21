@@ -72,7 +72,7 @@
    "band": "Viki And The Christmas Jazz Band",
    "support": "",
    "venue": "Andador Ignacio Menaya Reinoso. Almozara",
-   "time": "12:00",
+   "time": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317929",
    "estilo": "Jazz",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
@@ -1313,7 +1313,7 @@
    "support": "",
    "venue": "Centro Cívico Estación del Norte",
    "time": "18:00",
-   "url": "",
+   "url": "https://entradas.ibercaja.es/compra/concierto-ano-nuevo-grupo-elegia/20250102AAVV/",
    "estilo": "Clásica + Coral",
    "info": ""
   },
@@ -1533,7 +1533,7 @@
    "support": "",
    "venue": "Sala Mozart",
    "time": "19:30",
-   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "url": "https://entradas.ibercaja.es/compra/morricone-y-100-anos-de-cine/EXC2612/",
    "estilo": "Clásica + Bandas sonoras",
    "info": ""
   },
@@ -1543,7 +1543,7 @@
    "support": "",
    "venue": "Sala Mozart",
    "time": "19:00",
-   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "url": "https://entradas.ibercaja.es/compra/gran-concierto-de-ano-nuevo-2027-de-zaragoza/ANSF27/",
    "estilo": "Clásica",
    "info": ""
   },
@@ -1553,7 +1553,7 @@
    "support": "",
    "venue": "Sala Mozart",
    "time": "11:30",
-   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "url": "https://auditoriozaragoza.com/programacion/joven-orquesta-y-coro-de-bandas-sonoras-3/",
    "estilo": "Clásica + Bandas sonoras",
    "info": ""
   },
@@ -1563,7 +1563,7 @@
    "support": "",
    "venue": "Sala Mozart",
    "time": "19:00",
-   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "url": "https://entradas.ibercaja.es/compra/viena-en-ano-nuevo-vienna-salon-orchestra-y-orquesta-de-camara-iberoamericana/KRSLN/",
    "estilo": "Clásica",
    "info": ""
   },
@@ -1572,8 +1572,8 @@
    "band": "Solistas y Coro Sinfónico Amici Musicae",
    "support": "",
    "venue": "Sala Mozart",
-   "time": "",
-   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "time": "11:30",
+   "url": "https://auditoriozaragoza.com/programacion/solistas-y-coro-sinfonico-amici-musicae/",
    "estilo": "Clásica + Coral",
    "info": ""
   },
@@ -1582,7 +1582,7 @@
    "band": "Orquesta Reino de Aragón y Coro Amici Musicae",
    "support": "",
    "venue": "Sala Mozart",
-   "time": "",
+   "time": "11:30",
    "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
    "estilo": "Clásica + Coral",
    "info": ""
@@ -1591,9 +1591,9 @@
    "date": "2027-05-29",
    "band": "Una noche con los 3 tenores",
    "support": "",
-   "venue": "Auditorio de Zaragoza",
-   "time": "",
-   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
+   "venue": "Sala Mozart",
+   "time": "19:00",
+   "url": "https://auditoriozaragoza.com/programacion/una-noche-con-los-tres-tenores/",
    "estilo": "Clásica + Ópera",
    "info": ""
   },
@@ -1606,6 +1606,27 @@
    "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
    "estilo": "Jota + Folk",
    "info": ""
+  },
+  {
+   "date": "2026-12-25",
+   "band": "Giulietta & Federico",
+   "support": "",
+   "venue": "El Refugio del Crápula",
+   "time": "19:00",
+   "url": "https://www.elcrapula.es/",
+   "estilo": "Canción italiana + Pop",
+   "info": ""
+  },
+  {
+   "date": "2027-01-08",
+   "band": "Damn Nazion",
+   "support": "",
+   "venue": "Sala Creedence",
+   "time": "21:00",
+   "url": "https://creedencesound.com/agenda_creedence/damn-nazion",
+   "estilo": "Garage + Punk + Rock",
+   "info": "Fiesta Godfathers · Entrada libre",
+   "gratis": true
   }
  ],
  "quitar": [
@@ -1718,10 +1739,6 @@
   {
    "band": "Esenzia. 10 años de historia",
    "date": "2026-12-28"
-  },
-  {
-   "band": "Error 97",
-   "date": "2027-02-28"
   },
   {
    "band": "Tennessee",
@@ -2230,6 +2247,42 @@
   {
    "band": "Banda Sinfónica del Conservatorio Superior de Música de Aragón",
    "date": "2027-03-14"
+  },
+  {
+   "band": "Giulietta Y Federico Canzione Italiane Per Tutti",
+   "date": "2026-12-25"
+  },
+  {
+   "band": "El Refugio del Crápula",
+   "date": "2026-12-25"
+  },
+  {
+   "band": "Crowded + Perfect Blue",
+   "date": "2027-01-09"
+  },
+  {
+   "band": "The Jury Experience",
+   "date": "2027-01-10"
+  },
+  {
+   "band": "EL SELU",
+   "date": "2027-02-18"
+  },
+  {
+   "band": "El negro misterio",
+   "date": "2027-01-25"
+  },
+  {
+   "band": "Party Goodfhader",
+   "date": "2027-01-08"
+  },
+  {
+   "band": "Damn Nazion",
+   "date": "2027-01-02"
+  },
+  {
+   "band": "Tennessee",
+   "date": "2027-03-13"
   }
  ],
  "horas": {
@@ -2254,17 +2307,6 @@
   "2027-03-13|itacaband": "21:00",
   "2027-02-18|rupatrupa": "21:00",
   "2027-02-02|wimmertensinverfest": "20:00",
-  "2026-12-22|ensayobandalascanteras": "19:00",
-  "2026-12-23|ensayobandadelcanal": "20:00",
-  "2026-12-25|refugiodelcrapula": "19:00",
-  "2026-12-27|somardascomedyespecialfindeano": "19:00",
-  "2027-01-03|somardascomedyespecialfindeano": "19:00",
-  "2027-01-05|jamdelzorro": "21:00",
-  "2027-01-08|partygoodfhader": "21:00",
-  "2027-01-10|thejuryexperience": "17:00",
-  "2027-01-16|thejazzroom": "18:00",
-  "2027-01-28|veladasghiblitributo": "20:00",
-  "2027-01-31|molanlos90festivalzaragoza": "20:00",
-  "2026-12-24|vikiandthechristmasjazzband": "12:00"
+  "2027-02-20|lehendakarismuertos": "21:00"
  }
 }
