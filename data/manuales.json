@@ -1,39 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-21",
-   "band": "Yuri Ramos. Música irresistible",
-   "support": "",
-   "venue": "Plaza San Pedro Nolasco",
-   "time": "17:30",
-   "url": "https://vivezaragoza.es/hoy/evento/yuri-ramos-musica-irresistible-2026-12-21",
-   "estilo": "Salsa + Rumba",
-   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
-   "gratis": true
-  },
-  {
-   "date": "2026-12-21",
-   "band": "CHIAVETTE, una década de paisajes y recorridos sonoros",
-   "support": "",
-   "venue": "Refectorio de Santo Domingo (CDAMAZ)",
-   "time": "19:00",
-   "url": "https://www.planomato.com/es/zaragoza/p/chiavette-una-decada-de-paisajes-y-recorridos-sonoros",
-   "estilo": "Clásica + Música antigua",
-   "gratis": true,
-   "info": "Entrada libre · Apertura de puertas 18:30"
-  },
-  {
-   "date": "2026-12-21",
-   "band": "Selezz. Frecuencia Única",
-   "support": "",
-   "venue": "Plaza del Pilar",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/selezz-frecuencia-unica",
-   "estilo": "Urbano + Reggaetón",
-   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
-   "gratis": true
-  },
-  {
    "date": "2026-12-22",
    "band": "16º Pequepop",
    "support": "The Cucumbers Kids",
@@ -1258,26 +1225,6 @@
    "info": "Espectáculo orquestal presentado por Hans Zimmer"
   },
   {
-   "date": "2026-12-21",
-   "band": "Orquesta Laudística Harmonía – Concierto de Navidad",
-   "support": "",
-   "venue": "Sala Luis Galve",
-   "time": "19:00",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316974",
-   "estilo": "Clásica + Navidad",
-   "info": ""
-  },
-  {
-   "date": "2026-12-21",
-   "band": "Concierto de Navidad (AV José Oto)",
-   "support": "",
-   "venue": "Centro Cívico Distrito 14 (La Jota)",
-   "time": "18:00",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318186",
-   "estilo": "Navidad",
-   "info": ""
-  },
-  {
    "date": "2027-01-22",
    "band": "Quentin Gas & Los Zíngaros",
    "support": "",
@@ -1749,10 +1696,6 @@
    "date": "2027-01-10"
   },
   {
-   "band": "16º Pequepop: The Cucumbers Kids",
-   "date": "2026-12-21"
-  },
-  {
    "band": "Molan Los 90 Festival Zaragoza",
    "date": "2027-01-31"
   },
@@ -1767,14 +1710,6 @@
   {
    "band": "Jarfaiter",
    "date": "2027-10-03"
-  },
-  {
-   "band": "16º Festival Pequepop",
-   "date": "2026-12-21"
-  },
-  {
-   "band": "16º Festival Pequepop con The Cucumbers Kids",
-   "date": "2026-12-21"
   },
   {
    "band": "16º Pequepop: The Cucumbers Kids",
@@ -2199,10 +2134,6 @@
   {
    "band": "La aldea del sol",
    "date": "2027-01-02"
-  },
-  {
-   "band": "Navidad",
-   "date": "2026-12-21"
   },
   {
    "band": "la WDR Funkhausorchester",
