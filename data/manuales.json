@@ -39,7 +39,7 @@
    "band": "Viki And The Christmas Jazz Band",
    "support": "",
    "venue": "Andador Ignacio Menaya Reinoso. Almozara",
-   "time": "12:00",
+   "time": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317929",
    "estilo": "Jazz",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
@@ -496,7 +496,7 @@
    "band": "Joven Orquesta Nacional de España",
    "support": "",
    "venue": "Sala Mozart",
-   "time": "",
+   "time": "11:30",
    "url": "https://zaragozala.com/cultura/ciclo-introduccion-musica-zaragoza-2027/",
    "estilo": "Clásica",
    "info": "Ciclo de Introducción a la Música · Mozart y Mahler"
@@ -1574,6 +1574,26 @@
    "estilo": "Garage + Punk + Rock",
    "info": "Fiesta Godfathers · Entrada libre",
    "gratis": true
+  },
+  {
+   "date": "2027-01-16",
+   "band": "Joven Orquesta Nacional de España",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://auditoriozaragoza.com/programacion/",
+   "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-07-10",
+   "band": "Martin Garrix – Reload Festival",
+   "support": "",
+   "venue": "Estadio Ibercaja",
+   "time": "",
+   "url": "https://share.google/3LOtb1lC7Qjwcwqj1",
+   "estilo": "Electrónica",
+   "info": ""
   }
  ],
  "quitar": [
@@ -2250,18 +2270,7 @@
   "2027-02-13|ofunkillo": "21:30",
   "2027-07-03|ardebogota": "22:30",
   "2026-12-26|rockenfamiliadescubriendoaextremoduro": "17:00",
-  "2027-03-11|alvarosuiteyagolosolvidados": "21:00",
-  "2026-12-22|ensayobandalascanteras": "19:00",
-  "2026-12-23|ensayobandadelcanal": "20:00",
-  "2026-12-25|refugiodelcrapula": "19:00",
-  "2026-12-27|somardascomedyespecialfindeano": "19:00",
-  "2027-01-03|somardascomedyespecialfindeano": "19:00",
-  "2027-01-08|partygoodfhader": "21:00",
-  "2027-01-10|thejuryexperience": "17:00",
-  "2027-01-16|thejazzroom": "18:00",
-  "2027-01-28|veladasghiblitributo": "20:00",
-  "2027-01-31|molanlos90festivalzaragoza": "20:00",
-  "2026-12-24|vikiandthechristmasjazzband": "12:00"
+  "2027-03-11|alvarosuiteyagolosolvidados": "21:00"
  },
  "estilos": {
   "Sick Brains": "Punk/Hardcore",
