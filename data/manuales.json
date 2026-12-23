@@ -27,7 +27,7 @@
    "band": "Viki And The Christmas Jazz Band",
    "support": "",
    "venue": "Andador Ignacio Menaya Reinoso. Almozara",
-   "time": "12:00",
+   "time": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317929",
    "estilo": "Jazz",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
@@ -297,6 +297,17 @@
    "url": "https://entradas.ibercaja.es/compra/concierto-ano-nuevo-grupo-elegia/20250102AAVV/",
    "estilo": "Clásica + Coral",
    "info": ""
+  },
+  {
+   "date": "2027-01-02",
+   "band": "CantaJuego",
+   "support": "",
+   "venue": "Auditorio de Zaragoza",
+   "time": "19:00",
+   "url": "https://auditoriozaragoza.com/agenda/",
+   "estilo": "Infantil",
+   "info": "segundo pase",
+   "gratis": false
   },
   {
    "date": "2027-01-02",
@@ -643,6 +654,17 @@
    "info": "Ciclo Bombo y Platillo · Borne Music presenta · Gira por España (Madrid, Barcelona, Bilbao…)",
    "gratis": false,
    "aviso": ""
+  },
+  {
+   "date": "2027-01-24",
+   "band": "Malwina Masternak & Gradus",
+   "support": "",
+   "venue": "Sala Luis Galve",
+   "time": "18:30",
+   "url": "https://entradas.ibercaja.es/compra/gradus-jazz-trio/SFZ2627-04/",
+   "estilo": "Jazz",
+   "info": "",
+   "gratis": false
   },
   {
    "date": "2027-01-25",
@@ -1066,6 +1088,17 @@
   },
   {
    "date": "2027-03-10",
+   "band": "Mayte Martín. Inverfest",
+   "support": "",
+   "venue": "Teatro Principal",
+   "time": "",
+   "url": "https://entradas.ibercaja.es/compra/inverfest-2027-mayte-martin/10033901/",
+   "estilo": "Flamenco",
+   "info": "",
+   "gratis": false
+  },
+  {
+   "date": "2027-03-10",
    "band": "LEO DE MARÍA & ZORNITSA ILARIONOVA",
    "support": "",
    "venue": "Sala Luis Galve",
@@ -1073,6 +1106,17 @@
    "url": "https://entradas.ibercaja.es/compra/leo-de-maria-zornitsa-ilarionova/SFZ2627-07/",
    "estilo": "Clásica",
    "info": ""
+  },
+  {
+   "date": "2027-03-11",
+   "band": "Quique González. Inverfest",
+   "support": "",
+   "venue": "Teatro Principal",
+   "time": "",
+   "url": "https://entradas.ibercaja.es/compra/inverfest-2027-quique-gonzalez/11033901/",
+   "estilo": "Rock + Canción de autor",
+   "info": "",
+   "gratis": false
   },
   {
    "date": "2027-03-11",
@@ -1087,6 +1131,17 @@
   },
   {
    "date": "2027-03-12",
+   "band": "Rita Payés & Lucía Fumero. Inverfest",
+   "support": "",
+   "venue": "Teatro Principal",
+   "time": "",
+   "url": "https://entradas.ibercaja.es/compra/inverfest-2027-rita-payes-lucia-fumero/12033901/",
+   "estilo": "Jazz",
+   "info": "",
+   "gratis": false
+  },
+  {
+   "date": "2027-03-12",
    "band": "Tennessee",
    "support": "",
    "venue": "Sala Luis Galve",
@@ -1094,6 +1149,28 @@
    "url": "https://vivezaragoza.es/hoy/evento/tennessee-gira-45-aniversario",
    "estilo": "Rockabilly",
    "info": ""
+  },
+  {
+   "date": "2027-03-13",
+   "band": "Conchita. Inverfest",
+   "support": "",
+   "venue": "Teatro Principal",
+   "time": "",
+   "url": "https://entradas.ibercaja.es/compra/inverfest-2027-conchita/13033901/",
+   "estilo": "Pop + Canción de autor",
+   "info": "",
+   "gratis": false
+  },
+  {
+   "date": "2027-03-14",
+   "band": "James Rhodes. Inverfest",
+   "support": "",
+   "venue": "Teatro Principal",
+   "time": "",
+   "url": "https://entradas.ibercaja.es/compra/inverfest-2027-james-rhodes/14033901/",
+   "estilo": "Clásica",
+   "info": "",
+   "gratis": false
   },
   {
    "date": "2027-03-14",
@@ -1230,6 +1307,17 @@
    "info": "Gira «Maskarada» · Dúo de Agurain"
   },
   {
+   "date": "2027-04-03",
+   "band": "Film Symphony Orchestra: La Música de las Galaxias",
+   "support": "",
+   "venue": "Auditorio de Zaragoza",
+   "time": "19:00",
+   "url": "https://filmsymphony.es/concierto/zaragoza/galaxias/",
+   "estilo": "Bandas sonoras",
+   "info": "",
+   "gratis": false
+  },
+  {
    "date": "2027-04-06",
    "band": "Netherlands Philharmonic Orchestra",
    "support": "",
@@ -1364,6 +1452,17 @@
    "estilo": "Tributo + Pop + Latino"
   },
   {
+   "date": "2027-05-01",
+   "band": "Diego Ramos. Homenaje a Julio Iglesias",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "20:30",
+   "url": "https://auditoriozaragoza.com/agenda/",
+   "estilo": "Tributo",
+   "info": "",
+   "gratis": false
+  },
+  {
    "date": "2027-05-05",
    "band": "Cuarteto Szymanowski",
    "support": "",
@@ -1442,6 +1541,28 @@
    "time": "22:00",
    "url": "https://www.laganzua.net/conciertos/los-punsetes-zaragoza-1017886",
    "estilo": "Indie + Pop + Noise rock"
+  },
+  {
+   "date": "2027-05-22",
+   "band": "La Traviata (ópera de Verdi)",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "19:00",
+   "url": "https://entradas.ibercaja.es/compra/la-traviata/TRAVT27/",
+   "estilo": "Ópera",
+   "info": "",
+   "gratis": false
+  },
+  {
+   "date": "2027-05-22",
+   "band": "Mägo de Oz",
+   "support": "Stratovarius, Obús",
+   "venue": "Sala Multiusos",
+   "time": "20:30",
+   "url": "https://auditoriozaragoza.com/programacion/decimo-certamen-pop-rock-90s/",
+   "estilo": "Folk metal + Power metal",
+   "info": "",
+   "gratis": false
   },
   {
    "date": "2027-05-23",
@@ -1523,6 +1644,17 @@
    "url": "https://entradas.ibercaja.es/compra/federico-albanese-the-blue-hour/ALBBH/",
    "estilo": "Clásica",
    "info": ""
+  },
+  {
+   "date": "2027-06-11",
+   "band": "Chiara Oliver",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "20:00",
+   "url": "https://entradas.ibercaja.es/compra/chiara-oliver/CHROLV/",
+   "estilo": "Pop",
+   "info": "",
+   "gratis": false
   },
   {
    "date": "2027-06-19",
@@ -1736,10 +1868,6 @@
    "date": "2027-03-20"
   },
   {
-   "band": "Esenzia. 10 años de historia",
-   "date": "2026-12-28"
-  },
-  {
    "band": "Tennessee",
    "date": "2027-03-13"
   },
@@ -1866,10 +1994,6 @@
   {
    "band": "Deltonia Brew",
    "date": "2027-01-23"
-  },
-  {
-   "band": "Ramiro Vergaz. White Bottom",
-   "date": "2026-12-26"
   },
   {
    "band": "Ramiro Vergaz. White Bottom en Casetas",
@@ -2140,10 +2264,6 @@
    "date": "2027-09-04"
   },
   {
-   "band": "Edu Mecanismo",
-   "date": "2026-12-26"
-  },
-  {
    "band": "The Moorland",
    "date": "2026-12-26"
   },
@@ -2176,10 +2296,6 @@
    "date": "2027-01-02"
   },
   {
-   "band": "la WDR Funkhausorchester",
-   "date": "2027-02-23"
-  },
-  {
    "band": "Mda",
    "date": "2027-04-05"
   },
@@ -2200,18 +2316,6 @@
    "date": "2027-09-04"
   },
   {
-   "band": "BELQU Festival de música urbana",
-   "date": "2027-02-06"
-  },
-  {
-   "band": "Somardas Comedy. Especial Fin de Año",
-   "date": "2026-12-27"
-  },
-  {
-   "band": "Somardas Comedy. Especial Fin de Año",
-   "date": "2027-01-03"
-  },
-  {
    "band": "Banda Sinfónica del Conservatorio Superior de Música de Aragón",
    "date": "2027-03-14"
   },
@@ -2228,30 +2332,6 @@
    "date": "2027-01-09"
   },
   {
-   "band": "The Jury Experience",
-   "date": "2027-01-10"
-  },
-  {
-   "band": "EL SELU",
-   "date": "2027-02-18"
-  },
-  {
-   "band": "El negro misterio",
-   "date": "2027-01-25"
-  },
-  {
-   "band": "Party Goodfhader",
-   "date": "2027-01-08"
-  },
-  {
-   "band": "Damn Nazion",
-   "date": "2027-01-02"
-  },
-  {
-   "band": "Tennessee",
-   "date": "2027-03-13"
-  },
-  {
    "band": "Error 97",
    "date": "2027-02-28"
   },
@@ -2266,6 +2346,34 @@
   {
    "band": "Érase una vez los 80. Jorge Santini",
    "date": "2027-01-07"
+  },
+  {
+   "band": "hnos munoz",
+   "date": "2027-02-12"
+  },
+  {
+   "band": "Carmen París",
+   "date": "2026-12-26"
+  },
+  {
+   "band": "STRATOVARIUS",
+   "date": "2027-05-22"
+  },
+  {
+   "band": "Décimo Certamen Pop-Rock 90s",
+   "date": "2027-05-22"
+  },
+  {
+   "band": "FSO",
+   "date": "2027-04-03"
+  },
+  {
+   "band": "Diego Ramos. Tributo a Julio Iglesias",
+   "date": "2027-05-01"
+  },
+  {
+   "band": "Ópera",
+   "date": "2027-05-22"
   }
  ],
  "horas": {
@@ -2299,24 +2407,8 @@
   "2027-03-12|carasuenoconbanda": "21:00",
   "2027-04-09|mercedescanas": "22:00",
   "2027-02-19|pacopecadoinverfest": "22:00",
-  "2026-12-23|ensayobandadelcanal": "20:00",
-  "2026-12-25|refugiodelcrapula": "19:00",
-  "2026-12-27|somardascomedyespecialfindeano": "19:00",
-  "2026-12-28|tergal": "19:30",
-  "2026-12-28|versionesimposiblesmelusvelilla": "19:00",
-  "2027-01-03|somardascomedyespecialfindeano": "19:00",
-  "2027-01-03|primerconciertodelano": "11:30",
-  "2027-01-08|partygoodfhader": "21:00",
-  "2027-01-09|derivas": "21:00",
-  "2027-01-09|crowdedperfectblue": "21:00",
-  "2027-01-10|thejuryexperience": "17:00",
-  "2027-01-16|thejazzroom": "18:00",
-  "2027-01-25|lasminastour": "20:00",
-  "2027-01-28|veladasghiblitributo": "20:00",
-  "2027-02-05|ourmaninthefield": "19:00",
-  "2026-12-24|vikiandthechristmasjazzband": "12:00",
-  "2027-01-31|molanlos90festivalzaragoza": "20:00",
-  "2027-02-19|festivalhaypocorockandroll": "20:30"
+  "2027-04-10|alchemyprojecttributoadirestraits": "20:30",
+  "2027-04-10|homenajeadirestraitsporalchemyproject": "20:30"
  },
  "estilos": {
   "Sick Brains": "Punk/Hardcore",
