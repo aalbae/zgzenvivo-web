@@ -47,7 +47,6 @@ Andy,Pop/Latino,Reggae
 Ángel Negro,Heavy/Power metal,
 Angie. Tributo a las grandes canciones de la música,Tributo,Tributo
 Aniversario Lesbianapink,Alternativo/Indie/Rock/Punk,
-Anmi,Reggaetón/Urbano,Reggaetón/Urbano
 Antoñito Molina,Pop/Cantautor,Cantautor
 Arde Bogotá,Alternativo/Indie/Rock,Alternativo/Indie/Rock
 ARDE ZARAGOZA,Festival,Rock
@@ -60,6 +59,7 @@ Balkan Paradise Orchestra,Balkan/Folk/Pop/Electrónica,Metal/Mestizaje
 Band of Friends. Tributo a Rory Gallagher,Tributo/Blues/Rock,Tributo/Blues/Rock/Folk
 Banda Sinfónica del Conservatorio Superior de Música de Aragón,Clásica,Clásica
 Banda Sinfónica del CSMA,Clásica,Clásica
+Bangalore Choir,Heavy,Heavy
 Barry B,Urbano/Pop,Urbano/Pop
 Beefhead,Rock/Alternativo/Post-punk/Punk,Rock/Alternativo/Post-punk/Punk
 BEGUT. Inverfest,Pop/Indie/Cantautor,
@@ -74,7 +74,6 @@ Biella Nuei,Folk/Músicas del mundo,Folk
 BIHOTZA,Punk/Rock/Ska,Punk/Rock/Ska/Urbano
 "Black Suits, Duro y Crudo",Tributo/Rock urbano,
 Bloodhunter,Death metal/Metal extremo,Death metal
-Blues Del Mediterráneo,Blues,Blues
 BOMBAI,Pop/Reggae,Pop
 Borina Folk Jam,Folk,Pop/Folk
 Brioles,Rockabilly/Garage/Surf,Psicodelia/Rockabilly/Rock & Roll/Garage
@@ -95,7 +94,6 @@ Carlos Sadness en Inverfest Zaragoza,Indie/Pop,
 CARLOS SADNESS. Inverfest,Indie/Pop,
 Carmen 113,Indie/Pop/Rock,Indie/Pop/Rock
 CARMEN LINARES. Inverfest,Flamenco,Flamenco
-Carmen París,Flamenco/Jazz/Folk,Flamenco/Jazz/Folk
 Carmina Burana Amici Musicae,Clásica,
 CATHERINE RUSSELL,Jazz/Swing/Blues,Jazz/Swing/Blues
 cecilio g,Trap/Rap/Urbano,Rap/Trap
@@ -109,7 +107,7 @@ Clásica Inmersiva,Clásica,Clásica
 Claudio & The Roosters,Blues/Rockabilly/Americana/Folk,Blues/Rockabilly/Americana/Folk
 CLEARWATER CREEDENCE REVIVAL ‘Tributo a Creedence Clearwater Revival’,Tributo/Rock/Psicodelia/Soul,Tributo/Rock/Psicodelia/Soul
 Clearwater Creedence Revival Tributo,Tributo/Rock/Country,Tributo
-Combo Barrio La Jota,Folk,Folk
+Combo Barrio La Jota,Pop/Música cubana,Pop/Música cubana
 Conciert de The Monkey Groove,Rock/Tributo,
 Connie And The Rockets,Rockabilly/Rock & Roll/Garage,Rock/Rockabilly/Rock & Roll/Garage
 Contra El Viento,Pop/Rock/Indie,Rock/Country/Folk
@@ -127,10 +125,11 @@ Cuarteto Szymanowski,Clásica,Clásica
 Cupido,Pop/Indie,Pop/Indie/Urbano
 D.valentino,Urbano/R&B/Trap,Urbano/R&B
 Da Igual,Pop punk/Pop/Rock,Folk/Tributo/Pop punk
-DAMN NAZION,Garage/Punk/Rock,
+DAMN NAZION,Garage/Punk/Rock,Garage/Punk/Rock
 Dancing ABBA,Tributo/Pop/Disco,
 Dani Martín,Pop/Rock,Pop/Rock
 David Bisbal. Tour Eternos,Pop/Latino,
+David Reece Official,,
 DAVID REECE’S BANGALORE CHOIR,Heavy Metal/Metal/Hard rock,Hard rock/Pop
 David Rees,Pop/Cantautor,Cantautor/Clásica
 De Acero (Antología de Robe Extremoduro),Tributo/Rock urbano/Rock,Alternativo
@@ -159,7 +158,6 @@ El Barrio,Flamenco/Pop/Rock,Flamenco
 El Bis y los Preslis · Blue Christmas,Rock & Roll,
 El Bueno el Feo y el Malo (versiones),Versiones,Versiones
 "El bueno, el feo y el malo",Tributo/Clásica,Tributo
-El Canto del Loco y Dani Martín ‘Tributo’,Tributo,Tributo
 El Capitan Elefante,Pop/Rock/Power pop/Indie,Rock/Indie
 EL CASCANUECES – BALLET DE KIEV,,
 EL FACTOR HUMANO,Soul/Funk,
@@ -170,6 +168,7 @@ El negro misterio,Electrónica,
 El Niño de la Hipoteca,Cantautor/Rock/Mestizaje,Cantautor/Rock/Mestizaje
 El Practicante,Pop/Rock/Rock & Roll,Pop/Rock/Rock & Roll
 El Primer Concierto Del Año,Clásica,Clásica
+El Refugio del Crápula,,
 El Reloj,Hard rock/Progresivo/Rock,
 El Roce de Platero,Tributo/Rock,Tributo/Rock
 EL ROCE DE PLATERO Una noche con Fito y Platero y tú,Tributo/Rock,
@@ -205,6 +204,7 @@ Félis,Cantautor/Pop,Cantautor
 Festival de Tributos American Rock Stars,Tributo/Metal/Rock/Alternativo,Tributo/Metal/Rock/Alternativo
 FESTIVAL GRUNGE XXL,Tributo/Grunge/Rock,Tributo
 FESTIVAL GRUNGE XXL ‘Tributo’,Tributo/Grunge/Rock,Tributo
+Festival Hay poco rock and roll,Rockabilly,Rockabilly
 Festival HAY POCO ROCK AND ROLL ‘Tributo’,Tributo/Rock urbano,Tributo
 Festival PARTIENDO LA PANA ‘Tributos a Estopa y Melendi’,Tributo,Tributo
 "Flamencuras, con Gavarnie Ensemble",Clásica/Flamenco,Flamenco
@@ -314,13 +314,10 @@ Las Dianas,Indie/Pop,Indie/Pop punk/Rock
 Las Minas Tour,Flamenco,Flamenco
 LAS NOVIAS,Gótico/Rock,Gótico
 Las Petunias,Pop punk/Post-punk,Punk/Pop
-LAURA DSK,Rock & Roll,Rock & Roll
 LAURA MUÑOZ,Pop/R&B,Pop/R&B
-Lehendakaris Muertos,Punk/Rock,Punk/Rock
 Leif de Leeuw Band. Tributo a The Allman Brothers,Tributo/Blues/Rock/Country,Tributo/Blues/Jazz/Country
 LENDAKARIS MUERTOS,Punk/Hardcore,Punk/Rock
 LEO DE MARÍA & ZORNITSA ILARIONOVA,Clásica,Clásica
-Leonard Cohen,Folk/Cantautor/Rock,Folk/Cantautor/Rock
 Les Conches Velasques,Indie,Indie
 Levitants,Post-punk/Gótico/Rock,Alternativo
 LINKOLN PARK ‘Tributo’,Tributo/Metal/Alternativo,Tributo
@@ -354,7 +351,7 @@ Mala Reputación,Rock & Roll/Garage,Rock & Roll/Garage
 Malú,Pop,Flamenco
 MALWINA MASTERNAK & GRADUS,Jazz/Folk,Jazz/Folk
 Mama Ladilla,Rock/Punk/Hardcore,Rock/Punk/Hardcore
-Mambo! Party,Clásica/Latino/Soul/Jazz,Clásica/Latino/Soul/Jazz
+Manbo Party,Jazz,
 Mandragora Negra,Heavy Metal,Rock
 Marcú,Indie/Pop/Rock,Indie/Rock
 María Peláe,Flamenco/Pop/Copla,Flamenco
@@ -384,7 +381,7 @@ Molan los 90,Electrónica/Techno/Pop,Electrónica/Techno/Pop
 Molan Los 90 Festival Zaragoza,Electrónica/Techno/Pop,Electrónica/Techno
 Moncayo Music Fest,Alternativo/Blues/Rock/Punk,Alternativo/Blues/Jazz
 Moni Motes,Pop/Cantautor,
-Moonshine Wagon,Country/Americana/Folk,Americana
+Moonshine Wagon,Country/Americana/Folk,Bluegrass/Folk/Punk
 Moonshine Wagon at Rock & Blues Cafe,Country/Americana/Folk,Country/Heavy
 Morricone y 100 años de cine,Clásica/Bandas sonoras,Clásica/Bandas sonoras
 Motown,Soul/Funk/R&B,Soul
@@ -393,8 +390,6 @@ Mujeres,Power pop/Indie/Pop,New wave/Rock/Indie/Pop
 Múltipla,Pop,Pop
 Musethica,Clásica,Clásica
 MusicAeterna,Clásica,Clásica
-Nacha Pop + Niños Del Brasil + Hermanos Martínez,Rock,Rock
-Nacho Sarria,Flamenco/Rock,Flamenco/Rock
 Nadia Sheikh,Indie/Pop/Rock/Cantautor,Indie/Pop/Rock/Cantautor
 Nadie Patín,Pop/Rock/Indie,Pop/Rock/Indie
 Nepal Nepal. Inverfest,Indie/Pop/Rock/Electrónica,
@@ -404,11 +399,10 @@ Neverland Bari,Indie/Pop/Rock,Indie/Rock
 NEW YEAR´S EVE PARTY,Garage,Garage
 Nice Fellas,Rock/Blues/Soul/Jazz,Rock/Blues/Soul/Jazz
 NIÑOS. Inverfest,Pop/Rock/Garage,
-No Konforme,Punk/Rock,Punk/Rock
+No Konforme,Hardcore/Punk,Hardcore/Punk
 Noche de Reyes con Leo Susana,Rock/Blues/Folk,Rock/Blues/Folk
 NON SERVIUM,Oi!/Punk/Hardcore,Oi!/Punk/Hardcore
 Novena sinfonía de Beethoven,Clásica,Clásica
-Noveno Certamen Pop-Rock,Rock,Rock
 Nuei,Reggae/Ska/Mestizaje,Reggae/Pop/Rock/Mestizaje
 Nuevos Vicios,Alternativo/Grunge/Indie,Alternativo/Grunge/Indie
 O'Funk'illo,Funk/Rock/Metal/Flamenco,Funk
@@ -427,6 +421,7 @@ Orquestra Filharmònica de la Universitat de València,Clásica,Clásica
 Our Man In The Field,Americana,Americana
 Paco Montalvo,Clásica/Flamenco,Flamenco
 PACO MORENO,Rumba/Pop/Cumbia/Salsa,Rumba
+Paco Pecado,Cantautor/Folk/Rock/Indie,Cantautor/Folk/Rock/Indie
 Paco Pecado en Inverfest Zaragoza,Cantautor/Pop/Indie,Rumba/Latino/Cumbia/Pop
 Paco Pecado. Inverfest,Cantautor/Pop/Indie,
 Pacome Rotondo,Rock/Blues,
@@ -476,9 +471,9 @@ Salvador Sobral,Cantautor/Jazz,Jazz
 SALVADOR SOBRAL. Inverfest,Cantautor/Jazz,
 Samuraï,Pop/Rock/Indie,Rock/Indie/Pop/Pop punk
 Saratoga,Heavy,Heavy
-Sarria,Psicodelia/Rock/Alternativo,Psicodelia/Rock & Roll/Rock/Alternativo
+Sarria,Psicodelia/Rock/Alternativo,Rock/Indie
 SEPULNATION,Tributo/Thrash/Metal,Tributo
-Seven ‘Tributo Joaquín Sabina’,Tributo/Rock/Clásica,Tributo/Rock/Clásica
+Seven: tributo a Sabina,Tributo/Rock/Progresivo/Cantautor,Tributo/Rock/Progresivo/Cantautor
 SFDK,Rap/Hip-hop,Rap/Hip-hop
 Shad Demn,Alternativo/Electrónica,Alternativo
 She Can't Afford Mascara,Post-punk/Darkwave,Post-punk/Darkwave
@@ -530,7 +525,6 @@ The Levitants,Post-punk/Punk/Garage/Alternativo,Post-punk/Punk/Garage/Alternativ
 The Maharajas,Garage/Rock & Roll,Garage/Rock & Roll
 The Monkey Groove,Rock/Tributo,Rock/Tributo
 The Monsters,Garage/Punk/Rockabilly/Rock & Roll,Stoner/Garage/Punk/Rockabilly
-The Moorland,Post-punk/Alternativo,Post-punk/Alternativo
 The Muggs,Blues/Rock/Garage,Blues/Rock/Rock & Roll/Garage
 The Pickin Boppers,Rockabilly/Rock and roll,
 The Pink Stones,Country/Folk/Psicodelia,Country/Folk/Soul/Psicodelia
@@ -554,7 +548,7 @@ True Strays,Rock/Americana/Blues,Rock/Americana/Alternativo/Blues
 TU OTRA BONITA. Inverfest,Rumba/Pop/Mestizaje,
 Tyrants tributo a Judas Priest,Tributo/Heavy Metal,Tributo/Heavy/Metal
 Ultraligera,Alternativo/Indie/Rock,Alternativo/Indie/Rock/Post-punk
-Ultraligera. Lapsus Tour,Electrónica,
+Ultraligera. Lapsus Tour,Electrónica,Rock
 Umbra,Heavy,Heavy
 Un pingüino en mi ascensor,Indie/Pop,Indie/Rock
 Un sorbito de champán,Pop,
