@@ -8,8 +8,8 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-24,12:00,Mediterráneos,,Centro Cívico Torrero,Versiones + Pop + Rock,sí,a mano,https://www.planomato.com/es/zaragoza/p/concierto-mediterraneos-zaragoza
 2026-12-24,16:00,Florida & Hermosso,,Sala Rock & Blues,Blues,sí,agenda,https://www.aragonmusical.com/agenda/florida-hermosso-4/
 2026-12-25,19:00,Giulietta & Federico,,El Refugio del Crápula,Canción italiana + Pop,,a mano,https://www.planomato.com/es/zaragoza/p/giulietta-y-federico-canzione-italiane-per-tutti
-2026-12-25,21:00,Jam del Zorro,,Sala Z,Blues + Funk + Rock + Reggae,sí,a mano,https://www.instagram.com/sala_z_/
 2026-12-25,21:00,El Practicante,,Sala Rock & Blues,Pop + Rock + Rock & Roll,sí,agenda,https://www.aragonmusical.com/agenda/el-practicante/
+2026-12-25,21:30,Jam del Zorro,One Vision – Tribute Queen,Sala Z,Tributo + Rock + Blues + Funk,sí,a mano,https://www.instagram.com/sala_z_/
 2026-12-25,23:00,Zamaika,Rude Wagon,Sala Creedence,Reggae,sí,a mano,https://www.instagram.com/sala_creedence/
 2026-12-25,,El Refugio del Crápula,,El Refugio del Crápula,,,agenda,https://www.planomato.com/es/zaragoza/p/el-refugio-del-crapula-zaragoza-131
 2026-12-26,12:00,Vermut Molinero con Vertical,,Moliner7 Terraza (Parque Castillo Palomar),Tributo + Pop + Rock,sí,a mano,https://www.instagram.com/elfantasma.zgz/
@@ -41,7 +41,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-27,19:30,Carlos Núñez,,Teatro de las Esquinas,Celta + Folk,,agenda,https://www.aragonmusical.com/agenda/carlos-nunez-15/
 2026-12-27,20:00,Jazz & Jam Vol Vii,,Sala Rock & Blues,Jazz,sí,agenda,https://www.aragonmusical.com/agenda/jazz-jam-vol-vii/
 2026-12-27,,Somardas Comedy. Especial Fin de Año,,El Refugio del Crápula,,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/317819
-2026-12-28,17:00,Exhibición de cante de Royo del Rabal,,Centro Cívico Tío Jorge,,,agenda,https://vivezaragoza.es/hoy/evento/exhibicion-de-cante
+2026-12-28,17:00,Exhibición de cante de Royo del Rabal,,Centro Cívico Tío Jorge,Jota/Folk,,agenda,https://vivezaragoza.es/hoy/evento/exhibicion-de-cante
 2026-12-28,19:30,Esenzia. 10 años de historia,,Sala Mozart,Jota + Folk,,a mano,https://entradas.ibercaja.es/eventos/zaragoza/
 2026-12-28,19:30,Tergal,,La Campana Underground,Jazz + Hip-hop + Electrónica + Reggae,,agenda,https://www.aragonmusical.com/agenda/tergal-3/
 2026-12-28,20:30,Yo Diablo,,Sala Z,Rockabilly + Rock,,agenda,https://www.aragonmusical.com/agenda/yo-diablo/
@@ -219,7 +219,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-02-12,21:00,LAAZA. Inverfest,,Teatro de las Esquinas,Pop + Urbano,,agenda,https://www.zaragoza.es/sede/servicio/cultura/evento/317634
 2027-02-12,21:00,True Strays,,Sala Rock & Blues,Rock + Americana + Blues,sí,agenda,https://www.aragonmusical.com/agenda/true-strays/
 2027-02-12,22:00,Carlangas en Inverfest Zaragoza,,Sala Oasis,Pop + Rock + Funk,,agenda,https://www.planomato.com/es/zaragoza/p/carlangas-inverfest-zaragoza-2027
-2027-02-12,,hnos munoz,,Sala La Lata de Bombillas,,,agenda,https://www.songkick.com/concerts/43590470-hnos-munoz-at-la-lata-de-bombillas?utm_medium=organic&utm_source=microformat
+2027-02-12,,hnos munoz,,Sala La Lata de Bombillas,Pop/R&B,,agenda,https://www.songkick.com/concerts/43590470-hnos-munoz-at-la-lata-de-bombillas?utm_medium=organic&utm_source=microformat
 2027-02-13,13:00,"Los Invaders, sesión vermut",,Sala La Lata de Bombillas,Indie + Rock + Electrónica,,agenda,https://vivezaragoza.es/hoy/evento/los-invaders-sesion-vermut
 2027-02-13,19:00,Musethica,,Sala Luis Galve,Clásica,,agenda,https://www.planomato.com/es/zaragoza/p/concierto-musethica-zaragoza-683
 2027-02-13,19:45,STREAMER,Redshark,Sala Utopía,Heavy Metal,,agenda,https://www.aragonmusical.com/agenda/streamer-redshark/
@@ -404,7 +404,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-04-24,21:00,Mind Traveller,No Drop for Us,Sala Utopía,Metal + Progresivo,,agenda,https://www.taquilla.com/zaragoza/sala-utopia-zaragoza
 2027-04-24,21:00,Ben Poole,,Sala Rock & Blues,Blues + Rock,,agenda,https://conciertos.club/zaragoza/conciertos/128147-ben-poole
 2027-04-24,22:00,Mala Gestión,,Sala Oasis,Punk + Rock,,a mano,https://www.laganzua.net/conciertos/mala-gestion-zaragoza-1019358
-2027-04-24,,La 126,,Sala La Lata de Bombillas,,,agenda,https://entradas.lalatadebombillas.es/web/?menu=1162&pagina=entradas&item=64543&siteID=latadebombillas
+2027-04-24,,La 126,,Sala La Lata de Bombillas,Rock,,agenda,https://entradas.lalatadebombillas.es/web/?menu=1162&pagina=entradas&item=64543&siteID=latadebombillas
 2027-04-24,,L'entourloop,,Lagata Reggae Festival - Spring Edition Zaragoza 2027,Hip-hop + Reggae,,agenda,https://www.songkick.com/festivals/3813771-lagata-reggae-spring-edition-zaragoza/id/43521153-lagata-reggae-festival--spring-edition-zaragoza-2027?utm_medium=organic&utm_source=microformat
 2027-04-25,20:00,Thomas Kretzschmar 4Tet,,Sala Rock & Blues,Jazz,sí,agenda,https://vivezaragoza.es/hoy/evento/thomas-kretzschmar-4tet
 2027-04-28,21:00,The Cruz & The Dukes of Harlem,,Sala Rock & Blues,Rock & Roll,sí,agenda,https://vivezaragoza.es/hoy/evento/the-cruz-the-dukes-of-harlem
@@ -462,7 +462,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-06-12,21:30,David Bisbal. Tour Eternos,,Pabellón Príncipe Felipe,Pop + Latino,,agenda,https://vivezaragoza.es/hoy/evento/david-bisbal-eternos-2027
 2027-06-19,10:00,Improvisación de movimiento con música en directo,,El Túnel,Experimental + Danza,sí,a mano,https://vivezaragoza.es/hoy/lugar/el-tunel-centro-de-artes-para-jovenes
 2027-06-19,20:00,Dancing ABBA,,Auditorio de Zaragoza,Tributo + Pop + Disco,,agenda,https://vivezaragoza.es/hoy/evento/dancing-abba
-2027-06-19,21:30,Ultraligera,,Pabellón Príncipe Felipe,Alternativo + Indie + Rock,,agenda,https://www.laganzua.net/conciertos/ultraligera-zaragoza-1018600
+2027-06-19,21:30,Ultraligera. Lapsus Tour,,Pabellón Príncipe Felipe,,,agenda,https://zaragozadeporte.com/Conciertos-Espectaculos.asp
 2027-06-20,19:00,Mecano Forever,,Auditorio de Zaragoza,Tributo + Pop,,agenda,https://vivezaragoza.es/hoy/evento/mecano-forever
 2027-06-22,19:30,Orquesta Sinfónica Reino de Aragón,,Sala Mozart,Clásica,,a mano,https://vivezaragoza.es/hoy/evento/orquesta-sinfonica-reino-de-aragon
 2027-06-26,22:00,Alejandro Sanz,,Estadio Ibercaja,Pop + Flamenco + Rumba + Rock,,agenda,https://www.laganzua.net/conciertos/alejandro-sanz-zaragoza-1018418
