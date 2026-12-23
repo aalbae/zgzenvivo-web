@@ -1,18 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-22",
-   "band": "16º Pequepop",
-   "support": "The Cucumbers Kids",
-   "venue": "Centro Cívico Delicias",
-   "time": "18:00",
-   "url": "https://vivezaragoza.es/hoy/evento/16-festival-pequepop",
-   "estilo": "Infantil + Rock",
-   "info": "Para peques de 3 a 12 años y familias",
-   "gratis": false,
-   "aviso": ""
-  },
-  {
    "support": "",
    "gratis": true,
    "info": "",
@@ -39,7 +27,7 @@
    "band": "Viki And The Christmas Jazz Band",
    "support": "",
    "venue": "Andador Ignacio Menaya Reinoso. Almozara",
-   "time": "",
+   "time": "12:00",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317929",
    "estilo": "Jazz",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
@@ -1732,18 +1720,6 @@
    "date": "2027-10-03"
   },
   {
-   "band": "16º Pequepop: The Cucumbers Kids",
-   "date": "2026-12-22"
-  },
-  {
-   "band": "16º Festival Pequepop",
-   "date": "2026-12-22"
-  },
-  {
-   "band": "16º Festival Pequepop con The Cucumbers Kids",
-   "date": "2026-12-22"
-  },
-  {
    "band": "Absolutely",
    "date": "2027-03-14"
   },
@@ -2172,10 +2148,6 @@
    "date": "2027-04-03"
   },
   {
-   "band": "Ensayo Banda Las Canteras",
-   "date": "2026-12-22"
-  },
-  {
    "band": "RetroGamer Zaragoza",
    "date": "2026-12-29"
   },
@@ -2275,7 +2247,18 @@
   "2027-07-03|ardebogota": "22:30",
   "2026-12-26|rockenfamiliadescubriendoaextremoduro": "17:00",
   "2027-03-11|alvarosuiteyagolosolvidados": "21:00",
-  "2026-12-26|almaanimal": "21:30"
+  "2026-12-26|almaanimal": "21:30",
+  "2026-12-23|ensayobandadelcanal": "20:00",
+  "2026-12-25|refugiodelcrapula": "19:00",
+  "2026-12-27|somardascomedyespecialfindeano": "19:00",
+  "2026-12-28|versionesimposiblesmelusvelilla": "19:00",
+  "2027-01-03|somardascomedyespecialfindeano": "19:00",
+  "2027-01-08|partygoodfhader": "21:00",
+  "2027-01-10|thejuryexperience": "17:00",
+  "2027-01-16|thejazzroom": "18:00",
+  "2027-01-28|veladasghiblitributo": "20:00",
+  "2027-01-31|molanlos90festivalzaragoza": "20:00",
+  "2026-12-24|vikiandthechristmasjazzband": "12:00"
  },
  "estilos": {
   "Sick Brains": "Punk/Hardcore",
