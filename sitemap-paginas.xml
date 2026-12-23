@@ -69,10 +69,10 @@
 <url><loc>https://zgzenvivo.es/sala/teatro-de-las-esquinas/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/la-casa-del-loco/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-lopez/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
-<url><loc>https://zgzenvivo.es/sala/auditorio-de-zaragoza/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-creedence/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-luis-galve/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-utopia/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
+<url><loc>https://zgzenvivo.es/sala/auditorio-de-zaragoza/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-multiusos/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-z/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/teatro-principal/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
@@ -358,6 +358,7 @@
 <url><loc>https://zgzenvivo.es/concierto/orquesta-reino-aragon-auditorio-de-zaragoza-2027-02-21/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/ludovico-einaudi-esencial-teatro-de-las-esquinas-2027-02-21/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/the-monsters-sala-creedence-2027-02-22/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/la-wdr-funkhausorchester-sala-mozart-2027-02-23/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/enchiriadis-auditorio-de-zaragoza-2027-02-24/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/winona-riders-la-lata-de-bombillas-2027-02-25/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/martin-bruhn-sala-rock-y-blues-2027-02-25/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
@@ -435,7 +436,6 @@
 <url><loc>https://zgzenvivo.es/concierto/los-brioles-sala-rock-y-blues-2027-04-02/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/dupla-avv-arrebato-2027-04-02/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/zetazen-sala-lopez-2027-04-02/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/fso-auditorio-de-zaragoza-2027-04-03/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/holywater-la-lata-de-bombillas-2027-04-03/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/iberia-sumergida-homenaje-a-heroes-del-silencio-la-casa-del-loco-2027-04-03/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/jessie-lee-y-the-alchemist-sala-rock-y-blues-2027-04-03/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
@@ -481,7 +481,6 @@
 <url><loc>https://zgzenvivo.es/concierto/ariel-rot-teatro-de-las-esquinas-2027-04-29/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/nerve-agent-la-casa-del-loco-2027-04-30/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/el-kanka-sala-oasis-2027-04-30/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/diego-ramos-tributo-a-julio-iglesias-sala-multiusos-2027-05-01/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/estados-de-animo-tributo-a-el-canto-del-loco-sala-oasis-2027-05-01/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/la-banda-sabinera-auditorio-de-zaragoza-2027-05-02/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/cuarteto-szymanowski-auditorio-de-zaragoza-2027-05-05/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
@@ -501,10 +500,8 @@
 <url><loc>https://zgzenvivo.es/concierto/the-maharajas-sala-rock-y-blues-2027-05-19/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/david-rees-la-casa-del-loco-2027-05-21/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/los-punsetes-sala-oasis-2027-05-21/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/opera-auditorio-de-zaragoza-2027-05-22/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/cecilio-g-sala-lopez-2027-05-22/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/mago-de-oz-sala-multiusos-2027-05-22/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/decimo-certamen-pop-rock-90s-auditorio-de-zaragoza-2027-05-22/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/musicaeterna-auditorio-de-zaragoza-2027-05-23/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/rata-blanca-sala-oasis-2027-05-23/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/iberotango-auditorio-de-zaragoza-2027-05-24/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
@@ -551,6 +548,7 @@
 <url><loc>https://zgzenvivo.es/concierto/el-mesias-auditorio-de-zaragoza-2026-12-29/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/lobo-andrade-sala-rock-y-blues-2027-01-08/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/angel-negro-sala-utopia-2027-01-22/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/wdr-funkhausorchester-auditorio-de-zaragoza-2027-02-23/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/versiones-imposibles-con-melus-y-velilla-biblioteca-publica-de-casetas-2026-12-18/</loc><lastmod>2026-12-18</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/vulgaria-sala-creedence-2027-02-19/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/umbra-sala-utopia-2027-04-30/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
@@ -565,11 +563,11 @@
 <url><loc>https://zgzenvivo.es/concierto/giulietta-y-federico-el-refugio-del-crapula-2026-12-25/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/zamaika-sala-creedence-2026-12-25/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/morricone-y-100-anos-de-cine-sala-mozart-2026-12-26/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/carmen-paris-ermita-de-san-sebastian-2026-12-26/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/gustavo-gimenez-e-ignacio-falcon-1796-lithocirkuit-2026-12-27/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/gran-concierto-de-ano-nuevo-orquesta-sinfonica-ciudad-de-zar-sala-mozart-2026-12-27/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/exhibicion-de-cante-de-royo-del-rabal-centro-civico-tio-jorge-2026-12-28/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/versiones-imposibles-melus-y-velilla-biblioteca-publica-de-casetas-2026-12-28/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/esenzia-10-anos-de-historia-sala-mozart-2026-12-28/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/pero-que-me-estas-cantando-con-kike-lera-centro-civico-delicias-2026-12-29/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/vii-campanadas-clandestinas-creedence-sala-creedence-2026-12-31/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/cantajuego-sala-mozart-2027-01-02/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
@@ -622,7 +620,6 @@
 <url><loc>https://zgzenvivo.es/concierto/royal-concertgebouw-orchestra-sala-mozart-2027-02-09/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/laaza-inverfest-teatro-de-las-esquinas-2027-02-12/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/carlangas-en-inverfest-zaragoza-sala-oasis-2027-02-12/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/hnos-munoz-la-lata-de-bombillas-2027-02-12/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/musethica-sala-luis-galve-2027-02-13/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/standstill-inverfest-teatro-de-las-esquinas-2027-02-13/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/orquestra-filharmonica-de-la-universitat-de-valencia-sala-mozart-2027-02-14/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
@@ -638,6 +635,7 @@
 <url><loc>https://zgzenvivo.es/concierto/orquesta-reino-aragon-sala-mozart-2027-02-21/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/she-can-t-afford-mascara-la-lata-de-bombillas-2027-02-21/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/the-pickin-boppers-sala-rock-y-blues-2027-02-21/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/wdr-funkhausorchester-sala-mozart-2027-02-23/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/hesse-kassel-la-lata-de-bombillas-2027-02-23/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/catherine-russell-sala-luis-galve-2027-02-26/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/gara-duran-inverfest-sala-lopez-2027-02-26/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
@@ -662,7 +660,6 @@
 <url><loc>https://zgzenvivo.es/concierto/berner-symphonieorchester-sala-mozart-2027-04-21/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/la-126-la-lata-de-bombillas-2027-04-24/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/mia-berlin-la-lata-de-bombillas-2027-04-29/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/diego-ramos-tributo-a-julio-iglesias-sala-mozart-2027-05-01/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/cuarteto-szymanowski-sala-luis-galve-2027-05-05/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/sfdk-sala-multiusos-2027-05-07/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/mala-reputacion-sala-oasis-2027-05-08/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
@@ -671,7 +668,6 @@
 <url><loc>https://zgzenvivo.es/concierto/abraham-cupeiro-sala-mozart-2027-05-15/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/english-chamber-orchestra-sala-mozart-2027-05-17/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/the-tubs-sala-rock-y-blues-2027-05-21/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/stratovarius-sala-multiusos-2027-05-22/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/musicaeterna-sala-mozart-2027-05-23/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/sunday-june-la-lata-de-bombillas-2027-05-28/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/una-noche-con-los-3-tenores-sala-mozart-2027-05-29/</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
