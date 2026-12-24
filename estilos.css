@@ -182,6 +182,7 @@ dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sa
 .gE .gratis-t{max-width:none;white-space:nowrap;text-align:center;line-height:1.08}
 /* gratis con condición: dos líneas ceñidas al texto (GRATIS CON / TAQUILLA INVERSA), sin verde vacío */
 .gE .gratis-t.dos{font-size:11.5px;padding:3px 7px 2px}
+.gE .gratis-t.precio{background:#222;color:#ffd84a}  /* "Desde X €": negro con letra amarilla, para no confundirlo con el verde de gratis */
 @media(max-width:420px){.gE .gratis-t{font-size:12px;padding:4px 6px 3px}.gE .gratis-t.dos{font-size:11px;padding:3px 6px 2px}}
 /* ficha: botones con los colores del logo; lo importante arriba y "más conciertos" separado */
 .pg .acciones{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px;align-items:center}
