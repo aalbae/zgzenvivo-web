@@ -5,7 +5,7 @@
    "band": "Viki And The Christmas Jazz Band",
    "support": "",
    "venue": "Andador Ignacio Menaya Reinoso. Almozara",
-   "time": "12:00",
+   "time": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317929",
    "estilo": "Jazz",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
@@ -464,6 +464,17 @@
    "url": "https://entradas.ibercaja.es/compra/viena-en-ano-nuevo-vienna-salon-orchestra-y-orquesta-de-camara-iberoamericana/KRSLN/",
    "estilo": "Clásica",
    "info": ""
+  },
+  {
+   "date": "2027-01-10",
+   "band": "Beefhead",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "20:00",
+   "url": "https://www.aragonmusical.com/agenda/beefhead-2/",
+   "estilo": "Punk/Rock",
+   "info": "Beef Commander",
+   "gratis": true
   },
   {
    "date": "2027-01-13",
@@ -927,6 +938,17 @@
    "url": "https://www.planomato.com/es/zaragoza/p/concierto-belen-aguilera-zaragoza",
    "estilo": "Pop + Urbano",
    "info": ""
+  },
+  {
+   "date": "2027-02-21",
+   "band": "Black Duck & Elena Setién",
+   "support": "",
+   "venue": "Centro Cívico Delicias",
+   "time": "",
+   "url": "https://www.bomboyplatillo.org",
+   "estilo": "Folk + Pop",
+   "info": "Bombo y Platillo",
+   "gratis": false
   },
   {
    "date": "2027-02-21",
@@ -2344,6 +2366,14 @@
   {
    "band": "Ópera",
    "date": "2027-05-22"
+  },
+  {
+   "band": "Bangalore Choir",
+   "date": "2027-01-15"
+  },
+  {
+   "band": "David Reece Official",
+   "date": "2027-01-15"
   }
  ],
  "horas": {
@@ -2377,18 +2407,7 @@
   "2027-04-09|mercedescanas": "22:00",
   "2027-02-19|pacopecadoinverfest": "22:00",
   "2027-04-10|alchemyprojecttributoadirestraits": "20:30",
-  "2027-04-10|homenajeadirestraitsporalchemyproject": "20:30",
-  "2027-02-19|festivalhaypocorockandroll": "20:30",
-  "2026-12-25|refugiodelcrapula": "19:00",
-  "2026-12-27|somardascomedyespecialfindeano": "19:00",
-  "2026-12-28|versionesimposiblesmelusvelilla": "19:00",
-  "2027-01-03|somardascomedyespecialfindeano": "19:00",
-  "2027-01-08|partygoodfhader": "21:00",
-  "2027-01-10|thejuryexperience": "17:00",
-  "2027-01-16|thejazzroom": "18:00",
-  "2027-01-28|veladasghiblitributo": "20:00",
-  "2027-01-31|molanlos90festivalzaragoza": "20:00",
-  "2026-12-24|vikiandthechristmasjazzband": "12:00"
+  "2027-04-10|homenajeadirestraitsporalchemyproject": "20:30"
  },
  "estilos": {
   "Sick Brains": "Punk/Hardcore",
