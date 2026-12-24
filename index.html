@@ -687,7 +687,7 @@ function parseEnter(txt){
 var TICKETS=[['Taquilla.com','https://www.taquilla.com/conciertos/zaragoza'],['Songkick','https://www.songkick.com/metro-areas/28809-spain-zaragoza'],['Songkick · pág. 2','https://www.songkick.com/metro-areas/28809-spain-zaragoza?page=2'],['Fever','https://feverup.com/es/zaragoza/conciertos-festivales'],['El Corte Inglés','https://www.elcorteingles.es/entradas/conciertos/zaragoza/'],
  ['Ticketmaster','https://www.ticketmaster.es/discover/zaragoza?categoryId=KZFzniwnSyZfZ7v7nJ'],
  ['Entradium · Creedence','https://entradium.com/es/organizers/sala-creedence','Sala Creedence'],
- ['Tomaticket · Oasis','https://www.tomaticket.es/es-es/recintos/sala-oasis-zaragoza'],['Tomaticket · López','https://www.tomaticket.es/es-es/recintos/sala-lopez-zaragoza']];
+ ['Tomaticket · Oasis','https://www.tomaticket.es/es-es/recintos/sala-oasis-zaragoza'],['Tomaticket · López','https://www.tomaticket.es/es-es/recintos/sala-lopez-zaragoza'],['Tomaticket · Utopía','https://www.tomaticket.es/es-es/recintos/utopia-zaragoza']];
 /* para añadir otra web: ['Nombre','dirección de su página de conciertos de Zaragoza o de una sala'] (y su dominio en el relé) */
 var TK_SKIP=/candlelight|cinesa|\bcine\b|drone ?art|harry potter|bus del vino|mon[oó]logo|ya te lo dijo|escape|museo|exposici|infantil|parque tem|tabú|tarjeta regalo|\bvip\b|parking|abono/i;
 function ldEvents(html){
@@ -741,7 +741,23 @@ function parseTaq(html){
     var band=tkBand(title);if(band.length<2)return;seen[url]=1;var names=band.split(/\s+\+\s+/).map(function(x){return x.trim()}).filter(Boolean);
     out.push({date:iso(+m[3],+m[2],+m[1]),time:'',band:names[0],support:names.slice(1).join(', '),genre:'',venue:'Por confirmar',city:'Zaragoza',url:url,tix:url})});
   return out}
-var TK_PROPIO={'Fever':parseFever,'Taquilla.com':parseTaq};
+/* Tomaticket, página de una sala (recintos/…): tarjetas con microdatos de Event (nombre y fecha; la hora que ponen es de relleno) y el "Desde X €" (va dentro de un comentario HTML).
+   El precio se guarda en pr: es de la ticketera, así que vale para la etiqueta "Desde X €" si no hay uno nuestro en manuales.json */
+function parseTomaticket(html,sala){
+  var out=[],seen={},td=ds(0),bl=String(html).split(/<a\s+href="/i).slice(1);
+  bl.forEach(function(b){
+    if(!/itemtype="https?:\/\/schema\.org\/Event"/i.test(b.slice(0,400)))return;
+    var href=b.split('"')[0],nm=(b.match(/itemprop="name"\s+content="([^"]+)"/i)||[])[1],sd=(b.match(/itemprop="startDate"[^>]*content="(20\d\d-\d\d-\d\d)/i)||b.match(/content="(20\d\d-\d\d-\d\d)[^"]*"[^>]*itemprop="startDate"/i)||[])[1];
+    if(!nm||!sd||sd<td)return;nm=nm.replace(/&amp;/g,'&').replace(/&#39;|&apos;/g,"'").replace(/\s+/g,' ').trim();
+    var t=nm.replace(/^nueva fecha:\s*/i,'').replace(/\s*\(\s*sala[^)]*\)/i,'').replace(/\s*[|·]\s.*$/,'').replace(/\s+[-–]\s+(zaragoza|sala)\b.*$/i,'').replace(/\s*[-–.]\s*(sala|pub)\s+utop[ií]a.*$/i,'').replace(/\s+en\s+(sala|utop[ií]a|zaragoza|oasis).*$/i,'').replace(/\s+zaragoza(\s+20\d\d)?\s*$/i,'').replace(/\s*\(\s*\)\s*/g,' ').replace(/^concierto\s+/i,'').replace(/\s+[-–+]\s+[^-–+]*\b(tour|gira)\b.*$/i,'').replace(/\s+(\S+\s+){0,2}tour(\s+20\d\d)?\s*$/i,'').replace(/\s*[-–]\s*$/,'').trim();
+    if(!t||FUERA_TITULOS.test(t)||TK_SKIP.test(t))return;
+    var names=t.split(/\s+(?:\+|&(?!\s+the\b)|vs\.?|-)\s+/i).map(function(x){return x.trim()}).filter(Boolean),pm=(b.split(/<\/a>/i)[0].match(/class="precio">\s*([\d.,]+)\s*€/i)||[])[1];
+    var url='https://www.tomaticket.es'+href.replace(/^https?:\/\/[^/]+/,'').split('?')[0];if(seen[url])return;seen[url]=1;
+    var g={date:sd,time:'',band:names[0],support:names.slice(1).join(', '),genre:'',venue:sala,city:'Zaragoza',url:url,tix:url};
+    if(pm&&parseFloat(pm.replace(',','.'))>0){var v=parseFloat(pm.replace(',','.'));g.pr=(v%1?v.toFixed(2).replace('.',','):String(v))}
+    out.push(g)});
+  return out}
+var TK_PROPIO={'Fever':parseFever,'Taquilla.com':parseTaq,'Tomaticket · Oasis':function(h){return parseTomaticket(h,'Sala Oasis')},'Tomaticket · López':function(h){return parseTomaticket(h,'Sala López')},'Tomaticket · Utopía':function(h){return parseTomaticket(h,'Sala Utopía')}};
 function parseTickets(html,src,sala){
   var out=[],evs=ldEvents(html);if(!evs.length&&TK_PROPIO[src])return TK_PROPIO[src](html);if(!evs.length&&sala)return parseCards(html,sala);evs.forEach(function(e){
     var name=String(e.name||'').replace(/\s+/g,' ').trim();if(!name||TK_SKIP.test(name)||PM_SKIP.test(name))return;
@@ -1441,7 +1457,7 @@ var AG=[],RS=[],STA=[],STR=[],SAVED=[],hora0='',AR=[],VAR=[],FU={};  /* AR: conc
 /* el mismo concierto puede venir de varias agendas: si una no trae la hora (o teloneros, estilo o enlace) se coge de otra */
 /* enlaces que llevan a la portada de una agenda y no a la ficha del concierto */
 function urlGen(u){return !u||/^https?:\/\/[^\/]+\/?$/.test(u)||/zaragozaheavy\.es\/agenda\/?$|planomato\.com\/es\/zaragoza\/conciertos\/?$|convoca\.la\/?$/.test(u)}
-function fillGig(a,b,soloHora){if(!a||!b||a===b)return;if(!a.time&&b.time)a.time=b.time;if(!a.tix&&b.tix)a.tix=b.tix;if(!a.free&&b.free&&!a.man)a.free=1;  /* lo puesto a mano manda: si no lo marcamos gratis, no se vuelve gratis por otra agenda */if(soloHora)return;if(!a.support&&b.support)a.support=b.support;if(!a.genre&&b.genre)a.genre=b.genre;if((urlGen(a.url)||a.news)&&b.url&&!urlGen(b.url)&&!b.news){a.url=b.url;a.news=0}}
+function fillGig(a,b,soloHora){if(!a||!b||a===b)return;if(!a.time&&b.time)a.time=b.time;if(!a.tix&&b.tix)a.tix=b.tix;if(!a.pr&&b.pr)a.pr=b.pr;if(!a.free&&b.free&&!a.man)a.free=1;  /* lo puesto a mano manda: si no lo marcamos gratis, no se vuelve gratis por otra agenda */if(soloHora)return;if(!a.support&&b.support)a.support=b.support;if(!a.genre&&b.genre)a.genre=b.genre;if((urlGen(a.url)||a.news)&&b.url&&!urlGen(b.url)&&!b.news){a.url=b.url;a.news=0}}
 function merge(){var seen={},all=[];manAll().concat(AG,RS).forEach(function(g){var k=g.date+'|'+bkey(g.band);if(g.man&&seen[k]&&seen[k].man&&g.time&&seen[k].time&&g.time!==seen[k].time)k+='|'+g.time;  /* dos pases puestos a mano: dos fichas */
   if(seen[k]){fillGig(seen[k],g);return}seen[k]=g;all.push(g)});
   SAVED.forEach(function(g){fillGig(seen[g.date+'|'+bkey(g.band)],g,1)});  /* y si ninguna agenda en directo la trae, la de la copia guardada */
@@ -1467,7 +1483,7 @@ var HORAS_FIJAS=[{date:'2026-11-20',re:/trago mortal|zarrios/i,time:'21:30'},{da
 var MANHORA={},LOCHORA={};
 /* precios: manuales.json → "precios" ({"fecha|grupo": "14"}). Solo los de la sala, la ticketera o la web oficial; si no hay, no sale nada (como los carteles, se van rellenando) */
 var MANPRECIO={};
-function precioT(g){var p=MANPRECIO[horaKey(g)];if(!p)return'';p=String(p).replace(/\s*€\s*$/,'');return'<span class="gratis-t precio">Desde '+esc(p)+' €</span>'}
+function precioT(g){var p=MANPRECIO[horaKey(g)]||g.pr;if(!p)return'';p=String(p).replace(/\s*€\s*$/,'');return'<span class="gratis-t precio">Desde '+esc(p)+' €</span>'}
 try{LOCHORA=JSON.parse(localStorage.getItem('zgz_horas_man')||'{}')||{}}catch(e){LOCHORA={}}
 function horaKey(g){return g.date+'|'+vkey(g.band)}
 function horaFix(g){var o=ADMIN?LOCHORA:MANHORA,k=horaKey(g);if(o[k])return o[k];var t=(g.band||'')+' '+(g.support||'');for(var i=0;i<HORAS_FIJAS.length;i++){var x=HORAS_FIJAS[i];if(x.date===g.date&&x.re.test(t))return x.time}return''}
