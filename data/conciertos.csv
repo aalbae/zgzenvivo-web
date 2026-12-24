@@ -1,8 +1,8 @@
 fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
-2026-12-24,12:00,Viki And The Christmas Jazz Band,,Andador Ignacio Menaya Reinoso. Almozara,Jazz,sí,a mano,https://www.zaragoza.es/sede/servicio/cultura/evento/317929
 2026-12-24,12:00,Mediterráneos,,Centro Cívico Torrero,Versiones + Pop + Rock,sí,a mano,https://www.planomato.com/es/zaragoza/p/concierto-mediterraneos-zaragoza
+2026-12-24,12:00,Viki And The Christmas Jazz Band,,Andador Ignacio Menaya Reinoso. Almozara,Jazz,sí,a mano,https://www.zaragoza.es/sede/servicio/cultura/evento/317929
 2026-12-24,16:00,FLORIDA & HERMOSSO,,Sala Rock & Blues,Blues,sí,agenda,https://www.rockandbluescafe.com/conciertos/florida-hermosso-zaragoza-24-12-2026/
-2026-12-25,18:00,DIGESTIVO CLUB,,La Ley Seca,Rock,,agenda,https://www.planomato.com/es/zaragoza/p/concierto-digestivo-club-zaragoza
+2026-12-25,18:00,Digestivo Club,"Chelis, El Gran Puzzle Cózmico, Luso, Fabian Roelandt",La Ley Seca,Rock,,a mano,https://www.planomato.com/es/zaragoza/p/concierto-digestivo-club-zaragoza
 2026-12-25,19:00,Giulietta & Federico,,El Refugio del Crápula,Canción italiana + Pop,,a mano,https://www.planomato.com/es/zaragoza/p/giulietta-y-federico-canzione-italiane-per-tutti
 2026-12-25,21:00,EL PRACTICANTE,,Sala Rock & Blues,Pop + Rock + Rock & Roll,sí,agenda,https://www.rockandbluescafe.com/conciertos/el-practicante-zaragoza-25-12-2026/
 2026-12-25,21:30,Jam del Zorro,One Vision – Tribute Queen,Sala Z,Tributo + Rock + Blues + Funk,sí,a mano,https://www.instagram.com/sala_z_/
@@ -43,7 +43,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-28,20:30,Yo Diablo,,Sala Z,Rockabilly + Rock,,agenda,https://www.aragonmusical.com/agenda/yo-diablo/
 2026-12-29,18:30,"Pero, ¿qué me estás cantando?, con Kike Lera",,Centro Cívico Delicias,Infantil + Pop + Rock,,a mano,https://www.zaragoza.es/sede/servicio/cultura/evento/316558
 2026-12-29,19:30,El Mesías,,Sala Luis Galve,Clásica,,agenda,https://www.planomato.com/es/zaragoza/p/el-mesias-concierto-de-navidad-zaragoza
-2026-12-29,,Rock & Friends,,La Ley Seca,Rock,,agenda,https://www.planomato.com/es/zaragoza/p/rock-and-friends-sala-la-ley-seca-zaragoza
+2026-12-29,21:00,Rock & Friends,"Reenemigos, Amanda a Faca",La Ley Seca,Rock,sí,a mano,https://www.planomato.com/es/zaragoza/p/rock-and-friends-sala-la-ley-seca-zaragoza
 2026-12-30,12:00,Yuri Ramos. Música Irresistible,,Parque de los Incrédulos,Salsa + Rumba,sí,a mano,https://www.zaragoza.es/sede/servicio/cultura/evento/317180
 2026-12-30,20:00,Eternamente Pablo. Tributo a Pablo Milanés,,Teatro de las Esquinas,Tributo + Cantautor,,agenda,https://conciertos.club/zaragoza/conciertos/123998-eternamente-pablo-tributo-a-pablo-milanes
 2026-12-30,20:30,Clásica Inmersiva,,Sala Mozart,Clásica,,agenda,https://auditoriozaragoza.com/programacion/clasica-inmersiva/
@@ -82,6 +82,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-01-09,20:00,Festival PARTIENDO LA PANA ‘Tributos a Estopa y Melendi’,,La Casa del Loco,Tributo,,agenda,https://www.arenarock.es/evento/tributo-a-estopa-y-melendi
 2027-01-09,21:00,Crowded,Perfect Blue,Sala Utopía,Metal/Hardcore,,a mano,https://entradium.com/es/events/crowded-perfect-blue-sala-utopia/sessions/09-01-2027-21-00-pub-utopia
 2027-01-09,21:00,Moonshine Wagon,,Sala Rock & Blues,Bluegrass + Folk + Punk,sí,a mano,https://www.aragonmusical.com/agenda/moonshine-wagon-3/
+2027-01-09,21:00,Tributo Total,,La Ley Seca,Tributo + Punk + Rock,,a mano,
 2027-01-09,21:00,DERIVAS ‘Tributo’,,Teatro de las Esquinas,Tributo,,agenda,https://www.teatrodelasesquinas.com/es/programacion/c/917-derivas.html
 2027-01-09,21:00,Modelo,,Sala Multiusos,Pop + Rock + Electrónica,,agenda,https://www.laganzua.net/conciertos/modelo-zaragoza-1016056
 2027-01-09,22:00,Non Servium,Against You,Sala Oasis,Oi! + Punk + Hardcore,,a mano,https://www.salaoasis.com/events/non-servium-2/
@@ -136,6 +137,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-01-23,20:00,Ainda Nao,Kale Borraja,Sala Z,Balkan + Mestizaje,,agenda,https://www.aragonmusical.com/agenda/ainda-nao-kale-borraja/
 2027-01-23,20:30,Reality,,Sala López,Urbano + Hip-hop + Rap + Trap,,agenda,https://www.laganzua.net/conciertos/reality-zaragoza-1015677
 2027-01-23,20:30,Deltonia Brew,,La Campana Underground,Blues,,agenda,https://www.aragonmusical.com/agenda/deltonia-brew/
+2027-01-23,21:00,Krawall Kaos,Kostramorfosis,La Ley Seca,Punk,,a mano,
 2027-01-23,21:00,Band of Friends. Tributo a Rory Gallagher,,Sala Rock & Blues,Tributo + Blues + Rock,,agenda,https://conciertos.club/zaragoza/conciertos/130322-band-of-friends-tributo-a-rory-gallagher
 2027-01-23,21:00,Xoel López en Inverfest Zaragoza,,Teatro de las Esquinas,Cantautor + Indie + Pop,,agenda,https://www.planomato.com/es/zaragoza/p/concierto-xoel-lopez-zaragoza
 2027-01-23,21:00,MANDRÁGORA NEGRA,ETHERNAL,Sala Utopía,Heavy Metal,,agenda,https://www.aragonmusical.com/agenda/mandragora-negra-ethernal/
@@ -328,6 +330,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-03-12,21:00,Carasueño (con banda),,Sala La Lata de Bombillas,,,agenda,https://vivezaragoza.es/hoy/evento/carasueno-con-banda
 2027-03-12,22:00,Álvaro de Luna,,Sala Oasis,Pop + Rock,,agenda,https://www.salaoasis.com/events/alvaro-de-luna/
 2027-03-12,,Rita Payés & Lucía Fumero. Inverfest,,Teatro Principal,Jazz,,a mano,https://entradas.ibercaja.es/compra/inverfest-2027-rita-payes-lucia-fumero/12033901/
+2027-03-12,,Santa Canela,,La Ley Seca,Rock,,a mano,
 2027-03-13,21:00,GREASY BELLY,,Sala Rock & Blues,Rock + Americana + Country,sí,agenda,https://www.rockandbluescafe.com/conciertos/greasy-belly-zaragoza-13-03-2027/
 2027-03-13,21:00,Gilberto Santa Rosa,,Sala Mozart,Salsa + Latino,,agenda,https://www.laganzua.net/conciertos/gilberto-santa-rosa-zaragoza-1019419
 2027-03-13,21:00,Moni Motes,,Sala Z,Pop + Cantautor,,agenda,https://www.planomato.com/es/zaragoza/p/moni-motes-sala-zeta-zaragoza
