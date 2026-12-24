@@ -5,7 +5,7 @@
    "band": "Viki And The Christmas Jazz Band",
    "support": "",
    "venue": "Andador Ignacio Menaya Reinoso. Almozara",
-   "time": "",
+   "time": "12:00",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317929",
    "estilo": "Jazz",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
@@ -2411,6 +2411,14 @@
   {
    "band": "Melon Diesel",
    "date": "2027-04-03"
+  },
+  {
+   "band": "Noche Flamenco",
+   "date": "2027-01-20"
+  },
+  {
+   "band": "Caminero Trio. Al Toque",
+   "date": "2027-03-21"
   }
  ],
  "horas": {
@@ -2446,7 +2454,15 @@
   "2027-04-10|alchemyprojecttributoadirestraits": "20:30",
   "2027-04-10|homenajeadirestraitsporalchemyproject": "20:30",
   "2027-02-19|festivalhaypocorockandroll": "20:30",
-  "2027-02-19|festivalhaypocorockandrolltributo": "20:30"
+  "2027-02-19|festivalhaypocorockandrolltributo": "20:30",
+  "2026-12-24|vikiandthechristmasjazzband": "12:00",
+  "2026-12-25|refugiodelcrapula": "19:00",
+  "2026-12-27|somardascomedyespecialfindeano": "19:00",
+  "2027-01-03|somardascomedyespecialfindeano": "19:00",
+  "2027-01-08|partygoodfhader": "21:00",
+  "2027-01-10|thejuryexperience": "17:00",
+  "2027-01-16|thejazzroom": "18:00",
+  "2027-01-31|molanlos90festivalzaragoza": "20:00"
  },
  "estilos": {
   "Sick Brains": "Punk/Hardcore",
