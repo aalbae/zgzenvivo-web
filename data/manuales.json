@@ -5,7 +5,7 @@
    "band": "Viki And The Christmas Jazz Band",
    "support": "",
    "venue": "Andador Ignacio Menaya Reinoso. Almozara",
-   "time": "12:00",
+   "time": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317929",
    "estilo": "Jazz",
    "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
@@ -809,6 +809,17 @@
    "url": "https://entradas.ibercaja.es/compra/royal-concertgebouw-orchestra/TGC2627_09/",
    "estilo": "Clásica",
    "info": ""
+  },
+  {
+   "date": "2027-02-09",
+   "band": "Musethica",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "21:00",
+   "url": "https://www.rockandbluescafe.com/",
+   "estilo": "Clásica",
+   "info": "Cuarteto de cuerdas",
+   "gratis": true
   },
   {
    "date": "2027-02-12",
@@ -2407,17 +2418,7 @@
   "2027-04-09|mercedescanas": "22:00",
   "2027-02-19|pacopecadoinverfest": "22:00",
   "2027-04-10|alchemyprojecttributoadirestraits": "20:30",
-  "2027-04-10|homenajeadirestraitsporalchemyproject": "20:30",
-  "2027-02-19|festivalhaypocorockandroll": "20:30",
-  "2026-12-25|refugiodelcrapula": "19:00",
-  "2026-12-27|somardascomedyespecialfindeano": "19:00",
-  "2027-01-03|somardascomedyespecialfindeano": "19:00",
-  "2027-01-08|partygoodfhader": "21:00",
-  "2027-01-10|thejuryexperience": "17:00",
-  "2027-01-16|thejazzroom": "18:00",
-  "2027-01-28|veladasghiblitributo": "20:00",
-  "2027-01-31|molanlos90festivalzaragoza": "20:00",
-  "2026-12-24|vikiandthechristmasjazzband": "12:00"
+  "2027-04-10|homenajeadirestraitsporalchemyproject": "20:30"
  },
  "estilos": {
   "Sick Brains": "Punk/Hardcore",
@@ -2431,6 +2432,8 @@
   "2027-01-04|laecuaciondediraclaurenynestorviolinypiano": "Lauren y Néstor forman un dúo de violín y piano. Con «La Ecuación de Dirac» presentan un recital de música de cámara en el Centro Cívico Río Ebro, en el Actur, una buena ocasión para escuchar de cerca estos dos instrumentos en una sala pequeña. La entrada es gratuita con invitación.",
   "2027-01-09|moonshinewagon": "Trío vasco nacido en 2013 que toca bluegrass a toda velocidad, con la energía del punk y del heavy pero con instrumentos acústicos de cuerda como el banjo, la mandolina, el violín y el contrabajo. Llevan más de una década girando por Europa y América. En el Rock & Blues, con entrada libre.",
   "2027-02-19|pacopecado": "Pase de primera hora de Paco Pecado en La Lata de Bombillas, dentro de Inverfest. Su directo mezcla cumbia, rumba, bolero y ritmos electrónicos con aire de verbena, una propuesta pensada para bailar de principio a fin. Esa misma noche hay un segundo pase, a las 22:00.",
-  "2027-03-20|sarria": "Sarria llega al Rock & Blues con su gira «Mi Plan Tour». Hace rock de guitarras con melodías pop y mucho gancho en directo. En 2024 publicó con el sello Esmerarte el disco «El mundo es cruel (pero creo en él)», producido por Paco Loco en su estudio de El Puerto de Santa María."
+  "2027-03-20|sarria": "Sarria llega al Rock & Blues con su gira «Mi Plan Tour». Hace rock de guitarras con melodías pop y mucho gancho en directo. En 2024 publicó con el sello Esmerarte el disco «El mundo es cruel (pero creo en él)», producido por Paco Loco en su estudio de El Puerto de Santa María.",
+  "2027-02-13|musethica": "Musethica es un proyecto nacido en Zaragoza que forma a jóvenes músicos tocando en directo junto a profesionales. En esta sesión de invierno, el violonchelista Louis Rodde comparte escenario con Lena-Marie Stöger, Wiktoria Błaszczak y Parya Moulaei en un programa de cámara con el Divertimento K. 563 de Mozart y el Cuarteto n.º 2 de Arensky.",
+  "2027-02-09|musethica": "Música de cámara en el Rock & Blues: el cuarteto de cuerdas de Musethica, proyecto nacido en Zaragoza que lleva la música clásica a espacios poco habituales, se planta en la sala de la calle Cuatro de Agosto con Louis Rodde, Lena-Marie Stöger, Wiktoria Błaszczak y Parya Moulaei. Una ocasión para escuchar clásica de cerca, con acceso libre hasta completar aforo."
  }
 }
