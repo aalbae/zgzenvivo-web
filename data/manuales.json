@@ -1,6 +1,17 @@
 {
  "conciertos": [
   {
+   "support": "",
+   "gratis": true,
+   "info": "",
+   "date": "2026-12-24",
+   "band": "Mediterráneos",
+   "venue": "Centro Cívico Torrero",
+   "time": "12:00",
+   "url": "https://www.planomato.com/es/zaragoza/p/concierto-mediterraneos-zaragoza",
+   "estilo": "Versiones + Pop + Rock"
+  },
+  {
    "date": "2026-12-24",
    "band": "Viki And The Christmas Jazz Band",
    "support": "",
@@ -12,15 +23,15 @@
    "gratis": true
   },
   {
-   "support": "",
-   "gratis": true,
-   "info": "",
-   "date": "2026-12-24",
-   "band": "Mediterráneos",
-   "venue": "Centro Cívico Torrero",
-   "time": "12:00",
-   "url": "https://www.planomato.com/es/zaragoza/p/concierto-mediterraneos-zaragoza",
-   "estilo": "Versiones + Pop + Rock"
+   "date": "2026-12-25",
+   "band": "Digestivo Club",
+   "support": "Chelis, El Gran Puzzle Cózmico, Luso, Fabian Roelandt",
+   "venue": "La Ley Seca",
+   "time": "18:00",
+   "url": "",
+   "estilo": "",
+   "info": "Tarde de Navidad · 40 años de La Ley Seca",
+   "gratis": false
   },
   {
    "date": "2026-12-25",
@@ -226,6 +237,17 @@
    "gratis": false
   },
   {
+   "date": "2026-12-29",
+   "band": "Rock & Friends",
+   "support": "Reenemigos, Amanda a Faca",
+   "venue": "La Ley Seca",
+   "time": "21:00",
+   "url": "",
+   "estilo": "Rock",
+   "info": "Concierto de fin de año · Entrada libre",
+   "gratis": true
+  },
+  {
    "date": "2026-12-30",
    "band": "Yuri Ramos. Música Irresistible",
    "support": "",
@@ -423,6 +445,17 @@
    "estilo": "Bluegrass + Folk + Punk",
    "info": "",
    "gratis": true
+  },
+  {
+   "date": "2027-01-09",
+   "band": "Tributo Total",
+   "support": "",
+   "venue": "La Ley Seca",
+   "time": "21:00",
+   "url": "",
+   "estilo": "Tributo + Punk + Rock",
+   "info": "Homenaje a Siniestro Total",
+   "gratis": false
   },
   {
    "date": "2027-01-09",
@@ -632,6 +665,17 @@
    "url": "",
    "estilo": "Rock + Flamenco + Psicodelia",
    "info": ""
+  },
+  {
+   "date": "2027-01-23",
+   "band": "Krawall Kaos",
+   "support": "Kostramorfosis",
+   "venue": "La Ley Seca",
+   "time": "21:00",
+   "url": "",
+   "estilo": "Punk",
+   "info": "Kostramorfosis celebra sus 15 años · Puertas 20:00 · Zaragoza Desorden Records",
+   "gratis": false
   },
   {
    "date": "2027-01-23",
@@ -1171,6 +1215,17 @@
    "url": "https://entradas.ibercaja.es/compra/inverfest-2027-rita-payes-lucia-fumero/12033901/",
    "estilo": "Jazz",
    "info": "",
+   "gratis": false
+  },
+  {
+   "date": "2027-03-12",
+   "band": "Santa Canela",
+   "support": "",
+   "venue": "La Ley Seca",
+   "time": "",
+   "url": "",
+   "estilo": "",
+   "info": "Presentación de disco · Gira de salas",
    "gratis": false
   },
   {
