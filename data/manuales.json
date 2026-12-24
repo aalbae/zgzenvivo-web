@@ -374,6 +374,15 @@
   },
   {
    "date": "2027-01-08",
+   "band": "Mabuse y Dos Compayos",
+   "support": "",
+   "venue": "El Corazón Verde",
+   "time": "",
+   "url": "https://entradium.com",
+   "estilo": ""
+  },
+  {
+   "date": "2027-01-08",
    "band": "SÖT",
    "support": "Secuestro",
    "venue": "AVV Arrebato",
@@ -423,6 +432,16 @@
    "time": "",
    "url": "https://entradas.lalatadebombillas.es",
    "estilo": "Indie"
+  },
+  {
+   "date": "2027-01-09",
+   "band": "Gala benéfica Con V de Voz: Bandas Sonoras",
+   "support": "",
+   "venue": "Centro Cívico Teodoro Sánchez Punter",
+   "time": "17:30",
+   "url": "https://entradium.com",
+   "estilo": "Bandas sonoras",
+   "info": "A beneficio de Aspanoa (cáncer infantil)"
   },
   {
    "date": "2027-01-09",
@@ -657,6 +676,16 @@
    "info": "Ciclo de Introducción a la Música · Mozart y Mahler"
   },
   {
+   "date": "2027-01-17",
+   "band": "Aeterna: Caledonia",
+   "support": "",
+   "venue": "Espacio Shekináh (Iglesia Escuelas Pías)",
+   "time": "19:30",
+   "url": "https://entradium.com",
+   "estilo": "Clásica",
+   "info": "Beethoven, Schumann, Mendelssohn"
+  },
+  {
    "date": "2027-01-20",
    "band": "Noche Flamenco",
    "support": "",
@@ -834,6 +863,15 @@
    "url": "https://www.taquilla.com/entradas/festival-de-tributos-american-rock-punk",
    "estilo": "Tributo + Metal + Rock + Alternativo",
    "info": "Disorder (tributo a System of a Down), Bombtruck (tributo a Rage Against the Machine) y Black Horsemen (tributo a Metallica)"
+  },
+  {
+   "date": "2027-02-05",
+   "band": "Nukore",
+   "support": "Shivers",
+   "venue": "Sala Utopía",
+   "time": "20:30",
+   "url": "https://entradium.com",
+   "estilo": "Metal"
   },
   {
    "date": "2027-02-07",
@@ -1132,6 +1170,16 @@
    "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
    "estilo": "Pop + Rock + Indie",
    "info": ""
+  },
+  {
+   "date": "2027-02-27",
+   "band": "Spammerheads",
+   "support": "Azote Mental",
+   "venue": "Sala Z",
+   "time": "",
+   "url": "https://entradium.com",
+   "estilo": "EBM + Industrial",
+   "info": "Presentación del disco compartido «Resistencia al impacto»"
   },
   {
    "date": "2027-02-27",
@@ -2727,15 +2775,15 @@
   "2027-02-19|punksailor": "16,50",
   "2027-02-20|belenaguilera": "40",
   "2027-02-20|clearwatercreedencerevivaltributoacreedenceclearwaterrevival": "27",
-  "2027-02-20|frontera": "35",
+  "2027-02-20|frontera": "29",
   "2027-02-20|kaseogiracamisadefuerza": "49,50",
   "2027-02-20|losestanques": "18",
   "2027-02-20|nepalnepalinverfest": "16,50",
   "2027-02-20|pignoise": "33,50",
-  "2027-02-20|spino": "10,24",
+  "2027-02-20|spino": "10",
   "2027-02-21|ludovicoeinaudiesencial": "30",
   "2027-02-21|orquestareinoaragon": "8",
-  "2027-02-21|shecantaffordmascara": "12",
+  "2027-02-21|shecantaffordmascara": "11,72",
   "2027-02-22|themonsters": "14",
   "2027-02-23|hessekassel": "17,51",
   "2027-02-23|wdrfunkhausorchester": "16",
@@ -2758,10 +2806,10 @@
   "2027-03-03|orquestasinfonicadeamberes": "16",
   "2027-03-04|balkanparadiseorchestra": "18",
   "2027-03-04|diego900": "25",
-  "2027-03-05|alisondarwin": "13,73",
+  "2027-03-05|alisondarwin": "13,41",
   "2027-03-05|andy": "27,50",
   "2027-03-05|illpekenoergopro": "23",
-  "2027-03-05|terminalviolence": "12,67",
+  "2027-03-05|terminalviolence": "12,37",
   "2027-03-06|anabellee": "17,61",
   "2027-03-06|daigual": "19,80",
   "2027-03-06|inigoquintero": "22",
@@ -2886,6 +2934,13 @@
   "2027-12-03|fuga": "41,80",
   "2027-12-17|pegatina": "28",
   "2028-03-10|samurai": "27,50",
-  "2028-05-12|theworldofhanszimmertheimmersivesymphony": "71,50"
+  "2028-05-12|theworldofhanszimmertheimmersivesymphony": "71,50",
+  "2027-01-08|mabuseydoscompayos": "12",
+  "2027-01-17|aeternacaledonia": "10",
+  "2027-02-05|nukore": "7",
+  "2027-02-27|spammerheads": "13,67",
+  "2027-03-12|santacanela": "6,35",
+  "2026-12-25|digestivoclub": "12",
+  "2027-01-09|galabeneficaconvdevozbandassonoras": "7"
  }
 }
