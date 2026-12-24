@@ -1,28 +1,6 @@
 {
  "conciertos": [
   {
-   "support": "",
-   "gratis": true,
-   "info": "",
-   "date": "2026-12-23",
-   "band": "Mediterráneos",
-   "venue": "Calle Chimeneas (Arrabal)",
-   "time": "17:30",
-   "url": "https://www.planomato.com/es/zaragoza/p/mediterraneos-actuacion-musical-zaragoza",
-   "estilo": "Versiones + Pop + Rock"
-  },
-  {
-   "date": "2026-12-23",
-   "band": "Angie. Tributo a las grandes canciones de la música",
-   "support": "",
-   "venue": "Centro de Convivencia para Mayores Francisco de Goya",
-   "time": "18:00",
-   "url": "https://vivezaragoza.es/hoy/evento/tributo-grandes-canciones-de-la-musica-angie",
-   "estilo": "Tributo",
-   "info": "Gratis con invitación",
-   "gratis": true
-  },
-  {
    "date": "2026-12-24",
    "band": "Viki And The Christmas Jazz Band",
    "support": "",
@@ -2280,16 +2258,8 @@
    "date": "2026-12-26"
   },
   {
-   "band": "Ensayo Banda del Canal",
-   "date": "2026-12-23"
-  },
-  {
    "band": "Cosimo and the Hot Coils",
    "date": "2027-01-13"
-  },
-  {
-   "band": "La aldea del sol",
-   "date": "2026-12-23"
   },
   {
    "band": "La aldea del sol",
@@ -2378,7 +2348,6 @@
  ],
  "horas": {
   "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
-  "2026-12-23|zaragozaxmasband": "20:00",
   "2026-12-26|yuriramosmusicairresistible": "12:00",
   "2026-12-30|yuriramosmusicairresistible": "12:00",
   "2026-12-26|vikiandthechristmasjazzband": "17:30",
@@ -2410,7 +2379,6 @@
   "2027-04-10|alchemyprojecttributoadirestraits": "20:30",
   "2027-04-10|homenajeadirestraitsporalchemyproject": "20:30",
   "2027-02-19|festivalhaypocorockandroll": "20:30",
-  "2026-12-23|ensayobandadelcanal": "20:00",
   "2026-12-25|refugiodelcrapula": "19:00",
   "2026-12-27|somardascomedyespecialfindeano": "19:00",
   "2026-12-28|versionesimposiblesmelusvelilla": "19:00",
