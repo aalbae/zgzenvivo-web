@@ -236,3 +236,6 @@ dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sa
 @keyframes micoye{50%{box-shadow:0 0 0 6px rgba(226,35,26,.25)}}
 
 .bqaprox{margin:0 0 8px;font-size:14px;color:var(--mut)}.bqaprox b{color:inherit}
+
+/* 🍸 vermut (dic 2026) */
+.meta .verm{font-weight:600;white-space:nowrap}
