@@ -853,6 +853,17 @@
    "estilo": "Metal"
   },
   {
+   "date": "2027-02-06",
+   "band": "JUAN ZELADA",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "21:00",
+   "url": "https://www.rockandbluescafe.com/conciertos/juan-zelada-zaragoza-06-02-2027/",
+   "estilo": "",
+   "info": "Acceso libre",
+   "gratis": true
+  },
+  {
    "date": "2027-02-07",
    "band": "Solistas y Coro Sinfónico Amici Musicae",
    "support": "",
@@ -902,6 +913,17 @@
    "url": "https://www.rockandbluescafe.com/",
    "estilo": "Clásica",
    "info": "Cuarteto de cuerdas",
+   "gratis": true
+  },
+  {
+   "date": "2027-02-11",
+   "band": "SUSANA AZUARA",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "21:00",
+   "url": "https://www.rockandbluescafe.com/conciertos/susana-azuara-zaragoza-11-02-2027/",
+   "estilo": "",
+   "info": "Acceso libre",
    "gratis": true
   },
   {
@@ -1884,28 +1906,6 @@
    "url": "",
    "estilo": "Clásica + Bandas sonoras",
    "info": "Espectáculo orquestal presentado por Hans Zimmer"
-  },
-  {
-   "date": "2027-02-06",
-   "band": "JUAN ZELADA",
-   "support": "",
-   "venue": "Sala Rock & Blues",
-   "time": "21:00",
-   "url": "https://www.rockandbluescafe.com/conciertos/juan-zelada-zaragoza-06-02-2027/",
-   "estilo": "",
-   "info": "Acceso libre",
-   "gratis": true
-  },
-  {
-   "date": "2027-02-11",
-   "band": "SUSANA AZUARA",
-   "support": "",
-   "venue": "Sala Rock & Blues",
-   "time": "21:00",
-   "url": "https://www.rockandbluescafe.com/conciertos/susana-azuara-zaragoza-11-02-2027/",
-   "estilo": "",
-   "info": "Acceso libre",
-   "gratis": true
   }
  ],
  "estilos": {
@@ -1960,7 +1960,8 @@
   "2027-05-23|ratablanca40aniversario": "21:30",
   "2026-12-26|aniversariolesbianapink": "20:00",
   "2027-01-01|newyearseveparty": "01:00",
-  "2027-01-16|mescalinatributoraizlatina": "19:30"
+  "2027-01-16|mescalinatributoraizlatina": "19:30",
+  "2026-12-26|vertical": "12:00"
  },
  "quitar": [
   {
@@ -2672,6 +2673,22 @@
   {
    "band": "EL HOMENAJE QUE SABINA SE MERECE",
    "date": "2027-03-12"
+  },
+  {
+   "date": "2027-03-11",
+   "band": "Elliott Murphy Band"
+  },
+  {
+   "date": "2027-09-04",
+   "band": "Vive Latino Zaragoza 2027 viernes 3 sept"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Songs Shane Sang en Moliner 7"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Songs Shane Song"
   }
  ],
  "descripciones": {
