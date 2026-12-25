@@ -593,6 +593,17 @@
   },
   {
    "date": "2027-01-16",
+   "band": "Quiet Horns",
+   "support": "Skank 45 Sound System",
+   "venue": "Centro Cívico La Almozara",
+   "time": "18:00",
+   "url": "https://www.instagram.com/p/Dg7M_Tav1fm/",
+   "estilo": "Ska + Reggae",
+   "gratis": false,
+   "info": ""
+  },
+  {
+   "date": "2027-01-16",
    "band": "Mescalina ‘Tributo Raíz Latina’",
    "support": "",
    "venue": "Sala López",
@@ -663,6 +674,17 @@
    "url": "https://entradium.com",
    "estilo": "Clásica",
    "info": "Beethoven, Schumann, Mendelssohn"
+  },
+  {
+   "date": "2027-01-18",
+   "band": "Ensemble de Saxofones CSMA",
+   "support": "",
+   "venue": "Auditorio Eduardo del Pueyo (CSMA)",
+   "time": "18:00",
+   "url": "https://www.instagram.com/p/DgujI3Lje8s/",
+   "estilo": "Clásica",
+   "gratis": true,
+   "info": ""
   },
   {
    "date": "2027-01-20",
@@ -808,6 +830,28 @@
    "time": "21:00",
    "url": "https://www.creedencesound.com",
    "estilo": "Pop + Post-punk + Electrónica + Gótico"
+  },
+  {
+   "date": "2027-02-01",
+   "band": "Academia de Música Antigua CSMA: Serendipia",
+   "support": "",
+   "venue": "Auditorio Antón García Abril (CSMA)",
+   "time": "",
+   "url": "https://www.instagram.com/p/DgujI3Lje8s/",
+   "estilo": "Clásica",
+   "gratis": true,
+   "info": ""
+  },
+  {
+   "date": "2027-02-02",
+   "band": "Horizontes: R. Antão, G. Antão y V. Tsanko",
+   "support": "",
+   "venue": "Auditorio Eduardo del Pueyo (CSMA)",
+   "time": "",
+   "url": "https://www.instagram.com/p/DgujI3Lje8s/",
+   "estilo": "Clásica",
+   "gratis": true,
+   "info": ""
   },
   {
    "date": "2027-02-03",
@@ -1099,6 +1143,17 @@
    "gratis": false
   },
   {
+   "date": "2027-02-22",
+   "band": "Banda de Oboes y Fagotes CSMA",
+   "support": "",
+   "venue": "Conservatorio Superior de Música de Aragón (CSMA)",
+   "time": "13:00",
+   "url": "https://www.instagram.com/p/DgujI3Lje8s/",
+   "estilo": "Clásica",
+   "gratis": true,
+   "info": ""
+  },
+  {
    "date": "2027-02-23",
    "band": "WDR Funkhausorchester",
    "support": "",
@@ -1106,6 +1161,17 @@
    "time": "19:30",
    "url": "https://www.planomato.com/es/zaragoza/p/concierto-wdr-funkhausorchester",
    "estilo": "Clásica + Jazz + Swing",
+   "info": ""
+  },
+  {
+   "date": "2027-02-24",
+   "band": "Octeto de Violonchelos CSMA",
+   "support": "",
+   "venue": "Conservatorio Superior de Música de Aragón (CSMA)",
+   "time": "13:00",
+   "url": "https://www.instagram.com/p/DgujI3Lje8s/",
+   "estilo": "Clásica",
+   "gratis": true,
    "info": ""
   },
   {
@@ -1194,6 +1260,17 @@
    "gratis": true
   },
   {
+   "date": "2027-03-01",
+   "band": "Academia de Música Antigua CSMA",
+   "support": "",
+   "venue": "Auditorio Antón García Abril (CSMA)",
+   "time": "13:00",
+   "url": "https://www.instagram.com/p/DgujI3Lje8s/",
+   "estilo": "Clásica",
+   "gratis": true,
+   "info": ""
+  },
+  {
    "date": "2027-03-03",
    "band": "Orquesta Sinfónica de Amberes",
    "support": "",
@@ -1221,6 +1298,17 @@
    "time": "11:30",
    "url": "https://vivezaragoza.es/hoy/evento/orquesta-sinfonica-ciudad-de-zaragoza",
    "estilo": "Clásica",
+   "info": ""
+  },
+  {
+   "date": "2027-03-07",
+   "band": "Orquesta de Tango CSMA",
+   "support": "",
+   "venue": "Auditorio Eduardo del Pueyo (CSMA)",
+   "time": "12:00",
+   "url": "https://www.instagram.com/p/DgujI3Lje8s/",
+   "estilo": "Tango + Clásica",
+   "gratis": true,
    "info": ""
   },
   {
@@ -1339,6 +1427,17 @@
    "time": "19:30",
    "url": "https://vivezaragoza.es/hoy/evento/al-ayre-espanol-2027-03-15",
    "estilo": "Clásica + Barroca",
+   "info": ""
+  },
+  {
+   "date": "2027-03-17",
+   "band": "Ensemble de Fagotes CSMA",
+   "support": "",
+   "venue": "Conservatorio Superior de Música de Aragón (CSMA)",
+   "time": "13:00",
+   "url": "https://www.instagram.com/p/DgujI3Lje8s/",
+   "estilo": "Clásica",
+   "gratis": true,
    "info": ""
   },
   {
@@ -2690,6 +2789,14 @@
   {
    "date": "2026-12-27",
    "band": "Songs Shane Song"
+  },
+  {
+   "date": "2027-01-16",
+   "band": "Ciclo 50003 YARD"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Te Debo un Baile: Desafinado"
   }
  ],
  "descripciones": {
