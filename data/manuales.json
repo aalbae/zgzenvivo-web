@@ -1884,6 +1884,28 @@
    "url": "",
    "estilo": "Clásica + Bandas sonoras",
    "info": "Espectáculo orquestal presentado por Hans Zimmer"
+  },
+  {
+   "date": "2027-02-06",
+   "band": "JUAN ZELADA",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "21:00",
+   "url": "https://www.rockandbluescafe.com/conciertos/juan-zelada-zaragoza-06-02-2027/",
+   "estilo": "",
+   "info": "Acceso libre",
+   "gratis": true
+  },
+  {
+   "date": "2027-02-11",
+   "band": "SUSANA AZUARA",
+   "support": "",
+   "venue": "Sala Rock & Blues",
+   "time": "21:00",
+   "url": "https://www.rockandbluescafe.com/conciertos/susana-azuara-zaragoza-11-02-2027/",
+   "estilo": "",
+   "info": "Acceso libre",
+   "gratis": true
   }
  ],
  "estilos": {
@@ -2642,6 +2664,14 @@
   {
    "date": "2027-04-24",
    "band": "DJ Symphonic: Cinema Legends"
+  },
+  {
+   "band": "LENDAKARIS MUERTOS",
+   "date": "2027-02-20"
+  },
+  {
+   "band": "EL HOMENAJE QUE SABINA SE MERECE",
+   "date": "2027-03-12"
   }
  ],
  "descripciones": {
