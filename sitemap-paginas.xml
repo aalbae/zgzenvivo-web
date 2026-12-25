@@ -58,7 +58,6 @@
 <url><loc>https://zgzenvivo.es/sala/centro-civico-distrito-14-la-jota/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/centro-civico-torrero/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/el-refugio-del-crapula/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
-<url><loc>https://zgzenvivo.es/sala/plaza-del-pilar/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/ermita-de-san-sebastian/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/bar-el-corazon-verde/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/centro-civico-santa-isabel/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
@@ -90,6 +89,7 @@
 <url><loc>https://zgzenvivo.es/sala/auditorio-de-zaragoza/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/el-tunel/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/centro-civico-la-almozara/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+<url><loc>https://zgzenvivo.es/sala/plaza-del-pilar/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/explanada-del-recinto-expo/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/mapa/</loc><lastmod>2026-12-25</lastmod><priority>0.9</priority></url>
 <url><loc>https://zgzenvivo.es/salas/</loc><lastmod>2026-12-25</lastmod><priority>0.9</priority></url>
@@ -351,7 +351,6 @@
 <url><loc>https://zgzenvivo.es/concierto/clearwater-creedence-revival-tributo-la-casa-del-loco-2027-02-20/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/spino-sala-utopia-2027-02-20/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/pignoise-sala-multiusos-de-epila-2027-02-20/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/lendakaris-muertos-teatro-de-las-esquinas-2027-02-20/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/kase-o-gira-camisa-de-fuerza-pabellon-principe-felipe-2027-02-20/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/los-estanques-sala-rock-y-blues-2027-02-20/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/nepal-nepal-inverfest-la-lata-de-bombillas-2027-02-20/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -560,6 +559,7 @@
 <url><loc>https://zgzenvivo.es/concierto/giulietta-y-federico-el-refugio-del-crapula-2026-12-25/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/zamaika-sala-creedence-2026-12-25/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/viki-and-the-christmas-jazz-band-actur-2026-12-26/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/diego-molina-pop-del-2000-hasta-hoy-plaza-del-pilar-2026-12-26/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/morricone-y-100-anos-de-cine-sala-mozart-2026-12-26/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/gustavo-gimenez-e-ignacio-falcon-1796-lithocirkuit-2026-12-27/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/gran-concierto-de-ano-nuevo-orquesta-sinfonica-ciudad-de-zar-sala-mozart-2026-12-27/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
