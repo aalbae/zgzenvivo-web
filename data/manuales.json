@@ -115,6 +115,17 @@
   },
   {
    "date": "2026-12-26",
+   "band": "Diego Molina. Pop del 2000 hasta hoy",
+   "support": "",
+   "venue": "Plaza del Pilar",
+   "time": "19:00",
+   "url": "https://vivezaragoza.es/hoy/evento/pop-del-2000-hasta-hoy-diego-molina",
+   "estilo": "Pop",
+   "info": "Muestra Navideña del Ayuntamiento · Acceso libre",
+   "gratis": true
+  },
+  {
+   "date": "2026-12-26",
    "band": "Hueco",
    "support": "",
    "venue": "Sala Z",
@@ -1924,7 +1935,8 @@
   "2027-01-10|thejuryexperience": "17:00",
   "2027-01-16|thejazzroom": "18:00",
   "2027-01-31|molanlos90festivalzaragoza": "20:00",
-  "2027-05-23|ratablanca40aniversario": "21:30"
+  "2027-05-23|ratablanca40aniversario": "21:30",
+  "2026-12-26|aniversariolesbianapink": "20:00"
  },
  "quitar": [
   {
@@ -2620,6 +2632,14 @@
   {
    "band": "Gotthard en Bilbao",
    "date": "2027-09-19"
+  },
+  {
+   "date": "2027-03-20",
+   "band": "DJ Symphonic, New Edition"
+  },
+  {
+   "date": "2027-04-24",
+   "band": "DJ Symphonic: Cinema Legends"
   }
  ],
  "descripciones": {
