@@ -1,28 +1,6 @@
 {
  "conciertos": [
   {
-   "support": "",
-   "gratis": true,
-   "info": "",
-   "date": "2026-12-24",
-   "band": "Mediterráneos",
-   "venue": "Centro Cívico Torrero",
-   "time": "12:00",
-   "url": "https://www.planomato.com/es/zaragoza/p/concierto-mediterraneos-zaragoza",
-   "estilo": "Versiones + Pop + Rock"
-  },
-  {
-   "date": "2026-12-24",
-   "band": "Viki And The Christmas Jazz Band",
-   "support": "",
-   "venue": "Andador Ignacio Menaya Reinoso. Almozara",
-   "time": "12:00",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317929",
-   "estilo": "Jazz",
-   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
-   "gratis": true
-  },
-  {
    "date": "2026-12-25",
    "band": "Digestivo Club",
    "support": "Chelis, El Gran Puzzle Cózmico, Luso, Fabian Roelandt",
@@ -1938,7 +1916,6 @@
   "2027-04-10|homenajeadirestraitsporalchemyproject": "20:30",
   "2027-02-19|festivalhaypocorockandroll": "20:30",
   "2027-02-19|festivalhaypocorockandrolltributo": "20:30",
-  "2026-12-24|vikiandthechristmasjazzband": "12:00",
   "2026-12-25|digestivoclub": "18:00",
   "2026-12-25|refugiodelcrapula": "19:00",
   "2026-12-27|somardascomedyespecialfindeano": "19:00",
