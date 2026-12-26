@@ -398,7 +398,8 @@
    "venue": "Sala La Lata de Bombillas",
    "time": "21:00",
    "url": "https://entradas.lalatadebombillas.es",
-   "estilo": "Indie"
+   "estilo": "Indie",
+   "info": "Entradas solo en taquilla"
   },
   {
    "date": "2027-01-09",
@@ -587,7 +588,8 @@
    "venue": "Sala La Lata de Bombillas",
    "time": "21:00",
    "url": "https://entradas.lalatadebombillas.es",
-   "estilo": "Rock"
+   "estilo": "Rock",
+   "info": "Puertas y sesión Hey Monstruo a las 21:00 · Los Malinches tocan a las 24:00"
   },
   {
    "date": "2027-01-16",
@@ -1179,13 +1181,12 @@
    "date": "2027-02-26",
    "band": "Adam Cohen",
    "support": "",
-   "venue": "Auditorio de Zaragoza",
+   "venue": "Sala Mozart",
    "time": "21:00",
    "url": "https://feverup.com/m/796837",
    "estilo": "Cantautor + Rock",
-   "info": "Everybody Knows: Leonard Cohen · Concierto oficial del 10º aniversario, interpretado por su hijo Adam Cohen",
-   "gratis": false,
-   "aviso": ""
+   "info": "Everybody Knows Leonard Cohen: el concierto oficial del 10º aniversario, interpretado por su hijo Adam Cohen",
+   "gratis": false
   },
   {
    "date": "2027-02-26",
@@ -2003,7 +2004,8 @@
   "hnos munoz": "Pop/R&B",
   "Ultraligera. Lapsus Tour": "Rock",
   "Invitación al viaje": "Clásica contemporánea",
-  "EL SELU": "Chirigota + Humor musical"
+  "EL SELU": "Chirigota + Humor musical",
+  "Tennessee": "Rockabilly + Rock & Roll"
  },
  "horas": {
   "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
@@ -2062,7 +2064,8 @@
   "2027-03-13|conchitainverfest": "20:00",
   "2027-03-14|jamesrhodesinverfest": "19:00",
   "2027-04-24|la126": "21:00",
-  "2027-02-19|pacopecado": "22:00"
+  "2027-02-19|pacopecado": "22:00",
+  "2027-04-03|joaquinhernandez": "21:00"
  },
  "quitar": [
   {
@@ -3160,6 +3163,7 @@
   "2027-05-06|larrycambellandteresawilliams": "20",
   "2027-05-29|jpharristhetoughchoices": "20",
   "2027-03-12|carasuenoconbanda": "14",
-  "2027-02-18|elselu": "30"
+  "2027-02-18|elselu": "30",
+  "2027-02-12|hnosmunoz": "16,50"
  }
 }
