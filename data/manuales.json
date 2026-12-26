@@ -1904,23 +1904,23 @@
   {
    "date": "2027-09-03",
    "band": "Vive Latino Festival",
-   "support": "",
-   "venue": "Explanada del Recinto Expo",
+   "support": "Ácido Pantera, Bunbury, Cora Yako, Caifanes, Carmen Sánchez Viamonte, Delacueva, Carlos Ares, Edén Muñoz, El Festín de León Benavente, El Zar, Elefantes, Fobia, Jorge Drexler, Juanjo Bona, La Bien Querida, La Texana, La Casa Azul, La Paloma, La La Love You, La Oreja de Van Gogh, Los Zigarros, Moenia, Natalia Lacunza, Ona Mafalda, Pablo Estallo, Puño Dragón, R de Rumba & Porcel, Shego, Vetusta Morla, Vega, Yago y Los Olvidados, Zaharave",
+   "venue": "Espacio EXPO",
    "time": "",
    "url": "https://www.laganzua.net/conciertos/vive-latino-festival-2027-zaragoza-1019434",
-   "estilo": "Indie + Latino + Rock",
-   "info": "Primera jornada (3 y 4 de septiembre)",
+   "estilo": "Rock + Latino + Indie",
+   "info": "Festival de dos días (3 y 4 de septiembre). Cartel completo de los dos días: el reparto por días aún no está publicado.",
    "gratis": false
   },
   {
    "date": "2027-09-04",
    "band": "Vive Latino Festival",
-   "support": "",
-   "venue": "Explanada del Recinto Expo",
+   "support": "Ácido Pantera, Bunbury, Cora Yako, Caifanes, Carmen Sánchez Viamonte, Delacueva, Carlos Ares, Edén Muñoz, El Festín de León Benavente, El Zar, Elefantes, Fobia, Jorge Drexler, Juanjo Bona, La Bien Querida, La Texana, La Casa Azul, La Paloma, La La Love You, La Oreja de Van Gogh, Los Zigarros, Moenia, Natalia Lacunza, Ona Mafalda, Pablo Estallo, Puño Dragón, R de Rumba & Porcel, Shego, Vetusta Morla, Vega, Yago y Los Olvidados, Zaharave",
+   "venue": "Espacio EXPO",
    "time": "",
    "url": "https://www.laganzua.net/conciertos/vive-latino-festival-2027-zaragoza-1019434",
-   "estilo": "Indie + Latino + Rock",
-   "info": "Segunda jornada (3 y 4 de septiembre)",
+   "estilo": "Rock + Latino + Indie",
+   "info": "Festival de dos días (3 y 4 de septiembre). Cartel completo de los dos días: el reparto por días aún no está publicado.",
    "gratis": false
   },
   {
@@ -2043,7 +2043,13 @@
   "2026-12-28|esenzia10anosdehistoria": "19:30",
   "2027-01-17|aeternacaledonia": "19:30",
   "2027-02-01|academiademusicaantiguacsmaserendipia": "13:00",
-  "2027-02-02|horizontesrantaogantaoyvtsanko": "18:00"
+  "2027-02-02|horizontesrantaogantaoyvtsanko": "18:00",
+  "2027-03-10|maytemartininverfest": "20:00",
+  "2027-03-11|quiquegonzalezinverfest": "20:00",
+  "2027-03-12|ritapayesluciafumeroinverfest": "20:00",
+  "2027-03-13|conchitainverfest": "20:00",
+  "2027-03-14|jamesrhodesinverfest": "19:00",
+  "2027-04-24|la126": "21:00"
  },
  "quitar": [
   {
@@ -2779,6 +2785,10 @@
   {
    "date": "2027-01-03",
    "band": "EL PRIMER CONCIERTO DEL AÑO"
+  },
+  {
+   "date": "2027-12-19",
+   "band": "Dancing ABBA"
   }
  ],
  "descripciones": {
@@ -3127,6 +3137,14 @@
   "2027-02-27|spammerheads": "13,67",
   "2027-03-12|santacanela": "6,35",
   "2026-12-25|digestivoclub": "12",
-  "2027-05-23|ratablanca40aniversario": "38,99"
+  "2027-05-23|ratablanca40aniversario": "38,99",
+  "2027-03-10|maytemartininverfest": "40",
+  "2027-03-11|quiquegonzalezinverfest": "40",
+  "2027-03-12|ritapayesluciafumeroinverfest": "40",
+  "2027-03-13|conchitainverfest": "35",
+  "2027-03-14|jamesrhodesinverfest": "45",
+  "2027-05-06|larrycambellandteresawilliams": "20",
+  "2027-05-29|jpharristhetoughchoices": "20",
+  "2027-03-12|carasuenoconbanda": "14"
  }
 }
