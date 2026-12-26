@@ -935,8 +935,8 @@
    "venue": "Sala Rock & Blues",
    "time": "21:00",
    "url": "https://www.rockandbluescafe.com/conciertos/susana-azuara-zaragoza-11-02-2027/",
-   "estilo": "",
-   "info": "Acceso libre",
+   "estilo": "Pop + Soul",
+   "info": "Acceso libre hasta completar aforo",
    "gratis": true
   },
   {
@@ -2005,7 +2005,8 @@
   "Ultraligera. Lapsus Tour": "Rock",
   "Invitación al viaje": "Clásica contemporánea",
   "EL SELU": "Chirigota + Humor musical",
-  "Tennessee": "Rockabilly + Rock & Roll"
+  "Tennessee": "Rockabilly + Rock & Roll",
+  "SUSANA AZUARA": "Pop + Soul"
  },
  "horas": {
   "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
@@ -2805,6 +2806,10 @@
   {
    "date": "2027-12-19",
    "band": "Dancing ABBA"
+  },
+  {
+   "date": "2027-02-11",
+   "band": "Freddies Kings"
   }
  ],
  "descripciones": {
