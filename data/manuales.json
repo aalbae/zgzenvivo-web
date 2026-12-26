@@ -1379,6 +1379,17 @@
    "gratis": false
   },
   {
+   "date": "2027-03-13",
+   "band": "Gilberto Santa Rosa",
+   "support": "",
+   "venue": "Auditorio de Zaragoza",
+   "time": "21:00",
+   "url": "https://www.laganzua.net/conciertos/gilberto-santa-rosa-zaragoza-1019419",
+   "estilo": "Salsa + Latino",
+   "info": "World Tour 2027 «La Media Vuelta»",
+   "gratis": false
+  },
+  {
    "date": "2027-03-14",
    "band": "James Rhodes. Inverfest",
    "support": "",
@@ -2068,7 +2079,8 @@
   "2027-03-14|jamesrhodesinverfest": "19:00",
   "2027-04-24|la126": "21:00",
   "2027-02-19|pacopecado": "22:00",
-  "2027-04-03|joaquinhernandez": "21:00"
+  "2027-04-03|joaquinhernandez": "21:00",
+  "2027-05-22|latraviataoperadeverdi": "19:00"
  },
  "quitar": [
   {
@@ -3171,6 +3183,7 @@
   "2027-05-29|jpharristhetoughchoices": "20",
   "2027-03-12|carasuenoconbanda": "14",
   "2027-02-18|elselu": "30",
-  "2027-02-12|hnosmunoz": "16,50"
+  "2027-02-12|hnosmunoz": "16,50",
+  "2027-05-22|latraviataoperadeverdi": "30"
  }
 }
