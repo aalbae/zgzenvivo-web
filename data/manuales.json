@@ -1004,6 +1004,17 @@
    "gratis": false
   },
   {
+   "date": "2027-02-18",
+   "band": "EL SELU",
+   "support": "",
+   "venue": "Sala Mozart",
+   "time": "20:30",
+   "url": "https://auditoriozaragoza.com/programacion/el-selu/",
+   "estilo": "Chirigota + Humor musical",
+   "info": "Universo Cádi",
+   "gratis": false
+  },
+  {
    "date": "2027-02-19",
    "band": "Punk Sailor",
    "support": "",
@@ -1991,7 +2002,8 @@
   "Exhibición de cante de Royo del Rabal": "Jota/Folk",
   "hnos munoz": "Pop/R&B",
   "Ultraligera. Lapsus Tour": "Rock",
-  "Invitación al viaje": "Clásica contemporánea"
+  "Invitación al viaje": "Clásica contemporánea",
+  "EL SELU": "Chirigota + Humor musical"
  },
  "horas": {
   "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
@@ -2802,7 +2814,8 @@
   "2027-02-16|musethica": "Segunda cita de Musethica en el Rock & Blues este febrero, ahora con un cuarteto de violas y un quinteto de cuerdas: seis violistas, dos violinistas y un violonchelista. El proyecto, nacido en Zaragoza, forma a jóvenes músicos tocando en directo junto a profesionales y lleva la música de cámara a espacios poco habituales. Acceso libre hasta completar aforo.",
   "2026-12-28|esenzia10anosdehistoria": "esenZia: 10 años de historia es el espectáculo con el que un grupo de jota celebra su primera década sobre los escenarios. Une música, canto y baile en un recorrido que mezcla el legado heredado con su manera actual de vivir la jota, una tradición que reivindican como algo vivo y presente.",
   "2027-01-17|aeternacaledonia": "La orquesta zaragozana Ars Æterna presenta Caledonia, un programa del Romanticismo sinfónico inspirado en la antigua Escocia. Suenan la Obertura Coriolano de Beethoven, la Obertura, Scherzo y Finale de Schumann y la Sinfonía n.º 3 «Escocesa» de Mendelssohn, en el Espacio Shekináh de las Escuelas Pías.",
-  "2027-01-03|elprimerconciertodelanosinfonicaciudaddezaragoza": "La Sinfónica Ciudad de Zaragoza, orquesta residente del Auditorio, abre el año en la Sala Mozart con su tradicional concierto de Año Nuevo, dentro del Ciclo de Introducción a la Música. Dirige Laura Pérez Soria y participa el Estudio de Danza María de Ávila, con coreografías de Antonio Ayesta y Claudia Faci."
+  "2027-01-03|elprimerconciertodelanosinfonicaciudaddezaragoza": "La Sinfónica Ciudad de Zaragoza, orquesta residente del Auditorio, abre el año en la Sala Mozart con su tradicional concierto de Año Nuevo, dentro del Ciclo de Introducción a la Música. Dirige Laura Pérez Soria y participa el Estudio de Danza María de Ávila, con coreografías de Antonio Ayesta y Claudia Faci.",
+  "2027-02-18|elselu": "José Luis García Cossío, El Selu, autor de chirigotas del Carnaval de Cádiz con más de treinta años de trayectoria, trae «Universo Cádi»: un espectáculo de humor y sátira con banda en directo en el que repasa los personajes más queridos de sus chirigotas, con cuplés, pasodobles y popurrís."
  },
  "precios": {
   "2026-12-25|giuliettafederico": "10",
@@ -3145,6 +3158,7 @@
   "2027-03-14|jamesrhodesinverfest": "45",
   "2027-05-06|larrycambellandteresawilliams": "20",
   "2027-05-29|jpharristhetoughchoices": "20",
-  "2027-03-12|carasuenoconbanda": "14"
+  "2027-03-12|carasuenoconbanda": "14",
+  "2027-02-18|elselu": "30"
  }
 }
