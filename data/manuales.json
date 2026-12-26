@@ -1,50 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-25",
-   "band": "Digestivo Club",
-   "support": "Chelis, El Gran Puzzle Cózmico, Luso, Fabian Roelandt",
-   "venue": "La Ley Seca",
-   "time": "18:00",
-   "url": "",
-   "estilo": "",
-   "info": "Tarde de Navidad · 40 años de La Ley Seca",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-25",
-   "band": "Giulietta & Federico",
-   "support": "",
-   "venue": "El Refugio del Crápula",
-   "time": "19:00",
-   "url": "https://www.elcrapula.es/",
-   "estilo": "Canción italiana + Pop",
-   "info": ""
-  },
-  {
-   "date": "2026-12-25",
-   "band": "Jam del Zorro",
-   "support": "One Vision – Tribute Queen",
-   "venue": "Sala Z",
-   "time": "21:30",
-   "url": "https://www.instagram.com/sala_z_/",
-   "estilo": "Tributo + Rock + Blues + Funk",
-   "info": "Especial Navidad: abre One Vision (tributo a Queen) y después jam session con escenario abierto · Entrada libre",
-   "gratis": true,
-   "aviso": ""
-  },
-  {
-   "date": "2026-12-25",
-   "band": "Zamaika",
-   "support": "Rude Wagon",
-   "venue": "Sala Creedence",
-   "time": "23:00",
-   "url": "https://www.instagram.com/sala_creedence/",
-   "estilo": "Reggae",
-   "info": "Rude Wagon · Demolition Sound Machine: reggae dancehall, rap, jungle y UK",
-   "gratis": true
-  },
-  {
    "date": "2026-12-26",
    "band": "Vermut Molinero con Vertical",
    "support": "",
@@ -2005,6 +1961,17 @@
    "url": "",
    "estilo": "Clásica + Bandas sonoras",
    "info": "Espectáculo orquestal presentado por Hans Zimmer"
+  },
+  {
+   "date": "2027-12-25",
+   "band": "DIGESTIVO CLUB",
+   "support": "",
+   "venue": "La Ley Seca",
+   "time": "",
+   "url": "",
+   "estilo": "",
+   "info": "",
+   "gratis": false
   }
  ],
  "estilos": {
@@ -2048,8 +2015,6 @@
   "2027-04-10|homenajeadirestraitsporalchemyproject": "20:30",
   "2027-02-19|festivalhaypocorockandroll": "20:30",
   "2027-02-19|festivalhaypocorockandrolltributo": "20:30",
-  "2026-12-25|digestivoclub": "18:00",
-  "2026-12-25|refugiodelcrapula": "19:00",
   "2026-12-27|somardascomedyespecialfindeano": "19:00",
   "2027-01-03|somardascomedyespecialfindeano": "19:00",
   "2027-01-08|partygoodfhader": "21:00",
@@ -2613,14 +2578,6 @@
   {
    "band": "Banda Sinfónica del Conservatorio Superior de Música de Aragón",
    "date": "2027-03-14"
-  },
-  {
-   "band": "Giulietta Y Federico Canzione Italiane Per Tutti",
-   "date": "2026-12-25"
-  },
-  {
-   "band": "El Refugio del Crápula",
-   "date": "2026-12-25"
   },
   {
    "band": "Crowded + Perfect Blue",
