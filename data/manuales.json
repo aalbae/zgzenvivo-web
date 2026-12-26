@@ -283,7 +283,7 @@
    "url": "https://duodirac.es",
    "estilo": "Clásica",
    "gratis": true,
-   "info": "Gratis con invitación"
+   "info": "Gratis con donativo"
   },
   {
    "date": "2027-01-05",
@@ -1953,16 +1953,6 @@
    "info": "Gira «Salas del Barrio»"
   },
   {
-   "date": "2028-05-12",
-   "band": "The World of Hans Zimmer – The Immersive Symphony",
-   "support": "",
-   "venue": "Pabellón Príncipe Felipe",
-   "time": "20:00",
-   "url": "",
-   "estilo": "Clásica + Bandas sonoras",
-   "info": "Espectáculo orquestal presentado por Hans Zimmer"
-  },
-  {
    "date": "2027-12-25",
    "band": "DIGESTIVO CLUB",
    "support": "",
@@ -1972,6 +1962,16 @@
    "estilo": "",
    "info": "",
    "gratis": false
+  },
+  {
+   "date": "2028-05-12",
+   "band": "The World of Hans Zimmer – The Immersive Symphony",
+   "support": "",
+   "venue": "Pabellón Príncipe Felipe",
+   "time": "20:00",
+   "url": "",
+   "estilo": "Clásica + Bandas sonoras",
+   "info": "Espectáculo orquestal presentado por Hans Zimmer"
   }
  ],
  "estilos": {
@@ -2754,6 +2754,10 @@
   {
    "date": "2026-12-26",
    "band": "Te Debo un Baile: Desafinado"
+  },
+  {
+   "date": "2027-01-04",
+   "band": "Recital de Violín y Piano. La Ecuación de Dirac"
   }
  ],
  "descripciones": {
