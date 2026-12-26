@@ -275,6 +275,17 @@
    "gratis": false
   },
   {
+   "date": "2027-01-03",
+   "band": "El primer concierto del año · Sinfónica Ciudad de Zaragoza",
+   "support": "Estudio de Danza María de Ávila",
+   "venue": "Sala Mozart",
+   "time": "11:30",
+   "url": "https://entradas.ibercaja.es/compra/el-primer-concierto-del-ano/CIM27_01/",
+   "estilo": "Clásica",
+   "gratis": false,
+   "info": ""
+  },
+  {
    "date": "2027-01-04",
    "band": "La Ecuación de Dirac · Lauren y Néstor (violín y piano)",
    "support": "",
@@ -2026,7 +2037,10 @@
   "2027-01-01|newyearseveparty": "01:00",
   "2027-01-16|mescalinatributoraizlatina": "19:30",
   "2026-12-26|vertical": "12:00",
-  "2027-01-16|losbienbien": "12:30"
+  "2027-01-16|losbienbien": "12:30",
+  "2027-01-30|elyella": "21:00",
+  "2026-12-28|esenzia10anosdehistoria": "19:30",
+  "2027-01-17|aeternacaledonia": "19:30"
  },
  "quitar": [
   {
@@ -2758,17 +2772,24 @@
   {
    "date": "2027-01-04",
    "band": "Recital de Violín y Piano. La Ecuación de Dirac"
+  },
+  {
+   "date": "2027-01-03",
+   "band": "EL PRIMER CONCIERTO DEL AÑO"
   }
  ],
  "descripciones": {
   "2026-12-25|jamdelzorro": "Noche de Navidad en la Sala Z con dos partes. Abre One Vision, banda tributo a Queen que repasa los grandes temas de Freddie Mercury y compañía. Después llega la Jam Session Zorrera, con el escenario abierto a músicos de la ciudad, que pueden subir con su propio instrumento o con los de la sala. Entrada libre.",
-  "2027-01-04|laecuaciondediraclaurenynestorviolinypiano": "Lauren y Néstor forman un dúo de violín y piano. Con «La Ecuación de Dirac» presentan un recital de música de cámara en el Centro Cívico Río Ebro, en el Actur, una buena ocasión para escuchar de cerca estos dos instrumentos en una sala pequeña. La entrada es gratuita con invitación.",
+  "2027-01-04|laecuaciondediraclaurenynestorviolinypiano": "Lauren y Néstor forman un dúo de violín y piano. Con «La Ecuación de Dirac» presentan un recital en el Centro Cívico Río Ebro, en el Actur, que va de Sarasate, Mozart, Chopin y Ravel a la música de Kung Fu Panda y el Take Five de Paul Desmond. Entrada libre con donativo.",
   "2027-01-09|moonshinewagon": "Trío vasco nacido en 2013 que toca bluegrass a toda velocidad, con la energía del punk y del heavy pero con instrumentos acústicos de cuerda como el banjo, la mandolina, el violín y el contrabajo. Llevan más de una década girando por Europa y América. En el Rock & Blues, con entrada libre.",
   "2027-02-19|pacopecado": "Pase de primera hora de Paco Pecado en La Lata de Bombillas, dentro de Inverfest. Su directo mezcla cumbia, rumba, bolero y ritmos electrónicos con aire de verbena, una propuesta pensada para bailar de principio a fin. Esa misma noche hay un segundo pase, a las 22:00.",
   "2027-03-20|sarria": "Sarria llega al Rock & Blues con su gira «Mi Plan Tour». Hace rock de guitarras con melodías pop y mucho gancho en directo. En 2024 publicó con el sello Esmerarte el disco «El mundo es cruel (pero creo en él)», producido por Paco Loco en su estudio de El Puerto de Santa María.",
   "2027-02-13|musethica": "Musethica es un proyecto nacido en Zaragoza que forma a jóvenes músicos tocando en directo junto a profesionales. En esta sesión de invierno, el violonchelista Louis Rodde comparte escenario con Lena-Marie Stöger, Wiktoria Błaszczak y Parya Moulaei en un programa de cámara con el Divertimento K. 563 de Mozart y el Cuarteto n.º 2 de Arensky.",
   "2027-02-09|musethica": "Música de cámara en el Rock & Blues: el cuarteto de cuerdas de Musethica, proyecto nacido en Zaragoza que lleva la música clásica a espacios poco habituales, se planta en la sala de la calle Cuatro de Agosto con Louis Rodde, Lena-Marie Stöger, Wiktoria Błaszczak y Parya Moulaei. Una ocasión para escuchar clásica de cerca, con acceso libre hasta completar aforo.",
-  "2027-02-16|musethica": "Segunda cita de Musethica en el Rock & Blues este febrero, ahora con un cuarteto de violas y un quinteto de cuerdas: seis violistas, dos violinistas y un violonchelista. El proyecto, nacido en Zaragoza, forma a jóvenes músicos tocando en directo junto a profesionales y lleva la música de cámara a espacios poco habituales. Acceso libre hasta completar aforo."
+  "2027-02-16|musethica": "Segunda cita de Musethica en el Rock & Blues este febrero, ahora con un cuarteto de violas y un quinteto de cuerdas: seis violistas, dos violinistas y un violonchelista. El proyecto, nacido en Zaragoza, forma a jóvenes músicos tocando en directo junto a profesionales y lleva la música de cámara a espacios poco habituales. Acceso libre hasta completar aforo.",
+  "2026-12-28|esenzia10anosdehistoria": "esenZia: 10 años de historia es el espectáculo con el que un grupo de jota celebra su primera década sobre los escenarios. Une música, canto y baile en un recorrido que mezcla el legado heredado con su manera actual de vivir la jota, una tradición que reivindican como algo vivo y presente.",
+  "2027-01-17|aeternacaledonia": "La orquesta zaragozana Ars Æterna presenta Caledonia, un programa del Romanticismo sinfónico inspirado en la antigua Escocia. Suenan la Obertura Coriolano de Beethoven, la Obertura, Scherzo y Finale de Schumann y la Sinfonía n.º 3 «Escocesa» de Mendelssohn, en el Espacio Shekináh de las Escuelas Pías.",
+  "2027-01-03|elprimerconciertodelanosinfonicaciudaddezaragoza": "La Sinfónica Ciudad de Zaragoza, orquesta residente del Auditorio, abre el año en la Sala Mozart con su tradicional concierto de Año Nuevo, dentro del Ciclo de Introducción a la Música. Dirige Laura Pérez Soria y participa el Estudio de Danza María de Ávila, con coreografías de Antonio Ayesta y Claudia Faci."
  },
  "precios": {
   "2026-12-25|giuliettafederico": "10",
