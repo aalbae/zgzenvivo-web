@@ -1372,7 +1372,7 @@ function buscaVale(q,texto){
   return qw.every(function(w){if(BUSCA_ALIAS[w])return m.s.indexOf(BUSCA_ALIAS[w])>-1;
     if(w.length<5)return m.w.some(function(x){return x.indexOf(w)===0});  /* palabras cortas (punk, rock, fito): sin adivinar */
     var max=w.length<=8?1:2;return m.w.some(function(x){return x.indexOf(w)===0||buscaDist(w,x,max)<=max||(w.length>=6&&x.length>w.length&&buscaDist(w,x.slice(0,w.length),max)<=max)})})}
-var BUSCA_NO=/^(el|la|los|las|lo|the|de|del|y|and|en|a)$/,BUSCA_ALIAS={seta:'sala s'};
+var BUSCA_NO=/^(el|la|los|las|lo|the|de|del|y|and|en|a|al|es|son|era|sera|hay|habra|esta|estan|toca|tocan|tocara|actua|actuan|concierto|conciertos|que|cual|cuales|donde|cuando|sala)$/,BUSCA_ALIAS={seta:'sala s'};
 /* Buscar por fecha: "26 dic", "26 de diciembre", "26/12", "hoy", "mañana", "sábado", "diciembre"... Lo que sobra se busca como texto ("26 dic punk") */
 var BF_MES={ene:1,feb:2,mar:3,abr:4,may:5,jun:6,jul:7,ago:8,sep:9,set:9,oct:10,nov:11,dic:12};
 var BF_DIA={dom:0,lun:1,mar:2,mie:3,jue:4,vie:5,sab:6};
@@ -1401,7 +1401,20 @@ function buscaFecha(q){
 var BQ_RELLENO=/^\s*(oye|eh|a ver|por favor|porfa|dame|d[aá]melos?|d[aá]mela?s?|dime|d[ií]melos?|busca|buscar|b[uú]scame|b[uú]scamelos?|quiero|quiero ver|ver|ens[eé][nñ]ame|mu[eé]strame|pon|ponme|p[oó]nmelos?|saca|s[aá]came|hay|qu[eé]|cu[aá]les|cu[aá]ndo|d[oó]nde|alg[uú]n|alguno|algo|conciertos?|conciertitos?|actuaci[oó]n|actuaciones|grupos?|m[uú]sica|planes?|de|del|en|para|el|la|los|las|lo|un|una|unos|me|nos|que|toca|tocan|hoy no)\s+/i;
 function buscaLimpia(t){t=' '+String(t||'').toLowerCase().replace(/[¿?¡!.,;:"]/g,' ')+' ';t=t.replace(/\s(en\s)?zaragoza\s/g,' ');
   for(var i=0;i<6;i++)t=(' '+t.trim()+' ').replace(BQ_RELLENO,' ');return t.replace(/\s+/g,' ').trim()}
+/* números dichos con palabras (dictado por voz): "dieciséis de febrero", "el veintitrés de marzo", "diecise de febrero" → 16 de febrero.
+   Solo se cambian si detrás viene un mes, para no tocar nombres de grupos ("Los Cinco") */
+var BQ_NUM={primero:1,uno:1,dos:2,tres:3,cuatro:4,cinco:5,seis:6,siete:7,ocho:8,nueve:9,diez:10,once:11,doce:12,trece:13,catorce:14,quince:15,dieciseis:16,diecisiete:17,dieciocho:18,diecinueve:19,veinte:20,veintiuno:21,veintiun:21,veintidos:22,veintitres:23,veinticuatro:24,veinticinco:25,veintiseis:26,veintisiete:27,veintiocho:28,veintinueve:29,treinta:30,treintayuno:31};
+function bqNumeros(t){t=' '+t+' ';
+  t=t.replace(/ (dieci|diez y|veinti|veinte y|treinta y) (uno|un|dos|tres|cuatro|cinco|seis|siete|ocho|nueve)/g,function(a,b,c){return ' '+(b==='diez y'?'dieci':b==='veinte y'?'veinti':b.replace(/ /g,''))+c});
+  var w=t.trim().split(/\s+/),mes=/^(ene|feb|mar|abr|may|jun|jul|ago|sep|set|oct|nov|dic)/;
+  for(var i=0;i<w.length;i++){var nx=w[i+1]==='de'?w[i+2]:w[i+1];if(!nx||!mes.test(nx)||/^\d+$/.test(w[i]))continue;
+    var x=w[i],n=BQ_NUM[x];
+    if(!n&&x.length>=4){var bd=9;for(var k in BQ_NUM){var max=k.length<=5?1:2;if(Math.abs(k.length-x.length)>max)continue;var d=buscaDist(x,k,max);if(d<bd&&d<=max){bd=d;n=BQ_NUM[k]}}
+      if(!n&&/^(dieci|veinti)/.test(x)){var base=x.slice(0,5)==='dieci'?16:21,cands=['seis','siete','ocho','nueve','dos','tres','cuatro','cinco','uno'];for(var j=0;j<cands.length;j++)if(cands[j].indexOf(x.slice(5))===0&&x.length>5){n=BQ_NUM[x.slice(0,5)+cands[j]]||BQ_NUM[x.slice(0,5)+cands[j]+'']||0;if(n)break}}}
+    if(n)w[i]=String(n)}
+  return ' '+w.join(' ')+' '}
 function buscaIntencion(raw){var t=' '+String(raw||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[¿?¡!.,;:"]/g,' ')+' ',I={gratis:false,semana:false,finde:false,vermut:false};
+  t=bqNumeros(t);
   t=t.replace(/\s(de |el |los |un |de |para el )?(vermut|vermuts|vermu|vermus|vermouth|vermucito)\s/g,function(){I.vermut=true;return ' '});
   t=t.replace(/\s(gratis|gratuitos?|gratuitas?|grati|gratix|de gratis|entrada libre|sin pagar|free|gratisss*)\s/g,function(){I.gratis=true;return ' '});
   t=t.replace(/\s(este |el |para el )?(finde|fin de semana|findes|fin de)\s/g,function(){I.finde=true;return ' '});
@@ -1425,11 +1438,16 @@ function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()
   var l=filtra();if(!l.length&&BF.fixed){BF={q:BT,ok:null};q=BF.q.toLowerCase();l=filtra()}
   /* nada con lo escrito: probamos con lo que más se parece por cómo suena ("cridlicinde" → Creedence) */
   if(!l.length&&q&&!/\d/.test(q)){BAP=buscaAprox(q,gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!noConcierto(x)}));if(BAP){var q1=q;q=BAP.nombre.toLowerCase();l=filtra();if(!l.length){q=q1;BAP=null}}}  /* si la corrección de fecha no da nada (p. ej. un grupo llamado "Marte"), se busca como texto */
+  /* manga ancha: fecha + sala/grupo y no hay nada ("16 de febrero en la López") → enseñamos lo más cercano en vez de "no hay nada" */
+  var RELAX='';if(!l.length&&BF.ok&&q){var qG=q,fG=BF.ok,lq,lf,qN=q.split(/\s+/).filter(function(w){return !BUSCA_NO.test(w.normalize('NFD').replace(/[\u0300-\u036f]/g,''))}).join(' ')||q;BF.ok=null;lq=filtra();BF.ok=fG;q='';lf=filtra();q=qG;
+    if(lq.length){l=lq;RELAX='<p class="bqaprox">📅 Ese día no hay nada con «'+esc(qN)+'». Te enseño sus próximos conciertos.</p>'}
+    else if(lf.length){l=lf;RELAX='<p class="bqaprox">📅 Ese día no encuentro «'+esc(qN)+'». Te enseño todo lo de ese día.</p>'}}
   /* ¿Ha salido como grupo pero podría ser una fecha? ("ene" → Los Enemigos… ¿o enero?) Ofrecemos el botón */
   if(!BF.ok&&q0&&!/\d/.test(q0)&&q0.indexOf(' ')<0&&q0.length>=3){var qn=q0.normalize('NFD').replace(/[\u0300-\u036f]/g,''),pal=BF_VOC.filter(function(v){return v!=='pasado'&&(v.indexOf(qn)===0||(qn.length>=4&&buscaDist(qn,v,2)<=(qn.length<=5?1:2)))})[0];
     if(pal){var lab=pal==='manana'?'mañana':pal==='sabado'?'el sábado':pal==='miercoles'?'el miércoles':/^(lunes|martes|jueves|viernes|domingo)$/.test(pal)?'el '+pal:pal;sug='<button class="chip" type="button" id="bfsug" data-p="'+pal+'">📅 ¿Buscabas '+lab+'? Ver sus conciertos</button>'}}
   if(BAP)sug='<p class="bqaprox">🔎 Te enseño <b>'+esc(BAP.nombre)+'</b>. ¿No era esto? Dilo o escríbelo otra vez.</p>'+sug;
   else if(BI.gratis||BI.finde||BI.semana||BI.vermut)sug='<p class="bqaprox">🔎 '+[BI.vermut?'🍸 Vermut':'',BI.gratis?'Gratis':'',BI.finde?'este finde':'',BI.semana?'esta semana':''].filter(Boolean).join(' · ')+(q?' · «'+esc(q)+'»':'')+'</p>'+sug;
+  if(RELAX)sug=RELAX+sug;
   var bs=$('#bfsugw');if(bs)bs.innerHTML=sug;
   var eg=$('#estilo').value,cnt={};l.forEach(function(x){estGrp(x).forEach(function(g){cnt[g]=(cnt[g]||0)+1})});
   estSel(cnt,eg);if(eg)l=l.filter(function(x){return estGrp(x).indexOf(eg)>-1});
