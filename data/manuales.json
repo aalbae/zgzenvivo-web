@@ -57,7 +57,9 @@
    "venue": "Centro Cívico la Almozara",
    "time": "17:00",
    "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
-   "estilo": "Funk + Rumba"
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
   },
   {
    "date": "2026-12-26",
