@@ -382,15 +382,6 @@
   },
   {
    "date": "2027-01-09",
-   "band": "Les Conches Velasques",
-   "support": "Bladimir Ros",
-   "venue": "Sala La Lata de Bombillas",
-   "time": "",
-   "url": "https://entradas.lalatadebombillas.es",
-   "estilo": "Indie"
-  },
-  {
-   "date": "2027-01-09",
    "band": "The Monkey Groove",
    "support": "",
    "venue": "Sala Creedence",
@@ -399,6 +390,15 @@
    "estilo": "Rock + Tributo",
    "gratis": true,
    "info": "Gratis con taquilla inversa"
+  },
+  {
+   "date": "2027-01-09",
+   "band": "Les Conches Velasques",
+   "support": "Bladimir Ros, DJ Vegana Rumbera",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "21:00",
+   "url": "https://entradas.lalatadebombillas.es",
+   "estilo": "Indie"
   },
   {
    "date": "2027-01-09",
@@ -540,15 +540,6 @@
   },
   {
    "date": "2027-01-16",
-   "band": "Los Malinches",
-   "support": "",
-   "venue": "Sala La Lata de Bombillas",
-   "time": "",
-   "url": "https://entradas.lalatadebombillas.es",
-   "estilo": "Rock"
-  },
-  {
-   "date": "2027-01-16",
    "band": "Ciclo 50003 YARD",
    "support": "Quiet Horns powered by Skank45",
    "venue": "Centro Cívico La Almozara",
@@ -588,6 +579,15 @@
    "url": "https://auditoriozaragoza.com/programacion/",
    "estilo": "Clásica",
    "info": ""
+  },
+  {
+   "date": "2027-01-16",
+   "band": "Los Malinches",
+   "support": "Pinchan Xavi Castelar y Hey, Monstruo! DJs",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "21:00",
+   "url": "https://entradas.lalatadebombillas.es",
+   "estilo": "Rock"
   },
   {
    "date": "2027-01-16",
@@ -1990,7 +1990,8 @@
   "Alvaro Suite + Yago & Los Olvidados": "Rock/Indie",
   "Exhibición de cante de Royo del Rabal": "Jota/Folk",
   "hnos munoz": "Pop/R&B",
-  "Ultraligera. Lapsus Tour": "Rock"
+  "Ultraligera. Lapsus Tour": "Rock",
+  "Invitación al viaje": "Clásica contemporánea"
  },
  "horas": {
   "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
@@ -2040,7 +2041,9 @@
   "2027-01-16|losbienbien": "12:30",
   "2027-01-30|elyella": "21:00",
   "2026-12-28|esenzia10anosdehistoria": "19:30",
-  "2027-01-17|aeternacaledonia": "19:30"
+  "2027-01-17|aeternacaledonia": "19:30",
+  "2027-02-01|academiademusicaantiguacsmaserendipia": "13:00",
+  "2027-02-02|horizontesrantaogantaoyvtsanko": "18:00"
  },
  "quitar": [
   {
