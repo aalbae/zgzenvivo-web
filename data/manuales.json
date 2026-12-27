@@ -1,17 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-26",
-   "band": "Funk Attack, R de Rumba y Pendejo",
-   "support": "",
-   "venue": "Centro Cívico la Almozara",
-   "time": "17:00",
-   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
-   "estilo": "Funk + Rumba",
-   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
-   "gratis": false
-  },
-  {
    "date": "2026-12-27",
    "band": "Vermut Molinero con Songs Shane Sang",
    "support": "",
@@ -2823,22 +2812,6 @@
   {
    "date": "2026-12-31",
    "band": "Happy New Year Fest"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "The Moorland"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Carmen París"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Edu Mecanismo"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
   }
  ],
  "descripciones": {
