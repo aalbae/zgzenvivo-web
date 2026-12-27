@@ -1,126 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-26",
-   "band": "Vermut Molinero con Vertical",
-   "support": "",
-   "venue": "Moliner 7",
-   "time": "12:00",
-   "url": "https://www.instagram.com/elfantasma.zgz/",
-   "estilo": "Tributo + Pop + Rock",
-   "gratis": true,
-   "info": "Gratis con taquilla inversa"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Yuri Ramos. Música Irresistible",
-   "support": "",
-   "venue": "Centro Comercial Independencia El Caracol",
-   "time": "12:00",
-   "url": "https://www.planomato.com/es/zaragoza/p/yuri-ramos-musica-irresistible",
-   "estilo": "Salsa + Rumba",
-   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
-   "gratis": true
-  },
-  {
-   "date": "2026-12-26",
-   "band": "¡Cállese Señora! ‘Tributo Siniestro Total’ · Vermú",
-   "support": "",
-   "venue": "Sala Rock & Blues",
-   "time": "12:30",
-   "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
-   "estilo": "Tributo + Punk + Rock"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Rock en Familia: Descubriendo a Extremoduro",
-   "support": "",
-   "venue": "Teatro de las Esquinas",
-   "time": "16:30",
-   "url": "https://union25.org/concierto/rock-familia-descubriendo-a-extremoduro-zaragoza-26-diciembre-2026/",
-   "estilo": "Tributo + Rock urbano"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Aniversario Lesbianapink",
-   "support": "Santo Bujero, No Ainhoa",
-   "venue": "CSO Kike Mur",
-   "time": "17:00",
-   "url": "https://zgz.convoca.la/event/aniversario-lesbianapink",
-   "estilo": "",
-   "info": "Jornada desde las 17:00 · Santo Bujero 20:00 · No Ainhoa 21:30"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Funk Attack, R de Rumba y Pendejo",
-   "support": "",
-   "venue": "Centro Cívico la Almozara",
-   "time": "17:00",
-   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
-   "estilo": "Funk + Rumba",
-   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Múltipla",
-   "support": "",
-   "venue": "Sala La Lata de Bombillas",
-   "time": "19:00",
-   "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
-   "estilo": "",
-   "info": "Primer pase"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Diego Molina. Pop del 2000 hasta hoy",
-   "support": "",
-   "venue": "Plaza del Pilar",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/pop-del-2000-hasta-hoy-diego-molina",
-   "estilo": "Pop",
-   "info": "Muestra Navideña del Ayuntamiento · Acceso libre",
-   "gratis": true
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Hueco",
-   "support": "",
-   "venue": "Sala Z",
-   "time": "19:30",
-   "url": "https://www.instagram.com/sala_z_/",
-   "estilo": "Urbano"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Morricone y 100 años de cine",
-   "support": "",
-   "venue": "Sala Mozart",
-   "time": "19:30",
-   "url": "https://entradas.ibercaja.es/compra/morricone-y-100-anos-de-cine/EXC2612/",
-   "estilo": "Clásica + Bandas sonoras",
-   "info": ""
-  },
-  {
-   "date": "2026-12-26",
-   "band": "¡Cállese Señora! ‘Tributo Siniestro Total’ · Noche",
-   "support": "",
-   "venue": "Sala Rock & Blues",
-   "time": "21:00",
-   "url": "https://union25.org/concierto/callese-senora-tributo-siniestro-total-zaragoza-26-diciembre-2026/",
-   "estilo": "Tributo + Punk + Rock"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Múltipla",
-   "support": "",
-   "venue": "Sala La Lata de Bombillas",
-   "time": "22:00",
-   "url": "https://entradas.lalatadebombillas.es/web/?menu=36&pagina=&siteID=latadebombillas",
-   "estilo": "",
-   "info": "Segundo pase"
-  },
-  {
    "date": "2026-12-27",
    "band": "Vermut Molinero con Songs Shane Sang",
    "support": "",
@@ -2024,9 +1904,7 @@
  },
  "horas": {
   "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
-  "2026-12-26|yuriramosmusicairresistible": "12:00",
   "2026-12-30|yuriramosmusicairresistible": "12:00",
-  "2026-12-26|vikiandthechristmasjazzband": "17:30",
   "2026-12-28|exhibiciondecante": "17:00",
   "2027-03-14|bandasinfonicadelconservatoriosuperiordemusicadearagon": "11:30",
   "2027-01-02|aliziamaravillasmikropera": "18:00",
@@ -2046,9 +1924,7 @@
   "2027-02-20|lehendakarismuertos": "21:00",
   "2027-02-13|ofunkillo": "21:30",
   "2027-07-03|ardebogota": "22:30",
-  "2026-12-26|rockenfamiliadescubriendoaextremoduro": "17:00",
   "2027-03-11|alvarosuiteyagolosolvidados": "21:00",
-  "2026-12-26|almaanimal": "21:30",
   "2027-03-12|carasuenoconbanda": "21:00",
   "2027-04-09|mercedescanas": "22:00",
   "2027-02-19|pacopecadoinverfest": "22:00",
@@ -2063,10 +1939,8 @@
   "2027-01-16|thejazzroom": "18:00",
   "2027-01-31|molanlos90festivalzaragoza": "20:00",
   "2027-05-23|ratablanca40aniversario": "21:30",
-  "2026-12-26|aniversariolesbianapink": "20:00",
   "2027-01-01|newyearseveparty": "01:00",
   "2027-01-16|mescalinatributoraizlatina": "19:30",
-  "2026-12-26|vertical": "12:00",
   "2027-01-16|losbienbien": "12:30",
   "2027-01-30|elyella": "21:00",
   "2026-12-28|esenzia10anosdehistoria": "19:30",
@@ -2082,17 +1956,12 @@
   "2027-02-19|pacopecado": "22:00",
   "2027-04-03|joaquinhernandez": "21:00",
   "2027-05-22|latraviataoperadeverdi": "19:00",
-  "2027-05-28|kadecsantaanna": "20:00",
-  "2026-12-26|32aniversarionicoxsantialmusic": "18:00"
+  "2027-05-28|kadecsantaanna": "20:00"
  },
  "quitar": [
   {
    "band": "PANCHO VARONA. Inverfest",
    "date": "2027-01-15"
-  },
-  {
-   "band": "Ramiro Vergaz. White Bottom",
-   "date": "2026-12-26"
   },
   {
    "band": "La aldea del sol"
@@ -2114,14 +1983,6 @@
    "date": "2027-01-08"
   },
   {
-   "band": "32 Aniversario. Nico X + Santi Almusic",
-   "date": "2026-12-26"
-  },
-  {
-   "band": "Vertical",
-   "date": "2026-12-26"
-  },
-  {
    "band": "Songs Shane Sang",
    "date": "2026-12-27"
   },
@@ -2132,10 +1993,6 @@
   {
    "band": "Tributo a Radio Futura + El Último de la Fila + Héroes del Silencio",
    "date": "2027-05-29"
-  },
-  {
-   "band": "Edu Mecanismo",
-   "date": "2026-12-26"
   },
   {
    "band": "Entrevú se",
@@ -2301,14 +2158,6 @@
    "date": "2027-01-19"
   },
   {
-   "band": "Viki And The Christmas Jazz Band, en el Actur",
-   "date": "2026-12-26"
-  },
-  {
-   "band": "32 Aniversario. Nico X",
-   "date": "2026-12-26"
-  },
-  {
    "band": "La Oreja de Van Gogh",
    "date": "2027-09-04"
   },
@@ -2319,10 +2168,6 @@
   {
    "band": "Deltonia Brew",
    "date": "2027-01-23"
-  },
-  {
-   "band": "Ramiro Vergaz. White Bottom en Casetas",
-   "date": "2026-12-26"
   },
   {
    "band": "EL ROCE DE PLATERO Una noche con Fito y Platero y tú",
@@ -2589,20 +2434,12 @@
    "date": "2027-09-04"
   },
   {
-   "band": "The Moorland",
-   "date": "2026-12-26"
-  },
-  {
    "band": "JOAQUÍN HERNÁNDEZ",
    "date": "2027-04-03"
   },
   {
    "band": "Hans Zimmer",
    "date": "2028-05-12"
-  },
-  {
-   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk",
-   "date": "2026-12-26"
   },
   {
    "band": "Cosimo and the Hot Coils",
@@ -2659,10 +2496,6 @@
   {
    "band": "hnos munoz",
    "date": "2027-02-12"
-  },
-  {
-   "band": "Carmen París",
-   "date": "2026-12-26"
   },
   {
    "band": "STRATOVARIUS",
@@ -2807,10 +2640,6 @@
   {
    "date": "2027-01-16",
    "band": "Ciclo 50003 YARD"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Te Debo un Baile: Desafinado"
   },
   {
    "date": "2027-01-04",
