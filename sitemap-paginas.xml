@@ -49,6 +49,7 @@
 <url><loc>https://zgzenvivo.es/sala/centro-civico-santa-isabel/</loc><lastmod>2026-12-27</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/espacio-shekinah-iglesia-escuelas-pias/</loc><lastmod>2026-12-27</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/belushi/</loc><lastmod>2026-12-27</lastmod><priority>0.7</priority></url>
+<url><loc>https://zgzenvivo.es/sala/bembe-club/</loc><lastmod>2026-12-27</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-rock-y-blues/</loc><lastmod>2026-12-27</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-mozart/</loc><lastmod>2026-12-27</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-oasis/</loc><lastmod>2026-12-27</lastmod><priority>0.7</priority></url>
@@ -166,10 +167,12 @@
 <url><loc>https://zgzenvivo.es/concierto/rock-en-familia-descubriendo-a-extremoduro-teatro-de-las-esquinas-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/funk-attack-r-de-rumba-y-pendejo-centro-civico-la-almozara-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/aniversario-lesbianapink-cso-kike-mur-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/32-aniversario-nico-x-sala-creedence-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/multipla-la-lata-de-bombillas-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/callese-senora-tributo-siniestro-total-noche-sala-rock-y-blues-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/la-septima-farola-la-ley-seca-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/alma-animal-la-casa-del-loco-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/25-anos-de-desafinado-con-fonki-cheff-y-ladyfunk-bembe-club-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/hueco-sala-z-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/yuri-ramos-musica-irresistible-centro-comercial-independencia-el-caracol-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/viki-and-the-christmas-jazz-band-apa-ildefonso-manuel-gil-del-colegio-pub-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
@@ -666,6 +669,7 @@
 <url><loc>https://zgzenvivo.es/concierto/al-ayre-espanol-sala-mozart-2027-03-15/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/ensemble-de-fagotes-csma-conservatorio-superior-de-musica-de-aragon-csma-2027-03-17/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/orquesta-sinfonica-universitaria-de-zaragoza-sala-mozart-2027-03-17/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/copacabana-sala-rock-y-blues-2027-03-18/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/the-cruel-intentions-centro-civico-delicias-2027-03-20/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/9-certamen-pop-rock-sala-multiusos-2027-03-20/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/orquesta-reino-de-aragon-y-coro-amici-musicae-sala-mozart-2027-03-21/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
@@ -688,11 +692,12 @@
 <url><loc>https://zgzenvivo.es/concierto/diego-ramos-homenaje-a-julio-iglesias-sala-mozart-2027-05-01/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/la-banda-sabinera-sala-mozart-2027-05-02/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/cuarteto-szymanowski-sala-luis-galve-2027-05-05/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/larry-cambell-and-teresa-williams-sala-rock-y-blues-2027-05-06/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/sfdk-sala-multiusos-2027-05-07/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/mala-reputacion-sala-oasis-2027-05-08/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/invitacion-al-viaje-sala-mozart-2027-05-10/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
-<url><loc>https://zgzenvivo.es/concierto/mind2mode-tributo-teatro-de-las-esquinas-2027-05-14/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/sick-brains-sala-rock-y-blues-2027-05-14/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/mind2mode-tributo-teatro-de-las-esquinas-2027-05-14/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/muchachito-bombo-infierno-sala-oasis-2027-05-14/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/abraham-cupeiro-sala-mozart-2027-05-15/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/english-chamber-orchestra-sala-mozart-2027-05-17/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
@@ -703,6 +708,7 @@
 <url><loc>https://zgzenvivo.es/concierto/iberotango-sala-luis-galve-2027-05-24/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/sunday-june-la-lata-de-bombillas-2027-05-28/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/una-noche-con-los-3-tenores-sala-mozart-2027-05-29/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/jp-harris-y-the-tough-choices-sala-rock-y-blues-2027-05-29/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/ruben-lorenzo-y-cuarteto-one-sala-luis-galve-2027-06-02/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/federico-albanese-the-blue-hour-sala-luis-galve-2027-06-03/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/chiara-oliver-sala-mozart-2027-06-11/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
