@@ -150,6 +150,28 @@
    "info": "Séptima edición"
   },
   {
+   "date": "2026-12-31",
+   "band": "Nochevieja en la Plaza del Pilar",
+   "support": "Orquesta Impakto",
+   "venue": "Plaza del Pilar",
+   "time": "23:00",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317089",
+   "estilo": "Orquesta",
+   "info": "Fiesta popular de Nochevieja con la Orquesta Impakto, campanadas y uvas en la plaza.",
+   "gratis": true
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Nochevieja en La Casa del Loco",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "time": "",
+   "url": "https://www.locozaragozadiscoteca.com/",
+   "estilo": "Fiesta · DJ",
+   "info": "Fiesta de Nochevieja después de las uvas (madrugada del 1 de enero).",
+   "gratis": false
+  },
+  {
    "date": "2027-01-01",
    "band": "Nochevieja en la Sala Z",
    "support": "",
@@ -159,6 +181,17 @@
    "estilo": "Fiesta · DJ",
    "info": "Madrugada del 1 de enero, después de las uvas",
    "gratis": false
+  },
+  {
+   "date": "2027-01-01",
+   "band": "NEW YEAR´S EVE PARTY",
+   "support": "Anita Shaker, Bram Stomper, GaragErika, Psychopomodoro (DJs)",
+   "venue": "Sala Creedence",
+   "time": "01:00",
+   "url": "https://creedencesound.com/agenda_creedence/new-years-eve-party",
+   "estilo": "Garage + Sixties",
+   "info": "Sesión de selectores sixties y garage después de las uvas. Entrada libre.",
+   "gratis": true
   },
   {
    "date": "2027-01-01",
@@ -2080,7 +2113,7 @@
   "2027-05-22|latraviataoperadeverdi": "19:00",
   "2027-05-28|kadecsantaanna": "20:00",
   "2026-12-29|peroquemeestascantandoconkikelera": "18:00",
-  "2026-12-31|viicampanadasclandestinascreedence": "18:00",
+  "2026-12-31|viicampanadasclandestinascreedence": "17:00",
   "2027-01-08|therapantsinverfest": "19:30",
   "2027-01-02|vermuticswingdeanonuevo": "12:00"
  },
