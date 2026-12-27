@@ -78,9 +78,9 @@
    "date": "2026-12-29",
    "band": "El Mesías",
    "support": "Atlántida Chamber Orchestra, Michel Bourdoncle (piano), Alexandra Zamfira (soprano), Hamster Vocal Ensemble · dir. Manuel Tévar",
-   "venue": "Sala Mozart",
+   "venue": "Sala Luis Galve",
    "time": "19:30",
-   "url": "https://conciertos.club/zaragoza/conciertos/130424-concierto-de-navidad",
+   "url": "https://auditoriozaragoza.com/programacion/el-mesias-concierto-de-navidad/",
    "estilo": "Clásica",
    "info": "Concierto de Navidad: Concierto para piano nº 11 en Re mayor y selección de El Mesías de Haendel",
    "gratis": false
@@ -605,6 +605,17 @@
   },
   {
    "date": "2027-01-22",
+   "band": "Duendes del Parke",
+   "support": "Lassi.0",
+   "venue": "La Ley Seca",
+   "time": "20:30",
+   "url": "https://crida.pro/agenda/",
+   "estilo": "Flamenco",
+   "info": "Presentación del festival YCNQC",
+   "gratis": false
+  },
+  {
+   "date": "2027-01-22",
    "band": "Quentin Gas & Los Zíngaros",
    "support": "",
    "venue": "Sala Z",
@@ -875,6 +886,17 @@
    "estilo": "Pop + Soul",
    "info": "Acceso libre hasta completar aforo",
    "gratis": true
+  },
+  {
+   "date": "2027-02-12",
+   "band": "Avida Dollars",
+   "support": "",
+   "venue": "La Ley Seca",
+   "time": "",
+   "url": "https://crida.pro/agenda/",
+   "estilo": "Rock",
+   "info": "",
+   "gratis": false
   },
   {
    "date": "2027-02-12",
@@ -3089,6 +3111,9 @@
   "2027-02-12|hnosmunoz": "16,50",
   "2027-05-22|latraviataoperadeverdi": "30",
   "2026-12-29|elmesias": "25",
-  "2027-01-01|kromaultimafiestadelano": "20"
+  "2027-01-01|kromaultimafiestadelano": "20",
+  "2027-01-22|duendesdelparke": "12",
+  "2027-02-12|avidadollars": "12",
+  "2026-12-30|elcapitanelefante": "12"
  }
 }
