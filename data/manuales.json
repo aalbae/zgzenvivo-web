@@ -1,6 +1,17 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
+  },
+  {
    "date": "2026-12-27",
    "band": "Vermut Molinero con Songs Shane Sang",
    "support": "",
@@ -65,6 +76,17 @@
   },
   {
    "date": "2026-12-29",
+   "band": "El Mesías",
+   "support": "Atlántida Chamber Orchestra, Michel Bourdoncle (piano), Alexandra Zamfira (soprano), Hamster Vocal Ensemble · dir. Manuel Tévar",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://conciertos.club/zaragoza/conciertos/130424-concierto-de-navidad",
+   "estilo": "Clásica",
+   "info": "Concierto de Navidad: Concierto para piano nº 11 en Re mayor y selección de El Mesías de Haendel",
+   "gratis": false
+  },
+  {
+   "date": "2026-12-29",
    "band": "Rock & Friends",
    "support": "Reenemigos, Amanda a Faca",
    "venue": "La Ley Seca",
@@ -97,6 +119,17 @@
   },
   {
    "date": "2026-12-31",
+   "band": "Happy New Year Fest",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Fiesta · DJ",
+   "info": "Fiesta de Nochevieja en Sala Z",
+   "gratis": false
+  },
+  {
+   "date": "2026-12-31",
    "band": "VII Campanadas Clandestinas Creedence",
    "support": "",
    "venue": "Sala Creedence",
@@ -104,6 +137,17 @@
    "url": "https://www.instagram.com/sala_creedence/",
    "estilo": "Rock",
    "info": "Séptima edición"
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Kroma: última fiesta del año",
+   "support": "",
+   "venue": "Sala López",
+   "time": "02:00",
+   "url": "https://www.instagram.com/salalopez/",
+   "estilo": "Fiesta · DJ",
+   "info": "Nochevieja en la López después de las uvas (madrugada del 1 de enero). Incluye una copa y ropero",
+   "gratis": false
   },
   {
    "date": "2027-01-02",
@@ -335,6 +379,17 @@
    "url": "https://auditoriozaragoza.com/programacion/joven-orquesta-y-coro-de-bandas-sonoras-3/",
    "estilo": "Clásica + Bandas sonoras",
    "info": ""
+  },
+  {
+   "date": "2027-01-10",
+   "band": "Open Mic ZGZ Junior",
+   "support": "",
+   "venue": "El Túnel",
+   "time": "11:30",
+   "url": "https://vivezaragoza.es/hoy/lugar/el-tunel-centro-de-artes-para-jovenes",
+   "estilo": "Micro abierto",
+   "info": "Micro abierto musical para jóvenes artistas",
+   "gratis": false
   },
   {
    "date": "2027-01-10",
@@ -2656,6 +2711,22 @@
   {
    "date": "2027-02-11",
    "band": "Freddies Kings"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "The Moorland"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Carmen París"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Edu Mecanismo"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
   }
  ],
  "descripciones": {
@@ -3016,6 +3087,8 @@
   "2027-03-12|carasuenoconbanda": "14",
   "2027-02-18|elselu": "30",
   "2027-02-12|hnosmunoz": "16,50",
-  "2027-05-22|latraviataoperadeverdi": "30"
+  "2027-05-22|latraviataoperadeverdi": "30",
+  "2026-12-29|elmesias": "25",
+  "2027-01-01|kromaultimafiestadelano": "20"
  }
 }
