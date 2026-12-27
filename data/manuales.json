@@ -140,6 +140,17 @@
   },
   {
    "date": "2027-01-01",
+   "band": "Nochevieja en la Sala Z",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "01:00",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Fiesta · DJ",
+   "info": "Madrugada del 1 de enero, después de las uvas",
+   "gratis": false
+  },
+  {
+   "date": "2027-01-01",
    "band": "Kroma: última fiesta del año",
    "support": "",
    "venue": "Sala López",
@@ -2753,6 +2764,10 @@
   {
    "date": "2027-12-25",
    "band": "DIGESTIVO CLUB"
+  },
+  {
+   "date": "2026-12-31",
+   "band": "Happy New Year Fest"
   }
  ],
  "descripciones": {
