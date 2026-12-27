@@ -1430,7 +1430,7 @@ function buscaAprox(q,lista){var qs=bqSon(String(q).replace(/^\s*(sala|la sala|t
   return best&&bs>=0.55?best:null}
 function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()}catch(e){}try{admHoraRender()}catch(e){}
   var BI=buscaIntencion($('#q').value),BT=BI.txt,BF=buscaFecha(BT),q=BF.q.toLowerCase(),sa=$('#sala').value,cu=BI.finde?'finde':'next',BAP=null,td=ds(0),ah=ds(30),wd=ahora().getDay(),fi=ds(wd===0||wd>=5?0:5-wd),ff=ds(wd===0?0:7-wd);
-  pisaPrep();var filtra=function(){return gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!pisado(x)&&!noConcierto(x)&&!cancelado(x)&&(cu!=='next30'||x.date<=ah)&&(cu!=='finde'||(x.date>=fi&&x.date<=ff))&&(!sa||salaGrupo(x.venue)===sa)&&(!BF.ok||BF.ok(x.date))&&(!BI.gratis||x.free)&&(!BI.vermut||esVermut(x))&&(!BI.semana||x.date<=ds(7))&&(!q||buscaVale(q,x.band+' '+x.support+' '+x.venue+' '+(estOf(x).e||'')))});};
+  pisaPrep();var filtra=function(){return gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!pisado(x)&&!noConcierto(x)&&!cancelado(x)&&(cu!=='next30'||x.date<=ah)&&(cu!=='finde'||(x.date>=fi&&x.date<=ff))&&(!sa||salaGrupo(x.venue)===sa)&&(!BF.ok||BF.ok(x.date))&&(!BI.gratis||x.free)&&(!BI.vermut||esVermut(x))&&(BI.vermut||!soloVerm(x))&&(!BI.semana||x.date<=ds(7))&&(!q||buscaVale(q,x.band+' '+x.support+' '+x.venue+' '+(estOf(x).e||'')))});};
   /* ¿Fecha o grupo? Con número ("26 dic", "26/12") siempre es fecha. Sin número ("mayo", "martes", "marte"): si algún grupo o sala
      lleva esa palabra tal cual, manda el grupo; si no, es fecha. */
   var q0=BT.trim().toLowerCase(),sug='';
@@ -1537,7 +1537,9 @@ var FUERA_TITULOS=/locuras paralelas|^el funeral$|cosas que caen del cielo|d[ií
 /* 🍸 vermut: en nuestras salas entra aunque sea con DJ o baile (lo dice la etiqueta). Por título, o fin de semana a mediodía en salas de vermut */
 var VERM_T=/vermut|verm[uú]\b|verm[uú]s\b|vermouth/i,VERM_SALAS=/creedence|moliner|rock ?(&|and|y) ?blues|coraz[oó]n verde|ley seca|lata de bombillas|sala z\b|casa del loco|utop|campana|cr[aá]pula|zorro|ol[ií]mpico|infiernos/i;
 function esVermut(x){var t=(x.band||'')+' '+(x.support||'')+' '+(x.info||'');if(VERM_T.test(t))return true;var h=x.time||'';if(!h||h<'11:30'||h>='15:00')return false;var d=new Date(x.date+'T12:00:00').getDay();return(d===0||d===6)&&VERM_SALAS.test(x.venue||'')}
-function vermDJ(x){return/\bdjs?\b|baile|swing|lindy/i.test((x.band||'')+' '+(x.support||''))}
+function vermDJ(x){return/\bdjs?\b|baile|swing|lindy|m[uú]sica de la casa/i.test((x.band||'')+' '+(x.support||''))}
+/* 🍸 vermut sin banda (DJ, baile, música de la casa): solo sale al filtrar/buscar vermut, no en la agenda general */
+function soloVerm(x){return VERM_T.test((x.band||'')+' '+(x.support||''))&&vermDJ(x)}
 function vermutT(x){return esVermut(x)?' · <span class="verm">🍸 Vermut'+(vermDJ(x)?' · DJ/baile':'')+'</span>':''}
 /* 🎧 fiestas con DJ en nuestras salas (27/12): entran como los vermuts, con su etiqueta. Solo si el título es la fiesta (no un concierto con DJ de apoyo) */
 var FIESTA_T=/\bdjs?\b|dj set|sesi[oó]n|fiesta|nochevieja|new years?|fin de a[ñn]o|cotill[oó]n|tardeo|club night/i,FIESTA_SALAS=/creedence|l[oó]pez|sala z\b|lata de bombillas|oasis|rock ?(&|and|y) ?blues|utop|casa del loco|bemb[eé]|campana|ley seca|coraz[oó]n verde|cr[aá]pula|zorro/i;
