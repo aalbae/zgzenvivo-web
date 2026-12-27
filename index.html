@@ -351,7 +351,7 @@ function parseLoco(html){
       prev=d;if(d<hoy){cur=null;return}  /* ya ha pasado */
       cur={date:d,title:m[4].trim(),sub:''};out.push(cur);return}
     if(cur&&!cur.sub&&/^\(.{3,120}\)$/.test(t))cur.sub=t.slice(1,-1).trim();else if(cur&&!cur.title&&t.length<80)cur.title=t});
-  return out.filter(function(e){return e.title&&(/vermut|verm[uú]/i.test(e.title)||!/nochevieja|cotill[oó]n|fiesta|sesi[oó]n dj|\bdj\b/i.test(e.title))}).map(function(e){
+  return out.filter(function(e){return e.title&&true /* fiestas y DJ de la sala: entran con la etiqueta 🎧 (27/12) */}).map(function(e){
     var free=/entrada libre|gratis/i.test(e.title+' '+e.sub),title=e.title.replace(/\s*\((entrada libre|gratis)[^)]*\)\s*/ig,' ').trim(),sub=/entrada libre|gratis/i.test(e.sub)?'':e.sub,pt=title.match(/\s*\(((?:tributos?|homenaje)[^)]*)\)\s*$/i);if(pt&&!sub){sub=pt[1];title=title.slice(0,pt.index).trim()}
     var band=sub&&/tributo|homenaje/i.test(sub)?title+' ‘'+sub+'’':title;
     return{date:e.date,time:'',band:band,support:'',genre:'',venue:'La Casa del Loco',city:'Zaragoza',url:e.url||'https://www.locozaragozadiscoteca.com/',tix:e.url||'',free:free?1:0}})}
@@ -1460,7 +1460,7 @@ function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()
     return'<article class="flyer'+(c?'':' sincartel')+'"><header class="dhead"><time class="date" datetime="'+esc(x.date+(x.time?'T'+x.time:''))+'"><small>'+DIA[d.getDay()]+'</small>'+d.getDate()+' '+MES[d.getMonth()]+'</time>'+(x.free?gratisT(gratisCond(x)):precioT(x))+estTag(x)+'</header>'+car
     +'<h3'+(x.aviso?' class="tachado"':'')+' title="'+esc(x.band)+'">'+esc(x.band)+'</h3>'
     +(x.support?'<p class="sup">+ '+esc(x.support)+'</p>':'')+gratisInfo(x)+(x.aviso?'<p class="sup aviso">'+esc(x.aviso)+'</p>':'')
-    +'<div class="pie"><p class="venue" title="'+esc(x.venue)+'">'+(cleanVenue(x.venue)!=='Por confirmar'?'<a class="mapa" href="'+esc(mapUrl(x))+'" target="_blank" rel="noopener" title="Ver en Google Maps">'+PINR+esc(shortVenue(x.venue))+'</a>':esc(shortVenue(x.venue)))+'</p><p class="meta">'+esc(x.city)+(x.time?' · <time>'+esc(x.time)+'</time>':'')+vermutT(x)+'</p>'
+    +'<div class="pie"><p class="venue" title="'+esc(x.venue)+'">'+(cleanVenue(x.venue)!=='Por confirmar'?'<a class="mapa" href="'+esc(mapUrl(x))+'" target="_blank" rel="noopener" title="Ver en Google Maps">'+PINR+esc(shortVenue(x.venue))+'</a>':esc(shortVenue(x.venue)))+'</p><p class="meta">'+esc(x.city)+(x.time?' · <time>'+esc(x.time)+'</time>':'')+vermutT(x)+fiestaT(x)+'</p>'
     +'<footer class="links">'
     +'<a href="'+esc(inf.u)+'"'+(inf.ficha?'':' target="_blank" rel="noopener"')+' title="Más sobre '+esc(nm)+'">Info</a>'
     +(cleanVenue(x.venue)!=='Por confirmar'?(function(L){return'<a class="llegar" href="'+esc(L.u)+'"'+(L.w?' target="_blank" rel="noopener"':'')+' title="Cómo llegar: bus, tranvía y parking">Cómo llegar</a>'})(llegarDe(x)):'')
@@ -1539,6 +1539,10 @@ var VERM_T=/vermut|verm[uú]\b|verm[uú]s\b|vermouth/i,VERM_SALAS=/creedence|mol
 function esVermut(x){var t=(x.band||'')+' '+(x.support||'')+' '+(x.info||'');if(VERM_T.test(t))return true;var h=x.time||'';if(!h||h<'11:30'||h>='15:00')return false;var d=new Date(x.date+'T12:00:00').getDay();return(d===0||d===6)&&VERM_SALAS.test(x.venue||'')}
 function vermDJ(x){return/\bdjs?\b|baile|swing|lindy/i.test((x.band||'')+' '+(x.support||''))}
 function vermutT(x){return esVermut(x)?' · <span class="verm">🍸 Vermut'+(vermDJ(x)?' · DJ/baile':'')+'</span>':''}
+/* 🎧 fiestas con DJ en nuestras salas (27/12): entran como los vermuts, con su etiqueta. Solo si el título es la fiesta (no un concierto con DJ de apoyo) */
+var FIESTA_T=/\bdjs?\b|dj set|sesi[oó]n|fiesta|nochevieja|new years?|fin de a[ñn]o|cotill[oó]n|tardeo|club night/i,FIESTA_SALAS=/creedence|l[oó]pez|sala z\b|lata de bombillas|oasis|rock ?(&|and|y) ?blues|utop|casa del loco|bemb[eé]|campana|ley seca|coraz[oó]n verde|cr[aá]pula|zorro/i;
+function esFiesta(x){return !esVermut(x)&&FIESTA_SALAS.test(x.venue||'')&&FIESTA_T.test(x.band||'')}
+function fiestaT(x){return esFiesta(x)?' · <span class="verm">🎧 Fiesta · DJ</span>':''}
 /* tributos: en "Más info" y "Reseñas" se busca la banda tributo, no el grupo original */
 function isTrib(x){return /tribut|versiones|cover band/i.test([x.band,x.support,x.genre].join(' '))||/^Tributo/.test(estOf(x).e||'')}
 /* conciertos que van los primeros de su día (fecha y texto que tiene que aparecer en el grupo o teloneros) */
@@ -1602,7 +1606,7 @@ function casiIgual(a,b){if(Math.abs(a.length-b.length)>1)return false;var i=0,j=
   return d+(a.length-i)+(b.length-j)<=1}
 function setGigs(rows){
   rows.forEach(function(g){g.venue=agVenue(g.venue);if(!g.man&&isFree(g.band))g.free=1;g.band=g.man?g.band:cleanBand(g.band);if(g._t0===undefined)g._t0=g.time||'';g.time=horaFix(g)||g._t0;PUEBLOS_SALA.forEach(function(p){if(p[0].test(g.venue||''))g.city=p[1]})});  /* _t0: la hora original, por si quitas la puesta a mano */
-  gigs=dedupeVenue(rows.filter(function(g){return (g.man||!SALAS_FUERA.test([g.venue,g.city,g.band].join(' ')))&&!SITIOS_FUERA.test(cleanVenue(g.venue||'').trim())&&(g.man||VERM_T.test(String(g.band||''))||!FUERA_TITULOS.test(String(g.band||'').trim()))})).sort(function(a,b){
+  gigs=dedupeVenue(rows.filter(function(g){return (g.man||!SALAS_FUERA.test([g.venue,g.city,g.band].join(' ')))&&!SITIOS_FUERA.test(cleanVenue(g.venue||'').trim())&&(g.man||VERM_T.test(String(g.band||''))||esFiesta(g)||!FUERA_TITULOS.test(String(g.band||'').trim()))})).sort(function(a,b){
     if(a.date!==b.date)return a.date<b.date?-1:1;
     var f=firstOf(b)-firstOf(a);if(f)return f;
     var ta=a.time||'99',tb=b.time||'99';return ta<tb?-1:ta>tb?1:0});  /* sin hora, al final del día */
