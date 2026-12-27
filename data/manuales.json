@@ -173,6 +173,28 @@
   },
   {
    "date": "2027-01-01",
+   "band": "Nochevieja en Tony Wilson",
+   "support": "Alex Curreya, Eleven, Fantasmas Amarillos (DJs)",
+   "venue": "Tony Wilson & Social Club",
+   "time": "00:30",
+   "url": "https://www.instagram.com/p/DhVbPtTliq7/",
+   "estilo": "Fiesta · DJ",
+   "info": "Fiesta de Nochevieja con DJs después de las uvas. Gratis hasta completar aforo.",
+   "gratis": true
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Nochevieja en Utopía",
+   "support": "Ambiente y música de la casa",
+   "venue": "Sala Utopía",
+   "time": "00:30",
+   "url": "",
+   "estilo": "Fiesta · Ambiente",
+   "info": "Utopía abre después de las uvas con su ambiente y su música de siempre.",
+   "gratis": false
+  },
+  {
+   "date": "2027-01-01",
    "band": "Nochevieja en la Sala Z",
    "support": "",
    "venue": "Sala Z",
@@ -192,6 +214,17 @@
    "estilo": "Garage + Sixties",
    "info": "Sesión de selectores sixties y garage después de las uvas. Entrada libre.",
    "gratis": true
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Bembé: Noche de Viejas",
+   "support": "SÄS, Kampy, Lexieh",
+   "venue": "Bembe Club",
+   "time": "01:00",
+   "url": "https://site.fourvenues.com/es/bembe-club-zaragoza/events/FHTU",
+   "estilo": "Fiesta · DJ",
+   "info": "Noche de Viejas en Bembé después de las uvas. Entrada con copa.",
+   "gratis": false
   },
   {
    "date": "2027-01-01",
@@ -2839,6 +2872,18 @@
   {
    "date": "2026-12-26",
    "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Nochevieja en La Casa del Loco"
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Loco: Nochevieja"
+  },
+  {
+   "date": "2026-12-31",
+   "band": "NOCHEVIEJA"
   }
  ],
  "descripciones": {
@@ -3205,6 +3250,7 @@
   "2027-01-01|kromaultimafiestadelano": "20",
   "2027-01-22|duendesdelparke": "12",
   "2027-02-12|avidadollars": "12",
-  "2026-12-30|elcapitanelefante": "12"
+  "2026-12-30|elcapitanelefante": "12",
+  "2027-01-01|bembenochedeviejas": "10"
  }
 }
