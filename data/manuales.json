@@ -1,6 +1,17 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
+  },
+  {
    "date": "2026-12-27",
    "band": "Vermut Molinero con Songs Shane Sang",
    "support": "",
@@ -115,6 +126,17 @@
    "url": "https://www.instagram.com/sala_z_/",
    "estilo": "Fiesta · DJ",
    "info": "Fiesta de Nochevieja en Sala Z",
+   "gratis": false
+  },
+  {
+   "date": "2026-12-31",
+   "band": "Vermut de Nochevieja",
+   "support": "Música de la casa",
+   "venue": "Moliner7 Terraza (Parque Castillo Palomar)",
+   "time": "11:00",
+   "url": "https://www.instagram.com/moliner7zgz/",
+   "estilo": "Rock",
+   "info": "Vermut de Nochevieja con picoteo hasta fin de existencias y rock del bueno puesto por la casa.",
    "gratis": false
   },
   {
@@ -1596,6 +1618,17 @@
   },
   {
    "date": "2027-04-23",
+   "band": "Sick Shooters",
+   "support": "",
+   "venue": "Sala Creedence",
+   "time": "",
+   "url": "https://creedencesound.com/category/conciertos",
+   "estilo": "",
+   "info": "EU Tour '27",
+   "gratis": false
+  },
+  {
+   "date": "2027-04-23",
    "band": "Ana Carla Maza",
    "support": "",
    "venue": "Sala Oasis",
@@ -1623,6 +1656,17 @@
    "url": "https://www.laganzua.net/conciertos/mala-gestion-zaragoza-1019358",
    "estilo": "Punk + Rock",
    "info": ""
+  },
+  {
+   "date": "2027-04-29",
+   "band": "Sangre de Muérdago",
+   "support": "",
+   "venue": "El Corazón Verde",
+   "time": "",
+   "url": "",
+   "estilo": "Neofolk",
+   "info": "20 Years Anniversary Tour (2007-2027)",
+   "gratis": false
   },
   {
    "date": "2027-04-30",
@@ -2746,6 +2790,22 @@
   {
    "date": "2026-12-31",
    "band": "Happy New Year Fest"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "The Moorland"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Carmen París"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Edu Mecanismo"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
   }
  ],
  "descripciones": {
