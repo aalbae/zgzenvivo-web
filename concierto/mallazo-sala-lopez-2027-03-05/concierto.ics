@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-03-05-mallazo@zgzenvivo.es
-DTSTAMP:20261228T204523Z
+DTSTAMP:20261228T205147Z
 DTSTART;TZID=Europe/Madrid:20270305T200000
 DTEND;TZID=Europe/Madrid:20270305T220000
-SUMMARY:MALLAZO · Sala López
+SUMMARY:mallazo · Sala López
 LOCATION:Sala López\, Zaragoza
 URL:https://zgzenvivo.es/concierto/mallazo-sala-lopez-2027-03-05/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/mallazo-sala-lopez-2027-03-05/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

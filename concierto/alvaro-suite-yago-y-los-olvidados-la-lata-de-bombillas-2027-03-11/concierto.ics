@@ -4,9 +4,9 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-03-11-alvarosuiteyagolosolvidados@zgzenvivo.es
-DTSTAMP:20261228T204523Z
-DTSTART;VALUE=DATE:20270311
-DTEND;VALUE=DATE:20270312
+DTSTAMP:20261228T205147Z
+DTSTART;TZID=Europe/Madrid:20270311T210000
+DTEND;TZID=Europe/Madrid:20270311T230000
 SUMMARY:Alvaro Suite + Yago & Los Olvidados · La Lata de Bombillas
 LOCATION:La Lata de Bombillas\, Zaragoza
 URL:https://zgzenvivo.es/concierto/alvaro-suite-yago-y-los-olvidados-la-lata-de-bombillas-2027-03-11/

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-19-carlossadnesseninverfestzaragoza@zgzenvivo.es
+DTSTAMP:20261228T205147Z
+DTSTART;TZID=Europe/Madrid:20270219T220000
+DTEND;TZID=Europe/Madrid:20270220T000000
+SUMMARY:Carlos Sadness en Inverfest Zaragoza · Sala Oasis
+LOCATION:Sala Oasis\, Zaragoza
+URL:https://zgzenvivo.es/concierto/carlos-sadness-en-inverfest-zaragoza-sala-oasis-2027-02-19/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/carlos-sadness-en-inverfest-zaragoza-sala-oasis-2027-02-19/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

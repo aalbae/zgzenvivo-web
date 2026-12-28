@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-05-estervallejoeninverfestzaragoza@zgzenvivo.es
+DTSTAMP:20261228T205147Z
+DTSTART;TZID=Europe/Madrid:20270205T210000
+DTEND;TZID=Europe/Madrid:20270205T230000
+SUMMARY:Ester Vallejo en Inverfest Zaragoza · La Lata de Bombillas
+LOCATION:La Lata de Bombillas\, Zaragoza
+URL:https://zgzenvivo.es/concierto/ester-vallejo-en-inverfest-zaragoza-la-lata-de-bombillas-2027-02-05/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/ester-vallejo-en-inverfest-zaragoza-la-lata-de-bombillas-2027-02-05/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

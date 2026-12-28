@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-06-extasis@zgzenvivo.es
-DTSTAMP:20261228T204523Z
+DTSTAMP:20261228T205147Z
 DTSTART;TZID=Europe/Madrid:20270206T211500
 DTEND;TZID=Europe/Madrid:20270206T231500
-SUMMARY:ÉXTASIS · La Casa del Loco
+SUMMARY:Éxtasis · La Casa del Loco
 LOCATION:La Casa del Loco\, Zaragoza
 URL:https://zgzenvivo.es/concierto/extasis-la-casa-del-loco-2027-02-06/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/extasis-la-casa-del-loco-2027-02-06/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
