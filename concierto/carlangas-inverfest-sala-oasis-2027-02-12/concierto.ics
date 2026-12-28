@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-12-carlangasinverfest@zgzenvivo.es
+DTSTAMP:20261228T171145Z
+DTSTART;TZID=Europe/Madrid:20270212T220000
+DTEND;TZID=Europe/Madrid:20270213T000000
+SUMMARY:CARLANGAS. Inverfest · Sala Oasis
+LOCATION:Sala Oasis\, Zaragoza
+URL:https://zgzenvivo.es/concierto/carlangas-inverfest-sala-oasis-2027-02-12/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/carlangas-inverfest-sala-oasis-2027-02-12/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

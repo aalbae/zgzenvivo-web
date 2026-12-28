@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-01-academiademusicaantiguacsmaserendipia@zgzenvivo.es
-DTSTAMP:20261228T121033Z
+DTSTAMP:20261228T171145Z
 DTSTART;TZID=Europe/Madrid:20270201T130000
 DTEND;TZID=Europe/Madrid:20270201T150000
 SUMMARY:Academia de Música Antigua CSMA: Serendipia · Auditorio Antón García Abril (CSMA)

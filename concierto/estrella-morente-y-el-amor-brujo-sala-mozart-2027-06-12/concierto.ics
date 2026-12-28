@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-06-12-estrellamorenteelamorbrujo@zgzenvivo.es
-DTSTAMP:20261228T121033Z
+DTSTAMP:20261228T171145Z
 DTSTART;TZID=Europe/Madrid:20270612T193000
 DTEND;TZID=Europe/Madrid:20270612T213000
 SUMMARY:Estrella Morente & El Amor Brujo · Auditorio de Zaragoza · Sala Mozart

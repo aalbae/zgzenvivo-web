@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-03-13-bombai@zgzenvivo.es
-DTSTAMP:20261228T121032Z
+DTSTAMP:20261228T171145Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:Bombai · La Casa del Loco
+SUMMARY:BOMBAI · La Casa del Loco
 LOCATION:La Casa del Loco\, Zaragoza
 URL:https://zgzenvivo.es/concierto/bombai-la-casa-del-loco-2027-03-13/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/bombai-la-casa-del-loco-2027-03-13/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
