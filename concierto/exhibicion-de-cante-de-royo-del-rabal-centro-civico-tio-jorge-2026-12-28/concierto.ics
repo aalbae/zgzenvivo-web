@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-28-exhibiciondecantederoyodelrabal@zgzenvivo.es
-DTSTAMP:20261228T203017Z
+DTSTAMP:20261228T204523Z
 DTSTART;TZID=Europe/Madrid:20261228T170000
 DTEND;TZID=Europe/Madrid:20261228T190000
 SUMMARY:Exhibición de cante de Royo del Rabal · Centro Cívico Tío Jorge
