@@ -1,60 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-26",
-   "band": "Funk Attack, R de Rumba y Pendejo",
-   "support": "",
-   "venue": "Centro Cívico la Almozara",
-   "time": "17:00",
-   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
-   "estilo": "Funk + Rumba",
-   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-27",
-   "band": "Vermut Molinero con Songs Shane Sang",
-   "support": "",
-   "venue": "Moliner 7",
-   "time": "12:00",
-   "url": "https://www.instagram.com/elfantasma.zgz/",
-   "estilo": "Tributo + Pop + Rock",
-   "gratis": true,
-   "info": "Gratis con taquilla inversa"
-  },
-  {
-   "date": "2026-12-27",
-   "band": "Tote. El Entreverao",
-   "support": "",
-   "venue": "Plaza del Pilar",
-   "time": "19:00",
-   "url": "https://vivezaragoza.es/hoy/evento/tote-el-entreverao",
-   "estilo": "Rumba",
-   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
-   "gratis": true
-  },
-  {
-   "date": "2026-12-27",
-   "band": "Gustavo Giménez e Ignacio Falcón",
-   "support": "",
-   "venue": "1796 Lithocirkuit",
-   "time": "19:00",
-   "url": "",
-   "estilo": "Experimental + Poesía sonora",
-   "info": "Concierto para piano desafinado y voz expandida",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-27",
-   "band": "Gran Concierto de Año Nuevo – Orquesta Sinfónica Ciudad de Zaragoza",
-   "support": "",
-   "venue": "Sala Mozart",
-   "time": "19:00",
-   "url": "https://entradas.ibercaja.es/compra/gran-concierto-de-ano-nuevo-2027-de-zaragoza/ANSF27/",
-   "estilo": "Clásica",
-   "info": ""
-  },
-  {
    "date": "2026-12-28",
    "band": "Esenzia. 10 años de historia",
    "support": "",
@@ -2120,7 +2066,6 @@
   "2027-04-10|homenajeadirestraitsporalchemyproject": "20:30",
   "2027-02-19|festivalhaypocorockandroll": "20:30",
   "2027-02-19|festivalhaypocorockandrolltributo": "20:30",
-  "2026-12-27|somardascomedyespecialfindeano": "19:00",
   "2027-01-03|somardascomedyespecialfindeano": "19:00",
   "2027-01-08|partygoodfhader": "21:00",
   "2027-01-10|thejuryexperience": "17:00",
@@ -2169,10 +2114,6 @@
   {
    "band": "Party Goodfhader",
    "date": "2027-01-08"
-  },
-  {
-   "band": "Songs Shane Sang",
-   "date": "2026-12-27"
   },
   {
    "band": "Tributo a Los Rodríguez, Jarabe de Palo y Maná",
@@ -2280,10 +2221,6 @@
   {
    "band": "The Steepwater Band",
    "date": "2027-02-06"
-  },
-  {
-   "band": "Somardas Comedy. Especial Fin de Año",
-   "date": "2026-12-27"
   },
   {
    "band": "Somardas Comedy. Especial Fin de Año",
@@ -2818,14 +2755,6 @@
    "band": "Vive Latino Zaragoza 2027 viernes 3 sept"
   },
   {
-   "date": "2026-12-27",
-   "band": "Songs Shane Sang en Moliner 7"
-  },
-  {
-   "date": "2026-12-27",
-   "band": "Songs Shane Song"
-  },
-  {
    "date": "2027-01-16",
    "band": "Ciclo 50003 YARD"
   },
@@ -2852,22 +2781,6 @@
   {
    "date": "2026-12-31",
    "band": "Happy New Year Fest"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "The Moorland"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Carmen París"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Edu Mecanismo"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
   },
   {
    "date": "2027-01-01",
