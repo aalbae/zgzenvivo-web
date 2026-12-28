@@ -52,6 +52,7 @@
 <url><loc>https://zgzenvivo.es/sala/bembe-club/</loc><lastmod>2026-12-28</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/moliner7-terraza-parque-castillo-palomar/</loc><lastmod>2026-12-28</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/plaza-del-pilar/</loc><lastmod>2026-12-28</lastmod><priority>0.7</priority></url>
+<url><loc>https://zgzenvivo.es/sala/tony-wilson-y-social-club/</loc><lastmod>2026-12-28</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-rock-y-blues/</loc><lastmod>2026-12-28</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-mozart/</loc><lastmod>2026-12-28</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-oasis/</loc><lastmod>2026-12-28</lastmod><priority>0.7</priority></url>
@@ -173,6 +174,7 @@
 <url><loc>https://zgzenvivo.es/concierto/callese-senora-tributo-siniestro-total-noche-sala-rock-y-blues-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/la-septima-farola-la-ley-seca-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/alma-animal-la-casa-del-loco-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/25-anos-de-desafinado-con-fonki-cheff-y-ladyfunk-bembe-club-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/hueco-sala-z-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/yuri-ramos-musica-irresistible-centro-comercial-independencia-el-caracol-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/viki-and-the-christmas-jazz-band-apa-ildefonso-manuel-gil-del-colegio-pub-2026-12-26/</loc><lastmod>2026-12-26</lastmod><priority>0.2</priority></url>
@@ -180,6 +182,7 @@
 <url><loc>https://zgzenvivo.es/concierto/tote-el-entreverao-plaza-del-pilar-2026-12-27/</loc><lastmod>2026-12-27</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/carlos-nunez-teatro-de-las-esquinas-2026-12-27/</loc><lastmod>2026-12-27</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/jazz-y-jam-vol-vii-sala-rock-y-blues-2026-12-27/</loc><lastmod>2026-12-27</lastmod><priority>0.2</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/somardas-comedy-especial-fin-de-ano-el-refugio-del-crapula-2026-12-27/</loc><lastmod>2026-12-27</lastmod><priority>0.2</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/tergal-la-campana-underground-2026-12-28/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/yo-diablo-sala-z-2026-12-28/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/el-mesias-sala-luis-galve-2026-12-29/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
@@ -552,8 +555,11 @@
 <url><loc>https://zgzenvivo.es/concierto/vermut-de-nochevieja-moliner7-terraza-parque-castillo-palomar-2026-12-31/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/vii-campanadas-clandestinas-creedence-sala-creedence-2026-12-31/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/nochevieja-en-la-plaza-del-pilar-plaza-del-pilar-2026-12-31/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/nochevieja-en-tony-wilson-tony-wilson-y-social-club-2027-01-01/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/nochevieja-en-utopia-sala-utopia-2027-01-01/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/nochevieja-en-la-sala-z-sala-z-2027-01-01/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/new-year-s-eve-party-sala-creedence-2027-01-01/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/bembe-noche-de-viejas-bembe-club-2027-01-01/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/kroma-ultima-fiesta-del-ano-sala-lopez-2027-01-01/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/vermutic-swing-de-ano-nuevo-sala-creedence-2027-01-02/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/cantajuego-sala-mozart-2027-01-02/</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
