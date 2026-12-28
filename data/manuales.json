@@ -1,6 +1,17 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
+  },
+  {
    "date": "2026-12-28",
    "band": "Esenzia. 10 años de historia",
    "support": "",
@@ -760,7 +771,7 @@
    "support": "Victimas Club, Tiparrakers",
    "venue": "Sala Z",
    "time": "20:00",
-   "url": "https://www.instagram.com/sala_z_/",
+   "url": "https://zgzenvivo.es/carteles/g/2027-01-29-guinote-de-qontaqto-entradas.jpg",
    "estilo": "Punk + Rock",
    "info": "X Aniversario Lenguaje Abierto. Puertas 19:30. Anticipada 12 € (Bar Gilda, Taberna El Cuervo, Blues Habana Tavern) · taquilla 14 €."
   },
@@ -2851,6 +2862,26 @@
   {
    "band": "Noticiero (de nosoloviernes) Live show",
    "date": "2027-01-14"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Somardas Comedy. Especial Fin de Año"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "The Moorland"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Carmen París"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Edu Mecanismo"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
   }
  ],
  "descripciones": {
@@ -3224,6 +3255,7 @@
   "2026-12-30|elcapitanelefante": "12",
   "2027-01-01|bembenochedeviejas": "10",
   "2027-01-23|krawallkaos": "8",
-  "2027-01-29|guinotedeqontaqto": "12"
+  "2027-01-29|guinotedeqontaqto": "12",
+  "2027-01-09|derivastributoaheroesdelsilencio": "22"
  }
 }
