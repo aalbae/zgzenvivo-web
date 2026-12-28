@@ -433,8 +433,8 @@
    "time": "11:30",
    "url": "https://vivezaragoza.es/hoy/lugar/el-tunel-centro-de-artes-para-jovenes",
    "estilo": "Micro abierto",
-   "info": "Micro abierto musical para jóvenes artistas",
-   "gratis": false
+   "info": "Gratuito con inscripción previa. De 14 a 21 años, de 11:30 a 14:30 (Zaragoza Joven).",
+   "gratis": true
   },
   {
    "date": "2027-01-10",
@@ -764,6 +764,16 @@
    "url": "https://entradas.ibercaja.es/compra/querida-amaya-de-mocedades-a-el-consorcio/CNS27/",
    "estilo": "Tributo + Pop",
    "info": ""
+  },
+  {
+   "date": "2027-01-29",
+   "band": "Guiñote de Qontaqto",
+   "support": "Victimas Club, Tiparrakers",
+   "venue": "Sala Z",
+   "time": "20:00",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Punk + Rock",
+   "info": "X Aniversario Lenguaje Abierto. Puertas 19:30. Anticipada 12 € (Bar Gilda, Taberna El Cuervo, Blues Habana Tavern) · taquilla 14 €."
   },
   {
    "date": "2027-01-29",
@@ -2888,7 +2898,9 @@
   "2027-02-18|elselu": "José Luis García Cossío, El Selu, autor de chirigotas del Carnaval de Cádiz con más de treinta años de trayectoria, trae «Universo Cádi»: un espectáculo de humor y sátira con banda en directo en el que repasa los personajes más queridos de sus chirigotas, con cuplés, pasodobles y popurrís.",
   "2026-12-30|nicefellas": "Nice Fellas es una banda zaragozana de blues, blues rock y rock clásico. Cierran diciembre en el Rock & Blues presentando su álbum «One Last Question», con un directo de guitarras, ritmo de los de siempre y canciones propias recién salidas del estudio. Entrada libre hasta completar aforo.",
   "2027-04-11|novenasinfoniadebeethoven": "Creada en 2015 por el director y pianista Manuel Tévar, la Atlántida Chamber Orchestra se ha convertido en un referente en España por sus interpretaciones enérgicas y detallistas. En el Auditorio afronta la Novena Sinfonía de Beethoven, una de las obras más célebres del repertorio sinfónico.",
-  "2026-12-31|nocheviejaenlaplazadelpilar": "La fiesta popular de Nochevieja vuelve a la Plaza del Pilar con la Orquesta Impakto, que anima la noche con un repertorio bailable de éxitos de siempre. Música en directo, campanadas y uvas al aire libre para despedir el año en el corazón de Zaragoza. Entrada libre, sin necesidad de entrada."
+  "2026-12-31|nocheviejaenlaplazadelpilar": "La fiesta popular de Nochevieja vuelve a la Plaza del Pilar con la Orquesta Impakto, que anima la noche con un repertorio bailable de éxitos de siempre. Música en directo, campanadas y uvas al aire libre para despedir el año en el corazón de Zaragoza. Entrada libre, sin necesidad de entrada.",
+  "2027-01-10|openmiczgzjunior": "Micro abierto para jóvenes de 14 a 21 años en El Túnel, el centro de artes para jóvenes de Zaragoza Joven. Una mañana de domingo para subirse al escenario y tocar, cantar o rapear temas propios o versiones ante público y con equipo profesional. Gratis, con inscripción previa.",
+  "2027-01-29|guinotedeqontaqto": "Noche de punk rock en la Sala Z para celebrar el décimo aniversario de Lenguaje Abierto. Tocan los zaragozanos Guiñote de Qontaqto, con su «zgz panq»; Victimas Club, quinteto de Vitoria-Gasteiz que mezcla fuzz, guitarras sucias y teclados, y los vizcaínos Tiparrakers, punk rock desde Barakaldo. Puertas a las 19:30."
  },
  "precios": {
   "2026-12-25|giuliettafederico": "10",
@@ -3241,6 +3253,7 @@
   "2027-02-12|avidadollars": "12",
   "2026-12-30|elcapitanelefante": "12",
   "2027-01-01|bembenochedeviejas": "10",
-  "2027-01-23|krawallkaos": "8"
+  "2027-01-23|krawallkaos": "8",
+  "2027-01-29|guinotedeqontaqto": "12"
  }
 }
