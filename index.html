@@ -1429,6 +1429,19 @@ function buscaAprox(q,lista){var qs=bqSon(String(q).replace(/^\s*(sala|la sala|t
     var ns=bqSon(nm.replace(/^\s*(sala|la sala|teatro|el|la|los|las)\s+/i,'')),cands=[ns.replace(/ /g,'')];ns.split(' ').forEach(function(w){if(w.length>=4)cands.push(w)});
     cands.forEach(function(c){var sc=bqDice(qs,c);if(sc>bs){bs=sc;best={nombre:nm,tipo:p[1],sc:sc}}})})});
   return best&&bs>=0.55?best:null}
+/* Frases largas por voz: si nombra un GRUPO, manda el grupo (todas sus fechas y salas). "concierto enero no sé qué día en sala z de guiñote" → Guiñote de Qontaqto.
+   Si pregunta cómo llegar ("cómo se llega en autobús a la sala z"), enseña el enlace de cómo llegar y los conciertos de esa sala. */
+var BQ_COMUN_L='concierto conciertos tributo tributos banda bandas festival orquesta grupo grupos musica noche fiesta sala teatro presenta gira especial special directo homenaje vermut blues clasica coro sinfonica flamenco cantautor versiones experience club enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre lunes martes miercoles jueves viernes sabado domingo manana semana finde gratis sesion canta baile navidad viejo nuevo grande joven jovenes mundo todos casa parque plaza calle centro civico antologia presos nombre quien donde cuando sabes alguna algun quiero buscame'.split(' '),BQ_COMUN={};BQ_COMUN_L.forEach(function(w){BQ_COMUN[bqSon(w)]=1});
+function bqGrupo(raw,lista){var qs=' '+bqSon(raw)+' ';if(qs.trim().split(' ').length<2)return null;var best=null,bs=0,vistos={},VS={};lista.forEach(function(x){bqSon(x.venue).split(' ').forEach(function(w){VS[w]=1})});  /* palabras de salas (López, Lata…) no cuentan como grupo: 'la lópez' es la sala, no Xoel López */
+  lista.forEach(function(x){[x.band].concat(String(x.support||'').split(/\s*,\s*/)).forEach(function(nm){nm=String(nm||'').trim();if(nm.length<4||vistos[nm])return;vistos[nm]=1;
+    var nc=nm.replace(/\s*[\(\[«"‘'.:\-–].*$/,'');if(nc.length<4)nc=nm;var ns=bqSon(nc).trim();if(!ns)return;var sc=0;
+    if(ns.length>=5&&qs.indexOf(' '+ns+' ')>-1)sc=100+ns.length;  /* el nombre entero */
+    else ns.split(' ').forEach(function(w){if(w.length>=5&&!BQ_COMUN[w]&&!VS[w]&&qs.indexOf(' '+w+' ')>-1)sc=Math.max(sc,w.length)});  /* una palabra que lo distingue */
+    if(sc>bs){bs=sc;best=nm}})});return bs>=5?best:null}
+function bqLlegar(raw,lista){var t=' '+String(raw||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')+' ';
+  if(!/c[o]mo (se )?(llega|llego|llegar|voy|ir|se va)|autobus|\bbus\b|\bbuses\b|tranvia|bizi|parking|aparcar|aparcamiento|donde esta|direccion/.test(t))return null;
+  var qs=' '+bqSon(raw)+' ',best=null,bl=0;lista.forEach(function(x){var v=String(x.venue||''),a=bqSon(v).trim(),b=bqSon(v.replace(/^\s*(sala|la sala|teatro|el|la)\s+/i,'')).trim();
+    var l=a&&qs.indexOf(' '+a+' ')>-1?a.length+50:(b.length>=4&&qs.indexOf(' '+b+' ')>-1?b.length:0);if(l>bl){bl=l;best=x}});return best}
 function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()}catch(e){}try{admHoraRender()}catch(e){}
   var BI=buscaIntencion($('#q').value),BT=BI.txt,BF=buscaFecha(BT),q=BF.q.toLowerCase(),sa=$('#sala').value,cu=BI.finde?'finde':'next',BAP=null,td=ds(0),ah=ds(30),wd=ahora().getDay(),fi=ds(wd===0||wd>=5?0:5-wd),ff=ds(wd===0?0:7-wd);
   pisaPrep();var filtra=function(){return gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!pisado(x)&&!noConcierto(x)&&!cancelado(x)&&(cu!=='next30'||x.date<=ah)&&(cu!=='finde'||(x.date>=fi&&x.date<=ff))&&(!sa||salaGrupo(x.venue)===sa)&&(!BF.ok||BF.ok(x.date))&&(!BI.gratis||x.free)&&(!BI.vermut||esVermut(x))&&(BI.vermut||q||sa||!soloVerm(x))&&(q||sa||!soloJov(x))&&(!BI.nv||/-12-31$|-01-01$/.test(x.date))&&(BI.nv||q||sa||!fiestaNV(x))&&(!BI.semana||x.date<=ds(7))&&(!q||buscaVale(q,x.band+' '+x.support+' '+x.venue+' '+(estOf(x).e||'')))});};
@@ -1436,6 +1449,8 @@ function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()
      lleva esa palabra tal cual, manda el grupo; si no, es fecha. */
   var q0=BT.trim().toLowerCase(),sug='';
   if(BF_FORZAR&&BF.ok){}else if(BF.ok&&!/\d/.test(q0)&&q0.length>=3&&gigs.some(function(x){return x.date>=td&&(' '+(x.band+' '+x.support+' '+x.venue).toLowerCase()+' ').indexOf(q0)>-1})){BF={q:BT,ok:null};q=q0}
+  var BQX=gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!noConcierto(x)}),BLL=bqLlegar($('#q').value,BQX),BG=BLL?null:bqGrupo($('#q').value,BQX);
+  if(BLL){q=shortVenue(BLL.venue).toLowerCase();BF={q:q,ok:null}}else if(BG){q=BG.toLowerCase();BF={q:q,ok:null}}
   var l=filtra();if(!l.length&&BF.fixed){BF={q:BT,ok:null};q=BF.q.toLowerCase();l=filtra()}
   /* nada con lo escrito: probamos con lo que más se parece por cómo suena ("cridlicinde" → Creedence) */
   if(!l.length&&q&&!/\d/.test(q)){BAP=buscaAprox(q,gigs.filter(function(x){return x.date>=td&&!quitado(x)&&!noConcierto(x)}));if(BAP){var q1=q;q=BAP.nombre.toLowerCase();l=filtra();if(!l.length){q=q1;BAP=null}}}  /* si la corrección de fecha no da nada (p. ej. un grupo llamado "Marte"), se busca como texto */
@@ -1443,6 +1458,8 @@ function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()
   var RELAX='';if(!l.length&&BF.ok&&q){var qG=q,fG=BF.ok,lq,lf,qN=q.split(/\s+/).filter(function(w){return !BUSCA_NO.test(w.normalize('NFD').replace(/[\u0300-\u036f]/g,''))}).join(' ')||q;BF.ok=null;lq=filtra();BF.ok=fG;q='';lf=filtra();q=qG;
     if(lq.length){l=lq;RELAX='<p class="bqaprox">📅 Ese día no hay nada con «'+esc(qN)+'». Te enseño sus próximos conciertos.</p>'}
     else if(lf.length){l=lf;RELAX='<p class="bqaprox">📅 Ese día no encuentro «'+esc(qN)+'». Te enseño todo lo de ese día.</p>'}}
+  if(BLL){var LL=llegarDe(BLL);RELAX='<p class="bqaprox">🚌 <a href="'+esc(LL.u)+'"'+(LL.w?' target="_blank" rel="noopener"':'')+'>Cómo llegar a '+esc(shortVenue(BLL.venue))+': bus, tranvía, Bizi y parking</a>. Abajo, sus próximos conciertos.</p>'+RELAX}
+  else if(BG&&l.length)RELAX='<p class="bqaprox">🎸 Te enseño todos los conciertos de «'+esc(BG)+'».</p>'+RELAX;
   /* ¿Ha salido como grupo pero podría ser una fecha? ("ene" → Los Enemigos… ¿o enero?) Ofrecemos el botón */
   if(!BF.ok&&q0&&!/\d/.test(q0)&&q0.indexOf(' ')<0&&q0.length>=3){var qn=q0.normalize('NFD').replace(/[\u0300-\u036f]/g,''),pal=BF_VOC.filter(function(v){return v!=='pasado'&&(v.indexOf(qn)===0||(qn.length>=4&&buscaDist(qn,v,2)<=(qn.length<=5?1:2)))})[0];
     if(pal){var lab=pal==='manana'?'mañana':pal==='sabado'?'el sábado':pal==='miercoles'?'el miércoles':/^(lunes|martes|jueves|viernes|domingo)$/.test(pal)?'el '+pal:pal;sug='<button class="chip" type="button" id="bfsug" data-p="'+pal+'">📅 ¿Buscabas '+lab+'? Ver sus conciertos</button>'}}
