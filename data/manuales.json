@@ -2850,6 +2850,18 @@
   {
    "date": "2027-04-11",
    "band": "Atlántida Chamber Orchestra ‘9 Sinfonía’"
+  },
+  {
+   "band": "Nochevieja Kroma",
+   "date": "2026-12-31"
+  },
+  {
+   "band": "Edgar Allan Poe Speakeasy",
+   "date": "2027-01-16"
+  },
+  {
+   "band": "Mambo! Party",
+   "date": "2027-01-02"
   }
  ],
  "descripciones": {
@@ -2866,7 +2878,8 @@
   "2027-01-03|elprimerconciertodelanosinfonicaciudaddezaragoza": "La Sinfónica Ciudad de Zaragoza, orquesta residente del Auditorio, abre el año en la Sala Mozart con su tradicional concierto de Año Nuevo, dentro del Ciclo de Introducción a la Música. Dirige Laura Pérez Soria y participa el Estudio de Danza María de Ávila, con coreografías de Antonio Ayesta y Claudia Faci.",
   "2027-02-18|elselu": "José Luis García Cossío, El Selu, autor de chirigotas del Carnaval de Cádiz con más de treinta años de trayectoria, trae «Universo Cádi»: un espectáculo de humor y sátira con banda en directo en el que repasa los personajes más queridos de sus chirigotas, con cuplés, pasodobles y popurrís.",
   "2026-12-30|nicefellas": "Nice Fellas es una banda zaragozana de blues, blues rock y rock clásico. Cierran diciembre en el Rock & Blues presentando su álbum «One Last Question», con un directo de guitarras, ritmo de los de siempre y canciones propias recién salidas del estudio. Entrada libre hasta completar aforo.",
-  "2027-04-11|novenasinfoniadebeethoven": "Creada en 2015 por el director y pianista Manuel Tévar, la Atlántida Chamber Orchestra se ha convertido en un referente en España por sus interpretaciones enérgicas y detallistas. En el Auditorio afronta la Novena Sinfonía de Beethoven, una de las obras más célebres del repertorio sinfónico."
+  "2027-04-11|novenasinfoniadebeethoven": "Creada en 2015 por el director y pianista Manuel Tévar, la Atlántida Chamber Orchestra se ha convertido en un referente en España por sus interpretaciones enérgicas y detallistas. En el Auditorio afronta la Novena Sinfonía de Beethoven, una de las obras más célebres del repertorio sinfónico.",
+  "2026-12-31|nocheviejaenlaplazadelpilar": "La fiesta popular de Nochevieja vuelve a la Plaza del Pilar con la Orquesta Impakto, que anima la noche con un repertorio bailable de éxitos de siempre. Música en directo, campanadas y uvas al aire libre para despedir el año en el corazón de Zaragoza. Entrada libre, sin necesidad de entrada."
  },
  "precios": {
   "2026-12-25|giuliettafederico": "10",
