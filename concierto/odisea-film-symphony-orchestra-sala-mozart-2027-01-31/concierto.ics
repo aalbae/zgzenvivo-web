@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-31-odiseafilmsymphonyorchestra@zgzenvivo.es
-DTSTAMP:20261228T205147Z
+DTSTAMP:20261228T211801Z
 DTSTART;TZID=Europe/Madrid:20270131T183000
 DTEND;TZID=Europe/Madrid:20270131T203000
 SUMMARY:Odisea. Film Symphony Orchestra · Auditorio de Zaragoza · Sala Mozart
