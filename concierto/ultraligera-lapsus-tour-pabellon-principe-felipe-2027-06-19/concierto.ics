@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-06-19-ultraligeralapsustour@zgzenvivo.es
-DTSTAMP:20261228T171145Z
+DTSTAMP:20261228T184530Z
 DTSTART;TZID=Europe/Madrid:20270619T213000
 DTEND;TZID=Europe/Madrid:20270619T233000
 SUMMARY:Ultraligera. Lapsus Tour · Pabellón Príncipe Felipe
