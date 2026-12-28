@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-28-versionesimposiblesmelusvelilla@zgzenvivo.es
-DTSTAMP:20261228T211801Z
+DTSTAMP:20261228T222711Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Versiones Imposibles. Melus & Velilla · Biblioteca Pública de Casetas
