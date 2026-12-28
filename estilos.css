@@ -244,3 +244,6 @@ dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sa
 .atajos a.at-gratis:hover,.atajos a.at-gratis:focus-visible{background:#26924a;color:#fff;border-color:var(--vio)}
 .atajos a.at-app{border-color:var(--vio)}
 .atajos a.at-app[hidden]{display:none}
+
+/* ficha: 'más conciertos' y 'próximos en la sala' debajo del cartel, a todo lo ancho */
+.relac{clear:both;padding-top:18px}
