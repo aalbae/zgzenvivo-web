@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-11-susanaazuara@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270211T210000
+DTEND;TZID=Europe/Madrid:20270211T230000
+SUMMARY:SUSANA AZUARA · Sala Rock & Blues
+LOCATION:Sala Rock & Blues\, Zaragoza
+URL:https://zgzenvivo.es/concierto/susana-azuara-sala-rock-y-blues-2027-02-11/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/susana-azuara-sala-rock-y-blues-2027-02-11/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

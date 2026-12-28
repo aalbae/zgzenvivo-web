@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-14-ruinosaylasstrippersderahola@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Ruïnosa y las Strippers de Rahola + Sistema de Entretenimiento · Sala Roze
+LOCATION:Sala Roze\, Zaragoza
+URL:https://zgzenvivo.es/concierto/ruinosa-y-las-strippers-de-rahola-sala-roze-2027-05-14/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/ruinosa-y-las-strippers-de-rahola-sala-roze-2027-05-14/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

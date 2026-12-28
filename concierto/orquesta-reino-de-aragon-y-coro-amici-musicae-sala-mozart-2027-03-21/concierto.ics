@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-orquestareinodearagonycoroamicimusicae@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270321T113000
+DTEND;TZID=Europe/Madrid:20270321T133000
+SUMMARY:Orquesta Reino de Aragón y Coro Amici Musicae · Auditorio de Zaragoza · Sala Mozart
+LOCATION:Auditorio de Zaragoza · Sala Mozart\, Zaragoza
+URL:https://zgzenvivo.es/concierto/orquesta-reino-de-aragon-y-coro-amici-musicae-sala-mozart-2027-03-21/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/orquesta-reino-de-aragon-y-coro-amici-musicae-sala-mozart-2027-03-21/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

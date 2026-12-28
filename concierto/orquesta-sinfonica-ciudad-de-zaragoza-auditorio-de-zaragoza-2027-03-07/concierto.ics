@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-07-orquestasinfonicaciudaddezaragoza@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270307T113000
+DTEND;TZID=Europe/Madrid:20270307T133000
+SUMMARY:Orquesta Sinfónica Ciudad de Zaragoza · Auditorio de Zaragoza
+LOCATION:Auditorio de Zaragoza\, Zaragoza
+URL:https://zgzenvivo.es/concierto/orquesta-sinfonica-ciudad-de-zaragoza-auditorio-de-zaragoza-2027-03-07/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/orquesta-sinfonica-ciudad-de-zaragoza-auditorio-de-zaragoza-2027-03-07/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

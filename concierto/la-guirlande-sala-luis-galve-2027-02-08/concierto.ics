@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-08-guirlande@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270208T193000
+DTEND;TZID=Europe/Madrid:20270208T213000
+SUMMARY:LA GUIRLANDE · Auditorio de Zaragoza · Sala Luis Galve
+LOCATION:Auditorio de Zaragoza · Sala Luis Galve\, Zaragoza
+URL:https://zgzenvivo.es/concierto/la-guirlande-sala-luis-galve-2027-02-08/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/la-guirlande-sala-luis-galve-2027-02-08/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

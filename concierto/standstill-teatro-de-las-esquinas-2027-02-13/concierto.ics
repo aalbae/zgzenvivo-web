@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-standstill@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270213T213000
+DTEND;TZID=Europe/Madrid:20270213T233000
+SUMMARY:Standstill · Teatro de las Esquinas
+LOCATION:Teatro de las Esquinas\, Zaragoza
+URL:https://zgzenvivo.es/concierto/standstill-teatro-de-las-esquinas-2027-02-13/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/standstill-teatro-de-las-esquinas-2027-02-13/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

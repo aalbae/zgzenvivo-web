@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-viicampanadasclandestinascreedence@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20261231T170000
+DTEND;TZID=Europe/Madrid:20261231T190000
+SUMMARY:VII Campanadas Clandestinas Creedence · Sala Creedence
+LOCATION:Sala Creedence\, Zaragoza
+URL:https://zgzenvivo.es/concierto/vii-campanadas-clandestinas-creedence-sala-creedence-2026-12-31/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/vii-campanadas-clandestinas-creedence-sala-creedence-2026-12-31/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

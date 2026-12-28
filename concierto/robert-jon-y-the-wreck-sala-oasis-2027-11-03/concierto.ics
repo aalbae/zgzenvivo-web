@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-03-robertjonthewreck@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20271103T213000
+DTEND;TZID=Europe/Madrid:20271103T233000
+SUMMARY:Robert Jon & The Wreck · Sala Oasis
+LOCATION:Sala Oasis\, Zaragoza
+URL:https://zgzenvivo.es/concierto/robert-jon-y-the-wreck-sala-oasis-2027-11-03/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/robert-jon-y-the-wreck-sala-oasis-2027-11-03/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

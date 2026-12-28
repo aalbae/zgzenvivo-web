@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30-eternamentepablotributoapablomilanes@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20261230T200000
+DTEND;TZID=Europe/Madrid:20261230T220000
+SUMMARY:Eternamente Pablo. Tributo a Pablo Milanés · Teatro de las Esquinas
+LOCATION:Teatro de las Esquinas\, Zaragoza
+URL:https://zgzenvivo.es/concierto/eternamente-pablo-tributo-a-pablo-milanes-teatro-de-las-esquinas-2026-12-30/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/eternamente-pablo-tributo-a-pablo-milanes-teatro-de-las-esquinas-2026-12-30/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

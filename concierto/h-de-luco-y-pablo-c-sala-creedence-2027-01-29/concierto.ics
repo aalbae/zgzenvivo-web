@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-29-hdelucopabloc@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270129T190000
+DTEND;TZID=Europe/Madrid:20270129T210000
+SUMMARY:H. de Luco & Pablo C · Sala Creedence
+LOCATION:Sala Creedence\, Zaragoza
+URL:https://zgzenvivo.es/concierto/h-de-luco-y-pablo-c-sala-creedence-2027-01-29/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/h-de-luco-y-pablo-c-sala-creedence-2027-01-29/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-shohai@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270116T210000
+DTEND;TZID=Europe/Madrid:20270116T230000
+SUMMARY:SHO-HAI · Auditorio de Zaragoza · Sala Multiusos
+LOCATION:Auditorio de Zaragoza · Sala Multiusos\, Zaragoza
+URL:https://zgzenvivo.es/concierto/sho-hai-sala-multiusos-2027-01-16/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/sho-hai-sala-multiusos-2027-01-16/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

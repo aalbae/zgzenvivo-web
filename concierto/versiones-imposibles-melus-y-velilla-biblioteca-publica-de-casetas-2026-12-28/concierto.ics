@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28-versionesimposiblesmelusvelilla@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20261228T190000
+DTEND;TZID=Europe/Madrid:20261228T210000
+SUMMARY:Versiones Imposibles. Melus & Velilla · Biblioteca Pública de Casetas
+LOCATION:Biblioteca Pública de Casetas\, Zaragoza
+URL:https://zgzenvivo.es/concierto/versiones-imposibles-melus-y-velilla-biblioteca-publica-de-casetas-2026-12-28/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/versiones-imposibles-melus-y-velilla-biblioteca-publica-de-casetas-2026-12-28/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

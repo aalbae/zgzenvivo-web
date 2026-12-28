@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-nocheviejaenlaplazadelpilar@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20261231T230000
+DTEND;TZID=Europe/Madrid:20270101T010000
+SUMMARY:Nochevieja en la Plaza del Pilar + Orquesta Impakto · Plaza del Pilar
+LOCATION:Plaza del Pilar\, Zaragoza
+URL:https://zgzenvivo.es/concierto/nochevieja-en-la-plaza-del-pilar-plaza-del-pilar-2026-12-31/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/nochevieja-en-la-plaza-del-pilar-plaza-del-pilar-2026-12-31/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

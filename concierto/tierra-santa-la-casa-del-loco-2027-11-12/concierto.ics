@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-12-tierrasanta@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20271112T203000
+DTEND;TZID=Europe/Madrid:20271112T223000
+SUMMARY:Tierra Santa · La Casa del Loco
+LOCATION:La Casa del Loco\, Zaragoza
+URL:https://zgzenvivo.es/concierto/tierra-santa-la-casa-del-loco-2027-11-12/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/tierra-santa-la-casa-del-loco-2027-11-12/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

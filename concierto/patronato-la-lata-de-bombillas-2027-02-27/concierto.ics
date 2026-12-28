@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-patronato@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270227T210000
+DTEND;TZID=Europe/Madrid:20270227T230000
+SUMMARY:Patronato · La Lata de Bombillas
+LOCATION:La Lata de Bombillas\, Zaragoza
+URL:https://zgzenvivo.es/concierto/patronato-la-lata-de-bombillas-2027-02-27/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/patronato-la-lata-de-bombillas-2027-02-27/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

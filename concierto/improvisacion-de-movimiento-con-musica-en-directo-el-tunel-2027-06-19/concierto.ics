@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-19-improvisaciondemovimientoconmusicaendirecto@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270619T100000
+DTEND;TZID=Europe/Madrid:20270619T120000
+SUMMARY:Improvisación de movimiento con música en directo · El Túnel
+LOCATION:El Túnel\, Zaragoza
+URL:https://zgzenvivo.es/concierto/improvisacion-de-movimiento-con-musica-en-directo-el-tunel-2027-06-19/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/improvisacion-de-movimiento-con-musica-en-directo-el-tunel-2027-06-19/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

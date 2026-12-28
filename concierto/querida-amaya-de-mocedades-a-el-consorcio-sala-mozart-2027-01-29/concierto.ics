@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-29-queridaamayademocedadesaelconsorcio@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270129T200000
+DTEND;TZID=Europe/Madrid:20270129T220000
+SUMMARY:Querida Amaya...\, De Mocedades a el Consorcio · Auditorio de Zaragoza · Sala Mozart
+LOCATION:Auditorio de Zaragoza · Sala Mozart\, Zaragoza
+URL:https://zgzenvivo.es/concierto/querida-amaya-de-mocedades-a-el-consorcio-sala-mozart-2027-01-29/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/querida-amaya-de-mocedades-a-el-consorcio-sala-mozart-2027-01-29/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

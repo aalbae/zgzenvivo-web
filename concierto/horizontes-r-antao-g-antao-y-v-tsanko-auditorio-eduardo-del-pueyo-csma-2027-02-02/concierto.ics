@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-02-horizontesrantaogantaoyvtsanko@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270202T180000
+DTEND;TZID=Europe/Madrid:20270202T200000
+SUMMARY:Horizontes: R. Antão\, G. Antão y V. Tsanko · Auditorio Eduardo del Pueyo (CSMA)
+LOCATION:Auditorio Eduardo del Pueyo (CSMA)\, Zaragoza
+URL:https://zgzenvivo.es/concierto/horizontes-r-antao-g-antao-y-v-tsanko-auditorio-eduardo-del-pueyo-csma-2027-02-02/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/horizontes-r-antao-g-antao-y-v-tsanko-auditorio-eduardo-del-pueyo-csma-2027-02-02/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

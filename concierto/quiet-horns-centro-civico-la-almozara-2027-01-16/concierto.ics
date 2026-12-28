@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-quiethorns@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270116T180000
+DTEND;TZID=Europe/Madrid:20270116T200000
+SUMMARY:Quiet Horns + Skank 45 Sound System · Centro Cívico La Almozara
+LOCATION:Centro Cívico La Almozara\, Zaragoza
+URL:https://zgzenvivo.es/concierto/quiet-horns-centro-civico-la-almozara-2027-01-16/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/quiet-horns-centro-civico-la-almozara-2027-01-16/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-07-amancioprada@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270207T190000
+DTEND;TZID=Europe/Madrid:20270207T210000
+SUMMARY:Amancio Prada · Teatro Principal
+LOCATION:Teatro Principal\, Zaragoza
+URL:https://zgzenvivo.es/concierto/amancio-prada-teatro-principal-2027-02-07/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/amancio-prada-teatro-principal-2027-02-07/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

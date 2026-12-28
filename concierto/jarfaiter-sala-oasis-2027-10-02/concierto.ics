@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-02-jarfaiter@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20271002T220000
+DTEND;TZID=Europe/Madrid:20271003T000000
+SUMMARY:Jarfaiter · Sala Oasis
+LOCATION:Sala Oasis\, Zaragoza
+URL:https://zgzenvivo.es/concierto/jarfaiter-sala-oasis-2027-10-02/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/jarfaiter-sala-oasis-2027-10-02/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

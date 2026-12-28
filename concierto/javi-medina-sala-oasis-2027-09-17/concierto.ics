@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-17-javimedina@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270917T220000
+DTEND;TZID=Europe/Madrid:20270918T000000
+SUMMARY:Javi Medina · Sala Oasis
+LOCATION:Sala Oasis\, Zaragoza
+URL:https://zgzenvivo.es/concierto/javi-medina-sala-oasis-2027-09-17/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/javi-medina-sala-oasis-2027-09-17/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

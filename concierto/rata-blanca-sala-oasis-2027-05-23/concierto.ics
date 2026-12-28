@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-ratablanca@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270523T213000
+DTEND;TZID=Europe/Madrid:20270523T233000
+SUMMARY:Rata Blanca · Sala Oasis
+LOCATION:Sala Oasis\, Zaragoza
+URL:https://zgzenvivo.es/concierto/rata-blanca-sala-oasis-2027-05-23/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/rata-blanca-sala-oasis-2027-05-23/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

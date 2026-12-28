@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-monimotes@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270313T210000
+DTEND;TZID=Europe/Madrid:20270313T230000
+SUMMARY:Moni Motes · Sala Z
+LOCATION:Sala Z\, Zaragoza
+URL:https://zgzenvivo.es/concierto/moni-motes-sala-z-2027-03-13/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/moni-motes-sala-z-2027-03-13/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

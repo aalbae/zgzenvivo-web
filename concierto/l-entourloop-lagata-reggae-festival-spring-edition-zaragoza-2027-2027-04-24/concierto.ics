@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-lentourloop@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:L'entourloop · Lagata Reggae Festival - Spring Edition Zaragoza 2027
+LOCATION:Lagata Reggae Festival - Spring Edition Zaragoza 2027\, Zaragoza
+URL:https://zgzenvivo.es/concierto/l-entourloop-lagata-reggae-festival-spring-edition-zaragoza-2027-2027-04-24/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/l-entourloop-lagata-reggae-festival-spring-edition-zaragoza-2027-2027-04-24/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

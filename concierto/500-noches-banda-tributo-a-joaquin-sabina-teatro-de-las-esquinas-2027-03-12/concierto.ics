@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-12-500nochesbandatributoajoaquinsabina@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270312T210000
+DTEND;TZID=Europe/Madrid:20270312T230000
+SUMMARY:500 Noches Banda. Tributo a Joaquín Sabina · Teatro de las Esquinas
+LOCATION:Teatro de las Esquinas\, Zaragoza
+URL:https://zgzenvivo.es/concierto/500-noches-banda-tributo-a-joaquin-sabina-teatro-de-las-esquinas-2027-03-12/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/500-noches-banda-tributo-a-joaquin-sabina-teatro-de-las-esquinas-2027-03-12/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

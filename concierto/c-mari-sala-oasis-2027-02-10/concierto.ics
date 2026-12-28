@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-10-cmari@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270210T210000
+DTEND;TZID=Europe/Madrid:20270210T230000
+SUMMARY:C Marí · Sala Oasis
+LOCATION:Sala Oasis\, Zaragoza
+URL:https://zgzenvivo.es/concierto/c-mari-sala-oasis-2027-02-10/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/c-mari-sala-oasis-2027-02-10/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

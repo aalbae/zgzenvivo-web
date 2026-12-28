@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-21-thepickinboppers@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270221T200000
+DTEND;TZID=Europe/Madrid:20270221T220000
+SUMMARY:THE PICKIN BOPPERS · Sala Rock & Blues
+LOCATION:Sala Rock & Blues\, Zaragoza
+URL:https://zgzenvivo.es/concierto/the-pickin-boppers-sala-rock-y-blues-2027-02-21/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/the-pickin-boppers-sala-rock-y-blues-2027-02-21/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

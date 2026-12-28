@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-15-sixstrings@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270115T213000
+DTEND;TZID=Europe/Madrid:20270115T233000
+SUMMARY:Sixstrings + Prekator · Sala Utopía
+LOCATION:Sala Utopía\, Zaragoza
+URL:https://zgzenvivo.es/concierto/sixstrings-sala-utopia-2027-01-15/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/sixstrings-sala-utopia-2027-01-15/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

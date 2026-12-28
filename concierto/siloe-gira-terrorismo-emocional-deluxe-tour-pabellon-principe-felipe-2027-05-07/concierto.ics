@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-07-siloegiraterrorismoemocionaldeluxetour@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270507T213000
+DTEND;TZID=Europe/Madrid:20270507T233000
+SUMMARY:Siloé. Gira Terrorismo Emocional Deluxe Tour · Pabellón Príncipe Felipe
+LOCATION:Pabellón Príncipe Felipe\, Zaragoza
+URL:https://zgzenvivo.es/concierto/siloe-gira-terrorismo-emocional-deluxe-tour-pabellon-principe-felipe-2027-05-07/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/siloe-gira-terrorismo-emocional-deluxe-tour-pabellon-principe-felipe-2027-05-07/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

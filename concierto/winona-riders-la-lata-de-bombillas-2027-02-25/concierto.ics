@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-25-winonariders@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270225T203000
+DTEND;TZID=Europe/Madrid:20270225T223000
+SUMMARY:Winona Riders · La Lata de Bombillas
+LOCATION:La Lata de Bombillas\, Zaragoza
+URL:https://zgzenvivo.es/concierto/winona-riders-la-lata-de-bombillas-2027-02-25/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/winona-riders-la-lata-de-bombillas-2027-02-25/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

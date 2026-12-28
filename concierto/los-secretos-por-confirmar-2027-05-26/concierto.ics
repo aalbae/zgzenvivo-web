@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-26-lossecretos@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Los Secretos · Por confirmar
+LOCATION:Por confirmar\, Zaragoza
+URL:https://zgzenvivo.es/concierto/los-secretos-por-confirmar-2027-05-26/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/los-secretos-por-confirmar-2027-05-26/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

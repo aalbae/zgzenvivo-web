@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-21-ludovicoeinaudiesencial@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270221T183000
+DTEND;TZID=Europe/Madrid:20270221T203000
+SUMMARY:LUDOVICO EINAUDI ESENCIAL · Teatro de las Esquinas
+LOCATION:Teatro de las Esquinas\, Zaragoza
+URL:https://zgzenvivo.es/concierto/ludovico-einaudi-esencial-teatro-de-las-esquinas-2027-02-21/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/ludovico-einaudi-esencial-teatro-de-las-esquinas-2027-02-21/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

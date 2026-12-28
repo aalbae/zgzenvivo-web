@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-02-rubenlorenzoycuartetoone@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270602T193000
+DTEND;TZID=Europe/Madrid:20270602T213000
+SUMMARY:Rubén Lorenzo y Cuarteto ONE · Auditorio de Zaragoza · Sala Luis Galve
+LOCATION:Auditorio de Zaragoza · Sala Luis Galve\, Zaragoza
+URL:https://zgzenvivo.es/concierto/ruben-lorenzo-y-cuarteto-one-sala-luis-galve-2027-06-02/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/ruben-lorenzo-y-cuarteto-one-sala-luis-galve-2027-06-02/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

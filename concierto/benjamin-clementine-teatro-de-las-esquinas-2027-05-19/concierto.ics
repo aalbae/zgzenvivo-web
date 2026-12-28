@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-19-benjaminclementine@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270519T200000
+DTEND;TZID=Europe/Madrid:20270519T220000
+SUMMARY:BENJAMIN CLEMENTINE · Teatro de las Esquinas
+LOCATION:Teatro de las Esquinas\, Zaragoza
+URL:https://zgzenvivo.es/concierto/benjamin-clementine-teatro-de-las-esquinas-2027-05-19/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/benjamin-clementine-teatro-de-las-esquinas-2027-05-19/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

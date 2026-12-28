@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-pignoise@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270220T210000
+DTEND;TZID=Europe/Madrid:20270220T230000
+SUMMARY:Pignoise · Sala Multiusos de Épila
+LOCATION:Sala Multiusos de Épila\, Zaragoza
+URL:https://zgzenvivo.es/concierto/pignoise-sala-multiusos-de-epila-2027-02-20/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/pignoise-sala-multiusos-de-epila-2027-02-20/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-20-9certamenpoprock@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270320T203000
+DTEND;TZID=Europe/Madrid:20270320T223000
+SUMMARY:9º CERTAMEN POP-ROCK · Auditorio de Zaragoza · Sala Multiusos
+LOCATION:Auditorio de Zaragoza · Sala Multiusos\, Zaragoza
+URL:https://zgzenvivo.es/concierto/9-certamen-pop-rock-sala-multiusos-2027-03-20/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/9-certamen-pop-rock-sala-multiusos-2027-03-20/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

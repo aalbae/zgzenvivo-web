@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-20-rata@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270320T203000
+DTEND;TZID=Europe/Madrid:20270320T223000
+SUMMARY:Rata · Sala López
+LOCATION:Sala López\, Zaragoza
+URL:https://zgzenvivo.es/concierto/rata-sala-lopez-2027-03-20/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/rata-sala-lopez-2027-03-20/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

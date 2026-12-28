@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30-yuriramosmusicairresistible@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20261230T120000
+DTEND;TZID=Europe/Madrid:20261230T140000
+SUMMARY:Yuri Ramos. Música Irresistible · Parque de los Incrédulos
+LOCATION:Parque de los Incrédulos\, Zaragoza
+URL:https://zgzenvivo.es/concierto/yuri-ramos-musica-irresistible-parque-de-los-incredulos-2026-12-30/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/yuri-ramos-musica-irresistible-parque-de-los-incredulos-2026-12-30/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

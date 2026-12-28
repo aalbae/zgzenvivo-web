@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-04-diego900@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270304T210000
+DTEND;TZID=Europe/Madrid:20270304T230000
+SUMMARY:Diego 900 · Sala Oasis
+LOCATION:Sala Oasis\, Zaragoza
+URL:https://zgzenvivo.es/concierto/diego-900-sala-oasis-2027-03-04/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/diego-900-sala-oasis-2027-03-04/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

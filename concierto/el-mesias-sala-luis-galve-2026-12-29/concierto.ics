@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-29-mesias@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20261229T193000
+DTEND;TZID=Europe/Madrid:20261229T213000
+SUMMARY:El Mesías + Atlántida Chamber Orchestra\, Michel Bourdoncle (piano)\, Alexandra Zamfira (soprano)\, Hamster Vocal Ensemble · dir. Manuel Tévar · Auditorio de Zaragoza · Sala Luis Galve
+LOCATION:Auditorio de Zaragoza · Sala Luis Galve\, Zaragoza
+URL:https://zgzenvivo.es/concierto/el-mesias-sala-luis-galve-2026-12-29/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/el-mesias-sala-luis-galve-2026-12-29/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

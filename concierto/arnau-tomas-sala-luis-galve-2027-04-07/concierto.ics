@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-07-arnautomas@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270407T183000
+DTEND;TZID=Europe/Madrid:20270407T203000
+SUMMARY:ARNAU TOMÁS · Auditorio de Zaragoza · Sala Luis Galve
+LOCATION:Auditorio de Zaragoza · Sala Luis Galve\, Zaragoza
+URL:https://zgzenvivo.es/concierto/arnau-tomas-sala-luis-galve-2027-04-07/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/arnau-tomas-sala-luis-galve-2027-04-07/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

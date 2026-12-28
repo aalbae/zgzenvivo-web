@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-01-academiademusicaantiguacsmaserendipia@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270201T130000
+DTEND;TZID=Europe/Madrid:20270201T150000
+SUMMARY:Academia de Música Antigua CSMA: Serendipia · Auditorio Antón García Abril (CSMA)
+LOCATION:Auditorio Antón García Abril (CSMA)\, Zaragoza
+URL:https://zgzenvivo.es/concierto/academia-de-musica-antigua-csma-serendipia-auditorio-anton-garcia-abril-csma-2027-02-01/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/academia-de-musica-antigua-csma-serendipia-auditorio-anton-garcia-abril-csma-2027-02-01/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

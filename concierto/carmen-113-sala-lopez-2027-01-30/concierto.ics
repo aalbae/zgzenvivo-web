@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-carmen113@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270130T200000
+DTEND;TZID=Europe/Madrid:20270130T220000
+SUMMARY:Carmen 113 · Sala López
+LOCATION:Sala López\, Zaragoza
+URL:https://zgzenvivo.es/concierto/carmen-113-sala-lopez-2027-01-30/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/carmen-113-sala-lopez-2027-01-30/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

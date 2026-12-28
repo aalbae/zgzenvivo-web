@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-18-cretinothecretiners@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270218T210000
+DTEND;TZID=Europe/Madrid:20270218T230000
+SUMMARY:CRETINO & THE CRETINERS · Sala Rock & Blues
+LOCATION:Sala Rock & Blues\, Zaragoza
+URL:https://zgzenvivo.es/concierto/cretino-y-the-cretiners-sala-rock-y-blues-2027-02-18/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/cretino-y-the-cretiners-sala-rock-y-blues-2027-02-18/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

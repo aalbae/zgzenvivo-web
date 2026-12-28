@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-losbienbien@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270116T123000
+DTEND;TZID=Europe/Madrid:20270116T143000
+SUMMARY:LOS BIEN BIEN · Sala Rock & Blues
+LOCATION:Sala Rock & Blues\, Zaragoza
+URL:https://zgzenvivo.es/concierto/los-bien-bien-sala-rock-y-blues-2027-01-16/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/los-bien-bien-sala-rock-y-blues-2027-01-16/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

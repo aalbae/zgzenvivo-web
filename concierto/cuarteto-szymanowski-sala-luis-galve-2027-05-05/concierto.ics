@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-05-cuartetoszymanowski@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;TZID=Europe/Madrid:20270505T193000
+DTEND;TZID=Europe/Madrid:20270505T213000
+SUMMARY:Cuarteto Szymanowski · Auditorio de Zaragoza · Sala Luis Galve
+LOCATION:Auditorio de Zaragoza · Sala Luis Galve\, Zaragoza
+URL:https://zgzenvivo.es/concierto/cuarteto-szymanowski-sala-luis-galve-2027-05-05/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/cuarteto-szymanowski-sala-luis-galve-2027-05-05/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

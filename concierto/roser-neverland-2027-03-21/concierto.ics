@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-roser@zgzenvivo.es
+DTSTAMP:20261228T113439Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Roser · Neverland
+LOCATION:Neverland\, Zaragoza
+URL:https://zgzenvivo.es/concierto/roser-neverland-2027-03-21/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/roser-neverland-2027-03-21/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR
