@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-15-violinisticas@zgzenvivo.es
-DTSTAMP:20261228T113439Z
-DTSTART;TZID=Europe/Madrid:20270115T190000
-DTEND;TZID=Europe/Madrid:20270115T210000
-SUMMARY:VIOLINÍSTICAS · Teatro de las Esquinas
+DTSTAMP:20261228T121032Z
+DTSTART;TZID=Europe/Madrid:20270115T210000
+DTEND;TZID=Europe/Madrid:20270115T230000
+SUMMARY:Violinísticas · Teatro de las Esquinas
 LOCATION:Teatro de las Esquinas\, Zaragoza
 URL:https://zgzenvivo.es/concierto/violinisticas-teatro-de-las-esquinas-2027-01-15/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/violinisticas-teatro-de-las-esquinas-2027-01-15/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

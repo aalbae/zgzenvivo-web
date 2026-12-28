@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-23-bandoffriendstributoarorygallagher@zgzenvivo.es
-DTSTAMP:20261228T113439Z
+DTSTAMP:20261228T121032Z
 DTSTART;TZID=Europe/Madrid:20270123T210000
 DTEND;TZID=Europe/Madrid:20270123T230000
 SUMMARY:Band of Friends. Tributo a Rory Gallagher · Sala Rock & Blues

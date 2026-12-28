@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-13-musethica@zgzenvivo.es
-DTSTAMP:20261228T113439Z
+DTSTAMP:20261228T121033Z
 DTSTART;TZID=Europe/Madrid:20270213T190000
 DTEND;TZID=Europe/Madrid:20270213T210000
-SUMMARY:Musethica · Auditorio de Zaragoza · Sala Luis Galve
+SUMMARY:Musethica + Louis Rodde\, Lena-Marie Stoger\, Wiktoria Błaszczak\, Parya Moulaei · Auditorio de Zaragoza · Sala Luis Galve
 LOCATION:Auditorio de Zaragoza · Sala Luis Galve\, Zaragoza
 URL:https://zgzenvivo.es/concierto/musethica-sala-luis-galve-2027-02-13/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/musethica-sala-luis-galve-2027-02-13/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

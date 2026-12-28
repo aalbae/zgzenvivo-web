@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-11-novenasinfoniadebeethoven@zgzenvivo.es
-DTSTAMP:20261228T113439Z
+DTSTAMP:20261228T121033Z
 DTSTART;TZID=Europe/Madrid:20270411T193000
 DTEND;TZID=Europe/Madrid:20270411T213000
-SUMMARY:Novena sinfonía de Beethoven · Auditorio de Zaragoza · Sala Mozart
+SUMMARY:Novena sinfonía de Beethoven + Atlántida Chamber Orchestra · Auditorio de Zaragoza · Sala Mozart
 LOCATION:Auditorio de Zaragoza · Sala Mozart\, Zaragoza
 URL:https://zgzenvivo.es/concierto/novena-sinfonia-de-beethoven-sala-mozart-2027-04-11/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/novena-sinfonia-de-beethoven-sala-mozart-2027-04-11/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
