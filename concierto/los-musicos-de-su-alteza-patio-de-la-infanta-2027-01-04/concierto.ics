@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-04-losmusicosdesualteza@zgzenvivo.es
-DTSTAMP:20261228T202043Z
+DTSTAMP:20261228T203017Z
 DTSTART;TZID=Europe/Madrid:20270104T183000
 DTEND;TZID=Europe/Madrid:20270104T203000
 SUMMARY:Los músicos de su alteza · Patio de la Infanta

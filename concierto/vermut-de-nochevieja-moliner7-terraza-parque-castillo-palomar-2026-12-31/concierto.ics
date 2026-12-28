@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-31-vermutdenochevieja@zgzenvivo.es
-DTSTAMP:20261228T202043Z
+DTSTAMP:20261228T203017Z
 DTSTART;TZID=Europe/Madrid:20261231T110000
 DTEND;TZID=Europe/Madrid:20261231T130000
 SUMMARY:Vermut de Nochevieja + Música de la casa · Moliner7 Terraza (Parque Castillo Palomar)
