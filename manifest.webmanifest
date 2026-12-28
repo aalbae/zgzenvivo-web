@@ -1,7 +1,7 @@
 {
   "name": "ZGZ en vivo · Conciertos en Zaragoza",
   "short_name": "ZGZ en vivo",
-  "description": "Todos los conciertos de Zaragoza en una agenda sin ánimo de lucro.",
+  "description": "Todos los conciertos de Zaragoza en una agenda sin ánimo de lucro. No recogemos ni compartimos tus datos: sin publicidad, sin registro y sin cookies de seguimiento. Más información en zgzenvivo.es/privacidad.html",
   "lang": "es",
   "start_url": "/?app=1",
   "scope": "/",
