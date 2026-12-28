@@ -1,17 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-26",
-   "band": "Funk Attack, R de Rumba y Pendejo",
-   "support": "",
-   "venue": "Centro Cívico la Almozara",
-   "time": "17:00",
-   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
-   "estilo": "Funk + Rumba",
-   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
-   "gratis": false
-  },
-  {
    "date": "2026-12-28",
    "band": "Esenzia. 10 años de historia",
    "support": "",
@@ -2137,7 +2126,8 @@
   "2026-12-31|viicampanadasclandestinascreedence": "17:00",
   "2027-01-08|therapantsinverfest": "19:30",
   "2027-01-02|vermuticswingdeanonuevo": "12:00",
-  "2027-01-10|muyintimojorgecasado": "17:00"
+  "2027-01-10|muyintimojorgecasado": "17:00",
+  "2026-12-28|versionesimposiblesmelusvelilla": "19:00"
  },
  "quitar": [
   {
@@ -2861,26 +2851,6 @@
   {
    "band": "Noticiero (de nosoloviernes) Live show",
    "date": "2027-01-14"
-  },
-  {
-   "date": "2026-12-27",
-   "band": "Somardas Comedy. Especial Fin de Año"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "The Moorland"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Carmen París"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Edu Mecanismo"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
   }
  ],
  "descripciones": {
