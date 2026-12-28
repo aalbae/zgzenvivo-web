@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-28-esenzia10anosdehistoria@zgzenvivo.es
-DTSTAMP:20261228T185638Z
+DTSTAMP:20261228T191441Z
 DTSTART;TZID=Europe/Madrid:20261228T193000
 DTEND;TZID=Europe/Madrid:20261228T213000
 SUMMARY:Esenzia. 10 años de historia · Auditorio de Zaragoza · Sala Mozart

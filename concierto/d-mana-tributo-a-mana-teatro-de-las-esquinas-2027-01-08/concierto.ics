@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-08-dmanatributoamana@zgzenvivo.es
-DTSTAMP:20261228T185638Z
+DTSTAMP:20261228T191441Z
 DTSTART;TZID=Europe/Madrid:20270108T210000
 DTEND;TZID=Europe/Madrid:20270108T230000
 SUMMARY:'+d Maná\, tributo a Maná · Teatro de las Esquinas
