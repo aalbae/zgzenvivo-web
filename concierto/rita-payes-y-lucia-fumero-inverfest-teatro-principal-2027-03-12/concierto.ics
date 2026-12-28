@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-03-12-ritapayesluciafumeroinverfest@zgzenvivo.es
-DTSTAMP:20261228T191441Z
+DTSTAMP:20261228T194957Z
 DTSTART;TZID=Europe/Madrid:20270312T200000
 DTEND;TZID=Europe/Madrid:20270312T220000
 SUMMARY:Rita Payés & Lucía Fumero. Inverfest · Teatro Principal
