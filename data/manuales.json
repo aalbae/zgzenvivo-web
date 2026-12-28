@@ -1,6 +1,17 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
+  },
+  {
    "date": "2026-12-28",
    "band": "Esenzia. 10 años de historia",
    "support": "",
@@ -945,6 +956,17 @@
    "aviso": ""
   },
   {
+   "date": "2027-02-13",
+   "band": "Musethica",
+   "support": "Louis Rodde, Lena-Marie Stoger, Wiktoria Błaszczak, Parya Moulaei",
+   "venue": "Sala Luis Galve",
+   "time": "19:00",
+   "url": "https://auditoriozaragoza.com/programacion/concierto-musethica-17/",
+   "estilo": "Clásica",
+   "info": "Concierto Musethica en el Auditorio: violonchelo, violín, viola y violonchelo.",
+   "gratis": false
+  },
+  {
    "date": "2027-02-14",
    "band": "The Bronson",
    "support": "",
@@ -1566,6 +1588,17 @@
    "url": "https://vivezaragoza.es/hoy/evento/arnau-tomas",
    "estilo": "Clásica",
    "info": ""
+  },
+  {
+   "date": "2027-04-11",
+   "band": "Novena sinfonía de Beethoven",
+   "support": "Atlántida Chamber Orchestra",
+   "venue": "Sala Mozart",
+   "time": "19:30",
+   "url": "https://auditoriozaragoza.com/programacion/novena-sinfonia-de-beethoven-3/",
+   "estilo": "Clásica",
+   "info": "La Atlántida Chamber Orchestra interpreta la Novena Sinfonía de Beethoven (Ibemusik Producciones).",
+   "gratis": false
   },
   {
    "date": "2027-04-16",
@@ -2793,6 +2826,30 @@
   {
    "date": "2026-12-31",
    "band": "NOCHEVIEJA"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Somardas Comedy. Especial Fin de Año"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "The Moorland"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Carmen París"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Edu Mecanismo"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
+  },
+  {
+   "date": "2027-04-11",
+   "band": "Atlántida Chamber Orchestra ‘9 Sinfonía’"
   }
  ],
  "descripciones": {
@@ -2808,7 +2865,8 @@
   "2027-01-17|aeternacaledonia": "La orquesta zaragozana Ars Æterna presenta Caledonia, un programa del Romanticismo sinfónico inspirado en la antigua Escocia. Suenan la Obertura Coriolano de Beethoven, la Obertura, Scherzo y Finale de Schumann y la Sinfonía n.º 3 «Escocesa» de Mendelssohn, en el Espacio Shekináh de las Escuelas Pías.",
   "2027-01-03|elprimerconciertodelanosinfonicaciudaddezaragoza": "La Sinfónica Ciudad de Zaragoza, orquesta residente del Auditorio, abre el año en la Sala Mozart con su tradicional concierto de Año Nuevo, dentro del Ciclo de Introducción a la Música. Dirige Laura Pérez Soria y participa el Estudio de Danza María de Ávila, con coreografías de Antonio Ayesta y Claudia Faci.",
   "2027-02-18|elselu": "José Luis García Cossío, El Selu, autor de chirigotas del Carnaval de Cádiz con más de treinta años de trayectoria, trae «Universo Cádi»: un espectáculo de humor y sátira con banda en directo en el que repasa los personajes más queridos de sus chirigotas, con cuplés, pasodobles y popurrís.",
-  "2026-12-30|nicefellas": "Nice Fellas es una banda zaragozana de blues, blues rock y rock clásico. Cierran diciembre en el Rock & Blues presentando su álbum «One Last Question», con un directo de guitarras, ritmo de los de siempre y canciones propias recién salidas del estudio. Entrada libre hasta completar aforo."
+  "2026-12-30|nicefellas": "Nice Fellas es una banda zaragozana de blues, blues rock y rock clásico. Cierran diciembre en el Rock & Blues presentando su álbum «One Last Question», con un directo de guitarras, ritmo de los de siempre y canciones propias recién salidas del estudio. Entrada libre hasta completar aforo.",
+  "2027-04-11|novenasinfoniadebeethoven": "Creada en 2015 por el director y pianista Manuel Tévar, la Atlántida Chamber Orchestra se ha convertido en un referente en España por sus interpretaciones enérgicas y detallistas. En el Auditorio afronta la Novena Sinfonía de Beethoven, una de las obras más célebres del repertorio sinfónico."
  },
  "precios": {
   "2026-12-25|giuliettafederico": "10",
