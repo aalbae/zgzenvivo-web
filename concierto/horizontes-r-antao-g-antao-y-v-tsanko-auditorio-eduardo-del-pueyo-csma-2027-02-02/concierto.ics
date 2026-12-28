@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-02-horizontesrantaogantaoyvtsanko@zgzenvivo.es
-DTSTAMP:20261228T194957Z
+DTSTAMP:20261228T202043Z
 DTSTART;TZID=Europe/Madrid:20270202T180000
 DTEND;TZID=Europe/Madrid:20270202T200000
 SUMMARY:Horizontes: R. Antão\, G. Antão y V. Tsanko · Auditorio Eduardo del Pueyo (CSMA)
