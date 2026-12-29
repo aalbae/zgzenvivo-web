@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-03-11-quiquegonzalezinverfest@zgzenvivo.es
-DTSTAMP:20261229T084914Z
+DTSTAMP:20261229T094253Z
 DTSTART;TZID=Europe/Madrid:20270311T200000
 DTEND;TZID=Europe/Madrid:20270311T220000
 SUMMARY:Quique González. Inverfest · Teatro Principal
