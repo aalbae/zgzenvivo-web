@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-02-doloritasthehermeticsstartapartafavordelafundacionsanblas@zgzenvivo.es
-DTSTAMP:20261229T175610Z
+DTSTAMP:20261229T195415Z
 DTSTART;TZID=Europe/Madrid:20270102T203000
 DTEND;TZID=Europe/Madrid:20270102T223000
 SUMMARY:La Doloritas\, The Hermetics & Start Apart a favor de la Fundación San Blas · La Lata de Bombillas
