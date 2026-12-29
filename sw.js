@@ -1,6 +1,6 @@
 /* ZGZ en vivo · app instalable. Siempre pide a la red primero (la agenda cambia cada día);
    lo guardado solo se usa si no hay cobertura, para que la app abra igualmente. */
-const CACHE = 'zgz-v1';
+const CACHE = 'zgz-v2';
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(['/', '/estilos.css', '/icono-192.png']).catch(() => {}))); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n !== CACHE).map(n => caches.delete(n)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
