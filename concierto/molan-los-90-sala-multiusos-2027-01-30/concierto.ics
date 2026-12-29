@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-30-molanlos90@zgzenvivo.es
-DTSTAMP:20261229T000342Z
+DTSTAMP:20261229T041116Z
 DTSTART;TZID=Europe/Madrid:20270130T200000
 DTEND;TZID=Europe/Madrid:20270130T220000
 SUMMARY:Molan los 90 + Rozalla\, Paco Pil\, Brisa Play\, Marian Dacal\, Eva Marti · Auditorio de Zaragoza · Sala Multiusos
