@@ -4,9 +4,9 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-03-musicadelasgalaxiasfilmsymphonyorchestra@zgzenvivo.es
-DTSTAMP:20261229T161358Z
-DTSTART;TZID=Europe/Madrid:20270403T200000
-DTEND;TZID=Europe/Madrid:20270403T220000
+DTSTAMP:20261229T170907Z
+DTSTART;TZID=Europe/Madrid:20270403T190000
+DTEND;TZID=Europe/Madrid:20270403T210000
 SUMMARY:La Música de las Galaxias. FILM SYMPHONY ORCHESTRA · Auditorio de Zaragoza · Sala Mozart
 LOCATION:Auditorio de Zaragoza · Sala Mozart\, Zaragoza
 URL:https://zgzenvivo.es/concierto/la-musica-de-las-galaxias-film-symphony-orchestra-sala-mozart-2027-04-03/
