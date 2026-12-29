@@ -438,6 +438,16 @@
   },
   {
    "date": "2027-01-10",
+   "band": "Muy íntimo.Jorge Casado",
+   "support": "",
+   "venue": "Centro Cívico Río Ebro (Actur)",
+   "time": "17:00",
+   "url": "https://zgzenvivo.es/carteles/g/2027-01-10-jorge-casado-entradas.jpg",
+   "estilo": "Canción + Cantautor",
+   "info": "Entrada 12 €. Venta en Bar-merendero La Barraca (C/ Margarita Xirgú, 10), Peluquería Fressas (C/ José María Beltrán, s/n) y Skándalo Deluxe (C/ Doctor Cerrada, 23)."
+  },
+  {
+   "date": "2027-01-10",
    "band": "Combo Barrio La Jota",
    "support": "",
    "venue": "Centro Cívico Santa Isabel",
@@ -3259,6 +3269,7 @@
   "2027-02-20|lehendakarismuertos": "24",
   "2027-03-11|elliotmurphyband": "38",
   "2027-01-03|elprimerconciertodelanosinfonicaciudaddezaragoza": "12",
-  "2026-12-30|clasicainmersiva": "27"
+  "2026-12-30|clasicainmersiva": "27",
+  "2027-01-10|muyintimojorgecasado": "12"
  }
 }
