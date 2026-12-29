@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-16-rebelagainstthemachine@zgzenvivo.es
-DTSTAMP:20261229T195415Z
+DTSTAMP:20261229T213813Z
 DTSTART;TZID=Europe/Madrid:20270116T210000
 DTEND;TZID=Europe/Madrid:20270116T230000
 SUMMARY:Rebel Against the Machine + Lords of the Riff · La Ley Seca
