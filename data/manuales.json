@@ -1,27 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-26",
-   "band": "Funk Attack, R de Rumba y Pendejo",
-   "support": "",
-   "venue": "Centro Cívico la Almozara",
-   "time": "17:00",
-   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
-   "estilo": "Funk + Rumba",
-   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-28",
-   "band": "Esenzia. 10 años de historia",
-   "support": "",
-   "venue": "Sala Mozart",
-   "time": "19:30",
-   "url": "https://entradas.ibercaja.es/eventos/zaragoza/",
-   "estilo": "Jota + Folk",
-   "info": ""
-  },
-  {
    "date": "2026-12-29",
    "band": "Pero, ¿qué me estás cantando?, con Kike Lera",
    "support": "",
@@ -2082,7 +2061,6 @@
  "horas": {
   "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
   "2026-12-30|yuriramosmusicairresistible": "12:00",
-  "2026-12-28|exhibiciondecante": "17:00",
   "2027-03-14|bandasinfonicadelconservatoriosuperiordemusicadearagon": "11:30",
   "2027-01-02|aliziamaravillasmikropera": "18:00",
   "2027-01-30|saratoga": "19:30",
@@ -2119,7 +2097,6 @@
   "2027-01-16|mescalinatributoraizlatina": "19:30",
   "2027-01-16|losbienbien": "12:30",
   "2027-01-30|elyella": "21:00",
-  "2026-12-28|esenzia10anosdehistoria": "19:30",
   "2027-01-17|aeternacaledonia": "19:30",
   "2027-02-01|academiademusicaantiguacsmaserendipia": "13:00",
   "2027-02-02|horizontesrantaogantaoyvtsanko": "18:00",
@@ -2137,8 +2114,7 @@
   "2026-12-31|viicampanadasclandestinascreedence": "17:00",
   "2027-01-08|therapantsinverfest": "19:30",
   "2027-01-02|vermuticswingdeanonuevo": "12:00",
-  "2027-01-10|muyintimojorgecasado": "17:00",
-  "2026-12-28|versionesimposiblesmelusvelilla": "19:00"
+  "2027-01-10|muyintimojorgecasado": "17:00"
  },
  "quitar": [
   {
@@ -2700,10 +2676,6 @@
    "date": "2027-04-03"
   },
   {
-   "band": "CAMPAMENTO JURÁSICO",
-   "date": "2026-12-28"
-  },
-  {
    "band": "LA FIESTA DE MICKEY",
    "date": "2026-12-29"
   },
@@ -2862,26 +2834,6 @@
   {
    "band": "Noticiero (de nosoloviernes) Live show",
    "date": "2027-01-14"
-  },
-  {
-   "date": "2026-12-27",
-   "band": "Somardas Comedy. Especial Fin de Año"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "The Moorland"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Carmen París"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Edu Mecanismo"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
   }
  ],
  "descripciones": {
