@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-09-festivalpartiendolapanatributosaestopaymelendi@zgzenvivo.es
-DTSTAMP:20261229T080450Z
+DTSTAMP:20261229T081737Z
 DTSTART;TZID=Europe/Madrid:20270109T200000
 DTEND;TZID=Europe/Madrid:20270109T220000
 SUMMARY:Festival PARTIENDO LA PANA ‘Tributos a Estopa y Melendi’ · La Casa del Loco

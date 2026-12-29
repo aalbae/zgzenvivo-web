@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-05-05-cuartetoszymanowski@zgzenvivo.es
-DTSTAMP:20261229T080450Z
+DTSTAMP:20261229T081737Z
 DTSTART;TZID=Europe/Madrid:20270505T193000
 DTEND;TZID=Europe/Madrid:20270505T213000
 SUMMARY:Cuarteto Szymanowski · Auditorio de Zaragoza · Sala Luis Galve

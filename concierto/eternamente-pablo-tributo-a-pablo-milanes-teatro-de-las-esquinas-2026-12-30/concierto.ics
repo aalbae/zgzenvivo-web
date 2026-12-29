@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-30-eternamentepablotributoapablomilanes@zgzenvivo.es
-DTSTAMP:20261229T080449Z
+DTSTAMP:20261229T081736Z
 DTSTART;TZID=Europe/Madrid:20261230T200000
 DTEND;TZID=Europe/Madrid:20261230T220000
 SUMMARY:Eternamente Pablo. Tributo a Pablo Milanés · Teatro de las Esquinas
