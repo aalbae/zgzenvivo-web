@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-30-yuriramosmusicairresistible@zgzenvivo.es
-DTSTAMP:20261228T222711Z
+DTSTAMP:20261229T000342Z
 DTSTART;TZID=Europe/Madrid:20261230T120000
 DTEND;TZID=Europe/Madrid:20261230T140000
 SUMMARY:Yuri Ramos. Música Irresistible · Parque de los Incrédulos
