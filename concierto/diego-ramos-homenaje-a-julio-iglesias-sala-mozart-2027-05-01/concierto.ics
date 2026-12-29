@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-05-01-diegoramoshomenajeajulioiglesias@zgzenvivo.es
-DTSTAMP:20261229T041117Z
+DTSTAMP:20261229T043640Z
 DTSTART;TZID=Europe/Madrid:20270501T203000
 DTEND;TZID=Europe/Madrid:20270501T223000
 SUMMARY:Diego Ramos. Homenaje a Julio Iglesias · Auditorio de Zaragoza · Sala Mozart
