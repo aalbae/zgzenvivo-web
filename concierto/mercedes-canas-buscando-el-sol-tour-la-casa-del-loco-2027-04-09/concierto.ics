@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-09-mercedescanasbuscandoelsoltour@zgzenvivo.es
-DTSTAMP:20261229T060853Z
+DTSTAMP:20261229T080450Z
 DTSTART;TZID=Europe/Madrid:20270409T220000
 DTEND;TZID=Europe/Madrid:20270410T000000
 SUMMARY:Mercedes Cañas Buscando el sol Tour · La Casa del Loco

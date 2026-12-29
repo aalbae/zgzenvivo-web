@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-09-lesconchesvelasques@zgzenvivo.es
-DTSTAMP:20261229T060853Z
+DTSTAMP:20261229T080450Z
 DTSTART;TZID=Europe/Madrid:20270109T210000
 DTEND;TZID=Europe/Madrid:20270109T230000
 SUMMARY:Les Conches Velasques + Bladimir Ros\, DJ Vegana Rumbera · La Lata de Bombillas
