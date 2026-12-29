@@ -1,6 +1,17 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
+  },
+  {
    "date": "2026-12-29",
    "band": "Pero, ¿qué me estás cantando?, con Kike Lera",
    "support": "",
@@ -78,12 +89,12 @@
   {
    "date": "2026-12-31",
    "band": "VII Campanadas Clandestinas Creedence",
-   "support": "",
+   "support": "DJ Manolón",
    "venue": "Sala Creedence",
-   "time": "17:00",
+   "time": "16:30",
    "url": "https://www.instagram.com/sala_creedence/",
-   "estilo": "Rock",
-   "info": "Séptima edición"
+   "estilo": "Fiesta · DJ",
+   "info": "Tardeo desde las 16:30; campanadas a las 18:00 en punto. Música en directo, DJ Manolón, uvas, cotillón y matasuegras."
   },
   {
    "date": "2026-12-31",
@@ -2140,13 +2151,14 @@
   "2027-05-22|latraviataoperadeverdi": "19:00",
   "2027-05-28|kadecsantaanna": "20:00",
   "2026-12-29|peroquemeestascantandoconkikelera": "18:00",
-  "2026-12-31|viicampanadasclandestinascreedence": "17:00",
+  "2026-12-31|viicampanadasclandestinascreedence": "16:30",
   "2027-01-08|therapantsinverfest": "19:30",
   "2027-01-02|vermuticswingdeanonuevo": "12:00",
   "2027-01-10|muyintimojorgecasado": "17:00",
   "2027-01-09|tributototal": "21:00",
   "2027-01-16|quiethorns": "18:00",
-  "2027-02-08|laguirlande": "19:30"
+  "2027-02-08|laguirlande": "19:30",
+  "2026-12-28|esenzia10anosdehistoria": "19:30"
  },
  "quitar": [
   {
@@ -2874,6 +2886,26 @@
   {
    "band": "XX Aniversario Fokin Massive",
    "date": "2027-01-23"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Somardas Comedy. Especial Fin de Año"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "The Moorland"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Carmen París"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Edu Mecanismo"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
   }
  ],
  "descripciones": {
