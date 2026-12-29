@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-03-03-orquestasinfonicadeamberes@zgzenvivo.es
-DTSTAMP:20261229T094253Z
+DTSTAMP:20261229T120946Z
 DTSTART;TZID=Europe/Madrid:20270303T193000
 DTEND;TZID=Europe/Madrid:20270303T213000
 SUMMARY:Orquesta Sinfónica de Amberes · Auditorio de Zaragoza · Sala Mozart

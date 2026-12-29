@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-24-octetodevioloncheloscsma@zgzenvivo.es
-DTSTAMP:20261229T094253Z
+DTSTAMP:20261229T120946Z
 DTSTART;TZID=Europe/Madrid:20270224T130000
 DTEND;TZID=Europe/Madrid:20270224T150000
 SUMMARY:Octeto de Violonchelos CSMA · Conservatorio Superior de Música de Aragón (CSMA)

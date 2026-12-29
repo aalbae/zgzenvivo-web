@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-06-02-rubenlorenzoyelcuartetodelaorquestanacionaldeespana@zgzenvivo.es
-DTSTAMP:20261229T094253Z
+DTSTAMP:20261229T120946Z
 DTSTART;TZID=Europe/Madrid:20270602T193000
 DTEND;TZID=Europe/Madrid:20270602T213000
 SUMMARY:Rubén Lorenzo y el Cuarteto de la Orquesta Nacional de España · Auditorio de Zaragoza
