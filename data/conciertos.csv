@@ -9,7 +9,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2026-12-30,21:00,El Capitán Elefante,,Sala Creedence,Rock + Indie,,a mano,https://www.instagram.com/sala_creedence/
 2026-12-30,21:00,NICE FELLAS,,Sala Rock & Blues,Rock + Blues + Soul + Jazz,sí,agenda,https://www.rockandbluescafe.com/conciertos/nice-fellas-zaragoza-30-12-2026/
 2026-12-31,11:00,Vermut de Nochevieja,Música de la casa,Moliner7 Terraza (Parque Castillo Palomar),Rock,,a mano,https://www.instagram.com/moliner7zgz/
-2026-12-31,17:00,VII Campanadas Clandestinas Creedence,,Sala Creedence,Rock,,a mano,https://www.instagram.com/sala_creedence/
+2026-12-31,16:30,VII Campanadas Clandestinas Creedence,DJ Manolón,Sala Creedence,Fiesta · DJ,,a mano,https://www.instagram.com/sala_creedence/
 2026-12-31,23:00,Nochevieja en la Plaza del Pilar,Orquesta Impakto,Plaza del Pilar,Orquesta,sí,a mano,https://www.zaragoza.es/sede/servicio/cultura/evento/317089
 2026-12-31,,Happy New Year Fest,,Sala Z,Fiesta · DJ,,a mano,https://www.instagram.com/sala_z_/
 2027-01-01,00:30,Nochevieja en Tony Wilson,"Alex Curreya, Eleven, Fantasmas Amarillos (DJs)",Tony Wilson & Social Club,Fiesta · DJ,sí,a mano,https://www.instagram.com/p/DhVbPtTliq7/
@@ -360,9 +360,9 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-04-02,21:00,La Azotea,,Sala La Lata de Bombillas,Rock + Alternativo,,agenda,https://vivezaragoza.es/hoy/evento/la-azotea
 2027-04-02,,Dupla,,AVV Arrebato,Electrónica + Rock + Folk + Rap,,a mano,https://open.spotify.com/artist/5kcrF8TL0L4P4VuzDyRQuU
 2027-04-02,,Zetazen,,Sala López,Rap + Urbano + Hip-hop,,agenda,https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248
+2027-04-03,19:00,La Música de las Galaxias. FILM SYMPHONY ORCHESTRA,,Sala Mozart,Clásica,,agenda,https://auditoriozaragoza.com/programacion/la-musica-de-las-galaxias-film-symphony-orchestra/
 2027-04-03,19:00,Universo Makina Zaragoza,"Pastis & Buenri, DJ Sisu",Auditorio de Zaragoza,,,agenda,https://www.enterticket.es/eventos/universo-makina-zaragoza-auditorio-154417
 2027-04-03,19:00,FSO,,Auditorio de Zaragoza,Clásica,,agenda,https://vivezaragoza.es/hoy/evento/fso-film-symphony-orchestra-la-musica-de-las-galaxias
-2027-04-03,20:00,La Música de las Galaxias. FILM SYMPHONY ORCHESTRA,,Sala Mozart,Clásica,,agenda,https://auditoriozaragoza.com/programacion/la-musica-de-las-galaxias-film-symphony-orchestra/
 2027-04-03,20:30,Holywater,,Sala La Lata de Bombillas,Rock + Alternativo + Hardcore,,agenda,https://conciertos.club/zaragoza/conciertos/130398-holywater
 2027-04-03,21:00,JESSIE LEE & THE ALCHEMIST,,Sala Rock & Blues,Blues + Rock,sí,agenda,https://www.rockandbluescafe.com/conciertos/jessie-lee-the-alchemist-zaragoza-03-04-2027/
 2027-04-03,21:00,INAZIO,,Teatro de las Esquinas,Pop + Cantautor + Indie,,agenda,https://www.teatrodelasesquinas.com/es/programacion/c/964-inazio.html
@@ -470,7 +470,7 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-06-12,19:30,Estrella Morente & El Amor Brujo,,Sala Mozart,Clásica + Flamenco,,agenda,https://auditoriozaragoza.com/programacion/estrella-morente-el-amor-brujo/
 2027-06-12,21:30,David Bisbal. Tour Eternos,,Pabellón Príncipe Felipe,Pop + Latino,,agenda,https://vivezaragoza.es/hoy/evento/david-bisbal-eternos-2027
 2027-06-19,10:00,Improvisación de movimiento con música en directo,,El Túnel,Experimental + Danza,sí,a mano,https://vivezaragoza.es/hoy/lugar/el-tunel-centro-de-artes-para-jovenes
-2027-06-19,20:00,Dancing ABBA,,Auditorio de Zaragoza,Tributo + Pop + Disco,,agenda,https://vivezaragoza.es/hoy/evento/dancing-abba
+2027-06-19,20:00,Dancing ABBA,,Sala Mozart,Tributo + Pop + Disco,,agenda,https://auditoriozaragoza.com/programacion/dancing-abba/
 2027-06-19,21:30,Ultraligera. Lapsus Tour,,Pabellón Príncipe Felipe,Electrónica,,agenda,https://zaragozadeporte.com/Conciertos-Espectaculos.asp
 2027-06-20,19:00,Mecano Forever,,Sala Mozart,Tributo + Pop,,agenda,https://auditoriozaragoza.com/programacion/mecano-forever/
 2027-06-22,19:30,Orquesta Sinfónica Reino de Aragón,,Sala Mozart,Clásica,,a mano,https://vivezaragoza.es/hoy/evento/orquesta-sinfonica-reino-de-aragon
@@ -499,7 +499,6 @@ fecha,hora,grupo,teloneros,sala,estilo,gratis,origen,enlace
 2027-11-20,,Pecos,,Pabellón Príncipe Felipe,Pop,,agenda,https://www.laganzua.net/conciertos/pecos-zaragoza-1018355
 2027-12-03,21:00,La Fuga,,Sala Multiusos,Rock,,a mano,https://www.enterticket.es/eventos/la-fuga-30-anos-paqui-palla-zaragoza-288342
 2027-12-17,22:00,La Pegatina,,Sala Oasis,Rumba + Ska + Mestizaje,,a mano,https://www.laganzua.net/noticias/32977-la-pegatina-conciertos-en-2027-en-burgos-bilbao-valencia-zaragoza-y-otras-ciudades
-2027-12-19,20:00,Dancing ABBA,,Sala Mozart,Tributo + Pop + Disco,,agenda,https://auditoriozaragoza.com/programacion/dancing-abba/
 2027-12-25,,DIGESTIVO CLUB,,La Ley Seca,Rock,,a mano,
 2028-03-10,22:00,Samuraï,,Sala Oasis,Pop + Rock + Indie,,agenda,https://www.laganzua.net/conciertos/samurai-zaragoza-1019522
 2028-05-12,20:00,The World of Hans Zimmer – The Immersive Symphony,,Pabellón Príncipe Felipe,Clásica + Bandas sonoras,,a mano,https://www.laganzua.net/conciertos/the-world-of-hans-zimmer-the-immersive-symphony-zaragoza-1019383
