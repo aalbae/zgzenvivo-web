@@ -1,6 +1,17 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
+  },
+  {
    "date": "2026-12-29",
    "band": "Pero, ¿qué me estás cantando?, con Kike Lera",
    "support": "",
@@ -203,6 +214,16 @@
    "estilo": "Infantil",
    "info": "segundo pase",
    "gratis": false
+  },
+  {
+   "date": "2027-01-02",
+   "band": "Pirineos Gypsy Jazz Band",
+   "support": "",
+   "venue": "El Refugio del Crápula",
+   "time": "19:30",
+   "url": "https://www.aragonmusical.com/agenda/pirineos-gipsy-jazz-band-pirineos-gipsy-jazz/",
+   "estilo": "Jazz manouche + Swing",
+   "info": "Taquilla inversa: a la gorra."
   },
   {
    "date": "2027-01-02",
@@ -2114,7 +2135,8 @@
   "2026-12-31|viicampanadasclandestinascreedence": "17:00",
   "2027-01-08|therapantsinverfest": "19:30",
   "2027-01-02|vermuticswingdeanonuevo": "12:00",
-  "2027-01-10|muyintimojorgecasado": "17:00"
+  "2027-01-10|muyintimojorgecasado": "17:00",
+  "2026-12-28|esenzia10anosdehistoria": "19:30"
  },
  "quitar": [
   {
@@ -2834,6 +2856,30 @@
   {
    "band": "Noticiero (de nosoloviernes) Live show",
    "date": "2027-01-14"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Somardas Comedy. Especial Fin de Año"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "The Moorland"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Carmen París"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Edu Mecanismo"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
+  },
+  {
+   "date": "2027-01-02",
+   "band": "Pirineos Gipsy Jazz Band & Pirineos Gipsy Jazz"
   }
  ],
  "descripciones": {
@@ -2853,7 +2899,8 @@
   "2027-04-11|novenasinfoniadebeethoven": "Creada en 2015 por el director y pianista Manuel Tévar, la Atlántida Chamber Orchestra se ha convertido en un referente en España por sus interpretaciones enérgicas y detallistas. En el Auditorio afronta la Novena Sinfonía de Beethoven, una de las obras más célebres del repertorio sinfónico.",
   "2026-12-31|nocheviejaenlaplazadelpilar": "La fiesta popular de Nochevieja vuelve a la Plaza del Pilar con la Orquesta Impakto, que anima la noche con un repertorio bailable de éxitos de siempre. Música en directo, campanadas y uvas al aire libre para despedir el año en el corazón de Zaragoza. Entrada libre, sin necesidad de entrada.",
   "2027-01-10|openmiczgzjunior": "Micro abierto para jóvenes de 14 a 21 años en El Túnel, el centro de artes para jóvenes de Zaragoza Joven. Una mañana de domingo para subirse al escenario y tocar, cantar o rapear temas propios o versiones ante público y con equipo profesional. Gratis, con inscripción previa.",
-  "2027-01-29|guinotedeqontaqto": "Noche de punk rock en la Sala Z para celebrar el décimo aniversario de Lenguaje Abierto. Tocan los zaragozanos Guiñote de Qontaqto, con su «zgz panq»; Victimas Club, quinteto de Vitoria-Gasteiz que mezcla fuzz, guitarras sucias y teclados, y los vizcaínos Tiparrakers, punk rock desde Barakaldo. Puertas a las 19:30."
+  "2027-01-29|guinotedeqontaqto": "Noche de punk rock en la Sala Z para celebrar el décimo aniversario de Lenguaje Abierto. Tocan los zaragozanos Guiñote de Qontaqto, con su «zgz panq»; Victimas Club, quinteto de Vitoria-Gasteiz que mezcla fuzz, guitarras sucias y teclados, y los vizcaínos Tiparrakers, punk rock desde Barakaldo. Puertas a las 19:30.",
+  "2027-01-02|pirineosgypsyjazzband": "Quinteto de gypsy jazz nacido en 2023: dos guitarras manouche, contrabajo, percusión y la voz de Alicia Canguero. Mezclan el estilo de Django Reinhardt con ritmos cubanos, brasileños y del folclore español, entre temas propios de su primer disco y estándares de swing, samba, rumba y bolero. Taquilla inversa."
  },
  "precios": {
   "2026-12-25|giuliettafederico": "10",
@@ -3208,6 +3255,10 @@
   "2027-01-01|bembenochedeviejas": "10",
   "2027-01-23|krawallkaos": "8",
   "2027-01-29|guinotedeqontaqto": "12",
-  "2027-01-09|derivastributoaheroesdelsilencio": "22"
+  "2027-01-09|derivastributoaheroesdelsilencio": "22",
+  "2027-02-20|lehendakarismuertos": "24",
+  "2027-03-11|elliotmurphyband": "38",
+  "2027-01-03|elprimerconciertodelanosinfonicaciudaddezaragoza": "12",
+  "2026-12-30|clasicainmersiva": "27"
  }
 }
