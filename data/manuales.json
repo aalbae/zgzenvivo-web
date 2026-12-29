@@ -1,17 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-26",
-   "band": "Funk Attack, R de Rumba y Pendejo",
-   "support": "",
-   "venue": "Centro Cívico la Almozara",
-   "time": "17:00",
-   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
-   "estilo": "Funk + Rumba",
-   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
-   "gratis": false
-  },
-  {
    "date": "2026-12-29",
    "band": "Pero, ¿qué me estás cantando?, con Kike Lera",
    "support": "",
@@ -2155,7 +2144,9 @@
   "2027-01-08|therapantsinverfest": "19:30",
   "2027-01-02|vermuticswingdeanonuevo": "12:00",
   "2027-01-10|muyintimojorgecasado": "17:00",
-  "2026-12-28|esenzia10anosdehistoria": "19:30"
+  "2027-01-09|tributototal": "21:00",
+  "2027-01-16|quiethorns": "18:00",
+  "2027-02-08|laguirlande": "19:30"
  },
  "quitar": [
   {
@@ -2877,26 +2868,6 @@
    "date": "2027-01-14"
   },
   {
-   "date": "2026-12-27",
-   "band": "Somardas Comedy. Especial Fin de Año"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "The Moorland"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Carmen París"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Edu Mecanismo"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
-  },
-  {
    "date": "2027-01-02",
    "band": "Pirineos Gipsy Jazz Band & Pirineos Gipsy Jazz"
   },
@@ -3289,6 +3260,8 @@
   "2027-05-14|mind2modetributo": "27",
   "2027-05-15|elultimotributotributoaelultimodelafila": "27,50",
   "2027-09-23|crislora": "24",
-  "2027-02-08|laguirlande": "25"
+  "2027-02-08|laguirlande": "25",
+  "2027-01-09|tributototal": "6",
+  "2027-01-16|quiethorns": "5"
  }
 }
