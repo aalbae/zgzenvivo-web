@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-17-vermutmolineroconrehenes@zgzenvivo.es
+DTSTAMP:20261230T120931Z
+DTSTART;TZID=Europe/Madrid:20270117T120000
+DTEND;TZID=Europe/Madrid:20270117T140000
+SUMMARY:Vermut Molinero con Rehenes · Moliner7 Terraza (Parque Castillo Palomar)
+LOCATION:Moliner7 Terraza (Parque Castillo Palomar)\, Zaragoza
+URL:https://zgzenvivo.es/concierto/vermut-molinero-con-rehenes-moliner7-terraza-parque-castillo-palomar-2027-01-17/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/vermut-molinero-con-rehenes-moliner7-terraza-parque-castillo-palomar-2027-01-17/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

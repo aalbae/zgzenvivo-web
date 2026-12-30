@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-24-pacomerotondomusicapacomerotondo@zgzenvivo.es
-DTSTAMP:20261230T102257Z
+DTSTAMP:20261230T120931Z
 DTSTART;TZID=Europe/Madrid:20270124T200000
 DTEND;TZID=Europe/Madrid:20270124T220000
 SUMMARY:Pacome Rotondo Música Pacome Rotondo · Sala Rock & Blues

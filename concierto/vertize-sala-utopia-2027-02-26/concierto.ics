@@ -4,9 +4,9 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-26-vertize@zgzenvivo.es
-DTSTAMP:20261230T102258Z
-DTSTART;TZID=Europe/Madrid:20270226T210000
-DTEND;TZID=Europe/Madrid:20270226T230000
+DTSTAMP:20261230T120931Z
+DTSTART;TZID=Europe/Madrid:20270226T220000
+DTEND;TZID=Europe/Madrid:20270227T000000
 SUMMARY:Vértize · Sala Utopía
 LOCATION:Sala Utopía\, Zaragoza
 URL:https://zgzenvivo.es/concierto/vertize-sala-utopia-2027-02-26/

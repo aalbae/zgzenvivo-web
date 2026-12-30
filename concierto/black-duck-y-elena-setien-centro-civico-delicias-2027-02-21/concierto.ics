@@ -4,9 +4,9 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-21-blackduckelenasetien@zgzenvivo.es
-DTSTAMP:20261230T102258Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
+DTSTAMP:20261230T120931Z
+DTSTART;TZID=Europe/Madrid:20270221T183000
+DTEND;TZID=Europe/Madrid:20270221T203000
 SUMMARY:Black Duck & Elena Setién · Centro Cívico Delicias
 LOCATION:Centro Cívico Delicias\, Zaragoza
 URL:https://zgzenvivo.es/concierto/black-duck-y-elena-setien-centro-civico-delicias-2027-02-21/

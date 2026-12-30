@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-06-sylvania@zgzenvivo.es
-DTSTAMP:20261230T102257Z
-DTSTART;TZID=Europe/Madrid:20270206T193000
-DTEND;TZID=Europe/Madrid:20270206T213000
-SUMMARY:SYLVANIA + IN VERSE · Sala Utopía
+DTSTAMP:20261230T120931Z
+DTSTART;TZID=Europe/Madrid:20270206T210000
+DTEND;TZID=Europe/Madrid:20270206T230000
+SUMMARY:Sylvania + La Dama Negra · Sala Utopía
 LOCATION:Sala Utopía\, Zaragoza
 URL:https://zgzenvivo.es/concierto/sylvania-sala-utopia-2027-02-06/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/sylvania-sala-utopia-2027-02-06/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

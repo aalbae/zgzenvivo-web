@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-jamdelzorro@zgzenvivo.es
+DTSTAMP:20261230T120931Z
+DTSTART;TZID=Europe/Madrid:20270130T210000
+DTEND;TZID=Europe/Madrid:20270130T230000
+SUMMARY:Jam del Zorro · Sala Z
+LOCATION:Sala Z\, Zaragoza
+URL:https://zgzenvivo.es/concierto/jam-del-zorro-sala-z-2027-01-30/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/jam-del-zorro-sala-z-2027-01-30/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

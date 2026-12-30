@@ -4,9 +4,9 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-05-ourmaninthefield@zgzenvivo.es
-DTSTAMP:20261230T102257Z
-DTSTART;TZID=Europe/Madrid:20270205T210000
-DTEND;TZID=Europe/Madrid:20270205T230000
+DTSTAMP:20261230T120931Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
 SUMMARY:Our Man In The Field · El Corazón Verde
 LOCATION:El Corazón Verde\, Zaragoza
 URL:https://zgzenvivo.es/concierto/our-man-in-the-field-el-corazon-verde-2027-02-05/
