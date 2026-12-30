@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20261230-yuriramosmusicairresistible@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20261230T120000
 DTEND;TZID=Europe/Madrid:20261230T140000
 SUMMARY:Yuri Ramos. Música Irresistible · Parque de los Incrédulos
@@ -41,7 +41,7 @@ DESCRIPTION:Salsa\, Rumba\nGratis\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20261230-eternamentepablotributoapablomilanes@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20261230T200000
 DTEND;TZID=Europe/Madrid:20261230T220000
 SUMMARY:Eternamente Pablo. Tributo a Pablo Milanés · Teatro de las Esqui
@@ -56,7 +56,7 @@ DESCRIPTION:Tributo\, Cantautor\nDesde 27 €\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20261230-clasicainmersiva@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20261230T203000
 DTEND;TZID=Europe/Madrid:20261230T223000
 SUMMARY:Clásica Inmersiva · Sala Mozart
@@ -69,7 +69,7 @@ DESCRIPTION:Clásica\nDesde 27 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20261230-capitanelefante@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20261230T210000
 DTEND;TZID=Europe/Madrid:20261230T230000
 SUMMARY:El Capitán Elefante · Sala Creedence
@@ -82,7 +82,7 @@ DESCRIPTION:Rock\, Indie\nDesde 12 €\nMás info: https://zgzenvivo.es/co
 END:VEVENT
 BEGIN:VEVENT
 UID:20261230-nicefellas@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20261230T210000
 DTEND;TZID=Europe/Madrid:20261230T230000
 SUMMARY:NICE FELLAS · Sala Rock & Blues
@@ -95,7 +95,7 @@ DESCRIPTION:Rock\, Blues\, Soul\, Jazz\nGratis\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231-nocheviejaenlaplazadelpilar@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20261231T230000
 DTEND;TZID=Europe/Madrid:20270101T010000
 SUMMARY:Nochevieja en la Plaza del Pilar + Orquesta Impakto · Plaza del P
@@ -110,7 +110,7 @@ DESCRIPTION:Con Orquesta Impakto\nOrquesta\nGratis\nMás info: https://zgz
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-cantajuego@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270102T163000
 DTEND;TZID=Europe/Madrid:20270102T183000
 SUMMARY:CantaJuego · Sala Mozart
@@ -123,7 +123,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20270102-grupoelegiaycapillademusicadelpilarconciertodeanonuevo@zgzenv
  ivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270102T180000
 DTEND;TZID=Europe/Madrid:20270102T200000
 SUMMARY:Grupo Elegía y Capilla de Música del Pilar – Concierto de Año
@@ -138,7 +138,7 @@ DESCRIPTION:Clásica\, Coral\nDesde 5 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-aliziamaravillasmikropera@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270102T180000
 DTEND;TZID=Europe/Madrid:20270102T200000
 SUMMARY:Alizia Maravillas.MikrÓpera · Centro Cívico Río Ebro. Edificio
@@ -153,7 +153,7 @@ DESCRIPTION:Clásica\nDesde 7 €\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-pirineosgypsyjazzband@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270102T190000
 DTEND;TZID=Europe/Madrid:20270102T210000
 SUMMARY:Pirineos Gypsy Jazz Band · El Refugio del Crápula
@@ -166,7 +166,7 @@ DESCRIPTION:Jazz manouche\, Swing\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-theericclaptonexperience@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270102T200000
 DTEND;TZID=Europe/Madrid:20270102T220000
 SUMMARY:THE ERIC CLAPTON EXPERIENCE · Teatro de las Esquinas
@@ -180,7 +180,7 @@ DESCRIPTION:Tributo\, Blues\, Rock\nDesde 29\,50 €\nMás info: https://z
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-doloritas@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270102T203000
 DTEND;TZID=Europe/Madrid:20270102T223000
 SUMMARY:La Doloritas + The Hermetics\, Start Apart · Sala La Lata de Bomb
@@ -188,13 +188,14 @@ SUMMARY:La Doloritas + The Hermetics\, Start Apart · Sala La Lata de Bomb
 LOCATION:Sala La Lata de Bombillas\, Zaragoza
 URL:https://zgzenvivo.es/concierto/la-doloritas-la-lata-de-bombillas-2027-
  01-02/
-DESCRIPTION:Con The Hermetics\, Start Apart\nRock\, R&B\nMás info: https:
- //zgzenvivo.es/concierto/la-doloritas-la-lata-de-bombillas-2027-01-02/\nD
- atos de ZGZ en vivo (zgzenvivo.es). Confirma en la sala antes de ir.
+DESCRIPTION:Con The Hermetics\, Start Apart\nRock\, R&B\nDesde 14 €\nMá
+ s info: https://zgzenvivo.es/concierto/la-doloritas-la-lata-de-bombillas-
+ 2027-01-02/\nDatos de ZGZ en vivo (zgzenvivo.es). Confirma en la sala ant
+ es de ir.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-toifelthal@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270102T210000
 DTEND;TZID=Europe/Madrid:20270102T230000
 SUMMARY:Toifelthal + Neonato · Sala Utopía
@@ -206,7 +207,7 @@ DESCRIPTION:Con Neonato\nHeavy Metal\nDesde 12 €\nMás info: https://zgz
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-theroadhouse@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270102T210000
 DTEND;TZID=Europe/Madrid:20270102T230000
 SUMMARY:THE ROADHOUSE · Sala Rock & Blues
@@ -219,7 +220,7 @@ DESCRIPTION:Blues\, Rock\, Hard rock\nGratis\nMás info: https://zgzenvivo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-mamboparty@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270102T210000
 DTEND;TZID=Europe/Madrid:20270102T230000
 SUMMARY:Mambo! Party · La Casa del Loco
@@ -232,7 +233,7 @@ DESCRIPTION:Clásica\, Latino\, Soul\, Jazz\nDesde 12 €\nMás info: http
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103-primerconciertodelanosinfonicaciudaddezaragoza@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270103T113000
 DTEND;TZID=Europe/Madrid:20270103T133000
 SUMMARY:El primer concierto del año · Sinfónica Ciudad de Zaragoza + Es
@@ -240,14 +241,14 @@ SUMMARY:El primer concierto del año · Sinfónica Ciudad de Zaragoza + Es
 LOCATION:Sala Mozart\, Zaragoza
 URL:https://zgzenvivo.es/concierto/el-primer-concierto-del-ano-sinfonica-c
  iudad-de-zaragoza-sala-mozart-2027-01-03/
-DESCRIPTION:Con Estudio de Danza María de Ávila\nClásica\nMás info: ht
- tps://zgzenvivo.es/concierto/el-primer-concierto-del-ano-sinfonica-ciudad
- -de-zaragoza-sala-mozart-2027-01-03/\nDatos de ZGZ en vivo (zgzenvivo.es)
- . Confirma en la sala antes de ir.
+DESCRIPTION:Con Estudio de Danza María de Ávila\nClásica\nDesde 12 €\
+ nMás info: https://zgzenvivo.es/concierto/el-primer-concierto-del-ano-si
+ nfonica-ciudad-de-zaragoza-sala-mozart-2027-01-03/\nDatos de ZGZ en vivo 
+ (zgzenvivo.es). Confirma en la sala antes de ir.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103-vermutmolineroconnitawild@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270103T120000
 DTEND;TZID=Europe/Madrid:20270103T140000
 SUMMARY:Vermut Molinero con Nita Wild · Moliner7 Terraza (Parque Castillo
@@ -261,7 +262,7 @@ DESCRIPTION:Gratis\nMás info: https://zgzenvivo.es/concierto/vermut-molin
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103-nokono@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270103T130000
 DTEND;TZID=Europe/Madrid:20270103T150000
 SUMMARY:Nokono · Pottoka
@@ -273,7 +274,7 @@ DESCRIPTION:Más info: https://zgzenvivo.es/concierto/nokono-pottoka-2027-
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103-ariadnaredondo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270103T200000
 DTEND;TZID=Europe/Madrid:20270103T220000
 SUMMARY:ARIADNA REDONDO · Sala Rock & Blues
@@ -286,7 +287,7 @@ DESCRIPTION:Tributo\, Jazz\, Pop\, Soul\nGratis\nMás info: https://zgzenv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103-manteldenoa@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270103T210000
 DTEND;TZID=Europe/Madrid:20270103T230000
 SUMMARY:El Mantel De Noa · El Corazón Verde
@@ -299,7 +300,7 @@ DESCRIPTION:Folk\, Celta\, Músicas del mundo\nDesde 12 €\nMás info: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104-losmusicosdesualteza@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270104T183000
 DTEND;TZID=Europe/Madrid:20270104T203000
 SUMMARY:Los Músicos de Su Alteza · Patio de la Infanta
@@ -312,7 +313,7 @@ DESCRIPTION:Clásica\nGratis\nMás info: https://zgzenvivo.es/concierto/lo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104-ecuaciondediraclaurenynestorviolinypiano@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270104T190000
 DTEND;TZID=Europe/Madrid:20270104T210000
 SUMMARY:La Ecuación de Dirac · Lauren y Néstor (violín y piano) · Cen
@@ -327,7 +328,7 @@ DESCRIPTION:Clásica\nGratis\nMás info: https://zgzenvivo.es/concierto/la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105-cabalgata@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270105T180000
 DTEND;TZID=Europe/Madrid:20270105T200000
 SUMMARY:La Cabalgata + Aloe Vera Clan\, Aparicio\, La Carrera\, La Dolorit
@@ -343,7 +344,7 @@ DESCRIPTION:Con Aloe Vera Clan\, Aparicio\, La Carrera\, La Doloritas\, Le
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105-nochedereyesconleosusana@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270105T210000
 DTEND;TZID=Europe/Madrid:20270105T230000
 SUMMARY:Noche de Reyes con Leo Susana · Moliner7 Terraza (Parque Castillo
@@ -358,7 +359,7 @@ DESCRIPTION:Rock\, Blues\, Folk\nMás info: https://zgzenvivo.es/concierto
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105-jamdelzorro@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270105T210000
 DTEND;TZID=Europe/Madrid:20270105T230000
 SUMMARY:Jam del Zorro + Soulmates · Sala Z
@@ -370,7 +371,7 @@ DESCRIPTION:Con Soulmates\nRock\, Funk\nGratis\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270108-sot@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270108T200000
 DTEND;TZID=Europe/Madrid:20270108T220000
 SUMMARY:SÖT + Secuestro · AVV Arrebato
@@ -382,7 +383,7 @@ DESCRIPTION:Con Secuestro\nPunk\nMás info: https://zgzenvivo.es/concierto
 END:VEVENT
 BEGIN:VEVENT
 UID:20270108-therapantsinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270108T200000
 DTEND;TZID=Europe/Madrid:20270108T220000
 SUMMARY:The Rapants. Inverfest · Sala López
@@ -395,7 +396,7 @@ DESCRIPTION:Rock\, Garage\nDesde 16\,50 €\nMás info: https://zgzenvivo.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270108-mabuseydoscompayos@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270108T210000
 DTEND;TZID=Europe/Madrid:20270108T230000
 SUMMARY:Mabuse y Dos Compayos · El Corazón Verde
@@ -408,7 +409,7 @@ DESCRIPTION:Jazz\nDesde 12 €\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270108-dmanatributoamana@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270108T210000
 DTEND;TZID=Europe/Madrid:20270108T230000
 SUMMARY:'+d Maná\, tributo a Maná · Teatro de las Esquinas
@@ -421,7 +422,7 @@ DESCRIPTION:Tributo\, Pop\, Rock\nDesde 35 €\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270108-loboandrade@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270108T210000
 DTEND;TZID=Europe/Madrid:20270108T230000
 SUMMARY:Lobo Andrade · Sala Rock & Blues
@@ -434,7 +435,7 @@ DESCRIPTION:Indie\, Post-punk\nGratis\nMás info: https://zgzenvivo.es/con
 END:VEVENT
 BEGIN:VEVENT
 UID:20270108-damnnazion@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270108T210000
 DTEND;TZID=Europe/Madrid:20270108T230000
 SUMMARY:Damn Nazion · Sala Creedence
@@ -446,7 +447,7 @@ DESCRIPTION:Garage\, Punk\, Rock\nGratis\nMás info: https://zgzenvivo.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270108-ironmanostributoaironmaiden@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270108T210000
 DTEND;TZID=Europe/Madrid:20270108T230000
 SUMMARY:IRON MAÑOS- Tributo a IRON MAIDEN · La Casa del Loco
@@ -459,7 +460,7 @@ DESCRIPTION:Tributo\, Heavy\nDesde 12 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270108-corazn@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270108T210000
 DTEND;TZID=Europe/Madrid:20270108T230000
 SUMMARY:Corazn + Banda Invitada Sorpresa · Sala La Lata de Bombillas
@@ -472,7 +473,7 @@ DESCRIPTION:Con Banda Invitada Sorpresa\nIndie\, Alternativo\, Pop\nDesde
 END:VEVENT
 BEGIN:VEVENT
 UID:20270109-themonkeygroove@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270109T190000
 DTEND;TZID=Europe/Madrid:20270109T210000
 SUMMARY:The Monkey Groove · Sala Creedence
@@ -485,7 +486,7 @@ DESCRIPTION:Rock\, Tributo\nGratis\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270109-drugosinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270109T200000
 DTEND;TZID=Europe/Madrid:20270109T220000
 SUMMARY:DRUGOS. Inverfest · Sala López
@@ -497,7 +498,7 @@ DESCRIPTION:Rock\, Pop\nDesde 17\,50 €\nMás info: https://zgzenvivo.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270109-festivalpartiendolapanatributosaestopaymelendi@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270109T200000
 DTEND;TZID=Europe/Madrid:20270109T220000
 SUMMARY:Festival PARTIENDO LA PANA ‘Tributos a Estopa y Melendi’ · La
@@ -512,7 +513,7 @@ DESCRIPTION:Tributo\nDesde 16 €\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270109-lesconchesvelasques@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270109T210000
 DTEND;TZID=Europe/Madrid:20270109T230000
 SUMMARY:Les Conches Velasques + Bladimir Ros\, DJ Vegana Rumbera · Sala L
@@ -527,7 +528,7 @@ DESCRIPTION:Con Bladimir Ros\, DJ Vegana Rumbera\nIndie\nMás info: https:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270109-crowded@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270109T210000
 DTEND;TZID=Europe/Madrid:20270109T230000
 SUMMARY:Crowded + Perfect Blue · Sala Utopía
@@ -539,7 +540,7 @@ DESCRIPTION:Con Perfect Blue\nMetal/Hardcore\nDesde 5 €\nMás info: http
 END:VEVENT
 BEGIN:VEVENT
 UID:20270109-moonshinewagon@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270109T210000
 DTEND;TZID=Europe/Madrid:20270109T230000
 SUMMARY:Moonshine Wagon · Sala Rock & Blues
@@ -552,7 +553,7 @@ DESCRIPTION:Bluegrass\, Folk\, Punk\nGratis\nMás info: https://zgzenvivo.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270109-tributototal@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270109T210000
 DTEND;TZID=Europe/Madrid:20270109T230000
 SUMMARY:Tributo Total · La Ley Seca
@@ -564,7 +565,7 @@ DESCRIPTION:Tributo\, Punk\, Rock\nDesde 6 €\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270109-derivastributoaheroesdelsilencio@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270109T210000
 DTEND;TZID=Europe/Madrid:20270109T230000
 SUMMARY:Derivas. Tributo a Héroes del Silencio · Teatro de las Esquinas
@@ -578,7 +579,7 @@ DESCRIPTION:Tributo\, Rock\nDesde 22 €\nMás info: https://zgzenvivo.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270109-modelo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270109T210000
 DTEND;TZID=Europe/Madrid:20270109T230000
 SUMMARY:Modelo · Sala Multiusos
@@ -590,7 +591,7 @@ DESCRIPTION:Pop\, Rock\, Electrónica\nDesde 29\,70 €\nMás info: https:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270109-nonservium@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270109T220000
 DTEND;TZID=Europe/Madrid:20270110T000000
 SUMMARY:Non Servium + Against You · Sala Oasis
@@ -602,7 +603,7 @@ DESCRIPTION:Con Against You\nOi!\, Punk\, Hardcore\nDesde 28 €\nMás inf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-jovenorquestaycorodebandassonoras@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270110T113000
 DTEND;TZID=Europe/Madrid:20270110T133000
 SUMMARY:Joven Orquesta y Coro de Bandas Sonoras · Sala Mozart
@@ -616,7 +617,7 @@ DESCRIPTION:Clásica\, Bandas sonoras\nDesde 8 €\nMás info: https://zgz
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-muyintimojorgecasado@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270110T170000
 DTEND;TZID=Europe/Madrid:20270110T190000
 SUMMARY:Muy íntimo.Jorge Casado · Centro Cívico Río Ebro (Actur)
@@ -630,7 +631,7 @@ DESCRIPTION:Canción\, Cantautor\nDesde 12 €\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-combobarriolajota@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270110T180000
 DTEND;TZID=Europe/Madrid:20270110T200000
 SUMMARY:Combo Barrio La Jota · Centro Cívico Santa Isabel
@@ -644,7 +645,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20270110-vienaenanonuevoviennasalonorchestrayorquestadecamaraiberoamer
  icana@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270110T190000
 DTEND;TZID=Europe/Madrid:20270110T210000
 SUMMARY:Viena en Año Nuevo: Vienna Salon Orchestra y Orquesta de Cámara 
@@ -659,7 +660,7 @@ DESCRIPTION:Clásica\nDesde 16\,50 €\nMás info: https://zgzenvivo.es/co
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-beefhead@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270110T200000
 DTEND;TZID=Europe/Madrid:20270110T220000
 SUMMARY:Beefhead · Sala Rock & Blues
@@ -671,7 +672,7 @@ DESCRIPTION:Punk/Rock\nGratis\nMás info: https://zgzenvivo.es/concierto/b
 END:VEVENT
 BEGIN:VEVENT
 UID:20270113-cosimothehotcoals@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270113T210000
 DTEND;TZID=Europe/Madrid:20270113T230000
 SUMMARY:Cosimo & The Hot Coals · Sala Rock & Blues
@@ -684,7 +685,7 @@ DESCRIPTION:Swing\, Hot jazz\nDesde 20 €\nMás info: https://zgzenvivo.e
 END:VEVENT
 BEGIN:VEVENT
 UID:20270114-losswingincalaveras@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270114T210000
 DTEND;TZID=Europe/Madrid:20270114T230000
 SUMMARY:LOS SWINGIN CALAVERAS · Sala Rock & Blues
@@ -697,7 +698,7 @@ DESCRIPTION:Rock\, Rock & Roll\, Rockabilly\nGratis\nMás info: https://zg
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-violinisticaslarevolucionmusical@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270115T190000
 DTEND;TZID=Europe/Madrid:20270115T210000
 SUMMARY:Violinísticas. La revolución musical · Teatro de las Esquinas
@@ -710,7 +711,7 @@ DESCRIPTION:Clásica\nDesde 16 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-panchovarona@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270115T200000
 DTEND;TZID=Europe/Madrid:20270115T220000
 SUMMARY:PANCHO VARONA · Sala Luis Galve
@@ -723,7 +724,7 @@ DESCRIPTION:Cantautor\, Rock\nDesde 22 €\nMás info: https://zgzenvivo.e
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-miguelcostassiniestrototal@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270115T200000
 DTEND;TZID=Europe/Madrid:20270115T220000
 SUMMARY:MIGUEL COSTAS (Siniestro Total) · Sala López
@@ -736,7 +737,7 @@ DESCRIPTION:Punk\, Rock\nDesde 22\,70 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-axolotesmexicanos@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270115T203000
 DTEND;TZID=Europe/Madrid:20270115T223000
 SUMMARY:Axolotes Mexicanos + Aeronave Adolescente · Sala La Lata de Bombi
@@ -751,7 +752,7 @@ DESCRIPTION:Con Aeronave Adolescente\nIndie\, Pop\, Pop punk\, Punk\nDesde
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-3tres@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270115T203000
 DTEND;TZID=Europe/Madrid:20270115T223000
 SUMMARY:3 (tres) · La Campana Underground
@@ -764,7 +765,7 @@ DESCRIPTION:Jazz\nDesde 10 €\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-mamaladilla@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270115T210000
 DTEND;TZID=Europe/Madrid:20270115T230000
 SUMMARY:Mama Ladilla + Paquillo Noseasuste · Sala Rock & Blues
@@ -778,7 +779,7 @@ DESCRIPTION:Con Paquillo Noseasuste\nRock\, Punk\, Hardcore\nDesde 15 €\
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-hothands@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270115T210000
 DTEND;TZID=Europe/Madrid:20270115T230000
 SUMMARY:Hot Hands · El Corazón Verde
@@ -790,7 +791,7 @@ DESCRIPTION:Blues\nDesde 12 €\nMás info: https://zgzenvivo.es/concierto
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-sixstrings@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270115T213000
 DTEND;TZID=Europe/Madrid:20270115T233000
 SUMMARY:Sixstrings + Prekator · Sala Utopía
@@ -802,7 +803,7 @@ DESCRIPTION:Con Prekator\nHard rock\, Heavy rock\nDesde 10 €\nMás info:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-davidreecesbangalorechoir@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270115T213000
 DTEND;TZID=Europe/Madrid:20270115T233000
 SUMMARY:DAVID REECE’S BANGALORE CHOIR · La Casa del Loco
@@ -816,7 +817,7 @@ DESCRIPTION:Heavy Metal\, Metal\, Hard rock\nDesde 19 €\nMás info: http
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-carinoinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270115T220000
 DTEND;TZID=Europe/Madrid:20270116T000000
 SUMMARY:CARIÑO. Inverfest · Sala Oasis
@@ -828,7 +829,7 @@ DESCRIPTION:Pop\, Indie\nDesde 20 €\nMás info: https://zgzenvivo.es/con
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-rocedeplatero@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T213000
 DTEND;TZID=Europe/Madrid:20270116T233000
 SUMMARY:El Roce de Platero + Herizo · La Casa del Loco
@@ -841,7 +842,7 @@ DESCRIPTION:Con Herizo\nTributo\, Rock\nDesde 10 €\nMás info: https://z
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-vermutmolineroconconfusas@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T120000
 DTEND;TZID=Europe/Madrid:20270116T140000
 SUMMARY:Vermut Molinero con Confusas · Moliner7 Terraza (Parque Castillo 
@@ -855,7 +856,7 @@ DESCRIPTION:Gratis\nMás info: https://zgzenvivo.es/concierto/vermut-molin
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-losbienbien@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T123000
 DTEND;TZID=Europe/Madrid:20270116T143000
 SUMMARY:LOS BIEN BIEN · Sala Rock & Blues
@@ -868,7 +869,7 @@ DESCRIPTION:Hardcore\, Punk\nGratis\nMás info: https://zgzenvivo.es/conci
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-quiethorns@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T180000
 DTEND;TZID=Europe/Madrid:20270116T200000
 SUMMARY:Quiet Horns + Skank 45 Sound System · Centro Cívico La Almozara
@@ -882,7 +883,7 @@ DESCRIPTION:Con Skank 45 Sound System\nSka\, Reggae\nDesde 5 €\nMás inf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-thejazzroom@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T180000
 DTEND;TZID=Europe/Madrid:20270116T200000
 SUMMARY:The Jazz Room · Hïde Club
@@ -894,7 +895,7 @@ DESCRIPTION:Jazz\nDesde 22 €\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-mescalinatributoraizlatina@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T193000
 DTEND;TZID=Europe/Madrid:20270116T213000
 SUMMARY:Mescalina ‘Tributo Raíz Latina’ · Sala López
@@ -907,7 +908,7 @@ DESCRIPTION:Tributo\, Rock\, Latino\nDesde 17\,50 €\nMás info: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-jovenorquestanacionaldeespana@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T193000
 DTEND;TZID=Europe/Madrid:20270116T213000
 SUMMARY:Joven Orquesta Nacional de España · Sala Mozart
@@ -920,7 +921,7 @@ DESCRIPTION:Clásica\nDesde 12 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-bloodhunter@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T200000
 DTEND;TZID=Europe/Madrid:20270116T220000
 SUMMARY:BLOODHUNTER + DEATH LEGACY · Sala Z
@@ -932,7 +933,7 @@ DESCRIPTION:Con DEATH LEGACY\nDeath metal\, Metal extremo\nDesde 15 €\nM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-3tres@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T203000
 DTEND;TZID=Europe/Madrid:20270116T223000
 SUMMARY:3 (tres) · La Campana Underground
@@ -945,7 +946,7 @@ DESCRIPTION:Jazz\nDesde 10 €\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-losmalinches@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T210000
 DTEND;TZID=Europe/Madrid:20270116T230000
 SUMMARY:Los Malinches + Pinchan Xavi Castelar y Hey\, Monstruo! DJs · Sal
@@ -960,7 +961,7 @@ DESCRIPTION:Con Pinchan Xavi Castelar y Hey\, Monstruo! DJs\nRock\nDesde 1
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-incerteza@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T210000
 DTEND;TZID=Europe/Madrid:20270116T230000
 SUMMARY:Incerteza · Sala Creedence
@@ -972,7 +973,7 @@ DESCRIPTION:Rock\, Metal\, Alternativo\nGratis\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-lordsoftheriff@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T210000
 DTEND;TZID=Europe/Madrid:20270116T230000
 SUMMARY:Lords of the Riff + Rebel Against the Machine · La Ley Seca
@@ -986,7 +987,7 @@ DESCRIPTION:Con Rebel Against the Machine\nRock\, Metal\, Tributo\nGratis\
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-claudiotheroosters@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T210000
 DTEND;TZID=Europe/Madrid:20270116T230000
 SUMMARY:CLAUDIO & THE ROOSTERS · Sala Rock & Blues
@@ -1000,7 +1001,7 @@ DESCRIPTION:Blues\, Rockabilly\, Americana\, Folk\nGratis\nMás info: http
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-shohai@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T210000
 DTEND;TZID=Europe/Madrid:20270116T230000
 SUMMARY:SHO-HAI · Sala Multiusos
@@ -1012,7 +1013,7 @@ DESCRIPTION:Rap\, Hip-hop\nDesde 27\,50 €\nMás info: https://zgzenvivo.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-losenemigosinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270116T220000
 DTEND;TZID=Europe/Madrid:20270117T000000
 SUMMARY:LOS ENEMIGOS. Inverfest · Sala Oasis
@@ -1025,7 +1026,7 @@ DESCRIPTION:Rock\nDesde 31 €\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270117-jovenorquestanacionaldeespana@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270117T113000
 DTEND;TZID=Europe/Madrid:20270117T133000
 SUMMARY:Joven Orquesta Nacional de España · Sala Mozart
@@ -1038,7 +1039,7 @@ DESCRIPTION:Clásica\nDesde 8 €\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270117-vermutmolineroconrehenes@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270117T120000
 DTEND;TZID=Europe/Madrid:20270117T140000
 SUMMARY:Vermut Molinero con Rehenes · Moliner7 Terraza (Parque Castillo P
@@ -1052,7 +1053,7 @@ DESCRIPTION:Rock\nGratis\nMás info: https://zgzenvivo.es/concierto/vermut
 END:VEVENT
 BEGIN:VEVENT
 UID:20270117-aeternacaledonia@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270117T193000
 DTEND;TZID=Europe/Madrid:20270117T213000
 SUMMARY:Aeterna: Caledonia · Espacio Shekináh (Iglesia Escuelas Pías)
@@ -1065,7 +1066,7 @@ DESCRIPTION:Clásica\nDesde 10 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270117-jdharmoquartet@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270117T200000
 DTEND;TZID=Europe/Madrid:20270117T220000
 SUMMARY:JD HARMO QUARTET · Sala Rock & Blues
@@ -1078,7 +1079,7 @@ DESCRIPTION:Blues\, Soul\, Jazz\nGratis\nMás info: https://zgzenvivo.es/c
 END:VEVENT
 BEGIN:VEVENT
 UID:20270118-ensembledesaxofonescsma@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270118T180000
 DTEND;TZID=Europe/Madrid:20270118T200000
 SUMMARY:Ensemble de Saxofones CSMA · Auditorio Eduardo del Pueyo (CSMA)
@@ -1091,7 +1092,7 @@ DESCRIPTION:Clásica\nGratis\nMás info: https://zgzenvivo.es/concierto/en
 END:VEVENT
 BEGIN:VEVENT
 UID:20270120-bluesdelmediterraneo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270120T200000
 DTEND;TZID=Europe/Madrid:20270120T220000
 SUMMARY:BLUES DEL MEDITERRÁNEO · Teatro de las Esquinas
@@ -1104,7 +1105,7 @@ DESCRIPTION:Blues\nDesde 25 €\nMás info: https://zgzenvivo.es/concierto
 END:VEVENT
 BEGIN:VEVENT
 UID:20270120-nocheflamenco@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270120T210000
 DTEND;TZID=Europe/Madrid:20270120T230000
 SUMMARY:Noche Flamenco · Sala Rock & Blues
@@ -1117,7 +1118,7 @@ DESCRIPTION:Flamenco\nGratis\nMás info: https://zgzenvivo.es/concierto/no
 END:VEVENT
 BEGIN:VEVENT
 UID:20270121-zonazhiphopskillz@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270121T210000
 DTEND;TZID=Europe/Madrid:20270121T230000
 SUMMARY:Zona Z Hip Hop Skillz · Sala Z
@@ -1130,7 +1131,7 @@ DESCRIPTION:Fiesta · Micro libre\nGratis\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270121-thepinkstones@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270121T210000
 DTEND;TZID=Europe/Madrid:20270121T230000
 SUMMARY:THE PINK STONES + RESTOS · Sala Rock & Blues
@@ -1144,7 +1145,7 @@ DESCRIPTION:Con RESTOS\nCountry\, Folk\, Psicodelia\nDesde 20 €\nMás in
 END:VEVENT
 BEGIN:VEVENT
 UID:20270122-cientocerotributoasupersubmarina@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270122T201500
 DTEND;TZID=Europe/Madrid:20270122T221500
 SUMMARY:Cientocero (tributo a Supersubmarina) · Sala López
@@ -1158,7 +1159,7 @@ DESCRIPTION:Tributo\, Indie\, Rock\, Pop\nDesde 16\,50 €\nMás info: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270122-duendesdelparke@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270122T203000
 DTEND;TZID=Europe/Madrid:20270122T223000
 SUMMARY:Duendes del Parke + Lassi.0 · La Ley Seca
@@ -1171,7 +1172,7 @@ DESCRIPTION:Con Lassi.0\nFlamenco\nDesde 12 €\nMás info: https://zgzenv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270122-quentingasloszingaros@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270122T210000
 DTEND;TZID=Europe/Madrid:20270122T230000
 SUMMARY:Quentin Gas & Los Zíngaros · Sala Z
@@ -1184,7 +1185,7 @@ DESCRIPTION:Rock\, Flamenco\, Psicodelia\nDesde 15 €\nMás info: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270122-ronvudu@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270122T210000
 DTEND;TZID=Europe/Madrid:20270122T230000
 SUMMARY:RON VUDU · Sala Rock & Blues
@@ -1196,7 +1197,7 @@ DESCRIPTION:Rock\, Alternativo\nGratis\nMás info: https://zgzenvivo.es/co
 END:VEVENT
 BEGIN:VEVENT
 UID:20270122-funambulistainverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270122T210000
 DTEND;TZID=Europe/Madrid:20270122T230000
 SUMMARY:FUNAMBULISTA. Inverfest · Teatro de las Esquinas
@@ -1209,7 +1210,7 @@ DESCRIPTION:Pop\, Cantautor\nDesde 27\,50 €\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270122-angelnegro@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270122T210000
 DTEND;TZID=Europe/Madrid:20270122T230000
 SUMMARY:ANGEL NEGRO + KHYMAIRA · Sala Utopía
@@ -1221,7 +1222,7 @@ DESCRIPTION:Con KHYMAIRA\nHeavy\, Power metal\nDesde 8 €\nMás info: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270122-maitequieroinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270122T210000
 DTEND;TZID=Europe/Madrid:20270122T230000
 SUMMARY:Maitequiero. Inverfest · Sala La Lata de Bombillas
@@ -1235,7 +1236,7 @@ DESCRIPTION:Pop\, Alternativo\, Electrónica\nDesde 16\,50 €\nMás info:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270122-terryblue@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270122T210000
 DTEND;TZID=Europe/Madrid:20270122T230000
 SUMMARY:Terry Blue · Sala Creedence
@@ -1247,7 +1248,7 @@ DESCRIPTION:Indie\, Folk\, New wave\nDesde 10 €\nMás info: https://zgze
 END:VEVENT
 BEGIN:VEVENT
 UID:20270122-bienqueridainverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270122T220000
 DTEND;TZID=Europe/Madrid:20270123T000000
 SUMMARY:LA BIEN QUERIDA. Inverfest · Sala Oasis
@@ -1260,7 +1261,7 @@ DESCRIPTION:Indie\, Pop\nDesde 27\,50 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-vermutmolineroconstartapart@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270123T120000
 DTEND;TZID=Europe/Madrid:20270123T140000
 SUMMARY:Vermut Molinero con Startapart · Moliner7 Terraza (Parque Castill
@@ -1274,7 +1275,7 @@ DESCRIPTION:Gratis\nMás info: https://zgzenvivo.es/concierto/vermut-molin
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-yeraicortes@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270123T200000
 DTEND;TZID=Europe/Madrid:20270123T220000
 SUMMARY:YERAI CORTÉS · Sala Mozart
@@ -1286,7 +1287,7 @@ DESCRIPTION:Flamenco\nDesde 39 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-aindanao@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270123T200000
 DTEND;TZID=Europe/Madrid:20270123T220000
 SUMMARY:Ainda Nao + Kale Borraja · Sala Z
@@ -1298,7 +1299,7 @@ DESCRIPTION:Con Kale Borraja\nBalkan\, Mestizaje\nDesde 10 €\nMás info:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-reality@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270123T203000
 DTEND;TZID=Europe/Madrid:20270123T223000
 SUMMARY:Reality · Sala López
@@ -1310,7 +1311,7 @@ DESCRIPTION:Urbano\, Hip-hop\, Rap\, Trap\nDesde 22 €\nMás info: https:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-deltoniabrew@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270123T203000
 DTEND;TZID=Europe/Madrid:20270123T223000
 SUMMARY:Deltonia Brew · La Campana Underground
@@ -1323,7 +1324,7 @@ DESCRIPTION:Blues\nDesde 10 €\nMás info: https://zgzenvivo.es/concierto
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-krawallkaos@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270123T210000
 DTEND;TZID=Europe/Madrid:20270123T230000
 SUMMARY:Krawall Kaos + Kostramorfosis · La Ley Seca
@@ -1335,7 +1336,7 @@ DESCRIPTION:Con Kostramorfosis\nPunk\nDesde 8 €\nMás info: https://zgze
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-bandoffriendstributoarorygallagher@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270123T210000
 DTEND;TZID=Europe/Madrid:20270123T230000
 SUMMARY:Band of Friends. Tributo a Rory Gallagher · Sala Rock & Blues
@@ -1349,7 +1350,7 @@ DESCRIPTION:Tributo\, Blues\, Rock\nDesde 26 €\nMás info: https://zgzen
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-xoellopezeninverfestzaragoza@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270123T210000
 DTEND;TZID=Europe/Madrid:20270123T230000
 SUMMARY:Xoel López en Inverfest Zaragoza · Teatro de las Esquinas
@@ -1363,7 +1364,7 @@ DESCRIPTION:Cantautor\, Indie\, Pop\nDesde 33 €\nMás info: https://zgze
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-mandragoranegra@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270123T210000
 DTEND;TZID=Europe/Madrid:20270123T230000
 SUMMARY:MANDRÁGORA NEGRA + ETHERNAL · Sala Utopía
@@ -1376,7 +1377,7 @@ DESCRIPTION:Con ETHERNAL\nHeavy Metal\nDesde 10 €\nMás info: https://zg
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-recuerdoslocos@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270123T213000
 DTEND;TZID=Europe/Madrid:20270123T233000
 SUMMARY:Recuerdos Locos · La Casa del Loco
@@ -1389,7 +1390,7 @@ DESCRIPTION:Tributo\, Pop\, Rock\nDesde 16\,50 €\nMás info: https://zgz
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-milagrosainverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270123T220000
 DTEND;TZID=Europe/Madrid:20270124T000000
 SUMMARY:LA MILAGROSA. Inverfest · Sala Oasis
@@ -1402,7 +1403,7 @@ DESCRIPTION:Indie\, Pop\nDesde 17\,50 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-rubenpozoinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270123T220000
 DTEND;TZID=Europe/Madrid:20270124T000000
 SUMMARY:Rubén Pozo. Inverfest · Sala La Lata de Bombillas
@@ -1415,7 +1416,7 @@ DESCRIPTION:Pop\, Rock\nDesde 22 €\nMás info: https://zgzenvivo.es/conc
 END:VEVENT
 BEGIN:VEVENT
 UID:20270124-biellanuei@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270124T113000
 DTEND;TZID=Europe/Madrid:20270124T133000
 SUMMARY:BIELLA NUEI · Sala Mozart
@@ -1427,7 +1428,7 @@ DESCRIPTION:Folk\, Músicas del mundo\nDesde 8 €\nMás info: https://zgz
 END:VEVENT
 BEGIN:VEVENT
 UID:20270124-vermutmolineroconcebriangomezmilian@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270124T120000
 DTEND;TZID=Europe/Madrid:20270124T140000
 SUMMARY:Vermut Molinero con Cebrián & Gómez Milián · Moliner7 Terraza 
@@ -1442,7 +1443,7 @@ DESCRIPTION:Gratis\nMás info: https://zgzenvivo.es/concierto/vermut-molin
 END:VEVENT
 BEGIN:VEVENT
 UID:20270124-mattelliott@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270124T183000
 DTEND;TZID=Europe/Madrid:20270124T203000
 SUMMARY:Matt Elliott · Centro Cívico Delicias
@@ -1455,7 +1456,7 @@ DESCRIPTION:Folk\, Cantautor\nDesde 12 €\nMás info: https://zgzenvivo.e
 END:VEVENT
 BEGIN:VEVENT
 UID:20270124-malwinamasternakgradus@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270124T183000
 DTEND;TZID=Europe/Madrid:20270124T203000
 SUMMARY:Malwina Masternak & Gradus · Sala Luis Galve
@@ -1468,7 +1469,7 @@ DESCRIPTION:Jazz\nDesde 25 €\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270124-pacomerotondo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270124T200000
 DTEND;TZID=Europe/Madrid:20270124T220000
 SUMMARY:PACOME ROTONDO · Sala Rock & Blues
@@ -1481,7 +1482,7 @@ DESCRIPTION:Rock\, Blues\nGratis\nMás info: https://zgzenvivo.es/conciert
 END:VEVENT
 BEGIN:VEVENT
 UID:20270125-grupoenigma@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270125T193000
 DTEND;TZID=Europe/Madrid:20270125T213000
 SUMMARY:Grupo Enigma · Sala Luis Galve
@@ -1494,7 +1495,7 @@ DESCRIPTION:Clásica\, Contemporánea\nDesde 10 €\nMás info: https://zg
 END:VEVENT
 BEGIN:VEVENT
 UID:20270125-lasminastour@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270125T200000
 DTEND;TZID=Europe/Madrid:20270125T220000
 SUMMARY:Las Minas Tour · Teatro Principal
@@ -1507,7 +1508,7 @@ DESCRIPTION:Flamenco\nDesde 35 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270127-orquestasinfonicadeviena@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270127T193000
 DTEND;TZID=Europe/Madrid:20270127T213000
 SUMMARY:Orquesta Sinfónica de Viena · Sala Mozart
@@ -1520,7 +1521,7 @@ DESCRIPTION:Clásica\nDesde 22 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270128-veladasghiblitributo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270128T200000
 DTEND;TZID=Europe/Madrid:20270128T220000
 SUMMARY:VELADAS GHIBLI TRIBUTO · Teatro de las Esquinas
@@ -1533,7 +1534,7 @@ DESCRIPTION:Tributo\, Clásica\nDesde 28 €\nMás info: https://zgzenvivo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270128-buenoelfeoyelmaloversiones@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270128T210000
 DTEND;TZID=Europe/Madrid:20270128T230000
 SUMMARY:El Bueno el Feo y el Malo (versiones) · Sala Rock & Blues
@@ -1546,7 +1547,7 @@ DESCRIPTION:Versiones\nGratis\nMás info: https://zgzenvivo.es/concierto/e
 END:VEVENT
 BEGIN:VEVENT
 UID:20270128-carlosrene@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270128T230000
 DTEND;TZID=Europe/Madrid:20270129T010000
 SUMMARY:Carlos René · Sala Z
@@ -1558,7 +1559,7 @@ DESCRIPTION:Fiesta · DJ\nGratis\nMás info: https://zgzenvivo.es/conciert
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-perfectomiserable@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270129T190000
 DTEND;TZID=Europe/Madrid:20270129T210000
 SUMMARY:Perfecto Miserable · Sala La Lata de Bombillas
@@ -1572,7 +1573,7 @@ DESCRIPTION:Indie\, Noise pop\, Alternativo\, Rock\nDesde 18 €\nMás inf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-hdelucopabloc@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270129T190000
 DTEND;TZID=Europe/Madrid:20270129T210000
 SUMMARY:H. de Luco & Pablo C · Sala Creedence
@@ -1585,7 +1586,7 @@ DESCRIPTION:Rap\, Hip-hop\, Urbano\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-queridaamayademocedadesaelconsorcio@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270129T200000
 DTEND;TZID=Europe/Madrid:20270129T220000
 SUMMARY:Querida Amaya...\, De Mocedades a el Consorcio · Sala Mozart
@@ -1598,7 +1599,7 @@ DESCRIPTION:Tributo\, Pop\nDesde 40 €\nMás info: https://zgzenvivo.es/c
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-guinotedeqontaqto@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270129T200000
 DTEND;TZID=Europe/Madrid:20270129T220000
 SUMMARY:Guiñote de Qontaqto + Victimas Club\, Tiparrakers · Sala Z
@@ -1611,7 +1612,7 @@ DESCRIPTION:Con Victimas Club\, Tiparrakers\nPunk\, Rock\nDesde 12 €\nM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-altardelholocausto@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270129T200000
 DTEND;TZID=Europe/Madrid:20270129T220000
 SUMMARY:EL ALTAR DEL HOLOCAUSTO · Sala López
@@ -1624,7 +1625,7 @@ DESCRIPTION:Post-rock\, Doom\, Metal\nDesde 18\,56 €\nMás info: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-loscoringas@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270129T210000
 DTEND;TZID=Europe/Madrid:20270129T230000
 SUMMARY:LOS CORINGAS · Sala Rock & Blues
@@ -1637,7 +1638,7 @@ DESCRIPTION:Rockabilly\, Rock\, Rock & Roll\nGratis\nMás info: https://zg
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-radarindie@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270129T210000
 DTEND;TZID=Europe/Madrid:20270129T230000
 SUMMARY:Radar Indie · La Casa del Loco
@@ -1650,7 +1651,7 @@ DESCRIPTION:Indie\, Pop\, Rock\nDesde 14 €\nMás info: https://zgzenvivo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-cupido@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270129T220000
 DTEND;TZID=Europe/Madrid:20270130T000000
 SUMMARY:Cupido · Sala Oasis
@@ -1662,7 +1663,7 @@ DESCRIPTION:Pop\, Indie\nDesde 27 €\nMás info: https://zgzenvivo.es/con
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-saratoga@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270130T193000
 DTEND;TZID=Europe/Madrid:20270130T213000
 SUMMARY:SARATOGA · Centro Cívico Delicias
@@ -1675,7 +1676,7 @@ DESCRIPTION:Heavy\nDesde 28 €\nMás info: https://zgzenvivo.es/concierto
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-molanlos90@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270130T200000
 DTEND;TZID=Europe/Madrid:20270130T220000
 SUMMARY:Molan los 90 + Rozalla\, Paco Pil\, Brisa Play\, Marian Dacal\, Ev
@@ -1689,7 +1690,7 @@ DESCRIPTION:Con Rozalla\, Paco Pil\, Brisa Play\, Marian Dacal\, Eva Marti
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-carmen113@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270130T200000
 DTEND;TZID=Europe/Madrid:20270130T220000
 SUMMARY:Carmen 113 · Sala López
@@ -1701,7 +1702,7 @@ DESCRIPTION:Indie\, Pop\, Rock\nDesde 15\,47 €\nMás info: https://zgzen
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-shaddemn@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270130T200000
 DTEND;TZID=Europe/Madrid:20270130T220000
 SUMMARY:Shad Demn + Karuma · La Ley Seca
@@ -1713,7 +1714,7 @@ DESCRIPTION:Con Karuma\nAlternativo\, Electrónica\nDesde 10 €\nMás inf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-johnnydynamiteeuropeantour@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270130T210000
 DTEND;TZID=Europe/Madrid:20270130T230000
 SUMMARY:Johnny Dynamite (European Tour) + Lost Tapes · Sala Creedence
@@ -1727,7 +1728,7 @@ DESCRIPTION:Con Lost Tapes\nPop\, Post-punk\, Electrónica\, Gótico\nDesd
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-jamdelzorro@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270130T210000
 DTEND;TZID=Europe/Madrid:20270130T230000
 SUMMARY:Jam del Zorro · Sala Z
@@ -1739,7 +1740,7 @@ DESCRIPTION:Fiesta · Micro libre\nGratis\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-polvora@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270130T210000
 DTEND;TZID=Europe/Madrid:20270130T230000
 SUMMARY:POLVORA · Sala Rock & Blues
@@ -1751,7 +1752,7 @@ DESCRIPTION:Hard rock\, Rock\nDesde 15 €\nMás info: https://zgzenvivo.e
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-elyella@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270130T210000
 DTEND;TZID=Europe/Madrid:20270130T230000
 SUMMARY:ELYELLA · Sala Oasis
@@ -1763,7 +1764,7 @@ DESCRIPTION:Electrónica\, Pop\, Rock\, Indie\nDesde 27\,50 €\nMás info
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-thelevitants@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270130T210000
 DTEND;TZID=Europe/Madrid:20270130T230000
 SUMMARY:The Levitants · Sala La Lata de Bombillas
@@ -1777,7 +1778,7 @@ DESCRIPTION:Post-punk\, Punk\, Garage\, Alternativo\nDesde 17\,60 €\nMá
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-synchronicitytributoathepolice@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270130T210000
 DTEND;TZID=Europe/Madrid:20270130T230000
 SUMMARY:SYNCHRONICITY (Tributo a The Police) · La Casa del Loco
@@ -1791,7 +1792,7 @@ DESCRIPTION:Tributo\, New wave\, Rock\, Reggae\nDesde 22 €\nMás info: h
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-sepulnation@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:SEPULNATION · Sala Utopía
@@ -1803,7 +1804,7 @@ DESCRIPTION:Tributo\, Thrash\, Metal\nDesde 15 €\nMás info: https://zgz
 END:VEVENT
 BEGIN:VEVENT
 UID:20270131-orquestasinfonicacsma@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270131T113000
 DTEND;TZID=Europe/Madrid:20270131T133000
 SUMMARY:ORQUESTA SINFÓNICA CSMA · Sala Mozart
@@ -1816,7 +1817,7 @@ DESCRIPTION:Clásica\nDesde 8 €\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270131-odiseafilmsymphonyorchestra@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270131T183000
 DTEND;TZID=Europe/Madrid:20270131T203000
 SUMMARY:Odisea. Film Symphony Orchestra · Sala Mozart
@@ -1829,7 +1830,7 @@ DESCRIPTION:Clásica\nDesde 36 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270131-escarteensisters@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270131T183000
 DTEND;TZID=Europe/Madrid:20270131T203000
 SUMMARY:Escarteen Sisters · Centro Cívico Delicias
@@ -1842,7 +1843,7 @@ DESCRIPTION:Folk\, Jazz\, Pop\nDesde 12 €\nMás info: https://zgzenvivo.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270131-theyoungfreshfellows@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270131T210000
 DTEND;TZID=Europe/Madrid:20270131T230000
 SUMMARY:The Young Fresh Fellows · Sala Rock & Blues
@@ -1855,7 +1856,7 @@ DESCRIPTION:Rock\, Garage\, Power pop\nGratis\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270201-academiademusicaantiguacsmaserendipia@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270201T130000
 DTEND;TZID=Europe/Madrid:20270201T150000
 SUMMARY:Academia de Música Antigua CSMA: Serendipia · Auditorio Antón G
@@ -1870,7 +1871,7 @@ DESCRIPTION:Clásica\nGratis\nMás info: https://zgzenvivo.es/concierto/ac
 END:VEVENT
 BEGIN:VEVENT
 UID:20270202-horizontesrantaogantaoyvtsanko@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270202T180000
 DTEND;TZID=Europe/Madrid:20270202T200000
 SUMMARY:Horizontes: R. Antão\, G. Antão y V. Tsanko · Auditorio Eduardo
@@ -1885,7 +1886,7 @@ DESCRIPTION:Clásica\nGratis\nMás info: https://zgzenvivo.es/concierto/ho
 END:VEVENT
 BEGIN:VEVENT
 UID:20270202-wimmertensinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270202T200000
 DTEND;TZID=Europe/Madrid:20270202T220000
 SUMMARY:WIM MERTENS. Inverfest · Teatro Principal
@@ -1898,7 +1899,7 @@ DESCRIPTION:Clásica\nDesde 40 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270203-carmenlinaresinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270203T200000
 DTEND;TZID=Europe/Madrid:20270203T220000
 SUMMARY:CARMEN LINARES. Inverfest · Teatro Principal
@@ -1911,7 +1912,7 @@ DESCRIPTION:Flamenco\nDesde 45 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270203-marinadominguez@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270203T210000
 DTEND;TZID=Europe/Madrid:20270203T230000
 SUMMARY:Marina Domínguez · Sala La Lata de Bombillas
@@ -1924,7 +1925,7 @@ DESCRIPTION:Pop\, Cantautor\nDesde 13\,54 €\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270204-mariapelaeinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270204T200000
 DTEND;TZID=Europe/Madrid:20270204T220000
 SUMMARY:MARÍA PELÁE. Inverfest · Teatro Principal
@@ -1937,7 +1938,7 @@ DESCRIPTION:Flamenco\nDesde 40 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270204-marinadominguez@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270204T210000
 DTEND;TZID=Europe/Madrid:20270204T230000
 SUMMARY:Marina Domínguez · Sala La Lata de Bombillas
@@ -1950,7 +1951,7 @@ DESCRIPTION:Pop\, Cantautor\nDesde 13\,54 €\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-ourmaninthefield@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270205T190000
 DTEND;TZID=Europe/Madrid:20270205T210000
 SUMMARY:Our Man In The Field · El Corazón Verde
@@ -1963,7 +1964,7 @@ DESCRIPTION:Americana\nDesde 15 €\nMás info: https://zgzenvivo.es/conci
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-festivaldetributosamericanrockstars@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270205T200000
 DTEND;TZID=Europe/Madrid:20270205T220000
 SUMMARY:Festival de Tributos American Rock Stars · La Casa del Loco
@@ -1977,7 +1978,7 @@ DESCRIPTION:Tributo\, Metal\, Rock\, Alternativo\nDesde 17 €\nMás info:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-motown@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270205T200000
 DTEND;TZID=Europe/Madrid:20270205T220000
 SUMMARY:MOTOWN · Sala Mozart
@@ -1989,7 +1990,7 @@ DESCRIPTION:Soul\, Funk\, R&B\nDesde 44 €\nMás info: https://zgzenvivo.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-corredera@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270205T200000
 DTEND;TZID=Europe/Madrid:20270205T220000
 SUMMARY:La Corredera · Sala López
@@ -2001,7 +2002,7 @@ DESCRIPTION:Rumba\, Mestizaje\, Flamenco\nDesde 18 €\nMás info: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-salvadorsobralinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270205T200000
 DTEND;TZID=Europe/Madrid:20270205T220000
 SUMMARY:SALVADOR SOBRAL. Inverfest · Teatro Principal
@@ -2014,7 +2015,7 @@ DESCRIPTION:Cantautor\, Jazz\nDesde 45 €\nMás info: https://zgzenvivo.e
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-nukore@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270205T203000
 DTEND;TZID=Europe/Madrid:20270205T223000
 SUMMARY:Nukore + Shivers · Sala Utopía
@@ -2026,7 +2027,7 @@ DESCRIPTION:Con Shivers\nMetal\nDesde 7 €\nMás info: https://zgzenvivo.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-nuei@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270205T210000
 DTEND;TZID=Europe/Madrid:20270205T230000
 SUMMARY:NUEI · Sala Rock & Blues
@@ -2038,7 +2039,7 @@ DESCRIPTION:Reggae\, Ska\, Mestizaje\nGratis\nMás info: https://zgzenvivo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-tanxugueirasinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270205T210000
 DTEND;TZID=Europe/Madrid:20270205T230000
 SUMMARY:TANXUGUEIRAS. Inverfest · Teatro de las Esquinas
@@ -2052,7 +2053,7 @@ DESCRIPTION:Folk\, Electrónica\nDesde 26\,40 €\nMás info: https://zgze
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-razkin@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270205T210000
 DTEND;TZID=Europe/Madrid:20270205T230000
 SUMMARY:RAZKIN · La Ley Seca
@@ -2064,7 +2065,7 @@ DESCRIPTION:Rock\, Alternativo\nDesde 12 €\nMás info: https://zgzenvivo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-estervallejoeninverfestzaragoza@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270205T210000
 DTEND;TZID=Europe/Madrid:20270205T230000
 SUMMARY:Ester Vallejo en Inverfest Zaragoza · Sala La Lata de Bombillas
@@ -2078,7 +2079,7 @@ DESCRIPTION:Cantautor\, Folk\nDesde 16\,50 €\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-tuotrabonitainverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270205T220000
 DTEND;TZID=Europe/Madrid:20270206T000000
 SUMMARY:TU OTRA BONITA. Inverfest · Sala Oasis
@@ -2091,7 +2092,7 @@ DESCRIPTION:Rumba\, Pop\, Mestizaje\nDesde 27\,50 €\nMás info: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:20270206-sylvania@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270206T193000
 DTEND;TZID=Europe/Madrid:20270206T213000
 SUMMARY:SYLVANIA + IN VERSE · Sala Utopía
@@ -2103,7 +2104,7 @@ DESCRIPTION:Con IN VERSE\nMetal\nDesde 18 €\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270206-belqufestivalurbano@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270206T200000
 DTEND;TZID=Europe/Madrid:20270206T220000
 SUMMARY:Belqu Festival Urbano · Sala Multiusos
@@ -2117,7 +2118,7 @@ DESCRIPTION:Urbano\, Trap\, Reggaetón\, R&B\nDesde 25 €\nMás info: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270206-solegimenezinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270206T200000
 DTEND;TZID=Europe/Madrid:20270206T220000
 SUMMARY:SOLE GIMÉNEZ. Inverfest · Teatro Principal
@@ -2130,7 +2131,7 @@ DESCRIPTION:Pop\, Jazz\nDesde 45 €\nMás info: https://zgzenvivo.es/conc
 END:VEVENT
 BEGIN:VEVENT
 UID:20270206-sienna@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270206T203000
 DTEND;TZID=Europe/Madrid:20270206T223000
 SUMMARY:Sienna · Sala López
@@ -2142,7 +2143,7 @@ DESCRIPTION:Pop\, Alternativo\, Indie\nDesde 19\,80 €\nMás info: https:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270206-juanzelada@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270206T210000
 DTEND;TZID=Europe/Madrid:20270206T230000
 SUMMARY:JUAN ZELADA · Sala Rock & Blues
@@ -2155,7 +2156,7 @@ DESCRIPTION:Soul\, Rock\nGratis\nMás info: https://zgzenvivo.es/concierto
 END:VEVENT
 BEGIN:VEVENT
 UID:20270206-punodragoninverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270206T210000
 DTEND;TZID=Europe/Madrid:20270206T230000
 SUMMARY:PUÑO DRAGÓN. Inverfest · Teatro de las Esquinas
@@ -2168,7 +2169,7 @@ DESCRIPTION:Rock\, Indie\nDesde 27\,50 €\nMás info: https://zgzenvivo.e
 END:VEVENT
 BEGIN:VEVENT
 UID:20270206-ninosinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270206T210000
 DTEND;TZID=Europe/Madrid:20270206T230000
 SUMMARY:NIÑOS. Inverfest · Sala La Lata de Bombillas
@@ -2181,7 +2182,7 @@ DESCRIPTION:Pop\, Rock\, Garage\nDesde 16\,50 €\nMás info: https://zgze
 END:VEVENT
 BEGIN:VEVENT
 UID:20270206-extasis@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270206T211500
 DTEND;TZID=Europe/Madrid:20270206T231500
 SUMMARY:Éxtasis · La Casa del Loco
@@ -2193,7 +2194,7 @@ DESCRIPTION:Pop\, Rock\nDesde 18 €\nMás info: https://zgzenvivo.es/conc
 END:VEVENT
 BEGIN:VEVENT
 UID:20270206-cabramecanicainverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270206T220000
 DTEND;TZID=Europe/Madrid:20270207T000000
 SUMMARY:LA CABRA MECÁNICA. Inverfest · Sala Oasis
@@ -2206,7 +2207,7 @@ DESCRIPTION:Pop\, Rock\, Mestizaje\nDesde 24\,50 €\nMás info: https://z
 END:VEVENT
 BEGIN:VEVENT
 UID:20270207-solistasycorosinfonicoamicimusicae@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270207T113000
 DTEND;TZID=Europe/Madrid:20270207T133000
 SUMMARY:Solistas y Coro Sinfónico Amici Musicae · Sala Mozart
@@ -2219,7 +2220,7 @@ DESCRIPTION:Clásica\, Coral\nDesde 8 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270207-guillegalvan@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270207T183000
 DTEND;TZID=Europe/Madrid:20270207T203000
 SUMMARY:Guille Galván · Centro Cívico Delicias
@@ -2232,7 +2233,7 @@ DESCRIPTION:Pop\, Indie\nDesde 12 €\nMás info: https://zgzenvivo.es/con
 END:VEVENT
 BEGIN:VEVENT
 UID:20270207-amanciopradainverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270207T190000
 DTEND;TZID=Europe/Madrid:20270207T210000
 SUMMARY:AMANCIO PRADA. Inverfest · Teatro Principal
@@ -2245,7 +2246,7 @@ DESCRIPTION:Cantautor\, Folk\nDesde 40 €\nMás info: https://zgzenvivo.e
 END:VEVENT
 BEGIN:VEVENT
 UID:20270207-formaantiqvadesopitu@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270207T190000
 DTEND;TZID=Europe/Madrid:20270207T210000
 SUMMARY:Forma Antiqva. De sópitu · CaixaForum
@@ -2258,7 +2259,7 @@ DESCRIPTION:Clásica\nDesde 15 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270207-nadiasheikh@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270207T193000
 DTEND;TZID=Europe/Madrid:20270207T213000
 SUMMARY:Nadia Sheikh + Comanche · Sala Rock & Blues
@@ -2272,7 +2273,7 @@ DESCRIPTION:Con Comanche\nIndie\, Pop\, Rock\, Cantautor\nGratis\nMás inf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270207-jazzinmersivo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270207T203000
 DTEND;TZID=Europe/Madrid:20270207T223000
 SUMMARY:Jazz Inmersivo · Auditorio de Zaragoza
@@ -2285,7 +2286,7 @@ DESCRIPTION:Jazz\nDesde 27 €\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270208-guirlande@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270208T193000
 DTEND;TZID=Europe/Madrid:20270208T213000
 SUMMARY:LA GUIRLANDE · Sala Luis Galve
@@ -2298,7 +2299,7 @@ DESCRIPTION:Clásica\nDesde 25 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270209-royalconcertgebouworchestra@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270209T193000
 DTEND;TZID=Europe/Madrid:20270209T213000
 SUMMARY:Royal Concertgebouw Orchestra · Sala Mozart
@@ -2311,7 +2312,7 @@ DESCRIPTION:Clásica\nDesde 24 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270209-musethica@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270209T210000
 DTEND;TZID=Europe/Madrid:20270209T230000
 SUMMARY:Musethica · Sala Rock & Blues
@@ -2323,7 +2324,7 @@ DESCRIPTION:Clásica\nGratis\nMás info: https://zgzenvivo.es/concierto/mu
 END:VEVENT
 BEGIN:VEVENT
 UID:20270210-cmari@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270210T210000
 DTEND;TZID=Europe/Madrid:20270210T230000
 SUMMARY:C Marí · Sala Oasis
@@ -2335,7 +2336,7 @@ DESCRIPTION:Reggaetón\, Trap\, Latino\, Urbano\nDesde 27 €\nMás info:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270211-susanaazuara@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270211T210000
 DTEND;TZID=Europe/Madrid:20270211T230000
 SUMMARY:SUSANA AZUARA · Sala Rock & Blues
@@ -2348,7 +2349,7 @@ DESCRIPTION:Pop\, Soul\nGratis\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270212-kikoveneno@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270212T200000
 DTEND;TZID=Europe/Madrid:20270212T220000
 SUMMARY:KIKO VENENO · Sala Mozart
@@ -2360,7 +2361,7 @@ DESCRIPTION:Pop\, Rock\, Rumba\, Flamenco\nDesde 28 €\nMás info: https:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270212-memocracia@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270212T210000
 DTEND;TZID=Europe/Madrid:20270212T230000
 SUMMARY:Memocracia + La Misa del Gallo · Sala Roze
@@ -2372,7 +2373,7 @@ DESCRIPTION:Con La Misa del Gallo\nPunk\, Rock\nDesde 12 €\nMás info: h
 END:VEVENT
 BEGIN:VEVENT
 UID:20270212-hermanosmunoz@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270212T210000
 DTEND;TZID=Europe/Madrid:20270212T230000
 SUMMARY:Hermanos Muñoz · Sala La Lata de Bombillas
@@ -2385,7 +2386,7 @@ DESCRIPTION:Pop\, R&B\nDesde 16 €\nMás info: https://zgzenvivo.es/conci
 END:VEVENT
 BEGIN:VEVENT
 UID:20270212-truestrays@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270212T210000
 DTEND;TZID=Europe/Madrid:20270212T230000
 SUMMARY:TRUE STRAYS · Sala Rock & Blues
@@ -2398,7 +2399,7 @@ DESCRIPTION:Rock\, Americana\, Blues\nGratis\nMás info: https://zgzenvivo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270212-laazainverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270212T210000
 DTEND;TZID=Europe/Madrid:20270212T230000
 SUMMARY:LAAZA. Inverfest · Teatro de las Esquinas
@@ -2411,7 +2412,7 @@ DESCRIPTION:Pop\, Urbano\nDesde 22 €\nMás info: https://zgzenvivo.es/co
 END:VEVENT
 BEGIN:VEVENT
 UID:20270212-carlangaseninverfestzaragoza@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270212T220000
 DTEND;TZID=Europe/Madrid:20270213T000000
 SUMMARY:Carlangas en Inverfest Zaragoza · Sala Oasis
@@ -2424,7 +2425,7 @@ DESCRIPTION:Pop\, Rock\, Funk\nDesde 20 €\nMás info: https://zgzenvivo.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270212-avidadollars@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Avida Dollars · La Ley Seca
@@ -2436,7 +2437,7 @@ DESCRIPTION:Rock\nDesde 12 €\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270213-losinvaderssesionvermut@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270213T130000
 DTEND;TZID=Europe/Madrid:20270213T150000
 SUMMARY:Los Invaders\, sesión vermut · Sala La Lata de Bombillas
@@ -2450,7 +2451,7 @@ DESCRIPTION:Indie\, Rock\, Electrónica\nDesde 19\,80 €\nMás info: http
 END:VEVENT
 BEGIN:VEVENT
 UID:20270213-musethica@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270213T190000
 DTEND;TZID=Europe/Madrid:20270213T210000
 SUMMARY:Musethica + Louis Rodde\, Lena-Marie Stoger\, Wiktoria Błaszczak\
@@ -2464,7 +2465,7 @@ DESCRIPTION:Con Louis Rodde\, Lena-Marie Stoger\, Wiktoria Błaszczak\, Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:20270213-streamer@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270213T194500
 DTEND;TZID=Europe/Madrid:20270213T214500
 SUMMARY:STREAMER + Redshark · Sala Utopía
@@ -2476,7 +2477,7 @@ DESCRIPTION:Con Redshark\nHeavy Metal\nDesde 12\,37 €\nMás info: https:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270213-antonitomolina@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270213T200000
 DTEND;TZID=Europe/Madrid:20270213T220000
 SUMMARY:ANTOÑITO MOLINA · Sala Mozart
@@ -2488,7 +2489,7 @@ DESCRIPTION:Pop\, Cantautor\nDesde 43 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270213-ultimovecino@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270213T200000
 DTEND;TZID=Europe/Madrid:20270213T220000
 SUMMARY:El Último Vecino · Sala La Lata de Bombillas
@@ -2502,7 +2503,7 @@ DESCRIPTION:New wave\, Pop\, Electrónica\nDesde 18\,92 €\nMás info: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:20270213-ensana@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270213T200000
 DTEND;TZID=Europe/Madrid:20270213T220000
 SUMMARY:Ensaña + Milton · AVV Arrebato
@@ -2514,7 +2515,7 @@ DESCRIPTION:Con Milton\nAlternativo\, Hardcore\, Post-rock\nMás info: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270213-unclesal@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270213T210000
 DTEND;TZID=Europe/Madrid:20270213T230000
 SUMMARY:UNCLE SAL · Sala Rock & Blues
@@ -2526,7 +2527,7 @@ DESCRIPTION:Rock\, Americana\, Country\nGratis\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270213-standstillinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270213T210000
 DTEND;TZID=Europe/Madrid:20270213T230000
 SUMMARY:STANDSTILL. Inverfest · Teatro de las Esquinas
@@ -2540,7 +2541,7 @@ DESCRIPTION:Indie\, Rock\, Post-rock\nDesde 26\,50 €\nMás info: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270213-ofunkillo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270213T213000
 DTEND;TZID=Europe/Madrid:20270213T233000
 SUMMARY:O´funk´illo · La Casa del Loco
@@ -2553,7 +2554,7 @@ DESCRIPTION:Funk\, Rock\, Metal\, Flamenco\nDesde 20 €\nMás info: https
 END:VEVENT
 BEGIN:VEVENT
 UID:20270214-orquestrafilharmonicadelauniversitatdevalencia@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270214T113000
 DTEND;TZID=Europe/Madrid:20270214T133000
 SUMMARY:ORQUESTRA FILHARMÒNICA DE LA UNIVERSITAT DE VALÈNCIA · Sala Moz
@@ -2568,7 +2569,7 @@ DESCRIPTION:Clásica\nDesde 8 €\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270214-thebronson@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270214T123000
 DTEND;TZID=Europe/Madrid:20270214T143000
 SUMMARY:The Bronson · Sala Rock & Blues
@@ -2581,7 +2582,7 @@ DESCRIPTION:Funk/Rock/Disco\nGratis\nMás info: https://zgzenvivo.es/conci
 END:VEVENT
 BEGIN:VEVENT
 UID:20270214-maximilianocalvo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270214T183000
 DTEND;TZID=Europe/Madrid:20270214T203000
 SUMMARY:Maximiliano Calvo · Centro Cívico Delicias
@@ -2594,7 +2595,7 @@ DESCRIPTION:Pop\, Indie\nDesde 12 €\nMás info: https://zgzenvivo.es/con
 END:VEVENT
 BEGIN:VEVENT
 UID:20270214-sigilopt@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270214T190000
 DTEND;TZID=Europe/Madrid:20270214T210000
 SUMMARY:SIGILO (PT) · Sala Creedence
@@ -2606,7 +2607,7 @@ DESCRIPTION:Black metal\, Metal\nDesde 10 €\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270214-anmi@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270214T190000
 DTEND;TZID=Europe/Madrid:20270214T210000
 SUMMARY:Anmi · Sala López
@@ -2618,7 +2619,7 @@ DESCRIPTION:Reggaetón\, Urbano\nDesde 22 €\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270214-jamesoliverband@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270214T200000
 DTEND;TZID=Europe/Madrid:20270214T220000
 SUMMARY:JAMES OLIVER BAND · Sala Rock & Blues
@@ -2631,7 +2632,7 @@ DESCRIPTION:Blues\, Rock\, Rock & Roll\nGratis\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270215-totaleclipse@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270215T193000
 DTEND;TZID=Europe/Madrid:20270215T213000
 SUMMARY:Total Eclipse · Sala Luis Galve
@@ -2644,7 +2645,7 @@ DESCRIPTION:Clásica contemporánea\, Experimental\nDesde 10 €\nMás inf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270216-musethica@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270216T210000
 DTEND;TZID=Europe/Madrid:20270216T230000
 SUMMARY:Musethica · Sala Rock & Blues
@@ -2656,7 +2657,7 @@ DESCRIPTION:Clásica\nGratis\nMás info: https://zgzenvivo.es/concierto/mu
 END:VEVENT
 BEGIN:VEVENT
 UID:20270218-acordesporlaeii@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270218T190000
 DTEND;TZID=Europe/Madrid:20270218T210000
 SUMMARY:Acordes por la EII + Quinteto Katharsis\, Coro Tortuga · Sala Lui
@@ -2671,7 +2672,7 @@ DESCRIPTION:Con Quinteto Katharsis\, Coro Tortuga\nClásica\, Coral\nDesde
 END:VEVENT
 BEGIN:VEVENT
 UID:20270218-ricardovicente@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270218T210000
 DTEND;TZID=Europe/Madrid:20270218T230000
 SUMMARY:Ricardo Vicente · Sala La Lata de Bombillas
@@ -2684,7 +2685,7 @@ DESCRIPTION:Indie\, Pop\, Folk\, Cantautor\nDesde 12 €\nMás info: https
 END:VEVENT
 BEGIN:VEVENT
 UID:20270218-cretinothecretiners@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270218T210000
 DTEND;TZID=Europe/Madrid:20270218T230000
 SUMMARY:CRETINO & THE CRETINERS · Sala Rock & Blues
@@ -2697,7 +2698,7 @@ DESCRIPTION:Tributo\, Punk\, Pop punk\nGratis\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270218-rupatrupa@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270218T210000
 DTEND;TZID=Europe/Madrid:20270218T230000
 SUMMARY:Rupatrupa · La Casa del Loco
@@ -2709,7 +2710,7 @@ DESCRIPTION:Rumba\, Reggae\, Mestizaje\nDesde 24\,20 €\nMás info: https
 END:VEVENT
 BEGIN:VEVENT
 UID:20270218-mujeres@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270218T210000
 DTEND;TZID=Europe/Madrid:20270218T230000
 SUMMARY:Mujeres + Go Cactus · Sala Oasis
@@ -2721,7 +2722,7 @@ DESCRIPTION:Con Go Cactus\nPower pop\, Indie\, Pop\nDesde 18 €\nMás inf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270218-pacomoreno@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270218T210000
 DTEND;TZID=Europe/Madrid:20270218T230000
 SUMMARY:Paco Moreno · Sala Creedence
@@ -2733,7 +2734,7 @@ DESCRIPTION:Rumba\, Pop\, Cumbia\, Salsa\nDesde 12 €\nMás info: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270219-vulgaria@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270219T190000
 DTEND;TZID=Europe/Madrid:20270219T210000
 SUMMARY:Vulgaria + Beefhead · Sala Creedence
@@ -2745,7 +2746,7 @@ DESCRIPTION:Con Beefhead\nAlternativo\, Indie\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270219-begutinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270219T200000
 DTEND;TZID=Europe/Madrid:20270219T220000
 SUMMARY:BEGUT. Inverfest · Sala López
@@ -2757,7 +2758,7 @@ DESCRIPTION:Pop\, Indie\, Cantautor\nDesde 20 €\nMás info: https://zgze
 END:VEVENT
 BEGIN:VEVENT
 UID:20270219-festivalhaypocorockandrolltributo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270219T203000
 DTEND;TZID=Europe/Madrid:20270219T223000
 SUMMARY:Festival HAY POCO ROCK AND ROLL ‘Tributo’ · La Casa del Loco
@@ -2771,7 +2772,7 @@ DESCRIPTION:Tributo\, Rock urbano\nDesde 18 €\nMás info: https://zgzenv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270219-punksailor@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270219T210000
 DTEND;TZID=Europe/Madrid:20270219T230000
 SUMMARY:Punk Sailor · Sala Roze
@@ -2783,7 +2784,7 @@ DESCRIPTION:Punk\, Rock\nDesde 16\,50 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270219-corazoneselectricos@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270219T210000
 DTEND;TZID=Europe/Madrid:20270219T230000
 SUMMARY:CORAZONES ELECTRICOS · Sala Rock & Blues
@@ -2796,7 +2797,7 @@ DESCRIPTION:Alternativo\, Rock\nGratis\nMás info: https://zgzenvivo.es/co
 END:VEVENT
 BEGIN:VEVENT
 UID:20270219-pacopecado@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270219T220000
 DTEND;TZID=Europe/Madrid:20270220T000000
 SUMMARY:Paco Pecado · Sala La Lata de Bombillas
@@ -2809,7 +2810,7 @@ DESCRIPTION:Cantautor\, Folk\, Rock\, Indie\nDesde 16\,50 €\nMás info:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270219-ninodelahipoteca@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270219T220000
 DTEND;TZID=Europe/Madrid:20270220T000000
 SUMMARY:El Niño de la Hipoteca + Guiu Cortés · Belushi
@@ -2822,7 +2823,7 @@ DESCRIPTION:Con Guiu Cortés\nCantautor\, Rock\, Mestizaje\nMás info: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270219-carlossadnesseninverfestzaragoza@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270219T220000
 DTEND;TZID=Europe/Madrid:20270220T000000
 SUMMARY:Carlos Sadness en Inverfest Zaragoza · Sala Oasis
@@ -2835,7 +2836,7 @@ DESCRIPTION:Indie\, Pop\nDesde 27\,50 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270220-alpianoconmiguelloranunajovenpromesa@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270220T190000
 DTEND;TZID=Europe/Madrid:20270220T210000
 SUMMARY:Al piano con Miguel Lorán. Una joven promesa · Fundación Iberca
@@ -2851,7 +2852,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20270220-clearwatercreedencerevivaltributoacreedenceclearwaterrevival@
  zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270220T200000
 DTEND;TZID=Europe/Madrid:20270220T220000
 SUMMARY:CLEARWATER CREEDENCE REVIVAL ‘Tributo a Creedence Clearwater Rev
@@ -2866,7 +2867,7 @@ DESCRIPTION:Tributo\, Rock\, Psicodelia\, Soul\nDesde 27 €\nMás info: h
 END:VEVENT
 BEGIN:VEVENT
 UID:20270220-pignoise@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
 SUMMARY:Pignoise · Sala Multiusos
@@ -2878,7 +2879,7 @@ DESCRIPTION:Pop punk\, Pop\, Rock\nDesde 33\,50 €\nMás info: https://zg
 END:VEVENT
 BEGIN:VEVENT
 UID:20270220-spino@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
 SUMMARY:Spino + Cöntraband · Sala Utopía
@@ -2890,7 +2891,7 @@ DESCRIPTION:Con Cöntraband\nMetal\nDesde 10 €\nMás info: https://zgzen
 END:VEVENT
 BEGIN:VEVENT
 UID:20270220-belenaguilera@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
 SUMMARY:Belén Aguilera · Sala Mozart
@@ -2902,7 +2903,7 @@ DESCRIPTION:Pop\, Urbano\nDesde 40 €\nMás info: https://zgzenvivo.es/co
 END:VEVENT
 BEGIN:VEVENT
 UID:20270220-losestanques@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
 SUMMARY:LOS ESTANQUES · Sala Rock & Blues
@@ -2915,7 +2916,7 @@ DESCRIPTION:Pop\, Psicodelia\, Rock\, Progresivo\nDesde 18 €\nMás info:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270220-lehendakarismuertos@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
 SUMMARY:Lehendakaris Muertos · Teatro de las Esquinas
@@ -2928,7 +2929,7 @@ DESCRIPTION:Punk\, Rock\nDesde 24 €\nMás info: https://zgzenvivo.es/con
 END:VEVENT
 BEGIN:VEVENT
 UID:20270220-kaseogiracamisadefuerza@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
 SUMMARY:Kase.O. Gira Camisa de Fuerza · Pabellón Príncipe Felipe
@@ -2942,7 +2943,7 @@ DESCRIPTION:Rap\, Hip-hop\nDesde 49\,50 €\nMás info: https://zgzenvivo.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270220-nepalnepalinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
 SUMMARY:Nepal Nepal. Inverfest · Sala La Lata de Bombillas
@@ -2956,7 +2957,7 @@ DESCRIPTION:Indie\, Pop\, Rock\, Electrónica\nDesde 16\,50 €\nMás info
 END:VEVENT
 BEGIN:VEVENT
 UID:20270220-frontera@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270220T220000
 DTEND;TZID=Europe/Madrid:20270221T000000
 SUMMARY:La frontera · Sala Oasis
@@ -2968,7 +2969,7 @@ DESCRIPTION:Rock\, Country\, Americana\nDesde 29 €\nMás info: https://z
 END:VEVENT
 BEGIN:VEVENT
 UID:20270221-orquestareinoaragon@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270221T113000
 DTEND;TZID=Europe/Madrid:20270221T133000
 SUMMARY:Orquesta Reino Aragón · Sala Mozart
@@ -2981,7 +2982,7 @@ DESCRIPTION:Clásica\nDesde 8 €\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270221-blackduckelenasetien@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270221T183000
 DTEND;TZID=Europe/Madrid:20270221T203000
 SUMMARY:Black Duck & Elena Setién · Centro Cívico Delicias
@@ -2994,7 +2995,7 @@ DESCRIPTION:Folk\, Pop\nDesde 12 €\nMás info: https://zgzenvivo.es/conc
 END:VEVENT
 BEGIN:VEVENT
 UID:20270221-ludovicoeinaudiesencial@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270221T183000
 DTEND;TZID=Europe/Madrid:20270221T203000
 SUMMARY:LUDOVICO EINAUDI ESENCIAL · Teatro de las Esquinas
@@ -3007,7 +3008,7 @@ DESCRIPTION:Tributo\nDesde 30 €\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270221-shecantaffordmascara@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270221T190000
 DTEND;TZID=Europe/Madrid:20270221T210000
 SUMMARY:She Can't Afford Mascara + Surströmming · Sala La Lata de Bombil
@@ -3022,7 +3023,7 @@ DESCRIPTION:Con Surströmming\nPost-punk\, Darkwave\nDesde 11\,72 €\nMá
 END:VEVENT
 BEGIN:VEVENT
 UID:20270221-thepickinboppers@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270221T200000
 DTEND;TZID=Europe/Madrid:20270221T220000
 SUMMARY:THE PICKIN BOPPERS · Sala Rock & Blues
@@ -3035,7 +3036,7 @@ DESCRIPTION:Rockabilly\, Rock and roll\nGratis\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270222-bandadeoboesyfagotescsma@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270222T130000
 DTEND;TZID=Europe/Madrid:20270222T150000
 SUMMARY:Banda de Oboes y Fagotes CSMA · Conservatorio Superior de Música
@@ -3050,7 +3051,7 @@ DESCRIPTION:Clásica\nGratis\nMás info: https://zgzenvivo.es/concierto/ba
 END:VEVENT
 BEGIN:VEVENT
 UID:20270222-themonsters@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270222T210000
 DTEND;TZID=Europe/Madrid:20270222T230000
 SUMMARY:The Monsters · Sala Creedence
@@ -3062,7 +3063,7 @@ DESCRIPTION:Garage\, Punk\, Rockabilly\, Rock & Roll\nDesde 14 €\nMás i
 END:VEVENT
 BEGIN:VEVENT
 UID:20270223-wdrfunkhausorchester@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270223T193000
 DTEND;TZID=Europe/Madrid:20270223T213000
 SUMMARY:WDR Funkhausorchester · Sala Mozart
@@ -3075,7 +3076,7 @@ DESCRIPTION:Clásica\, Jazz\, Swing\nDesde 16 €\nMás info: https://zgze
 END:VEVENT
 BEGIN:VEVENT
 UID:20270223-hessekassel@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270223T203000
 DTEND;TZID=Europe/Madrid:20270223T223000
 SUMMARY:Hesse Kassel · Sala La Lata de Bombillas
@@ -3088,7 +3089,7 @@ DESCRIPTION:Post-rock\, Rock\nDesde 17\,51 €\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270224-octetodevioloncheloscsma@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270224T130000
 DTEND;TZID=Europe/Madrid:20270224T150000
 SUMMARY:Octeto de Violonchelos CSMA · Conservatorio Superior de Música d
@@ -3103,7 +3104,7 @@ DESCRIPTION:Clásica\nGratis\nMás info: https://zgzenvivo.es/concierto/oc
 END:VEVENT
 BEGIN:VEVENT
 UID:20270224-enchiriadis@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270224T193000
 DTEND;TZID=Europe/Madrid:20270224T213000
 SUMMARY:ENCHIRIADIS · Sala Luis Galve
@@ -3115,7 +3116,7 @@ DESCRIPTION:Clásica\nDesde 25 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270225-winonariders@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270225T203000
 DTEND;TZID=Europe/Madrid:20270225T223000
 SUMMARY:Winona Riders · Sala La Lata de Bombillas
@@ -3129,7 +3130,7 @@ DESCRIPTION:Rock\, Psicodelia\, Alternativo\nDesde 17\,51 €\nMás info:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270225-martinbruhn@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270225T210000
 DTEND;TZID=Europe/Madrid:20270225T230000
 SUMMARY:MARTIN BRUHN · Sala Rock & Blues
@@ -3142,7 +3143,7 @@ DESCRIPTION:Electrónica\, Mestizaje\, Latino\nGratis\nMás info: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:20270225-macaco@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270225T220000
 DTEND;TZID=Europe/Madrid:20270226T000000
 SUMMARY:Macaco · Sala Oasis
@@ -3154,7 +3155,7 @@ DESCRIPTION:Reggae\, Rumba\, Mestizaje\nDesde 25 €\nMás info: https://z
 END:VEVENT
 BEGIN:VEVENT
 UID:20270226-catherinerussell@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270226T200000
 DTEND;TZID=Europe/Madrid:20270226T220000
 SUMMARY:Catherine Russell · Sala Luis Galve
@@ -3167,7 +3168,7 @@ DESCRIPTION:Jazz\, Swing\, Blues\nDesde 45 €\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270226-garaduraninverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270226T200000
 DTEND;TZID=Europe/Madrid:20270226T220000
 SUMMARY:GARA DURÁN. Inverfest · Sala López
@@ -3180,7 +3181,7 @@ DESCRIPTION:Cantautor\, Indie\nDesde 20 €\nMás info: https://zgzenvivo.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270226-neverlandbari@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270226T210000
 DTEND;TZID=Europe/Madrid:20270226T230000
 SUMMARY:Neverland Bari · Sala Roze
@@ -3192,7 +3193,7 @@ DESCRIPTION:Indie\, Pop\, Rock\nDesde 19\,80 €\nMás info: https://zgzen
 END:VEVENT
 BEGIN:VEVENT
 UID:20270226-adamcohen@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270226T210000
 DTEND;TZID=Europe/Madrid:20270226T230000
 SUMMARY:Adam Cohen · Sala Mozart
@@ -3204,7 +3205,7 @@ DESCRIPTION:Cantautor\, Rock\nDesde 60 €\nMás info: https://zgzenvivo.e
 END:VEVENT
 BEGIN:VEVENT
 UID:20270226-error97@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270226T210000
 DTEND;TZID=Europe/Madrid:20270226T230000
 SUMMARY:Error 97 + Capros · Sala La Lata de Bombillas
@@ -3217,7 +3218,7 @@ DESCRIPTION:Con Capros\nPop punk\, Punk\, Rock\nDesde 13\,83 €\nMás inf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270226-thecherrybopperspatriciareckless@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270226T210000
 DTEND;TZID=Europe/Madrid:20270226T230000
 SUMMARY:THE CHERRY BOPPERS & PATRICIA RECKLESS · Sala Rock & Blues
@@ -3230,7 +3231,7 @@ DESCRIPTION:Jazz\, Soul\nGratis\nMás info: https://zgzenvivo.es/concierto
 END:VEVENT
 BEGIN:VEVENT
 UID:20270226-dvalentino@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270226T210000
 DTEND;TZID=Europe/Madrid:20270226T230000
 SUMMARY:D.VALENTINO · Sala Multiusos
@@ -3242,7 +3243,7 @@ DESCRIPTION:Urbano\, R&B\, Trap\nDesde 31 €\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270226-ginebras@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270226T210000
 DTEND;TZID=Europe/Madrid:20270226T230000
 SUMMARY:GINEBRAS · Sala Oasis
@@ -3254,7 +3255,7 @@ DESCRIPTION:Indie\, Pop\nDesde 27\,50 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270226-bihotza@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270226T213000
 DTEND;TZID=Europe/Madrid:20270226T233000
 SUMMARY:BIHOTZA · La Casa del Loco
@@ -3266,7 +3267,7 @@ DESCRIPTION:Punk\, Rock\, Ska\nDesde 15 €\nMás info: https://zgzenvivo.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270226-vertize@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270226T220000
 DTEND;TZID=Europe/Madrid:20270227T000000
 SUMMARY:Vértize · Sala Utopía
@@ -3278,7 +3279,7 @@ DESCRIPTION:Rock urbano\, Hard rock\nDesde 12 €\nMás info: https://zgze
 END:VEVENT
 BEGIN:VEVENT
 UID:20270227-iberrockzaragozatributosaextremoduroymarea@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270227T183000
 DTEND;TZID=Europe/Madrid:20270227T203000
 SUMMARY:Iber Rock Zaragoza\, tributos a Extremoduro y Marea · Sala López
@@ -3292,7 +3293,7 @@ DESCRIPTION:Tributo\, Rock urbano\, Rock\nDesde 18 €\nMás info: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270227-patronato@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270227T210000
 DTEND;TZID=Europe/Madrid:20270227T230000
 SUMMARY:Patronato · Sala La Lata de Bombillas
@@ -3305,7 +3306,7 @@ DESCRIPTION:Pop\, Rock\, Indie\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270227-tiburonagps@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270227T210000
 DTEND;TZID=Europe/Madrid:20270227T230000
 SUMMARY:TIBURONA (GPS) · Sala Rock & Blues
@@ -3318,7 +3319,7 @@ DESCRIPTION:Garage\, Punk\, Rock\, Pop\nGratis\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270227-rodrigocuevas@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270227T210000
 DTEND;TZID=Europe/Madrid:20270227T230000
 SUMMARY:RODRIGO CUEVAS · Sala Multiusos
@@ -3331,7 +3332,7 @@ DESCRIPTION:Folk\, Electrónica\, Copla\nDesde 44 €\nMás info: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:20270227-metrika@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270227T220000
 DTEND;TZID=Europe/Madrid:20270228T000000
 SUMMARY:Metrika · Sala Oasis
@@ -3343,7 +3344,7 @@ DESCRIPTION:Rap\, Urbano\, Trap\, Electrónica\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270227-spammerheads@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Spammerheads + Azote Mental · Sala Z
@@ -3355,7 +3356,7 @@ DESCRIPTION:Con Azote Mental\nEBM\, Industrial\nDesde 13\,67 €\nMás inf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270227-valkyria@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:VALKYRIA + ARIDAY · Sala Utopía
@@ -3367,7 +3368,7 @@ DESCRIPTION:Con ARIDAY\nHeavy Metal\, Power metal\nDesde 12 €\nMás info
 END:VEVENT
 BEGIN:VEVENT
 UID:20270227-srbizarro@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Sr. Bizarro · La Ley Seca
@@ -3379,7 +3380,7 @@ DESCRIPTION:Indie\, Rock\nMás info: https://zgzenvivo.es/concierto/sr-biz
 END:VEVENT
 BEGIN:VEVENT
 UID:20270228-grupoenigma@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270228T113000
 DTEND;TZID=Europe/Madrid:20270228T133000
 SUMMARY:Grupo Enigma · Sala Mozart
@@ -3391,7 +3392,7 @@ DESCRIPTION:Clásica\, Contemporánea\nDesde 8 €\nMás info: https://zgz
 END:VEVENT
 BEGIN:VEVENT
 UID:20270228-hidrogenesse@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270228T183000
 DTEND;TZID=Europe/Madrid:20270228T203000
 SUMMARY:Hidrogenesse · Centro Cívico Delicias
@@ -3404,7 +3405,7 @@ DESCRIPTION:Electropop\, Pop\nDesde 12 €\nMás info: https://zgzenvivo.e
 END:VEVENT
 BEGIN:VEVENT
 UID:20270228-seventributojoaquinsabina@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270228T190000
 DTEND;TZID=Europe/Madrid:20270228T210000
 SUMMARY:Seven ‘Tributo Joaquín Sabina’ · Sala Rock & Blues
@@ -3417,7 +3418,7 @@ DESCRIPTION:Tributo\, Rock\, Clásica\nGratis\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270228-jorgeglem@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270228T190000
 DTEND;TZID=Europe/Madrid:20270228T210000
 SUMMARY:Jorge Glem · CaixaForum
@@ -3429,7 +3430,7 @@ DESCRIPTION:Latino\, Músicas del mundo\, Jazz\nDesde 15 €\nMás info: h
 END:VEVENT
 BEGIN:VEVENT
 UID:20270301-academiademusicaantiguacsma@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270301T130000
 DTEND;TZID=Europe/Madrid:20270301T150000
 SUMMARY:Academia de Música Antigua CSMA · Auditorio Antón García Abril
@@ -3443,7 +3444,7 @@ DESCRIPTION:Clásica\nGratis\nMás info: https://zgzenvivo.es/concierto/ac
 END:VEVENT
 BEGIN:VEVENT
 UID:20270301-eseoscuroobjetodeldeseo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270301T193000
 DTEND;TZID=Europe/Madrid:20270301T213000
 SUMMARY:Ese oscuro objeto del deseo · Sala Luis Galve
@@ -3456,7 +3457,7 @@ DESCRIPTION:Más info: https://zgzenvivo.es/concierto/ese-oscuro-objeto-de
 END:VEVENT
 BEGIN:VEVENT
 UID:20270303-orquestasinfonicadeamberes@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270303T193000
 DTEND;TZID=Europe/Madrid:20270303T213000
 SUMMARY:Orquesta Sinfónica de Amberes · Sala Mozart
@@ -3469,7 +3470,7 @@ DESCRIPTION:Clásica\nDesde 16 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270303-miguelmontalbanthesouthernvultures@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270303T210000
 DTEND;TZID=Europe/Madrid:20270303T230000
 SUMMARY:MIGUEL MONTALBÁN & THE SOUTHERN VULTURES · Sala Rock & Blues
@@ -3482,7 +3483,7 @@ DESCRIPTION:Gratis\nMás info: https://zgzenvivo.es/concierto/miguel-monta
 END:VEVENT
 BEGIN:VEVENT
 UID:20270304-balkanparadiseorchestra@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270304T203000
 DTEND;TZID=Europe/Madrid:20270304T223000
 SUMMARY:Balkan Paradise Orchestra · Sala López
@@ -3496,7 +3497,7 @@ DESCRIPTION:Balkan\, Folk\, Pop\, Electrónica\nDesde 18 €\nMás info: h
 END:VEVENT
 BEGIN:VEVENT
 UID:20270304-leifdeleeuwbandtributoatheallmanbrothers@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270304T210000
 DTEND;TZID=Europe/Madrid:20270304T230000
 SUMMARY:Leif de Leeuw Band. Tributo a The Allman Brothers · Sala Rock & B
@@ -3511,7 +3512,7 @@ DESCRIPTION:Tributo\, Blues\, Rock\, Country\nDesde 10 €\nMás info: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270304-diego900@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270304T210000
 DTEND;TZID=Europe/Madrid:20270304T230000
 SUMMARY:Diego 900 · Sala Oasis
@@ -3523,7 +3524,7 @@ DESCRIPTION:Urbano\, Hip-hop\, Rap\, R&B\nDesde 25 €\nMás info: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270305-mallazo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270305T200000
 DTEND;TZID=Europe/Madrid:20270305T220000
 SUMMARY:Mallazo + Perfecto Desorden · Sala López
@@ -3535,7 +3536,7 @@ DESCRIPTION:Con Perfecto Desorden\nPunk\, Rock\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270305-thecinellibrothers@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270305T210000
 DTEND;TZID=Europe/Madrid:20270305T230000
 SUMMARY:THE CINELLI BROTHERS · Sala Rock & Blues
@@ -3548,7 +3549,7 @@ DESCRIPTION:Soul\, Blues\nDesde 10 €\nMás info: https://zgzenvivo.es/co
 END:VEVENT
 BEGIN:VEVENT
 UID:20270305-alisondarwin@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270305T210000
 DTEND;TZID=Europe/Madrid:20270305T230000
 SUMMARY:Alison Darwin + Supercremalleras · Sala La Lata de Bombillas
@@ -3562,7 +3563,7 @@ DESCRIPTION:Con Supercremalleras\nPunk\, Indie\nDesde 13\,41 €\nMás inf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270305-terminalviolence@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270305T213000
 DTEND;TZID=Europe/Madrid:20270305T233000
 SUMMARY:Terminal Violence + Radity · Sala Utopía
@@ -3575,7 +3576,7 @@ DESCRIPTION:Con Radity\nThrash\, Metal\nDesde 12\,37 €\nMás info: https
 END:VEVENT
 BEGIN:VEVENT
 UID:20270305-andy@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270305T213000
 DTEND;TZID=Europe/Madrid:20270305T233000
 SUMMARY:ANDY · Teatro de las Esquinas
@@ -3587,7 +3588,7 @@ DESCRIPTION:Pop\, Latino\nDesde 27\,50 €\nMás info: https://zgzenvivo.e
 END:VEVENT
 BEGIN:VEVENT
 UID:20270305-illpekenoergopro@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270305T220000
 DTEND;TZID=Europe/Madrid:20270306T000000
 SUMMARY:ILL PEKEÑO & ERGO PRO · Sala Oasis
@@ -3600,7 +3601,7 @@ DESCRIPTION:Urbano\, Hip-hop\, Rap\nDesde 23 €\nMás info: https://zgzen
 END:VEVENT
 BEGIN:VEVENT
 UID:20270306-purorelajo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270306T193000
 DTEND;TZID=Europe/Madrid:20270306T213000
 SUMMARY:PURO RELAJO · Sala Mozart
@@ -3612,7 +3613,7 @@ DESCRIPTION:Pop\, Latino\nDesde 25 €\nMás info: https://zgzenvivo.es/co
 END:VEVENT
 BEGIN:VEVENT
 UID:20270306-inigoquintero@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270306T200000
 DTEND;TZID=Europe/Madrid:20270306T220000
 SUMMARY:Iñigo Quintero · Sala López
@@ -3624,7 +3625,7 @@ DESCRIPTION:Pop\, Indie\nDesde 22 €\nMás info: https://zgzenvivo.es/con
 END:VEVENT
 BEGIN:VEVENT
 UID:20270306-jodiecash@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270306T210000
 DTEND;TZID=Europe/Madrid:20270306T230000
 SUMMARY:JODIE CASH · Sala Rock & Blues
@@ -3637,7 +3638,7 @@ DESCRIPTION:Rock\, Country\, Americana\nGratis\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270306-anabellee@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270306T210000
 DTEND;TZID=Europe/Madrid:20270306T230000
 SUMMARY:Anabel Lee · Sala La Lata de Bombillas
@@ -3650,7 +3651,7 @@ DESCRIPTION:Post-punk\, Indie\nDesde 17\,61 €\nMás info: https://zgzenv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270306-daigual@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270306T210000
 DTEND;TZID=Europe/Madrid:20270306T230000
 SUMMARY:Da Igual · La Casa del Loco
@@ -3662,7 +3663,7 @@ DESCRIPTION:Pop punk\, Pop\, Rock\nDesde 19\,80 €\nMás info: https://zg
 END:VEVENT
 BEGIN:VEVENT
 UID:20270306-mafaldacardenal@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270306T220000
 DTEND;TZID=Europe/Madrid:20270307T000000
 SUMMARY:Mafalda Cardenal · Sala Oasis
@@ -3674,7 +3675,7 @@ DESCRIPTION:Pop\, Cantautor\nDesde 24\,50 €\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270307-orquestasinfonicaciudaddezaragoza@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270307T113000
 DTEND;TZID=Europe/Madrid:20270307T133000
 SUMMARY:Orquesta Sinfónica Ciudad de Zaragoza · Sala Mozart
@@ -3687,7 +3688,7 @@ DESCRIPTION:Clásica\nDesde 8 €\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270307-orquestadetangocsma@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270307T120000
 DTEND;TZID=Europe/Madrid:20270307T140000
 SUMMARY:Orquesta de Tango CSMA · Auditorio Eduardo del Pueyo (CSMA)
@@ -3700,7 +3701,7 @@ DESCRIPTION:Tango\, Clásica\nGratis\nMás info: https://zgzenvivo.es/conc
 END:VEVENT
 BEGIN:VEVENT
 UID:20270310-leodemariazornitsailarionova@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270310T193000
 DTEND;TZID=Europe/Madrid:20270310T213000
 SUMMARY:LEO DE MARÍA & ZORNITSA ILARIONOVA · Sala Luis Galve
@@ -3713,7 +3714,7 @@ DESCRIPTION:Clásica\nDesde 25 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270310-maytemartininverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270310T200000
 DTEND;TZID=Europe/Madrid:20270310T220000
 SUMMARY:Mayte Martín. Inverfest · Teatro Principal
@@ -3726,7 +3727,7 @@ DESCRIPTION:Flamenco\nDesde 40 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270310-johnnymafia@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270310T210000
 DTEND;TZID=Europe/Madrid:20270310T230000
 SUMMARY:JOHNNY MAFIA · Sala Rock & Blues
@@ -3739,7 +3740,7 @@ DESCRIPTION:Garage\, Punk\, Indie\, Rock\nGratis\nMás info: https://zgzen
 END:VEVENT
 BEGIN:VEVENT
 UID:20270311-quiquegonzalezinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270311T200000
 DTEND;TZID=Europe/Madrid:20270311T220000
 SUMMARY:Quique González. Inverfest · Teatro Principal
@@ -3752,7 +3753,7 @@ DESCRIPTION:Rock\, Canción de autor\nDesde 40 €\nMás info: https://zgz
 END:VEVENT
 BEGIN:VEVENT
 UID:20270311-elliotmurphyband@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270311T203000
 DTEND;TZID=Europe/Madrid:20270311T223000
 SUMMARY:ELLIOT MURPHY & BAND · Teatro de las Esquinas
@@ -3765,7 +3766,7 @@ DESCRIPTION:Rock\nDesde 38 €\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270311-laspetunias@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270311T203000
 DTEND;TZID=Europe/Madrid:20270311T223000
 SUMMARY:Las Petunias · Sala López
@@ -3777,7 +3778,7 @@ DESCRIPTION:Pop punk\, Post-punk\nDesde 16 €\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270311-acontrablues@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270311T210000
 DTEND;TZID=Europe/Madrid:20270311T230000
 SUMMARY:A CONTRA BLUES · Sala Rock & Blues
@@ -3790,7 +3791,7 @@ DESCRIPTION:Blues\, Rock\nGratis\nMás info: https://zgzenvivo.es/conciert
 END:VEVENT
 BEGIN:VEVENT
 UID:20270311-alvarosuiteyagolosolvidados@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270311T210000
 DTEND;TZID=Europe/Madrid:20270311T230000
 SUMMARY:Alvaro Suite + Yago & Los Olvidados · Sala La Lata de Bombillas
@@ -3804,7 +3805,7 @@ DESCRIPTION:Rock\, Indie\nDesde 12\,48 €\nMás info: https://zgzenvivo.e
 END:VEVENT
 BEGIN:VEVENT
 UID:20270311-losrebeldes@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270311T210000
 DTEND;TZID=Europe/Madrid:20270311T230000
 SUMMARY:Los Rebeldes · Sala Oasis
@@ -3816,7 +3817,7 @@ DESCRIPTION:Rockabilly\, Rock & Roll\, Garage\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270311-thesewergrooves@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270311T213000
 DTEND;TZID=Europe/Madrid:20270311T233000
 SUMMARY:The Sewergrooves · Sala Z
@@ -3828,7 +3829,7 @@ DESCRIPTION:Garage rock\, Rock and roll\nMás info: https://zgzenvivo.es/c
 END:VEVENT
 BEGIN:VEVENT
 UID:20270312-ritapayesluciafumeroinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270312T200000
 DTEND;TZID=Europe/Madrid:20270312T220000
 SUMMARY:Rita Payés & Lucía Fumero. Inverfest · Teatro Principal
@@ -3841,7 +3842,7 @@ DESCRIPTION:Jazz\nDesde 40 €\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270312-festivalgrungexxltributo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270312T200000
 DTEND;TZID=Europe/Madrid:20270312T220000
 SUMMARY:FESTIVAL GRUNGE XXL ‘Tributo’ · La Casa del Loco
@@ -3854,7 +3855,7 @@ DESCRIPTION:Tributo\, Grunge\, Rock\nDesde 16 €\nMás info: https://zgze
 END:VEVENT
 BEGIN:VEVENT
 UID:20270312-tennessee@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270312T210000
 DTEND;TZID=Europe/Madrid:20270312T230000
 SUMMARY:Tennessee · Sala Luis Galve
@@ -3866,7 +3867,7 @@ DESCRIPTION:Rockabilly\nDesde 27\,50 €\nMás info: https://zgzenvivo.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270312-jteixiband@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270312T210000
 DTEND;TZID=Europe/Madrid:20270312T230000
 SUMMARY:J TEIXI BAND · Sala Rock & Blues
@@ -3879,7 +3880,7 @@ DESCRIPTION:R&B\, Blues\, Soul\, Rock\nGratis\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270312-500nochesbandatributoajoaquinsabina@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270312T210000
 DTEND;TZID=Europe/Madrid:20270312T230000
 SUMMARY:500 Noches Banda. Tributo a Joaquín Sabina · Teatro de las Esqui
@@ -3894,7 +3895,7 @@ DESCRIPTION:Tributo\, Cantautor\, Rock\nDesde 27\,50 €\nMás info: https
 END:VEVENT
 BEGIN:VEVENT
 UID:20270312-alexwall@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270312T210000
 DTEND;TZID=Europe/Madrid:20270312T230000
 SUMMARY:Alex Wall · Sala Z
@@ -3906,7 +3907,7 @@ DESCRIPTION:Cantautor\nDesde 17\,39 €\nMás info: https://zgzenvivo.es/c
 END:VEVENT
 BEGIN:VEVENT
 UID:20270312-carasuenoconbanda@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270312T210000
 DTEND;TZID=Europe/Madrid:20270312T230000
 SUMMARY:Carasueño (con banda) · Sala La Lata de Bombillas
@@ -3919,7 +3920,7 @@ DESCRIPTION:Desde 14 €\nMás info: https://zgzenvivo.es/concierto/carasu
 END:VEVENT
 BEGIN:VEVENT
 UID:20270312-alvarodeluna@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270312T220000
 DTEND;TZID=Europe/Madrid:20270313T000000
 SUMMARY:Álvaro de Luna · Sala Oasis
@@ -3931,7 +3932,7 @@ DESCRIPTION:Pop\, Rock\nDesde 33 €\nMás info: https://zgzenvivo.es/conc
 END:VEVENT
 BEGIN:VEVENT
 UID:20270312-santacanela@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Santa Canela · La Ley Seca
@@ -3943,7 +3944,7 @@ DESCRIPTION:Rock\nDesde 6\,35 €\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270313-conchitainverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270313T200000
 DTEND;TZID=Europe/Madrid:20270313T220000
 SUMMARY:Conchita. Inverfest · Teatro Principal
@@ -3956,7 +3957,7 @@ DESCRIPTION:Pop\, Canción de autor\nDesde 35 €\nMás info: https://zgze
 END:VEVENT
 BEGIN:VEVENT
 UID:20270313-greasybelly@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270313T210000
 DTEND;TZID=Europe/Madrid:20270313T230000
 SUMMARY:GREASY BELLY · Sala Rock & Blues
@@ -3969,7 +3970,7 @@ DESCRIPTION:Rock\, Americana\, Country\nGratis\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270313-monimotes@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270313T210000
 DTEND;TZID=Europe/Madrid:20270313T230000
 SUMMARY:Moni Motes · Sala Z
@@ -3981,7 +3982,7 @@ DESCRIPTION:Pop\, Cantautor\nDesde 17\,39 €\nMás info: https://zgzenviv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270313-itacaband@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270313T210000
 DTEND;TZID=Europe/Madrid:20270313T230000
 SUMMARY:Itaca Band · Sala López
@@ -3993,7 +3994,7 @@ DESCRIPTION:Pop\, Rock\nDesde 19\,80 €\nMás info: https://zgzenvivo.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270313-gilbertosantarosa@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270313T210000
 DTEND;TZID=Europe/Madrid:20270313T230000
 SUMMARY:Gilberto Santa Rosa · Auditorio de Zaragoza
@@ -4006,7 +4007,7 @@ DESCRIPTION:Salsa\, Latino\nDesde 51\,70 €\nMás info: https://zgzenvivo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270313-bombai@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270313T214500
 DTEND;TZID=Europe/Madrid:20270313T234500
 SUMMARY:Bombai · La Casa del Loco
@@ -4018,7 +4019,7 @@ DESCRIPTION:Pop\, Reggae\nDesde 22 €\nMás info: https://zgzenvivo.es/co
 END:VEVENT
 BEGIN:VEVENT
 UID:20270313-sonsofaguirre@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270313T220000
 DTEND;TZID=Europe/Madrid:20270314T000000
 SUMMARY:Sons of Aguirre + Scila · Sala Oasis
@@ -4030,7 +4031,7 @@ DESCRIPTION:Con Scila\nRap\, Metal\nDesde 21\,63 €\nMás info: https://z
 END:VEVENT
 BEGIN:VEVENT
 UID:20270314-bandasinfonicadelcsma@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270314T113000
 DTEND;TZID=Europe/Madrid:20270314T133000
 SUMMARY:Banda Sinfónica del CSMA · Sala Mozart
@@ -4043,7 +4044,7 @@ DESCRIPTION:Clásica\nDesde 8 €\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270314-jamesrhodesinverfest@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270314T190000
 DTEND;TZID=Europe/Madrid:20270314T210000
 SUMMARY:James Rhodes. Inverfest · Teatro Principal
@@ -4056,7 +4057,7 @@ DESCRIPTION:Clásica\nDesde 45 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270314-silviasolansthebeerleaders@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270314T200000
 DTEND;TZID=Europe/Madrid:20270314T220000
 SUMMARY:SILVIA SOLANS & THE BEERLEADERS · Sala Rock & Blues
@@ -4069,7 +4070,7 @@ DESCRIPTION:Rock\nGratis\nMás info: https://zgzenvivo.es/concierto/silvia
 END:VEVENT
 BEGIN:VEVENT
 UID:20270314-paulakoops@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270314T200000
 DTEND;TZID=Europe/Madrid:20270314T220000
 SUMMARY:PAULA KOOPS · Sala Oasis
@@ -4081,7 +4082,7 @@ DESCRIPTION:Pop\nDesde 25\,21 €\nMás info: https://zgzenvivo.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270315-alayreespanol@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270315T193000
 DTEND;TZID=Europe/Madrid:20270315T213000
 SUMMARY:Al Ayre Español · Sala Mozart
@@ -4093,7 +4094,7 @@ DESCRIPTION:Clásica\, Barroca\nDesde 12 €\nMás info: https://zgzenvivo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270317-ensembledefagotescsma@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270317T130000
 DTEND;TZID=Europe/Madrid:20270317T150000
 SUMMARY:Ensemble de Fagotes CSMA · Conservatorio Superior de Música de A
@@ -4108,7 +4109,7 @@ DESCRIPTION:Clásica\nGratis\nMás info: https://zgzenvivo.es/concierto/en
 END:VEVENT
 BEGIN:VEVENT
 UID:20270317-orquestasinfonicauniversitariadezaragoza@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270317T193000
 DTEND;TZID=Europe/Madrid:20270317T213000
 SUMMARY:ORQUESTA SINFÓNICA UNIVERSITARIA DE ZARAGOZA · Sala Mozart
@@ -4121,7 +4122,7 @@ DESCRIPTION:Clásica\nDesde 25 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270318-copacabana@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270318T210000
 DTEND;TZID=Europe/Madrid:20270318T230000
 SUMMARY:COPACABANA · Sala Rock & Blues
@@ -4134,7 +4135,7 @@ DESCRIPTION:Tributo\, Indie\, Pop\nDesde 12 €\nMás info: https://zgzenv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270319-chicle@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270319T210000
 DTEND;TZID=Europe/Madrid:20270319T230000
 SUMMARY:Chicle · Sala Roze
@@ -4146,7 +4147,7 @@ DESCRIPTION:Indie\, Pop\nDesde 22 €\nMás info: https://zgzenvivo.es/con
 END:VEVENT
 BEGIN:VEVENT
 UID:20270319-connieandtherockets@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270319T210000
 DTEND;TZID=Europe/Madrid:20270319T230000
 SUMMARY:CONNIE AND THE ROCKETS · Sala Rock & Blues
@@ -4159,7 +4160,7 @@ DESCRIPTION:Rockabilly\, Rock & Roll\, Garage\nGratis\nMás info: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:20270319-theheroesexperiencetributoaheroesdelsilencio@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270319T210000
 DTEND;TZID=Europe/Madrid:20270319T230000
 SUMMARY:The Héroes Experience. Tributo a Héroes del Silencio · Sala Mul
@@ -4174,7 +4175,7 @@ DESCRIPTION:Tributo\, Rock\nDesde 38\,50 €\nMás info: https://zgzenvivo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270319-nadiepatin@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270319T210000
 DTEND;TZID=Europe/Madrid:20270319T230000
 SUMMARY:Nadie Patín · Sala La Lata de Bombillas
@@ -4187,7 +4188,7 @@ DESCRIPTION:Pop\, Rock\, Indie\nDesde 12\,70 €\nMás info: https://zgzen
 END:VEVENT
 BEGIN:VEVENT
 UID:20270319-deaceroantologiaderobeextremoduro@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270319T223000
 DTEND;TZID=Europe/Madrid:20270320T003000
 SUMMARY:De Acero (Antología de Robe Extremoduro) · Sala Oasis
@@ -4201,7 +4202,7 @@ DESCRIPTION:Tributo\, Rock urbano\, Rock\nDesde 19\,95 €\nMás info: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270320-thecruelintentions@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270320T190000
 DTEND;TZID=Europe/Madrid:20270320T210000
 SUMMARY:The Cruel Intentions + Shotgun Sally · Centro Cívico Delicias
@@ -4215,7 +4216,7 @@ DESCRIPTION:Con Shotgun Sally\nHard rock\, Heavy Metal\nDesde 28 €\nMás
 END:VEVENT
 BEGIN:VEVENT
 UID:20270320-rata@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270320T203000
 DTEND;TZID=Europe/Madrid:20270320T223000
 SUMMARY:Rata · Sala López
@@ -4227,7 +4228,7 @@ DESCRIPTION:Punk\, Rock\nDesde 15 €\nMás info: https://zgzenvivo.es/con
 END:VEVENT
 BEGIN:VEVENT
 UID:20270320-9certamenpoprock@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270320T203000
 DTEND;TZID=Europe/Madrid:20270320T223000
 SUMMARY:9º CERTAMEN POP-ROCK + Hermanos Martínez\, Niños del Brasil\, N
@@ -4242,7 +4243,7 @@ DESCRIPTION:Con Hermanos Martínez\, Niños del Brasil\, Nacha Pop\nPop\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20270320-sarria@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270320T210000
 DTEND;TZID=Europe/Madrid:20270320T230000
 SUMMARY:Sarria · Sala Rock & Blues
@@ -4254,7 +4255,7 @@ DESCRIPTION:Rock/Indie\nDesde 16 €\nMás info: https://zgzenvivo.es/conc
 END:VEVENT
 BEGIN:VEVENT
 UID:20270320-lauramunoz@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270320T220000
 DTEND;TZID=Europe/Madrid:20270321T000000
 SUMMARY:Laura Muñoz · La Casa del Loco
@@ -4267,7 +4268,7 @@ DESCRIPTION:Pop\, R&B\nDesde 20 €\nMás info: https://zgzenvivo.es/conci
 END:VEVENT
 BEGIN:VEVENT
 UID:20270321-orquestareinodearagonycoroamicimusicae@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270321T113000
 DTEND;TZID=Europe/Madrid:20270321T133000
 SUMMARY:Orquesta Reino de Aragón y Coro Amici Musicae · Sala Mozart
@@ -4281,7 +4282,7 @@ DESCRIPTION:Clásica\, Coral\nDesde 8 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270321-caminerotrioaltoque@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270321T190000
 DTEND;TZID=Europe/Madrid:20270321T210000
 SUMMARY:Caminero Trio. Al Toque · CaixaForum
@@ -4294,7 +4295,7 @@ DESCRIPTION:Clásica\nMás info: https://zgzenvivo.es/concierto/caminero-t
 END:VEVENT
 BEGIN:VEVENT
 UID:20270321-humphreythefarmers@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270321T200000
 DTEND;TZID=Europe/Madrid:20270321T220000
 SUMMARY:HUMPHREY & THE FARMERS · Sala Rock & Blues
@@ -4307,7 +4308,7 @@ DESCRIPTION:Blues\, R&B\nGratis\nMás info: https://zgzenvivo.es/concierto
 END:VEVENT
 BEGIN:VEVENT
 UID:20270321-doomnooyelbek@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Doom! Noo Yelbek · Sala Creedence
@@ -4320,7 +4321,7 @@ DESCRIPTION:Psicodelia\nMás info: https://zgzenvivo.es/concierto/doom-noo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270331-barryb@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270331T220000
 DTEND;TZID=Europe/Madrid:20270401T000000
 SUMMARY:Barry B · Sala Oasis
@@ -4332,7 +4333,7 @@ DESCRIPTION:Urbano\, Pop\nDesde 28 €\nMás info: https://zgzenvivo.es/co
 END:VEVENT
 BEGIN:VEVENT
 UID:20270401-barryb@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270401T210000
 DTEND;TZID=Europe/Madrid:20270401T230000
 SUMMARY:Barry B · Sala Oasis
@@ -4344,7 +4345,7 @@ DESCRIPTION:Urbano\, Pop\nDesde 28 €\nMás info: https://zgzenvivo.es/co
 END:VEVENT
 BEGIN:VEVENT
 UID:20270402-zetazen@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270402T203000
 DTEND;TZID=Europe/Madrid:20270402T223000
 SUMMARY:Zetazen · Sala López
@@ -4356,7 +4357,7 @@ DESCRIPTION:Rap\, Urbano\, Hip-hop\nDesde 19\,80 €\nMás info: https://z
 END:VEVENT
 BEGIN:VEVENT
 UID:20270402-losbrioles@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270402T210000
 DTEND;TZID=Europe/Madrid:20270402T230000
 SUMMARY:LOS BRIOLES · Sala Rock & Blues
@@ -4369,7 +4370,7 @@ DESCRIPTION:Rock & Roll\nGratis\nMás info: https://zgzenvivo.es/concierto
 END:VEVENT
 BEGIN:VEVENT
 UID:20270402-azotea@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270402T210000
 DTEND;TZID=Europe/Madrid:20270402T230000
 SUMMARY:La Azotea · Sala La Lata de Bombillas
@@ -4382,7 +4383,7 @@ DESCRIPTION:Rock\, Alternativo\nDesde 12 €\nMás info: https://zgzenvivo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270402-dupla@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Dupla · AVV Arrebato
@@ -4394,20 +4395,21 @@ DESCRIPTION:Electrónica\, Rock\, Folk\, Rap\nDesde 8 €\nMás info: http
 END:VEVENT
 BEGIN:VEVENT
 UID:20270403-musicadelasgalaxiasfilmsymphonyorchestra@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270403T190000
 DTEND;TZID=Europe/Madrid:20270403T210000
 SUMMARY:La Música de las Galaxias. FILM SYMPHONY ORCHESTRA · Sala Mozart
 LOCATION:Sala Mozart\, Zaragoza
 URL:https://zgzenvivo.es/concierto/la-musica-de-las-galaxias-film-symphony
  -orchestra-sala-mozart-2027-04-03/
-DESCRIPTION:Clásica\nMás info: https://zgzenvivo.es/concierto/la-musica-
- de-las-galaxias-film-symphony-orchestra-sala-mozart-2027-04-03/\nDatos de
-  ZGZ en vivo (zgzenvivo.es). Confirma en la sala antes de ir.
+DESCRIPTION:Clásica\nDesde 39\,50 €\nMás info: https://zgzenvivo.es/co
+ ncierto/la-musica-de-las-galaxias-film-symphony-orchestra-sala-mozart-202
+ 7-04-03/\nDatos de ZGZ en vivo (zgzenvivo.es). Confirma en la sala antes 
+ de ir.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270403-foyone@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270403T200000
 DTEND;TZID=Europe/Madrid:20270403T220000
 SUMMARY:Foyone · Sala López
@@ -4419,7 +4421,7 @@ DESCRIPTION:Urbano\, Hip-hop\, Rap\nDesde 24\,20 €\nMás info: https://z
 END:VEVENT
 BEGIN:VEVENT
 UID:20270403-holywater@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270403T203000
 DTEND;TZID=Europe/Madrid:20270403T223000
 SUMMARY:Holywater · Sala La Lata de Bombillas
@@ -4432,7 +4434,7 @@ DESCRIPTION:Rock\, Alternativo\, Hardcore\nDesde 16\,50 €\nMás info: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:20270403-jessieleethealchemist@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270403T210000
 DTEND;TZID=Europe/Madrid:20270403T230000
 SUMMARY:JESSIE LEE & THE ALCHEMIST · Sala Rock & Blues
@@ -4445,7 +4447,7 @@ DESCRIPTION:Blues\, Rock\nGratis\nMás info: https://zgzenvivo.es/conciert
 END:VEVENT
 BEGIN:VEVENT
 UID:20270403-inazio@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270403T210000
 DTEND;TZID=Europe/Madrid:20270403T230000
 SUMMARY:INAZIO · Teatro de las Esquinas
@@ -4458,7 +4460,7 @@ DESCRIPTION:Pop\, Cantautor\, Indie\nDesde 22 €\nMás info: https://zgze
 END:VEVENT
 BEGIN:VEVENT
 UID:20270403-iberiasumergidahomenajeaheroesdelsilencio@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270403T210000
 DTEND;TZID=Europe/Madrid:20270403T230000
 SUMMARY:IBERIA SUMERGIDA- Homenaje a HÉROES DEL SILENCIO · La Casa del L
@@ -4472,7 +4474,7 @@ DESCRIPTION:Tributo\, Rock\nMás info: https://zgzenvivo.es/concierto/iber
 END:VEVENT
 BEGIN:VEVENT
 UID:20270403-joaquinhernandez@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270403T210000
 DTEND;TZID=Europe/Madrid:20270403T230000
 SUMMARY:JOAQUÍN HERNÁNDEZ · Sala Creedence
@@ -4485,7 +4487,7 @@ DESCRIPTION:Desde 12 €\nMás info: https://zgzenvivo.es/concierto/joaqui
 END:VEVENT
 BEGIN:VEVENT
 UID:20270403-melondiesel@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270403T220000
 DTEND;TZID=Europe/Madrid:20270404T000000
 SUMMARY:Melón Diesel · Sala Oasis
@@ -4497,7 +4499,7 @@ DESCRIPTION:Rock\nDesde 28\,50 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270404-kindofmetal5tet@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270404T210000
 DTEND;TZID=Europe/Madrid:20270404T230000
 SUMMARY:KIND OF METAL 5TET · Sala Rock & Blues
@@ -4510,7 +4512,7 @@ DESCRIPTION:Jazz\, Metal\nGratis\nMás info: https://zgzenvivo.es/conciert
 END:VEVENT
 BEGIN:VEVENT
 UID:20270404-mda@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270404T220000
 DTEND;TZID=Europe/Madrid:20270405T000000
 SUMMARY:Mda · Sala Oasis
@@ -4522,7 +4524,7 @@ DESCRIPTION:Trap\, Urbano\, Hip-hop\nDesde 22\,36 €\nMás info: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:20270406-netherlandsphilharmonicorchestra@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270406T193000
 DTEND;TZID=Europe/Madrid:20270406T213000
 SUMMARY:Netherlands Philharmonic Orchestra · Sala Mozart
@@ -4535,7 +4537,7 @@ DESCRIPTION:Clásica\nDesde 16 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270407-arnautomas@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270407T183000
 DTEND;TZID=Europe/Madrid:20270407T203000
 SUMMARY:ARNAU TOMÁS · Sala Luis Galve
@@ -4547,7 +4549,7 @@ DESCRIPTION:Clásica\nDesde 25 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270408-luisfercan@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270408T210000
 DTEND;TZID=Europe/Madrid:20270408T230000
 SUMMARY:LUIS FERCAN · Sala Rock & Blues
@@ -4560,7 +4562,7 @@ DESCRIPTION:Cantautor\, Pop\nDesde 17 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270409-kennethbrianband@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270409T210000
 DTEND;TZID=Europe/Madrid:20270409T230000
 SUMMARY:KENNETH BRIAN BAND · Sala Rock & Blues
@@ -4573,7 +4575,7 @@ DESCRIPTION:Rock\, Country\, Americana\nGratis\nMás info: https://zgzenvi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270409-mercedescanasbuscandoelsoltour@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270409T220000
 DTEND;TZID=Europe/Madrid:20270410T000000
 SUMMARY:Mercedes Cañas Buscando el sol Tour · La Casa del Loco
@@ -4586,7 +4588,7 @@ DESCRIPTION:Cantautor\, Pop\nDesde 22 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270410-izaro@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270410T193000
 DTEND;TZID=Europe/Madrid:20270410T213000
 SUMMARY:Izaro · Sala López
@@ -4598,7 +4600,7 @@ DESCRIPTION:Pop\, Rock\, Folk\, Cantautor\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270410-alchemyprojecttributoadirestraits@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270410T203000
 DTEND;TZID=Europe/Madrid:20270410T223000
 SUMMARY:Alchemy Project. Tributo a Dire Straits · Sala Mozart
@@ -4611,7 +4613,7 @@ DESCRIPTION:Tributo\, Rock\nDesde 32 €\nMás info: https://zgzenvivo.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270411-novenasinfoniadebeethoven@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270411T193000
 DTEND;TZID=Europe/Madrid:20270411T213000
 SUMMARY:Novena sinfonía de Beethoven + Atlántida Chamber Orchestra · Sa
@@ -4626,7 +4628,7 @@ DESCRIPTION:Con Atlántida Chamber Orchestra\nClásica\nDesde 25 €\nMás
 END:VEVENT
 BEGIN:VEVENT
 UID:20270414-thehangingstars@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270414T210000
 DTEND;TZID=Europe/Madrid:20270414T230000
 SUMMARY:THE HANGING STARS · Sala Rock & Blues
@@ -4639,7 +4641,7 @@ DESCRIPTION:Psicodelia\, Country\, Americana\nDesde 17 €\nMás info: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270416-thewatchplaysgenesis@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270416T200000
 DTEND;TZID=Europe/Madrid:20270416T220000
 SUMMARY:THE WATCH PLAYS GENESIS · Teatro de las Esquinas
@@ -4653,7 +4655,7 @@ DESCRIPTION:Tributo\, Progresivo\, Rock\nDesde 38 €\nMás info: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:20270416-thesesmithstributoathesmiths@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270416T200000
 DTEND;TZID=Europe/Madrid:20270416T220000
 SUMMARY:These Smiths (Tributo a The Smiths) · La Casa del Loco
@@ -4667,7 +4669,7 @@ DESCRIPTION:Tributo\, Indie\, New wave\nDesde 23 €\nMás info: https://z
 END:VEVENT
 BEGIN:VEVENT
 UID:20270416-nuevosvicios@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270416T203000
 DTEND;TZID=Europe/Madrid:20270416T223000
 SUMMARY:Nuevos Vicios · Sala La Lata de Bombillas
@@ -4680,7 +4682,7 @@ DESCRIPTION:Alternativo\, Grunge\, Indie\nDesde 13\,20 €\nMás info: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270416-unpinguinoenmiascensor@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270416T210000
 DTEND;TZID=Europe/Madrid:20270416T230000
 SUMMARY:Un pingüino en mi ascensor · Sala Roze
@@ -4693,7 +4695,7 @@ DESCRIPTION:Indie\, Pop\nDesde 24 €\nMás info: https://zgzenvivo.es/con
 END:VEVENT
 BEGIN:VEVENT
 UID:20270416-elephantstone@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270416T210000
 DTEND;TZID=Europe/Madrid:20270416T230000
 SUMMARY:Elephant Stone · Sala Creedence
@@ -4706,7 +4708,7 @@ DESCRIPTION:Psicodelia\, Rock\nDesde 16 €\nMás info: https://zgzenvivo.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270416-ruloylacontrabandazonacerotour@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270416T213000
 DTEND;TZID=Europe/Madrid:20270416T233000
 SUMMARY:Rulo y la Contrabanda Zona Cero Tour · Sala Oasis
@@ -4719,7 +4721,7 @@ DESCRIPTION:Más info: https://zgzenvivo.es/concierto/rulo-y-la-contraband
 END:VEVENT
 BEGIN:VEVENT
 UID:20270417-morodookoumelions@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270417T200000
 DTEND;TZID=Europe/Madrid:20270417T220000
 SUMMARY:Morodo & Okoumé Lions · Sala López
@@ -4732,7 +4734,7 @@ DESCRIPTION:Reggae\nDesde 15 €\nMás info: https://zgzenvivo.es/conciert
 END:VEVENT
 BEGIN:VEVENT
 UID:20270417-ashleysherlock@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270417T210000
 DTEND;TZID=Europe/Madrid:20270417T230000
 SUMMARY:ASHLEY SHERLOCK · Sala Rock & Blues
@@ -4745,7 +4747,7 @@ DESCRIPTION:Blues\, Rock\, Soul\nGratis\nMás info: https://zgzenvivo.es/c
 END:VEVENT
 BEGIN:VEVENT
 UID:20270417-factorhumano@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270417T210000
 DTEND;TZID=Europe/Madrid:20270417T230000
 SUMMARY:El Factor Humano · La Casa del Loco
@@ -4758,7 +4760,7 @@ DESCRIPTION:Soul\, Funk\nMás info: https://zgzenvivo.es/concierto/el-fact
 END:VEVENT
 BEGIN:VEVENT
 UID:20270418-abbeyroadtributoathebeatles@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270418T190000
 DTEND;TZID=Europe/Madrid:20270418T210000
 SUMMARY:Abbey Road. Tributo a The Beatles · Sala Mozart
@@ -4772,7 +4774,7 @@ DESCRIPTION:Tributo\, Rock\, Pop\, Psicodelia\nDesde 41\,50 €\nMás info
 END:VEVENT
 BEGIN:VEVENT
 UID:20270418-andreudomenech4tet@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270418T200000
 DTEND;TZID=Europe/Madrid:20270418T220000
 SUMMARY:ANDREU DOMENECH 4TET · Sala Rock & Blues
@@ -4785,7 +4787,7 @@ DESCRIPTION:Jazz\nGratis\nMás info: https://zgzenvivo.es/concierto/andreu
 END:VEVENT
 BEGIN:VEVENT
 UID:20270419-philharmonischesstreichquintettberlinpsb@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270419T193000
 DTEND;TZID=Europe/Madrid:20270419T213000
 SUMMARY:PHILHARMONISCHES STREICHQUINTETT BERLIN (PSB) · Sala Luis Galve
@@ -4798,7 +4800,7 @@ DESCRIPTION:Clásica\nDesde 25 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270421-bernersymphonieorchester@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270421T193000
 DTEND;TZID=Europe/Madrid:20270421T213000
 SUMMARY:Berner Symphonieorchester · Sala Mozart
@@ -4811,7 +4813,7 @@ DESCRIPTION:Clásica\nDesde 16 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270422-rattlesnakes@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270422T190000
 DTEND;TZID=Europe/Madrid:20270422T210000
 SUMMARY:Rattlesnakes · Sala Creedence
@@ -4823,7 +4825,7 @@ DESCRIPTION:Heavy Metal\, Metal\nMás info: https://zgzenvivo.es/concierto
 END:VEVENT
 BEGIN:VEVENT
 UID:20270422-talco@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270422T200000
 DTEND;TZID=Europe/Madrid:20270422T220000
 SUMMARY:TALCO + Au d'astí · Teatro de las Esquinas
@@ -4836,7 +4838,7 @@ DESCRIPTION:Con Au d'astí\nSka\, Punk\nDesde 25 €\nMás info: https://z
 END:VEVENT
 BEGIN:VEVENT
 UID:20270422-marwan@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270422T220000
 DTEND;TZID=Europe/Madrid:20270423T000000
 SUMMARY:Marwán · Sala Oasis
@@ -4848,7 +4850,7 @@ DESCRIPTION:Cantautor\, Pop\nDesde 33 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270423-felis@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270423T210000
 DTEND;TZID=Europe/Madrid:20270423T230000
 SUMMARY:FÉLIS · Sala Rock & Blues
@@ -4860,7 +4862,7 @@ DESCRIPTION:Cantautor\, Pop\nDesde 10 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270423-anacarlamaza@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270423T220000
 DTEND;TZID=Europe/Madrid:20270424T000000
 SUMMARY:Ana Carla Maza · Sala Oasis
@@ -4872,7 +4874,7 @@ DESCRIPTION:Mestizaje\, Latino\, Jazz\, Clásica\nDesde 27 €\nMás info:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270423-sickshooters@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Sick Shooters · Sala Creedence
@@ -4885,7 +4887,7 @@ DESCRIPTION:Rock\nMás info: https://zgzenvivo.es/concierto/sick-shooters-
 END:VEVENT
 BEGIN:VEVENT
 UID:20270424-fuet@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270424T210000
 DTEND;TZID=Europe/Madrid:20270424T230000
 SUMMARY:FUET! · La Casa del Loco
@@ -4897,7 +4899,7 @@ DESCRIPTION:Hardcore\nDesde 16\,50 €\nMás info: https://zgzenvivo.es/co
 END:VEVENT
 BEGIN:VEVENT
 UID:20270424-126@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270424T210000
 DTEND;TZID=Europe/Madrid:20270424T230000
 SUMMARY:La 126 · Sala La Lata de Bombillas
@@ -4909,7 +4911,7 @@ DESCRIPTION:Rock\nDesde 14 €\nMás info: https://zgzenvivo.es/concierto/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270424-mindtraveller@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270424T210000
 DTEND;TZID=Europe/Madrid:20270424T230000
 SUMMARY:Mind Traveller + No Drop for Us · Sala Utopía
@@ -4921,7 +4923,7 @@ DESCRIPTION:Con No Drop for Us\nMetal\, Progresivo\nDesde 10 €\nMás inf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270424-malagestion@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270424T220000
 DTEND;TZID=Europe/Madrid:20270425T000000
 SUMMARY:Mala Gestión · Sala Oasis
@@ -4933,7 +4935,7 @@ DESCRIPTION:Punk\, Rock\nDesde 17\,60 €\nMás info: https://zgzenvivo.es
 END:VEVENT
 BEGIN:VEVENT
 UID:20270424-lentourloop@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:L'entourloop · Lagata Reggae Festival - Spring Edition Zaragoza 2
@@ -4947,7 +4949,7 @@ DESCRIPTION:Hip-hop\, Reggae\nMás info: https://zgzenvivo.es/concierto/l-
 END:VEVENT
 BEGIN:VEVENT
 UID:20270425-thomaskretzschmar4tet@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270425T200000
 DTEND;TZID=Europe/Madrid:20270425T220000
 SUMMARY:THOMAS KRETZSCHMAR 4TET · Sala Rock & Blues
@@ -4960,7 +4962,7 @@ DESCRIPTION:Jazz\nGratis\nMás info: https://zgzenvivo.es/concierto/thomas
 END:VEVENT
 BEGIN:VEVENT
 UID:20270428-himnoalanoche@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270428T193000
 DTEND;TZID=Europe/Madrid:20270428T213000
 SUMMARY:Himno a la noche · Sala Luis Galve
@@ -4973,7 +4975,7 @@ DESCRIPTION:Clásica\nMás info: https://zgzenvivo.es/concierto/himno-a-la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270428-thecruzthedukesofharlem@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270428T210000
 DTEND;TZID=Europe/Madrid:20270428T230000
 SUMMARY:THE CRUZ & THE DUKES OF HARLEM · Sala Rock & Blues
@@ -4986,7 +4988,7 @@ DESCRIPTION:Rock & Roll\nGratis\nMás info: https://zgzenvivo.es/concierto
 END:VEVENT
 BEGIN:VEVENT
 UID:20270429-juanpardolarisatedtoeva@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270429T193000
 DTEND;TZID=Europe/Madrid:20270429T213000
 SUMMARY:JUAN PARDO & LARISA TEDTOEVA · Sala Luis Galve
@@ -4999,7 +5001,7 @@ DESCRIPTION:Clásica\nDesde 25 €\nMás info: https://zgzenvivo.es/concie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270429-benpoole@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270429T210000
 DTEND;TZID=Europe/Madrid:20270429T230000
 SUMMARY:BEN POOLE · Sala Rock & Blues
@@ -5011,7 +5013,7 @@ DESCRIPTION:Blues\, Rock\nGratis\nMás info: https://zgzenvivo.es/conciert
 END:VEVENT
 BEGIN:VEVENT
 UID:20270429-arielrot@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270429T210000
 DTEND;TZID=Europe/Madrid:20270429T230000
 SUMMARY:ARIEL ROT · Teatro de las Esquinas
@@ -5024,7 +5026,7 @@ DESCRIPTION:Latino\, Rock\nDesde 39 €\nMás info: https://zgzenvivo.es/c
 END:VEVENT
 BEGIN:VEVENT
 UID:20270429-miaberlin@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270429T210000
 DTEND;TZID=Europe/Madrid:20270429T230000
 SUMMARY:Mía Berlín · Sala La Lata de Bombillas
@@ -5037,7 +5039,7 @@ DESCRIPTION:Pop\, Indie\nDesde 15 €\nMás info: https://zgzenvivo.es/con
 END:VEVENT
 BEGIN:VEVENT
 UID:20270429-sangredemuerdago@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Sangre de Muérdago · El Corazón Verde
@@ -5050,7 +5052,7 @@ DESCRIPTION:Neofolk\nMás info: https://zgzenvivo.es/concierto/sangre-de-m
 END:VEVENT
 BEGIN:VEVENT
 UID:20270430-micromambo@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270430T210000
 DTEND;TZID=Europe/Madrid:20270430T230000
 SUMMARY:MICROMAMBO · Sala Rock & Blues
@@ -5063,7 +5065,7 @@ DESCRIPTION:Desde 20 €\nMás info: https://zgzenvivo.es/concierto/microm
 END:VEVENT
 BEGIN:VEVENT
 UID:20270430-nerveagent@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270430T213000
 DTEND;TZID=Europe/Madrid:20270430T233000
 SUMMARY:Nerve Agent · La Casa del Loco
@@ -5076,7 +5078,7 @@ DESCRIPTION:Punk\, Electrónica\, Hardcore\nDesde 18 €\nMás info: https
 END:VEVENT
 BEGIN:VEVENT
 UID:20270430-kanka@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;TZID=Europe/Madrid:20270430T220000
 DTEND;TZID=Europe/Madrid:20270501T000000
 SUMMARY:El Kanka · Sala Oasis
@@ -5088,7 +5090,7 @@ DESCRIPTION:Cantautor\, Rumba\, Mestizaje\nDesde 35 €\nMás info: https:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270430-umbra@zgzenvivo.es
-DTSTAMP:20261230T171004Z
+DTSTAMP:20261230T203031Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Umbra + Hora Límite + Hijos de Overón · Sala Utopía
