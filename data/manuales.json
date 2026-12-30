@@ -2204,17 +2204,6 @@
    "gratis": false
   },
   {
-   "date": "2027-12-29",
-   "band": "B Vocal",
-   "support": "",
-   "venue": "Caja Rural de Aragón",
-   "time": "19:00",
-   "url": "",
-   "estilo": "",
-   "info": "",
-   "gratis": false
-  },
-  {
    "date": "2028-05-12",
    "band": "The World of Hans Zimmer – The Immersive Symphony",
    "support": "",
@@ -3057,6 +3046,10 @@
   {
    "date": "2027-02-12",
    "band": "Hnos Munoz"
+  },
+  {
+   "date": "2027-05-06",
+   "band": "He nacido, pero"
   }
  ],
  "descripciones": {
@@ -3481,6 +3474,7 @@
   "2027-02-06|lacabramecanicainverfest": "24,50",
   "2027-02-19|pacopecado": "16,50",
   "2027-04-03|melondiesel": "28,50",
-  "2027-11-12|alsafir": "27,50"
+  "2027-11-12|alsafir": "27,50",
+  "2027-04-17|morodookoumelions": "15"
  }
 }
