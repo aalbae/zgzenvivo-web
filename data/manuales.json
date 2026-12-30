@@ -1054,6 +1054,17 @@
    "aviso": ""
   },
   {
+   "date": "2027-02-12",
+   "band": "Hermanos Muñoz",
+   "support": "",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "21:00",
+   "url": "https://www.aragonmusical.com/agenda/hnos-munoz/",
+   "estilo": "Pop + R&B",
+   "info": "",
+   "gratis": false
+  },
+  {
    "date": "2027-02-13",
    "band": "Musethica",
    "support": "Louis Rodde, Lena-Marie Stoger, Wiktoria Błaszczak, Parya Moulaei",
@@ -2284,7 +2295,7 @@
   "2027-05-22|latraviataoperadeverdi": "19:00",
   "2027-05-28|kadecsantaanna": "20:00",
   "2026-12-31|viicampanadasclandestinascreedence": "16:30",
-  "2027-01-08|therapantsinverfest": "19:30",
+  "2027-01-08|therapantsinverfest": "20:00",
   "2027-01-02|vermuticswingdeanonuevo": "12:00",
   "2027-01-10|muyintimojorgecasado": "17:00",
   "2027-01-09|tributototal": "21:00",
@@ -2303,7 +2314,10 @@
   "2027-01-02|pirineosgypsyjazzband": "19:00",
   "2027-02-05|ourmaninthefield": "19:00",
   "2027-02-12|hnosmunoz": "21:00",
-  "2026-12-28|esenzia10anosdehistoria": "19:30"
+  "2026-12-28|esenzia10anosdehistoria": "19:30",
+  "2027-04-03|foyone": "20:00",
+  "2027-04-02|zetazen": "20:30",
+  "2027-05-14|muchachitobomboinfierno": "22:00"
  },
  "quitar": [
   {
@@ -2845,10 +2859,6 @@
    "date": "2027-01-15"
   },
   {
-   "band": "Melon Diesel",
-   "date": "2027-04-03"
-  },
-  {
    "band": "LA BELLA Y LA BESTIA",
    "date": "2027-01-04"
   },
@@ -3039,6 +3049,14 @@
   {
    "date": "2027-01-02",
    "band": "Manbo Party"
+  },
+  {
+   "date": "2027-01-16",
+   "band": "Ciclo 50003 YARD"
+  },
+  {
+   "date": "2027-02-12",
+   "band": "Hnos Munoz"
   }
  ],
  "descripciones": {
@@ -3456,6 +3474,13 @@
   "2027-05-14|sickbrains": "17",
   "2027-05-19|themaharajas": "15",
   "2027-02-26|vertize": "12",
-  "2027-01-02|ladoloritas": "12"
+  "2027-01-02|ladoloritas": "12",
+  "2027-02-12|hermanosmunoz": "16",
+  "2027-01-22|labienqueridainverfest": "27,50",
+  "2027-01-23|lamilagrosainverfest": "17,50",
+  "2027-02-06|lacabramecanicainverfest": "24,50",
+  "2027-02-19|pacopecado": "16,50",
+  "2027-04-03|melondiesel": "28,50",
+  "2027-11-12|alsafir": "27,50"
  }
 }
