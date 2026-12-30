@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-02-doloritas@zgzenvivo.es
-DTSTAMP:20261230T203922Z
+DTSTAMP:20261230T205658Z
 DTSTART;TZID=Europe/Madrid:20270102T203000
 DTEND;TZID=Europe/Madrid:20270102T223000
 SUMMARY:La Doloritas + The Hermetics\, Start Apart · La Lata de Bombillas

@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-31-vicampanadasclandestinascreedence@zgzenvivo.es
-DTSTAMP:20261230T203921Z
+DTSTAMP:20261230T205658Z
 DTSTART;TZID=Europe/Madrid:20261231T170000
 DTEND;TZID=Europe/Madrid:20261231T190000
 SUMMARY:VI Campanadas Clandestinas Creedence · Sala Creedence

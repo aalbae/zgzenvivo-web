@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-05-08-malareputacionyalbertucho@zgzenvivo.es
-DTSTAMP:20261230T203921Z
+DTSTAMP:20261230T205658Z
 DTSTART;TZID=Europe/Madrid:20270508T220000
 DTEND;TZID=Europe/Madrid:20270509T000000
 SUMMARY:Mala Reputación y Albertucho · Sala Oasis
