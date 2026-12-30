@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-05-29-unanocheconlos3tenores@zgzenvivo.es
-DTSTAMP:20261230T081659Z
+DTSTAMP:20261230T084931Z
 DTSTART;TZID=Europe/Madrid:20270529T190000
 DTEND;TZID=Europe/Madrid:20270529T210000
 SUMMARY:Una noche con los 3 tenores · Auditorio de Zaragoza · Sala Mozart
