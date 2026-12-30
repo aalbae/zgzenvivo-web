@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-16-vermutmolineroconconfusas@zgzenvivo.es
-DTSTAMP:20261230T151459Z
+DTSTAMP:20261230T153522Z
 DTSTART;TZID=Europe/Madrid:20270116T120000
 DTEND;TZID=Europe/Madrid:20270116T140000
 SUMMARY:Vermut Molinero con Confusas · Moliner7 Terraza (Parque Castillo Palomar)

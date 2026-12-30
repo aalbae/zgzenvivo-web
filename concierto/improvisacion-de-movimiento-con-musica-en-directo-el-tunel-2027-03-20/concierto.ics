@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-03-20-improvisaciondemovimientoconmusicaendirecto@zgzenvivo.es
-DTSTAMP:20261230T151458Z
+DTSTAMP:20261230T153522Z
 DTSTART;TZID=Europe/Madrid:20270320T100000
 DTEND;TZID=Europe/Madrid:20270320T120000
 SUMMARY:Improvisación de movimiento con música en directo · El Túnel
