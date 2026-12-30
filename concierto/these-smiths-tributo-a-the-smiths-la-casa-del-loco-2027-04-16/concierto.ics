@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-16-thesesmithstributoathesmiths@zgzenvivo.es
-DTSTAMP:20261230T145534Z
+DTSTAMP:20261230T151458Z
 DTSTART;TZID=Europe/Madrid:20270416T200000
 DTEND;TZID=Europe/Madrid:20270416T220000
 SUMMARY:These Smiths (Tributo a The Smiths) · La Casa del Loco
