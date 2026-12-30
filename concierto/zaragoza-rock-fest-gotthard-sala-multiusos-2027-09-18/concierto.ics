@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-09-18-zaragozarockfestgotthard@zgzenvivo.es
-DTSTAMP:20261230T154828Z
+DTSTAMP:20261230T160453Z
 DTSTART;TZID=Europe/Madrid:20270918T200000
 DTEND;TZID=Europe/Madrid:20270918T220000
 SUMMARY:Zaragoza Rock Fest: Gotthard + Rock-Out\, Umbra · Auditorio de Zaragoza · Sala Multiusos

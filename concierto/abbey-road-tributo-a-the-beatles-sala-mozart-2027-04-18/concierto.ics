@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-18-abbeyroadtributoathebeatles@zgzenvivo.es
-DTSTAMP:20261230T154827Z
+DTSTAMP:20261230T160453Z
 DTSTART;TZID=Europe/Madrid:20270418T190000
 DTEND;TZID=Europe/Madrid:20270418T210000
 SUMMARY:Abbey Road. Tributo a The Beatles · Auditorio de Zaragoza · Sala Mozart
