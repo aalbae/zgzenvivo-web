@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-22-angelnegro@zgzenvivo.es
-DTSTAMP:20261230T161357Z
+DTSTAMP:20261230T171004Z
 DTSTART;TZID=Europe/Madrid:20270122T210000
 DTEND;TZID=Europe/Madrid:20270122T230000
-SUMMARY:Ángel Negro + Khymaira · Sala Utopía
+SUMMARY:ANGEL NEGRO + KHYMAIRA · Sala Utopía
 LOCATION:Sala Utopía\, Zaragoza
 URL:https://zgzenvivo.es/concierto/angel-negro-sala-utopia-2027-01-22/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/angel-negro-sala-utopia-2027-01-22/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

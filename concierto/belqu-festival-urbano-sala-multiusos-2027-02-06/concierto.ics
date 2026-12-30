@@ -4,9 +4,9 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-06-belqufestivalurbano@zgzenvivo.es
-DTSTAMP:20261230T161357Z
-DTSTART;TZID=Europe/Madrid:20270206T210000
-DTEND;TZID=Europe/Madrid:20270206T230000
+DTSTAMP:20261230T171004Z
+DTSTART;TZID=Europe/Madrid:20270206T200000
+DTEND;TZID=Europe/Madrid:20270206T220000
 SUMMARY:Belqu Festival Urbano · Auditorio de Zaragoza · Sala Multiusos
 LOCATION:Auditorio de Zaragoza · Sala Multiusos\, Zaragoza
 URL:https://zgzenvivo.es/concierto/belqu-festival-urbano-sala-multiusos-2027-02-06/

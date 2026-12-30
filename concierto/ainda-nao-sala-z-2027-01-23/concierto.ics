@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-23-aindanao@zgzenvivo.es
-DTSTAMP:20261230T161357Z
-DTSTART;TZID=Europe/Madrid:20270123T210000
-DTEND;TZID=Europe/Madrid:20270123T230000
-SUMMARY:Ainda Nao · Sala Z
+DTSTAMP:20261230T171004Z
+DTSTART;TZID=Europe/Madrid:20270123T200000
+DTEND;TZID=Europe/Madrid:20270123T220000
+SUMMARY:Ainda Nao + Kale Borraja · Sala Z
 LOCATION:Sala Z\, Zaragoza
 URL:https://zgzenvivo.es/concierto/ainda-nao-sala-z-2027-01-23/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/ainda-nao-sala-z-2027-01-23/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

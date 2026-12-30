@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-29-altardelholocausto@zgzenvivo.es
-DTSTAMP:20261230T161357Z
+DTSTAMP:20261230T171004Z
 DTSTART;TZID=Europe/Madrid:20270129T200000
 DTEND;TZID=Europe/Madrid:20270129T220000
-SUMMARY:El Altar del Holocausto · Sala López
+SUMMARY:EL ALTAR DEL HOLOCAUSTO · Sala López
 LOCATION:Sala López\, Zaragoza
 URL:https://zgzenvivo.es/concierto/el-altar-del-holocausto-sala-lopez-2027-01-29/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/el-altar-del-holocausto-sala-lopez-2027-01-29/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

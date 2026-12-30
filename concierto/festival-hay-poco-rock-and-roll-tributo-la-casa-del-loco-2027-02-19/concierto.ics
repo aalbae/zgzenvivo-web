@@ -4,9 +4,9 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-19-festivalhaypocorockandrolltributo@zgzenvivo.es
-DTSTAMP:20261230T161357Z
-DTSTART;TZID=Europe/Madrid:20270219T200000
-DTEND;TZID=Europe/Madrid:20270219T220000
+DTSTAMP:20261230T171004Z
+DTSTART;TZID=Europe/Madrid:20270219T203000
+DTEND;TZID=Europe/Madrid:20270219T223000
 SUMMARY:Festival HAY POCO ROCK AND ROLL ‘Tributo’ · La Casa del Loco
 LOCATION:La Casa del Loco\, Zaragoza
 URL:https://zgzenvivo.es/concierto/festival-hay-poco-rock-and-roll-tributo-la-casa-del-loco-2027-02-19/

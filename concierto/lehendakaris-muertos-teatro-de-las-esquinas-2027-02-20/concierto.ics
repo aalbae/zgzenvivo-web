@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-lehendakarismuertos@zgzenvivo.es
+DTSTAMP:20261230T171004Z
+DTSTART;TZID=Europe/Madrid:20270220T210000
+DTEND;TZID=Europe/Madrid:20270220T230000
+SUMMARY:Lehendakaris Muertos · Teatro de las Esquinas
+LOCATION:Teatro de las Esquinas\, Zaragoza
+URL:https://zgzenvivo.es/concierto/lehendakaris-muertos-teatro-de-las-esquinas-2027-02-20/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/lehendakaris-muertos-teatro-de-las-esquinas-2027-02-20/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR
