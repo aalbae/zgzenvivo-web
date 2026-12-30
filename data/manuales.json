@@ -1,6 +1,28 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
+  },
+  {
+   "date": "2026-12-29",
+   "band": "El Mesías",
+   "support": "Atlántida Chamber Orchestra, Michel Bourdoncle (piano), Alexandra Zamfira (soprano), Hamster Vocal Ensemble · dir. Manuel Tévar",
+   "venue": "Sala Luis Galve",
+   "time": "19:30",
+   "url": "https://auditoriozaragoza.com/programacion/el-mesias-concierto-de-navidad/",
+   "estilo": "Clásica",
+   "info": "Concierto de Navidad: Concierto para piano nº 11 en Re mayor y selección de El Mesías de Haendel",
+   "gratis": false
+  },
+  {
    "date": "2026-12-30",
    "band": "Yuri Ramos. Música Irresistible",
    "support": "",
@@ -190,6 +212,17 @@
    "time": "20:00",
    "url": "https://www.teatrodelasesquinas.com/es/programacion/c/857-the-eric-clapton-experience.html",
    "estilo": "Tributo + Blues + Rock"
+  },
+  {
+   "date": "2027-01-02",
+   "band": "La Doloritas",
+   "support": "The Hermetics, Start Apart",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "20:30",
+   "url": "https://www.planomato.com/es/zaragoza/p/concierto-benefico-fundacion-san-blas-zaragoza",
+   "estilo": "Rock + R&B",
+   "info": "Concierto benéfico a favor de la Fundación San Blas",
+   "gratis": false
   },
   {
    "date": "2027-01-02",
@@ -2269,7 +2302,8 @@
   "2027-02-26|vertize": "22:00",
   "2027-01-02|pirineosgypsyjazzband": "19:00",
   "2027-02-05|ourmaninthefield": "19:00",
-  "2027-02-12|hnosmunoz": "21:00"
+  "2027-02-12|hnosmunoz": "21:00",
+  "2026-12-28|esenzia10anosdehistoria": "19:30"
  },
  "quitar": [
   {
@@ -2955,10 +2989,6 @@
    "date": "2027-01-16"
   },
   {
-   "band": "Mambo! Party",
-   "date": "2027-01-02"
-  },
-  {
    "band": "Edu Soto. Más vale solo que ciento volando - Revolution",
    "date": "2027-01-10"
   },
@@ -2981,6 +3011,34 @@
   {
    "date": "2027-04-24",
    "band": "Ben Poole"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Somardas Comedy. Especial Fin de Año"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "The Moorland"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Carmen París"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Edu Mecanismo"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
+  },
+  {
+   "date": "2027-01-02",
+   "band": "La Doloritas, The Hermetics & Start Apart a favor de la Fundación San Blas"
+  },
+  {
+   "date": "2027-01-02",
+   "band": "Manbo Party"
   }
  ],
  "descripciones": {
@@ -3397,6 +3455,7 @@
   "2027-03-04|leifdeleeuwbandtributoatheallmanbrothers": "10",
   "2027-05-14|sickbrains": "17",
   "2027-05-19|themaharajas": "15",
-  "2027-02-26|vertize": "12"
+  "2027-02-26|vertize": "12",
+  "2027-01-02|ladoloritas": "12"
  }
 }
