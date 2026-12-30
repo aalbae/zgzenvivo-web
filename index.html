@@ -256,7 +256,7 @@ var SITIOS_FUERA=/^(espacio )?(el )?clan$|utebo/i;
 var SALAS_OCULTAS=/santa engracia|la muela|fundaci[oó]n ibercaja|plaza (de )?san francisco|moncayo|mayores|convivencia|andador|\bapa\b|colegio|centro comercial|\bparque\b|plaza del castillo|casetas|sal[oó]n de baile|lagata|festival|\bfest\b/i;
 /* además, en el desplegable solo salen los sitios con 2 conciertos o más (los demás se encuentran con el buscador) */
 var SALAS_MIN=2;
-function salaGrupo(v){var s=shortVenue(v);if(/centro c[ií]vico/i.test(s))return'Centros cívicos';
+function salaGrupo(v){var s=shortVenue(v);if(/centro c[ií]vico/i.test(s))return'Centros cívicos';if(/mozart|luis galve|auditorio de zaragoza/i.test(s))return'Auditorio de Zaragoza';
   return s}
 function shortVenue(v){v=cleanVenue(v);var c=v.split(/\s[-–—]\s|\s*[\(\[\{,;:|\/]/)[0].trim();return c.length>=3?c:v}
 function agVenue(v){
