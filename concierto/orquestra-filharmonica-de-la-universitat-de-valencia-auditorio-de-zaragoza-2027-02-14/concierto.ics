@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-14-orquestrafilharmonicadelauniversitatdevalencia@zgzenvivo.es
-DTSTAMP:20261230T160452Z
+DTSTAMP:20261230T161357Z
 DTSTART;TZID=Europe/Madrid:20270214T113000
 DTEND;TZID=Europe/Madrid:20270214T133000
 SUMMARY:Orquestra Filharmònica de la Universitat de València · Auditorio de Zaragoza

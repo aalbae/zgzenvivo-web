@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-22-bandadeoboesyfagotescsma@zgzenvivo.es
-DTSTAMP:20261230T160453Z
+DTSTAMP:20261230T161357Z
 DTSTART;TZID=Europe/Madrid:20270222T130000
 DTEND;TZID=Europe/Madrid:20270222T150000
 SUMMARY:Banda de Oboes y Fagotes CSMA · Conservatorio Superior de Música de Aragón (CSMA)
