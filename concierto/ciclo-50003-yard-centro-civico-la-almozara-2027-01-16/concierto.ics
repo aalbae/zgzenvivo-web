@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-ciclo50003yard@zgzenvivo.es
+DTSTAMP:20261230T102258Z
+DTSTART;TZID=Europe/Madrid:20270116T160000
+DTEND;TZID=Europe/Madrid:20270116T180000
+SUMMARY:Ciclo 50003 YARD + Quiet Horns powered by Skank45 · Centro Cívico La Almozara
+LOCATION:Centro Cívico La Almozara\, Zaragoza
+URL:https://zgzenvivo.es/concierto/ciclo-50003-yard-centro-civico-la-almozara-2027-01-16/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/ciclo-50003-yard-centro-civico-la-almozara-2027-01-16/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

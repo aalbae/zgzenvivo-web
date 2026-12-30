@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-10-muyintimojorgecasado@zgzenvivo.es
-DTSTAMP:20261230T101613Z
+DTSTAMP:20261230T102258Z
 DTSTART;TZID=Europe/Madrid:20270110T170000
 DTEND;TZID=Europe/Madrid:20270110T190000
 SUMMARY:Muy íntimo.Jorge Casado · Centro Cívico Río Ebro (Actur)

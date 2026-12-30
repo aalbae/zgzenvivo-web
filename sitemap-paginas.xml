@@ -27,7 +27,6 @@
 <url><loc>https://zgzenvivo.es/sala/centro-civico-estacion-del-norte/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/centro-de-historias/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/auditorio-de-la-muela/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
-<url><loc>https://zgzenvivo.es/sala/centro-civico-la-almozara/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/al-fresco/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/centro-civico-teodoro-sanchez-punter/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/plaza-san-pedro-nolasco/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
@@ -64,8 +63,8 @@
 <url><loc>https://zgzenvivo.es/sala/teatro-de-las-esquinas/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/la-casa-del-loco/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-luis-galve/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
-<url><loc>https://zgzenvivo.es/sala/sala-utopia/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-creedence/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
+<url><loc>https://zgzenvivo.es/sala/sala-utopia/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-multiusos/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/teatro-principal/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/sala-z/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
@@ -81,6 +80,7 @@
 <url><loc>https://zgzenvivo.es/sala/auditorio-eduardo-del-pueyo-csma/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/conservatorio-superior-de-musica-de-aragon-csma/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/centro-civico-rio-ebro-actur/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
+<url><loc>https://zgzenvivo.es/sala/centro-civico-la-almozara/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/auditorio-anton-garcia-abril-csma/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/auditorio-de-zaragoza/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://zgzenvivo.es/sala/espacio-expo/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
@@ -581,6 +581,7 @@
 <url><loc>https://zgzenvivo.es/concierto/hot-hands-el-corazon-verde-2027-01-15/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/carino-inverfest-sala-oasis-2027-01-15/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/el-roce-de-platero-la-casa-del-loco-2027-01-16/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/ciclo-50003-yard-centro-civico-la-almozara-2027-01-16/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/quiet-horns-centro-civico-la-almozara-2027-01-16/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/los-malinches-la-lata-de-bombillas-2027-01-16/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/lords-of-the-riff-la-ley-seca-2027-01-16/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
@@ -627,6 +628,7 @@
 <url><loc>https://zgzenvivo.es/concierto/musethica-sala-rock-y-blues-2027-02-09/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/susana-azuara-sala-rock-y-blues-2027-02-11/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/laaza-inverfest-teatro-de-las-esquinas-2027-02-12/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/hnos-munoz-la-lata-de-bombillas-2027-02-12/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/carlangas-en-inverfest-zaragoza-sala-oasis-2027-02-12/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/avida-dollars-la-ley-seca-2027-02-12/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/musethica-sala-luis-galve-2027-02-13/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
@@ -691,6 +693,7 @@
 <url><loc>https://zgzenvivo.es/concierto/caminero-trio-al-toque-caixaforum-2027-03-21/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/doom-noo-yelbek-sala-creedence-2027-03-21/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/la-musica-de-las-galaxias-film-symphony-orchestra-sala-mozart-2027-04-03/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+<url><loc>https://zgzenvivo.es/concierto/joaquin-hernandez-sala-creedence-2027-04-03/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/netherlands-philharmonic-orchestra-sala-mozart-2027-04-06/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/arnau-tomas-sala-luis-galve-2027-04-07/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://zgzenvivo.es/concierto/mercedes-canas-buscando-el-sol-tour-la-casa-del-loco-2027-04-09/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>

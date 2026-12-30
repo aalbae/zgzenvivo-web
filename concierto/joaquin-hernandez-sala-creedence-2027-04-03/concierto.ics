@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-03-joaquinhernandez@zgzenvivo.es
+DTSTAMP:20261230T102258Z
+DTSTART;TZID=Europe/Madrid:20270403T210000
+DTEND;TZID=Europe/Madrid:20270403T230000
+SUMMARY:JOAQUÍN HERNÁNDEZ · Sala Creedence
+LOCATION:Sala Creedence\, Zaragoza
+URL:https://zgzenvivo.es/concierto/joaquin-hernandez-sala-creedence-2027-04-03/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/joaquin-hernandez-sala-creedence-2027-04-03/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR
