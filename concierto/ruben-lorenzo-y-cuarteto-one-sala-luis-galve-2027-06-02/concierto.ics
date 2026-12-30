@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-06-02-rubenlorenzoycuartetoone@zgzenvivo.es
-DTSTAMP:20261230T093129Z
+DTSTAMP:20261230T101614Z
 DTSTART;TZID=Europe/Madrid:20270602T193000
 DTEND;TZID=Europe/Madrid:20270602T213000
 SUMMARY:Rubén Lorenzo y Cuarteto ONE · Auditorio de Zaragoza · Sala Luis Galve
