@@ -1,6 +1,28 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
+  },
+  {
+   "date": "2026-12-29",
+   "band": "El Mesías",
+   "support": "Atlántida Chamber Orchestra, Michel Bourdoncle (piano), Alexandra Zamfira (soprano), Hamster Vocal Ensemble · dir. Manuel Tévar",
+   "venue": "Sala Luis Galve",
+   "time": "19:30",
+   "url": "https://auditoriozaragoza.com/programacion/el-mesias-concierto-de-navidad/",
+   "estilo": "Clásica",
+   "info": "Concierto de Navidad: Concierto para piano nº 11 en Re mayor y selección de El Mesías de Haendel",
+   "gratis": false
+  },
+  {
    "date": "2026-12-30",
    "band": "Yuri Ramos. Música Irresistible",
    "support": "",
@@ -214,6 +236,17 @@
    "info": ""
   },
   {
+   "date": "2027-01-03",
+   "band": "Vermut Molinero con Nita Wild",
+   "support": "",
+   "venue": "Moliner 7",
+   "time": "12:00",
+   "url": "https://www.instagram.com/moliner7zgz/",
+   "estilo": "",
+   "info": "Vermut con música en directo · entrada libre / taquilla inversa · consumición mínima obligatoria",
+   "gratis": true
+  },
+  {
    "date": "2027-01-04",
    "band": "La Ecuación de Dirac · Lauren y Néstor (violín y piano)",
    "support": "",
@@ -253,8 +286,8 @@
    "time": "21:00",
    "url": "https://www.instagram.com/sala_z_/",
    "estilo": "Rock + Funk",
-   "info": "La Noche de Reyes con Soulmates (rock y funk) y después jam session con escenario abierto",
-   "gratis": false
+   "info": "La Noche de Reyes con Soulmates (rock y funk) y después jam session con escenario abierto · Entrada libre",
+   "gratis": true
   },
   {
    "date": "2027-01-08",
@@ -490,6 +523,17 @@
   },
   {
    "date": "2027-01-16",
+   "band": "Vermut Molinero con Confusas",
+   "support": "",
+   "venue": "Moliner 7",
+   "time": "12:00",
+   "url": "https://www.instagram.com/moliner7zgz/",
+   "estilo": "",
+   "info": "Vermut con música en directo · entrada libre / taquilla inversa · consumición mínima obligatoria",
+   "gratis": true
+  },
+  {
+   "date": "2027-01-16",
    "band": "Ciclo 50003 YARD",
    "support": "Quiet Horns powered by Skank45",
    "venue": "Centro Cívico La Almozara",
@@ -585,6 +629,17 @@
   },
   {
    "date": "2027-01-17",
+   "band": "Vermut Molinero con Rehenes",
+   "support": "",
+   "venue": "Moliner 7",
+   "time": "12:00",
+   "url": "https://www.instagram.com/moliner7zgz/",
+   "estilo": "Rock",
+   "info": "Vermut con música en directo · entrada libre / taquilla inversa · consumición mínima obligatoria",
+   "gratis": true
+  },
+  {
+   "date": "2027-01-17",
    "band": "Aeterna: Caledonia",
    "support": "",
    "venue": "Espacio Shekináh (Iglesia Escuelas Pías)",
@@ -616,6 +671,17 @@
    "gratis": true
   },
   {
+   "date": "2027-01-21",
+   "band": "Zona Z Hip Hop Skillz",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "21:00",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Fiesta · Micro libre",
+   "info": "Música urbana · escenario abierto · Entrada libre",
+   "gratis": true
+  },
+  {
    "date": "2027-01-22",
    "band": "Duendes del Parke",
    "support": "Lassi.0",
@@ -635,6 +701,17 @@
    "url": "",
    "estilo": "Rock + Flamenco + Psicodelia",
    "info": ""
+  },
+  {
+   "date": "2027-01-23",
+   "band": "Vermut Molinero con Startapart",
+   "support": "",
+   "venue": "Moliner 7",
+   "time": "12:00",
+   "url": "https://www.instagram.com/moliner7zgz/",
+   "estilo": "",
+   "info": "Vermut con música en directo · entrada libre / taquilla inversa · consumición mínima obligatoria",
+   "gratis": true
   },
   {
    "date": "2027-01-23",
@@ -668,6 +745,17 @@
    "info": "Ciclo Bombo y Platillo · Borne Music presenta · Gira por España (Madrid, Barcelona, Bilbao…)",
    "gratis": false,
    "aviso": ""
+  },
+  {
+   "date": "2027-01-24",
+   "band": "Vermut Molinero con Cebrián & Gómez Milián",
+   "support": "",
+   "venue": "Moliner 7",
+   "time": "12:00",
+   "url": "https://www.instagram.com/moliner7zgz/",
+   "estilo": "",
+   "info": "Vermut con música en directo · entrada libre / taquilla inversa · consumición mínima obligatoria",
+   "gratis": true
   },
   {
    "date": "2027-01-24",
@@ -710,6 +798,17 @@
    "url": "https://vivezaragoza.es/hoy/evento/el-bueno-el-feo-y-el-malo",
    "estilo": "Versiones",
    "info": "Grupo de versiones",
+   "gratis": true
+  },
+  {
+   "date": "2027-01-28",
+   "band": "Carlos René",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "23:00",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Fiesta · DJ",
+   "info": "DJ mexicano · sesión de vinilos groove de los 70 · Entrada libre",
    "gratis": true
   },
   {
@@ -769,6 +868,17 @@
    "time": "21:00",
    "url": "https://www.creedencesound.com",
    "estilo": "Pop + Post-punk + Electrónica + Gótico"
+  },
+  {
+   "date": "2027-01-30",
+   "band": "Jam del Zorro",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "21:00",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Fiesta · Micro libre",
+   "info": "Jam session de blues, funk, rock y reggae · escenario abierto · Entrada libre",
+   "gratis": true
   },
   {
    "date": "2027-02-01",
@@ -1229,6 +1339,17 @@
    "estilo": "Experimental + Danza",
    "info": "Para jóvenes · Gratis con inscripción previa",
    "gratis": true
+  },
+  {
+   "date": "2027-02-28",
+   "band": "Hidrogenesse",
+   "support": "",
+   "venue": "Centro Cívico Delicias",
+   "time": "18:30",
+   "url": "https://www.bomboyplatillo.org",
+   "estilo": "Electropop + Pop",
+   "info": "XLV Ciclo de Músicas Dispares de Bombo y Platillo · Desde Cataluña",
+   "gratis": false
   },
   {
    "date": "2027-03-01",
@@ -2061,16 +2182,6 @@
    "gratis": false
   },
   {
-   "date": "2028-05-12",
-   "band": "The World of Hans Zimmer – The Immersive Symphony",
-   "support": "",
-   "venue": "Pabellón Príncipe Felipe",
-   "time": "20:00",
-   "url": "",
-   "estilo": "Clásica + Bandas sonoras",
-   "info": "Espectáculo orquestal presentado por Hans Zimmer"
-  },
-  {
    "date": "2027-12-29",
    "band": "B Vocal",
    "support": "",
@@ -2080,6 +2191,16 @@
    "estilo": "",
    "info": "",
    "gratis": false
+  },
+  {
+   "date": "2028-05-12",
+   "band": "The World of Hans Zimmer – The Immersive Symphony",
+   "support": "",
+   "venue": "Pabellón Príncipe Felipe",
+   "time": "20:00",
+   "url": "",
+   "estilo": "Clásica + Bandas sonoras",
+   "info": "Espectáculo orquestal presentado por Hans Zimmer"
   }
  ],
  "estilos": {
@@ -2093,7 +2214,11 @@
   "Tennessee": "Rockabilly + Rock & Roll",
   "SUSANA AZUARA": "Pop + Soul",
   "Yo Diablo": "Rock psicodélico",
-  "Vermutic Swing de Año Nuevo": "Swing + Blues + Lindy Hop"
+  "Vermutic Swing de Año Nuevo": "Swing + Blues + Lindy Hop",
+  "Violinísticas. La revolución musical": "Clásica",
+  "Escarteen Sisters": "Folk + Jazz + Pop",
+  "Guille Galván": "Pop + Indie",
+  "Maximiliano Calvo": "Pop + Indie"
  },
  "horas": {
   "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
@@ -2160,7 +2285,10 @@
   "2027-01-24|mattelliott": "18:30",
   "2027-01-31|escarteensisters": "18:30",
   "2027-02-07|guillegalvan": "18:30",
-  "2027-02-13|ensana": "20:00"
+  "2027-02-13|ensana": "20:00",
+  "2026-12-28|esenzia10anosdehistoria": "19:30",
+  "2027-01-16|bloodhunter": "20:00",
+  "2027-02-21|blackduckelenasetien": "18:30"
  },
  "quitar": [
   {
@@ -2884,6 +3012,26 @@
   {
    "date": "2027-03-21",
    "band": "Roser"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Somardas Comedy. Especial Fin de Año"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "The Moorland"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Carmen París"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Edu Mecanismo"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
   }
  ],
  "descripciones": {
@@ -3291,6 +3439,11 @@
   "2027-04-14|thehangingstars": "17",
   "2027-04-23|felis": "10",
   "2027-04-30|micromambo": "20",
-  "2027-01-24|mattelliott": "12"
+  "2027-01-24|mattelliott": "12",
+  "2027-01-31|escarteensisters": "12",
+  "2027-02-07|guillegalvan": "12",
+  "2027-02-14|maximilianocalvo": "12",
+  "2027-02-21|blackduckelenasetien": "12",
+  "2027-02-28|hidrogenesse": "12"
  }
 }
