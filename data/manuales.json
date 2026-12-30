@@ -2288,7 +2288,8 @@
   "2027-02-13|ensana": "20:00",
   "2026-12-28|esenzia10anosdehistoria": "19:30",
   "2027-01-16|bloodhunter": "20:00",
-  "2027-02-21|blackduckelenasetien": "18:30"
+  "2027-02-21|blackduckelenasetien": "18:30",
+  "2027-02-26|vertize": "22:00"
  },
  "quitar": [
   {
@@ -3032,6 +3033,10 @@
   {
    "date": "2026-12-26",
    "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
+  },
+  {
+   "date": "2027-04-24",
+   "band": "Ben Poole"
   }
  ],
  "descripciones": {
@@ -3444,6 +3449,10 @@
   "2027-02-07|guillegalvan": "12",
   "2027-02-14|maximilianocalvo": "12",
   "2027-02-21|blackduckelenasetien": "12",
-  "2027-02-28|hidrogenesse": "12"
+  "2027-02-28|hidrogenesse": "12",
+  "2027-03-04|leifdeleeuwbandtributoatheallmanbrothers": "10",
+  "2027-05-14|sickbrains": "17",
+  "2027-05-19|themaharajas": "15",
+  "2027-02-26|vertize": "12"
  }
 }
