@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-02-pirineosgypsyjazzband@zgzenvivo.es
-DTSTAMP:20261229T213814Z
+DTSTAMP:20261230T023610Z
 DTSTART;TZID=Europe/Madrid:20270102T193000
 DTEND;TZID=Europe/Madrid:20270102T213000
 SUMMARY:Pirineos Gypsy Jazz Band · El Refugio del Crápula
