@@ -1,38 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-29",
-   "band": "Pero, ¿qué me estás cantando?, con Kike Lera",
-   "support": "",
-   "venue": "Centro Cívico Delicias",
-   "time": "18:30",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316558",
-   "estilo": "Infantil + Pop + Rock",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-29",
-   "band": "El Mesías",
-   "support": "Atlántida Chamber Orchestra, Michel Bourdoncle (piano), Alexandra Zamfira (soprano), Hamster Vocal Ensemble · dir. Manuel Tévar",
-   "venue": "Sala Luis Galve",
-   "time": "19:30",
-   "url": "https://auditoriozaragoza.com/programacion/el-mesias-concierto-de-navidad/",
-   "estilo": "Clásica",
-   "info": "Concierto de Navidad: Concierto para piano nº 11 en Re mayor y selección de El Mesías de Haendel",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-29",
-   "band": "Rock & Friends",
-   "support": "Reenemigos, Amanda a Faca",
-   "venue": "La Ley Seca",
-   "time": "21:00",
-   "url": "",
-   "estilo": "Rock",
-   "info": "Concierto de fin de año · Entrada libre",
-   "gratis": true
-  },
-  {
    "date": "2026-12-30",
    "band": "Yuri Ramos. Música Irresistible",
    "support": "",
@@ -2101,6 +2069,17 @@
    "url": "",
    "estilo": "Clásica + Bandas sonoras",
    "info": "Espectáculo orquestal presentado por Hans Zimmer"
+  },
+  {
+   "date": "2027-12-29",
+   "band": "B Vocal",
+   "support": "",
+   "venue": "Caja Rural de Aragón",
+   "time": "19:00",
+   "url": "",
+   "estilo": "",
+   "info": "",
+   "gratis": false
   }
  ],
  "estilos": {
@@ -2168,7 +2147,6 @@
   "2027-04-03|joaquinhernandez": "21:00",
   "2027-05-22|latraviataoperadeverdi": "19:00",
   "2027-05-28|kadecsantaanna": "20:00",
-  "2026-12-29|peroquemeestascantandoconkikelera": "18:00",
   "2026-12-31|viicampanadasclandestinascreedence": "16:30",
   "2027-01-08|therapantsinverfest": "19:30",
   "2027-01-02|vermuticswingdeanonuevo": "12:00",
@@ -2176,11 +2154,13 @@
   "2027-01-09|tributototal": "21:00",
   "2027-01-16|quiethorns": "18:00",
   "2027-02-08|laguirlande": "19:30",
-  "2026-12-29|bvocal": "19:00",
   "2027-02-06|belqufestivaldemusicaurbana": "19:00",
   "2027-04-03|lamusicadelasgalaxiasfilmsymphonyorchestra": "19:00",
   "2027-04-18|abbeyroadtributoathebeatles": "19:00",
-  "2027-01-24|mattelliott": "18:30"
+  "2027-01-24|mattelliott": "18:30",
+  "2027-01-31|escarteensisters": "18:30",
+  "2027-02-07|guillegalvan": "18:30",
+  "2027-02-13|ensana": "20:00"
  },
  "quitar": [
   {
@@ -2674,10 +2654,6 @@
    "date": "2027-04-03"
   },
   {
-   "band": "RetroGamer Zaragoza",
-   "date": "2026-12-29"
-  },
-  {
    "band": "El Barrio",
    "date": "2027-09-04"
   },
@@ -2740,10 +2716,6 @@
   {
    "band": "Melon Diesel",
    "date": "2027-04-03"
-  },
-  {
-   "band": "LA FIESTA DE MICKEY",
-   "date": "2026-12-29"
   },
   {
    "band": "LA BELLA Y LA BESTIA",
