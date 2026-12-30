@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-02-grupoelegiaycapillademusicadelpilarconciertodeanonuevo@zgzenvivo.es
-DTSTAMP:20261230T203032Z
+DTSTAMP:20261230T203922Z
 DTSTART;TZID=Europe/Madrid:20270102T180000
 DTEND;TZID=Europe/Madrid:20270102T200000
 SUMMARY:Grupo Elegía y Capilla de Música del Pilar – Concierto de Año Nuevo · Centro Cívico Estación del Norte

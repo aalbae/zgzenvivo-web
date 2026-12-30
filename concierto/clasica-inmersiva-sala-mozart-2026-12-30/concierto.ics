@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-30-clasicainmersiva@zgzenvivo.es
-DTSTAMP:20261230T203032Z
+DTSTAMP:20261230T203921Z
 DTSTART;TZID=Europe/Madrid:20261230T203000
 DTEND;TZID=Europe/Madrid:20261230T223000
 SUMMARY:Clásica Inmersiva · Auditorio de Zaragoza · Sala Mozart

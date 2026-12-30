@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-16-unanocheconfitoyplateroytutributo@zgzenvivo.es
-DTSTAMP:20261230T203032Z
+DTSTAMP:20261230T203921Z
 DTSTART;TZID=Europe/Madrid:20270116T210000
 DTEND;TZID=Europe/Madrid:20270116T230000
 SUMMARY:Una Noche con FITO y PLATERO Y TÚ ‘Tributo’ · La Casa del Loco
