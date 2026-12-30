@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-05-10-invitacionalviaje@zgzenvivo.es
-DTSTAMP:20261230T084931Z
+DTSTAMP:20261230T093129Z
 DTSTART;TZID=Europe/Madrid:20270510T193000
 DTEND;TZID=Europe/Madrid:20270510T213000
 SUMMARY:Invitación al viaje · Auditorio de Zaragoza · Sala Mozart
