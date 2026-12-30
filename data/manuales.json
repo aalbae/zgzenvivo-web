@@ -2193,17 +2193,6 @@
    "info": "Gira «Salas del Barrio»"
   },
   {
-   "date": "2027-12-25",
-   "band": "DIGESTIVO CLUB",
-   "support": "",
-   "venue": "La Ley Seca",
-   "time": "",
-   "url": "",
-   "estilo": "",
-   "info": "",
-   "gratis": false
-  },
-  {
    "date": "2028-05-12",
    "band": "The World of Hans Zimmer – The Immersive Symphony",
    "support": "",
@@ -3475,6 +3464,8 @@
   "2027-02-19|pacopecado": "16,50",
   "2027-04-03|melondiesel": "28,50",
   "2027-11-12|alsafir": "27,50",
-  "2027-04-17|morodookoumelions": "15"
+  "2027-04-17|morodookoumelions": "15",
+  "2027-05-08|malareputacion": "29",
+  "2027-09-25|alejandroastola": "30"
  }
 }
