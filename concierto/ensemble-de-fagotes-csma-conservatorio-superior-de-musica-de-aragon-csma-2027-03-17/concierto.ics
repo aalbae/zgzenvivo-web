@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-03-17-ensembledefagotescsma@zgzenvivo.es
-DTSTAMP:20261230T153522Z
+DTSTAMP:20261230T154828Z
 DTSTART;TZID=Europe/Madrid:20270317T130000
 DTEND;TZID=Europe/Madrid:20270317T150000
 SUMMARY:Ensemble de Fagotes CSMA · Conservatorio Superior de Música de Aragón (CSMA)

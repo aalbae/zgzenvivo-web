@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-12-carlangaseninverfestzaragoza@zgzenvivo.es
-DTSTAMP:20261230T153522Z
+DTSTAMP:20261230T154828Z
 DTSTART;TZID=Europe/Madrid:20270212T220000
 DTEND;TZID=Europe/Madrid:20270213T000000
 SUMMARY:Carlangas en Inverfest Zaragoza · Sala Oasis

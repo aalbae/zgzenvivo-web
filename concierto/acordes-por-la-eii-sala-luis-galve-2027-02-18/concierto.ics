@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-18-acordesporlaeii@zgzenvivo.es
-DTSTAMP:20261230T153522Z
+DTSTAMP:20261230T154828Z
 DTSTART;TZID=Europe/Madrid:20270218T190000
 DTEND;TZID=Europe/Madrid:20270218T210000
 SUMMARY:Acordes por la EII + Quinteto Katharsis\, Coro Tortuga · Auditorio de Zaragoza · Sala Luis Galve
