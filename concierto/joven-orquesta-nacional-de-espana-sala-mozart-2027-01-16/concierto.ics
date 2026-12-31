@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-16-jovenorquestanacionaldeespana@zgzenvivo.es
-DTSTAMP:20261231T141646Z
+DTSTAMP:20261231T143523Z
 DTSTART;TZID=Europe/Madrid:20270116T193000
 DTEND;TZID=Europe/Madrid:20270116T213000
 SUMMARY:Joven Orquesta Nacional de España · Auditorio de Zaragoza · Sala Mozart
