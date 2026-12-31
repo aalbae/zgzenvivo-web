@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-31-nocheviejaenlaplazadelpilar@zgzenvivo.es
-DTSTAMP:20261231T073458Z
+DTSTAMP:20261231T081356Z
 DTSTART;TZID=Europe/Madrid:20261231T230000
 DTEND;TZID=Europe/Madrid:20270101T010000
 SUMMARY:Nochevieja en la Plaza del Pilar + Orquesta Impakto · Plaza del Pilar

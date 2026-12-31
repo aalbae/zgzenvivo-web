@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-17-vermutmolineroconrehenes@zgzenvivo.es
-DTSTAMP:20261231T073458Z
+DTSTAMP:20261231T081356Z
 DTSTART;TZID=Europe/Madrid:20270117T120000
 DTEND;TZID=Europe/Madrid:20270117T140000
 SUMMARY:Vermut Molinero con Rehenes · Moliner7 Terraza (Parque Castillo Palomar)
