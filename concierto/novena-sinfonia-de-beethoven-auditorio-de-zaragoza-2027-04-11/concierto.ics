@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-11-novenasinfoniadebeethoven@zgzenvivo.es
-DTSTAMP:20261231T064913Z
+DTSTAMP:20261231T070924Z
 DTSTART;TZID=Europe/Madrid:20270411T193000
 DTEND;TZID=Europe/Madrid:20270411T213000
 SUMMARY:Novena sinfonía de Beethoven · Auditorio de Zaragoza
