@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-21-bernersymphonieorchester@zgzenvivo.es
-DTSTAMP:20261231T140420Z
+DTSTAMP:20261231T141646Z
 DTSTART;TZID=Europe/Madrid:20270421T193000
 DTEND;TZID=Europe/Madrid:20270421T213000
 SUMMARY:Berner Symphonieorchester · Auditorio de Zaragoza · Sala Mozart

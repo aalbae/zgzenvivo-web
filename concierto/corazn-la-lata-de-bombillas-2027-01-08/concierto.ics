@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-08-corazn@zgzenvivo.es
-DTSTAMP:20261231T140420Z
+DTSTAMP:20261231T141646Z
 DTSTART;TZID=Europe/Madrid:20270108T210000
 DTEND;TZID=Europe/Madrid:20270108T230000
-SUMMARY:Corazn + banda invitada sorpresa · La Lata de Bombillas
+SUMMARY:Corazn + Banda Invitada Sorpresa · La Lata de Bombillas
 LOCATION:La Lata de Bombillas\, Zaragoza
 URL:https://zgzenvivo.es/concierto/corazn-la-lata-de-bombillas-2027-01-08/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/corazn-la-lata-de-bombillas-2027-01-08/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
