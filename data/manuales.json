@@ -1,27 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-30",
-   "band": "Yuri Ramos. Música Irresistible",
-   "support": "",
-   "venue": "Parque de los Incrédulos",
-   "time": "12:00",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317180",
-   "estilo": "Salsa + Rumba",
-   "info": "Navidad en la calle (Ayuntamiento de Zaragoza)",
-   "gratis": true
-  },
-  {
-   "date": "2026-12-30",
-   "band": "El Capitán Elefante",
-   "support": "",
-   "venue": "Sala Creedence",
-   "time": "21:00",
-   "url": "https://www.instagram.com/sala_creedence/",
-   "estilo": "Rock + Indie",
-   "info": "15 años de Sala Creedence 🎂"
-  },
-  {
    "date": "2026-12-31",
    "band": "Happy New Year Fest",
    "support": "",
@@ -2201,7 +2180,6 @@
  },
  "horas": {
   "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
-  "2026-12-30|yuriramosmusicairresistible": "12:00",
   "2027-03-14|bandasinfonicadelconservatoriosuperiordemusicadearagon": "11:30",
   "2027-01-02|aliziamaravillasmikropera": "18:00",
   "2027-01-30|saratoga": "19:30",
