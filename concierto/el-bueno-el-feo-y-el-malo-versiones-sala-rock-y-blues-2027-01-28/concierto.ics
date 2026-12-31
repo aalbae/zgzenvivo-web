@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-28-buenoelfeoyelmaloversiones@zgzenvivo.es
-DTSTAMP:20261231T090146Z
+DTSTAMP:20261231T091007Z
 DTSTART;TZID=Europe/Madrid:20270128T210000
 DTEND;TZID=Europe/Madrid:20270128T230000
 SUMMARY:El Bueno el Feo y el Malo (versiones) · Sala Rock & Blues
