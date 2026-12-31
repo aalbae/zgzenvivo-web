@@ -261,16 +261,6 @@
   },
   {
    "date": "2027-01-05",
-   "band": "Noche de Reyes con Leo Susana",
-   "support": "",
-   "venue": "Moliner 7",
-   "time": "21:00",
-   "url": "https://vivezaragoza.es/hoy/evento/noche-de-reyes-con-leo-susana",
-   "estilo": "Rock + Blues + Folk",
-   "info": ""
-  },
-  {
-   "date": "2027-01-05",
    "band": "Jam del Zorro",
    "support": "Soulmates",
    "venue": "Sala Z",
@@ -3061,6 +3051,10 @@
   {
    "band": "Mayte Martín y José Gálvez",
    "date": "2027-02-10"
+  },
+  {
+   "date": "2027-01-05",
+   "band": "Noche de Reyes con Leo Susana"
   }
  ],
  "descripciones": {
