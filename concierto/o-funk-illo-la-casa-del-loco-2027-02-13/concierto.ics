@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-13-ofunkillo@zgzenvivo.es
-DTSTAMP:20261231T033450Z
+DTSTAMP:20261231T061352Z
 DTSTART;TZID=Europe/Madrid:20270213T213000
 DTEND;TZID=Europe/Madrid:20270213T233000
-SUMMARY:O´funk´illo · La Casa del Loco
+SUMMARY:O´Funk´illo · La Casa del Loco
 LOCATION:La Casa del Loco\, Zaragoza
 URL:https://zgzenvivo.es/concierto/o-funk-illo-la-casa-del-loco-2027-02-13/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/o-funk-illo-la-casa-del-loco-2027-02-13/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
