@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2028-05-12-theworldofhanszimmertheimmersivesymphony@zgzenvivo.es
-DTSTAMP:20261231T070925Z
+DTSTAMP:20261231T073458Z
 DTSTART;TZID=Europe/Madrid:20280512T200000
 DTEND;TZID=Europe/Madrid:20280512T220000
 SUMMARY:The World of Hans Zimmer – The Immersive Symphony · Pabellón Príncipe Felipe
