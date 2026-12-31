@@ -139,6 +139,7 @@ h3.tachado{text-decoration:line-through;text-decoration-color:#e8402f;text-decor
 .gE .cart .lupa{position:absolute;right:3px;bottom:3px;background:rgba(22,22,26,.78);color:#fff;font:600 11px "IBM Plex Sans",sans-serif;padding:1px 5px;border-radius:2px}
 .gE .cart .prog,.gE .cart.foto:after{position:absolute;left:0;right:0;bottom:0;background:rgba(22,22,26,.85);color:#fff;font:600 10px/1.2 "IBM Plex Sans",sans-serif;padding:3px 5px;text-align:left}
 .gE .cart.foto:after{content:'Foto del grupo';right:auto}
+.gE .cart.foto[data-c]:after{content:'Foto: ' attr(data-c);right:0;font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}  /* de dónde sale la foto (31/12) */
 .gE .cart .prog+.lupa,.gE .cart.foto .lupa{top:3px;bottom:auto}
 .gE .mini{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--red);color:#fff;text-align:center;font:400 13px/1 Anton,Impact,sans-serif;text-transform:uppercase}
 .gE .flyer:nth-child(even) .mini{background:var(--vio)}
