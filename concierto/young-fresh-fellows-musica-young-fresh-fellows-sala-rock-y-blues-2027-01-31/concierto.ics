@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-31-youngfreshfellowsmusicayoungfreshfellows@zgzenvivo.es
-DTSTAMP:20261231T085832Z
+DTSTAMP:20261231T090146Z
 DTSTART;TZID=Europe/Madrid:20270131T200000
 DTEND;TZID=Europe/Madrid:20270131T220000
 SUMMARY:Young Fresh Fellows Música Young Fresh Fellows · Sala Rock & Blues
