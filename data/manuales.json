@@ -1,6 +1,28 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
+  },
+  {
+   "date": "2026-12-29",
+   "band": "El Mesías",
+   "support": "Atlántida Chamber Orchestra, Michel Bourdoncle (piano), Alexandra Zamfira (soprano), Hamster Vocal Ensemble · dir. Manuel Tévar",
+   "venue": "Sala Luis Galve",
+   "time": "19:30",
+   "url": "https://auditoriozaragoza.com/programacion/el-mesias-concierto-de-navidad/",
+   "estilo": "Clásica",
+   "info": "Concierto de Navidad: Concierto para piano nº 11 en Re mayor y selección de El Mesías de Haendel",
+   "gratis": false
+  },
+  {
    "date": "2026-12-31",
    "band": "Happy New Year Fest",
    "support": "",
@@ -1482,6 +1504,17 @@
   },
   {
    "date": "2027-03-12",
+   "band": "Rita Payés y Lucía Fumero",
+   "support": "",
+   "venue": "Teatro Principal",
+   "time": "20:00",
+   "url": "https://teatroprincipalzaragoza.com/programacion/",
+   "estilo": "Jazz + Canción de autor",
+   "info": "Rueda Eterna",
+   "gratis": false
+  },
+  {
+   "date": "2027-03-12",
    "band": "Tennessee",
    "support": "",
    "venue": "Sala Luis Galve",
@@ -1532,6 +1565,17 @@
    "url": "https://vivezaragoza.es/hoy/evento/banda-sinfonica-del-conservatorio-superior-de-musica-de-arag",
    "estilo": "Clásica",
    "info": "Conservatorio Superior de Música de Aragón",
+   "gratis": false
+  },
+  {
+   "date": "2027-03-14",
+   "band": "James Rhodes",
+   "support": "",
+   "venue": "Teatro Principal",
+   "time": "19:00",
+   "url": "https://teatroprincipalzaragoza.com/programacion/",
+   "estilo": "Clásica",
+   "info": "Solo Chopin",
    "gratis": false
   },
   {
@@ -2276,7 +2320,8 @@
   "2027-04-03|foyone": "20:00",
   "2027-04-02|zetazen": "20:30",
   "2027-05-14|muchachitobomboinfierno": "22:00",
-  "2027-01-02|manboparty": "21:00"
+  "2027-01-02|manboparty": "21:00",
+  "2026-12-28|esenzia10anosdehistoria": "19:30"
  },
  "quitar": [
   {
@@ -3012,6 +3057,34 @@
   {
    "date": "2027-01-05",
    "band": "Noche de Reyes con Leo Susana"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Somardas Comedy. Especial Fin de Año"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "The Moorland"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Carmen París"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Edu Mecanismo"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
+  },
+  {
+   "date": "2027-02-12",
+   "band": "Rita Payés y Lucía Fumero"
+  },
+  {
+   "date": "2027-02-14",
+   "band": "James Rhodes"
   }
  ],
  "descripciones": {
@@ -3033,7 +3106,9 @@
   "2027-01-10|openmiczgzjunior": "Micro abierto para jóvenes de 14 a 21 años en El Túnel, el centro de artes para jóvenes de Zaragoza Joven. Una mañana de domingo para subirse al escenario y tocar, cantar o rapear temas propios o versiones ante público y con equipo profesional. Gratis, con inscripción previa.",
   "2027-01-29|guinotedeqontaqto": "Noche de punk rock en la Sala Z para celebrar el décimo aniversario de Lenguaje Abierto. Tocan los zaragozanos Guiñote de Qontaqto, con su «zgz panq»; Victimas Club, quinteto de Vitoria-Gasteiz que mezcla fuzz, guitarras sucias y teclados, y los vizcaínos Tiparrakers, punk rock desde Barakaldo. Puertas a las 19:30.",
   "2027-01-02|pirineosgypsyjazzband": "Quinteto de gypsy jazz nacido en 2023: dos guitarras manouche, contrabajo, percusión y la voz de Alicia Canguero. Mezclan el estilo de Django Reinhardt con ritmos cubanos, brasileños y del folclore español, entre temas propios de su primer disco y estándares de swing, samba, rumba y bolero. Taquilla inversa.",
-  "2027-02-26|adamcohen": "Adam Cohen, hijo de Leonard Cohen, trae a la Sala Mozart «Everybody Knows Leonard Cohen», el primer homenaje oficial de la familia desde 2017. Él y, por primera vez, el nieto del cantautor interpretan sus canciones más conocidas, acompañadas de fotografías y material de archivo en un montaje visual del estudio canadiense Moment Factory."
+  "2027-02-26|adamcohen": "Adam Cohen, hijo de Leonard Cohen, trae a la Sala Mozart «Everybody Knows Leonard Cohen», el primer homenaje oficial de la familia desde 2017. Él y, por primera vez, el nieto del cantautor interpretan sus canciones más conocidas, acompañadas de fotografías y material de archivo en un montaje visual del estudio canadiense Moment Factory.",
+  "2027-03-12|ritapayesyluciafumero": "La cantante y trombonista catalana Rita Payés y la pianista y compositora Lucía Fumero presentan «Rueda Eterna», su proyecto a dúo: una propuesta muy personal que pasa con elegancia por el jazz, la canción de autor y las raíces de la música mediterránea y latinoamericana.",
+  "2027-03-14|jamesrhodes": "El pianista y escritor británico James Rhodes, afincado en España y conocido por acercar la música clásica al gran público, presenta «Solo Chopin», un recital dedicado entero a la obra del compositor romántico, con su formato cercano de siempre."
  },
  "precios": {
   "2026-12-25|giuliettafederico": "10",
@@ -3447,6 +3522,8 @@
   "2027-01-23|aindanaokaleborraja": "10",
   "2027-01-15|tres": "10",
   "2027-01-16|tres": "10",
-  "2027-01-03|elmanteldenoa": "12"
+  "2027-01-03|elmanteldenoa": "12",
+  "2027-03-12|ritapayesyluciafumero": "40",
+  "2027-03-14|jamesrhodes": "45"
  }
 }
