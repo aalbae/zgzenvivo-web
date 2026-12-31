@@ -482,6 +482,17 @@
   },
   {
    "date": "2027-01-15",
+   "band": "Tres",
+   "support": "",
+   "venue": "La Campana Underground",
+   "time": "20:30",
+   "url": "https://union25.org/concierto/tres-zaragoza-15-enero-2027/",
+   "estilo": "Jazz",
+   "info": "Trío zaragozano: Jean Pierre Dechamps (piano), Carlos Galán (bajo) y José Antonio Valet (guitarra)",
+   "gratis": false
+  },
+  {
+   "date": "2027-01-15",
    "band": "Mama Ladilla",
    "support": "Paquillo Noseasuste",
    "venue": "Sala Rock & Blues",
@@ -564,6 +575,17 @@
    "url": "https://auditoriozaragoza.com/programacion/",
    "estilo": "Clásica",
    "info": ""
+  },
+  {
+   "date": "2027-01-16",
+   "band": "Tres",
+   "support": "",
+   "venue": "La Campana Underground",
+   "time": "20:30",
+   "url": "https://union25.org/concierto/tres-zaragoza-16-enero-2027/",
+   "estilo": "Jazz",
+   "info": "Trío zaragozano: Jean Pierre Dechamps (piano), Carlos Galán (bajo) y José Antonio Valet (guitarra)",
+   "gratis": false
   },
   {
    "date": "2027-01-16",
@@ -3471,6 +3493,8 @@
   "2027-01-02|doloritas": "14",
   "2027-04-03|musicadelasgalaxiasfilmsymphonyorchestra": "39,50",
   "2027-05-22|traviataoperadeverdi": "30",
-  "2027-01-23|aindanaokaleborraja": "10"
+  "2027-01-23|aindanaokaleborraja": "10",
+  "2027-01-15|tres": "10",
+  "2027-01-16|tres": "10"
  }
 }
