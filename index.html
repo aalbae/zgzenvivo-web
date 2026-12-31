@@ -199,7 +199,7 @@ var YTSVG='<svg class="ytlogo" viewBox="0 0 28 20" width="22" height="16" aria-h
 var PINR='<svg class="pin" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>';
 (function(){var L=document.getElementById('list'),D=document.getElementById('cartd'),DC=document.getElementById('cartc');if(!L||!D)return;
   L.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.cart');if(!b)return;ev.preventDefault();
-    DC.innerHTML='<img src="'+esc(b.dataset.g)+'" alt="'+esc(b.getAttribute('aria-label')||'')+'">'+(b.dataset.p?'<p>'+esc(b.dataset.p)+'</p>':'');
+    DC.innerHTML='<img src="'+esc(b.dataset.g)+'" alt="'+esc(b.getAttribute('aria-label')||'')+'">'+(b.dataset.p?'<p>'+esc(b.dataset.p)+'</p>':'')+(b.dataset.c?'<p style="font-size:.8em;opacity:.8">Foto: '+esc(b.dataset.c)+'</p>':'');
     try{D.showModal()}catch(e){D.setAttribute('open','')}});
   document.getElementById('cartx').onclick=function(){D.close()};D.addEventListener('click',function(ev){if(ev.target===D)D.close()});
   L.addEventListener('mouseover',function(ev){var b=ev.target.closest&&ev.target.closest('.cart');if(!b||b.contains(ev.relatedTarget))return;
@@ -1475,7 +1475,7 @@ function render(){EOM=typeof Map!=='undefined'?new Map():null;try{admEstRender()
     var d=new Date(x.date+'T12:00');
     var c=cartDe(x),nm=nomCorto(x.band),inf=infoDe(x),car;
     if(c){var lab=c.t==='prog'?c.p:c.t==='foto'?'Foto del grupo de '+x.band:'Cartel de '+x.band;
-      car='<button type="button" class="cart'+(c.t==='foto'?' foto':'')+'" data-g="'+esc(cartSrc(c,1))+'"'+(c.t==='prog'?' data-p="'+esc(c.p)+'"':'')+' aria-label="'+esc(lab)+' (ver en grande)"><img src="'+esc(cartSrc(c,0))+'" alt="'+esc(lab)+'"'+(i<8?' fetchpriority="high"':' loading="lazy"')+' decoding="async" referrerpolicy="no-referrer" onerror="this.closest(\'.flyer\').classList.add(\'sincartel\');this.parentNode.outerHTML=\'<div class=mini aria-hidden=true><i>🎵</i><b>'+d.getDate()+' '+MES[d.getMonth()]+'</b></div>\'">'+(c.t==='prog'?'<span class="prog">'+esc(c.p)+'</span>':'')+'<span class="lupa" aria-hidden="true">🔍</span></button>'}
+      car='<button type="button" class="cart'+(c.t==='foto'?' foto':'')+'"'+(c.t==='foto'&&c.c?' data-c="'+esc(c.c)+'"':'')+' data-g="'+esc(cartSrc(c,1))+'"'+(c.t==='prog'?' data-p="'+esc(c.p)+'"':'')+' aria-label="'+esc(lab)+' (ver en grande)"><img src="'+esc(cartSrc(c,0))+'" alt="'+esc(lab)+'"'+(i<8?' fetchpriority="high"':' loading="lazy"')+' decoding="async" referrerpolicy="no-referrer" onerror="this.closest(\'.flyer\').classList.add(\'sincartel\');this.parentNode.outerHTML=\'<div class=mini aria-hidden=true><i>🎵</i><b>'+d.getDate()+' '+MES[d.getMonth()]+'</b></div>\'">'+(c.t==='prog'?'<span class="prog">'+esc(c.p)+'</span>':'')+'<span class="lupa" aria-hidden="true">🔍</span></button>'}
     else car='<div class="mini" aria-hidden="true"><i>🎵</i><b>'+d.getDate()+' '+MES[d.getMonth()]+'</b>'+esc(shortVenue(x.venue)).slice(0,22)+'</div>';
     return'<article class="flyer'+(c?'':' sincartel')+'"><header class="dhead"><time class="date" datetime="'+esc(x.date+(x.time?'T'+x.time:''))+'"><small>'+DIA[d.getDay()]+'</small>'+d.getDate()+' '+MES[d.getMonth()]+'</time>'+(x.free?gratisT(gratisCond(x)):precioT(x))+estTag(x)+'</header>'+car
     +'<h3'+(x.aviso?' class="tachado"':'')+' title="'+esc(x.band)+'">'+esc(x.band)+'</h3>'
