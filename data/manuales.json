@@ -1,6 +1,28 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
+  },
+  {
+   "date": "2026-12-29",
+   "band": "El Mesías",
+   "support": "Atlántida Chamber Orchestra, Michel Bourdoncle (piano), Alexandra Zamfira (soprano), Hamster Vocal Ensemble · dir. Manuel Tévar",
+   "venue": "Sala Luis Galve",
+   "time": "19:30",
+   "url": "https://auditoriozaragoza.com/programacion/el-mesias-concierto-de-navidad/",
+   "estilo": "Clásica",
+   "info": "Concierto de Navidad: Concierto para piano nº 11 en Re mayor y selección de El Mesías de Haendel",
+   "gratis": false
+  },
+  {
    "date": "2027-01-01",
    "band": "Nochevieja en La Casa del Loco",
    "support": "",
@@ -2262,7 +2284,7 @@
   "ARIADNA REDONDO": "Pop de autor + Electrónica"
  },
  "horas": {
-  "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
+  "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:30",
   "2027-03-14|bandasinfonicadelconservatoriosuperiordemusicadearagon": "11:30",
   "2027-01-02|aliziamaravillasmikropera": "18:00",
   "2027-01-30|saratoga": "19:30",
@@ -2312,7 +2334,7 @@
   "2027-04-03|joaquinhernandez": "21:00",
   "2027-05-22|latraviataoperadeverdi": "19:00",
   "2027-05-28|kadecsantaanna": "20:00",
-  "2027-01-08|therapantsinverfest": "19:30",
+  "2027-01-08|therapantsinverfest": "20:00",
   "2027-01-02|vermuticswingdeanonuevo": "12:00",
   "2027-01-10|muyintimojorgecasado": "17:00",
   "2027-01-09|tributototal": "21:00",
@@ -2336,9 +2358,11 @@
   "2027-05-14|muchachitobomboinfierno": "22:00",
   "2027-01-02|manboparty": "21:00",
   "2027-01-05|jamdelzorro": "21:30",
-  "2027-02-20|clearwatercreedencerevivaltributoacreedenceclearwaterrevival": "20:00",
+  "2027-02-20|clearwatercreedencerevivaltributoacreedenceclearwaterrevival": "21:00",
   "2027-01-08|ironmanostributoaironmaiden": "21:30",
-  "2027-04-16|thewatchplaysgenesis": "20:00"
+  "2027-04-16|thewatchplaysgenesis": "20:00",
+  "2026-12-28|esenzia10anosdehistoria": "19:30",
+  "2026-12-31|viicampanadasclandestinascreedence": "16:30"
  },
  "quitar": [
   {
@@ -3190,6 +3214,38 @@
   {
    "band": "Maríaconfussion",
    "date": "2027-02-11"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Somardas Comedy. Especial Fin de Año"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "The Moorland"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Carmen París"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Edu Mecanismo"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
+  },
+  {
+   "date": "2026-12-31",
+   "band": "Happy New Year Fest"
+  },
+  {
+   "date": "2026-12-31",
+   "band": "NOCHEVIEJA"
+  },
+  {
+   "date": "2027-01-09",
+   "band": "Pulso Y Púa Atenea"
   }
  ],
  "descripciones": {
@@ -3223,7 +3279,8 @@
   "2027-02-24|octetodevioloncheloscsma": "El Octeto de Violonchelos del CSMA es una formación integrada por talentosos alumnos y profesores de este conservatorio superior en Zaragoza. Interpretan un cuidado repertorio de música clásica, destacando por la riqueza sonora y la expresividad que aporta la conjunción de ocho violonchelos en un mismo escenario.",
   "2027-02-26|mundochillon": "Radicado en Madrid, el músico granadino Pedro Chillón encabeza Mundo Chillón, una iniciativa con amplia experiencia en el circuito alternativo. Su repertorio combina con singularidad la copla, la rumba, el swing y la tonada festiva de raigambre callejera, fusionando todo ello con composiciones de autor poco convencionales y dosis de surrealismo humorístico.",
   "2027-02-27|iberrockzaragozatributosaextremoduroymarea": "Concierto tributo dedicado al rock urbano español, rindiendo homenaje a dos de las bandas más emblemáticas del género como son Extremoduro y Marea, referentes indiscutibles de la música y la cultura rock nacional.",
-  "2027-04-16|thewatchplaysgenesis": "The Watch es una formación italiana de rock progresivo reconocida internacionalmente por rendir fiel tributo a la época dorada de Genesis entre 1970 y 1976. Con una cuidada puesta en escena y una impresionante recreación vocal e instrumental, la banda revive la esencia y los pasajes más complejos de los años clásicos del legendario grupo británico."
+  "2027-04-16|thewatchplaysgenesis": "The Watch es una formación italiana de rock progresivo reconocida internacionalmente por rendir fiel tributo a la época dorada de Genesis entre 1970 y 1976. Con una cuidada puesta en escena y una impresionante recreación vocal e instrumental, la banda revive la esencia y los pasajes más complejos de los años clásicos del legendario grupo británico.",
+  "2027-01-09|modelo": "Originarios de Zaragoza, los integrantes de este proyecto de electropop empezaron tocando en las calles británicas. Tras publicar en 2024 su EP «Mira Mamá», siguen estrenando canciones con una propuesta rítmica y bailable, cercana al pop rock actual."
  },
  "precios": {
   "2026-12-25|giuliettafederico": "10",
