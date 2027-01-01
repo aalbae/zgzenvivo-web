@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-16-thewatchplaysgenesis@zgzenvivo.es
-DTSTAMP:20270101T034249Z
+DTSTAMP:20270101T061938Z
 DTSTART;TZID=Europe/Madrid:20270416T200000
 DTEND;TZID=Europe/Madrid:20270416T220000
-SUMMARY:THE WATCH PLAYS GENESIS · Teatro de las Esquinas
+SUMMARY:The Watch Plays Genesis · Teatro de las Esquinas
 LOCATION:Teatro de las Esquinas\, Zaragoza
 URL:https://zgzenvivo.es/concierto/the-watch-plays-genesis-teatro-de-las-esquinas-2027-04-16/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/the-watch-plays-genesis-teatro-de-las-esquinas-2027-04-16/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

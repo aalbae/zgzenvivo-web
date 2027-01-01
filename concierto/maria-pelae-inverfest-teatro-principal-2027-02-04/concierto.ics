@@ -4,9 +4,9 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-04-mariapelaeinverfest@zgzenvivo.es
-DTSTAMP:20270101T034250Z
-DTSTART;TZID=Europe/Madrid:20270204T200000
-DTEND;TZID=Europe/Madrid:20270204T220000
+DTSTAMP:20270101T061938Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
 SUMMARY:MARÍA PELÁE. Inverfest · Teatro Principal
 LOCATION:Teatro Principal\, Zaragoza
 URL:https://zgzenvivo.es/concierto/maria-pelae-inverfest-teatro-principal-2027-02-04/
