@@ -2222,6 +2222,17 @@
    "estilo": "Rap + Hip-hop + Urbano"
   },
   {
+   "date": "2027-11-20",
+   "band": "Guxo",
+   "support": "",
+   "venue": "Sala López",
+   "time": "20:30",
+   "url": "https://entrees.es/evento/ext/guxo-si-el-mundo-fuera-perfecto-tour-en-zaragoza-entradas",
+   "estilo": "Urbano + Reggaetón + Dancehall",
+   "info": "Gira «Si el mundo fuera perfecto» · puertas 19:30 · todos los públicos",
+   "gratis": false
+  },
+  {
    "date": "2027-11-26",
    "band": "Embusteros",
    "support": "",
@@ -3607,7 +3618,7 @@
   "2027-11-05|puroindietributoalindieespanol": "10",
   "2027-11-12|tierrasanta": "25",
   "2027-11-18|perrablanco": "24",
-  "2027-11-20|guxo": "19,66",
+  "2027-11-20|guxo": "18",
   "2027-11-20|pecos": "49,50",
   "2027-12-03|fuga": "41,80",
   "2027-12-17|pegatina": "28",
