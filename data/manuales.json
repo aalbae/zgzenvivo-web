@@ -1,6 +1,60 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
+  },
+  {
+   "date": "2026-12-29",
+   "band": "El Mesías",
+   "support": "Atlántida Chamber Orchestra, Michel Bourdoncle (piano), Alexandra Zamfira (soprano), Hamster Vocal Ensemble · dir. Manuel Tévar",
+   "venue": "Sala Luis Galve",
+   "time": "19:30",
+   "url": "https://auditoriozaragoza.com/programacion/el-mesias-concierto-de-navidad/",
+   "estilo": "Clásica",
+   "info": "Concierto de Navidad: Concierto para piano nº 11 en Re mayor y selección de El Mesías de Haendel",
+   "gratis": false
+  },
+  {
+   "date": "2026-12-31",
+   "band": "Vermut de Nochevieja",
+   "support": "Música de la casa",
+   "venue": "Moliner7 Terraza (Parque Castillo Palomar)",
+   "time": "11:00",
+   "url": "https://www.instagram.com/moliner7zgz/",
+   "estilo": "Rock",
+   "info": "Vermut de Nochevieja con picoteo hasta fin de existencias y rock del bueno puesto por la casa.",
+   "gratis": false
+  },
+  {
+   "date": "2026-12-31",
+   "band": "VII Campanadas Clandestinas Creedence",
+   "support": "DJ Manolón",
+   "venue": "Sala Creedence",
+   "time": "16:30",
+   "url": "https://www.instagram.com/sala_creedence/",
+   "estilo": "Fiesta · DJ",
+   "info": "Tardeo desde las 16:30; campanadas a las 18:00 en punto. Música en directo, DJ Manolón, uvas, cotillón y matasuegras."
+  },
+  {
+   "date": "2026-12-31",
+   "band": "Nochevieja en la Plaza del Pilar",
+   "support": "Orquesta Impakto",
+   "venue": "Plaza del Pilar",
+   "time": "23:00",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317089",
+   "estilo": "Orquesta",
+   "info": "Fiesta popular de Nochevieja con la Orquesta Impakto, campanadas y uvas en la plaza.",
+   "gratis": true
+  },
+  {
    "date": "2027-01-01",
    "band": "Nochevieja en La Casa del Loco",
    "support": "",
@@ -199,10 +253,10 @@
    "band": "Jam del Zorro",
    "support": "Soulmates",
    "venue": "Sala Z",
-   "time": "21:00",
+   "time": "21:30",
    "url": "https://www.instagram.com/sala_z_/",
    "estilo": "Rock + Funk",
-   "info": "La Noche de Reyes con Soulmates (rock y funk) y después jam session con escenario abierto · Entrada libre",
+   "info": "Noche de Reyes (del soul) · blues, funk, rock, reggae · escenario abierto · entrada libre",
    "gratis": true
   },
   {
@@ -1296,6 +1350,17 @@
   },
   {
    "date": "2027-02-26",
+   "band": "Mundo Chillón",
+   "support": "",
+   "venue": "El Refugio del Crápula",
+   "time": "21:00",
+   "url": "https://www.planomato.com/es/zaragoza/p/concierto-mundo-chillon-zaragoza",
+   "estilo": "Copla + Rumba + Swing",
+   "info": "",
+   "gratis": false
+  },
+  {
+   "date": "2027-02-26",
    "band": "BIHOTZA",
    "support": "",
    "venue": "La Casa del Loco",
@@ -1759,6 +1824,17 @@
    "aviso": ""
   },
   {
+   "date": "2027-04-17",
+   "band": "Construimos Escaleras",
+   "support": "Duele",
+   "venue": "Sala La Lata de Bombillas",
+   "time": "21:00",
+   "url": "https://www.planomato.com/es/zaragoza/p/construimos-escaleras-duele-zaragoza",
+   "estilo": "Indie",
+   "info": "",
+   "gratis": false
+  },
+  {
    "date": "2027-04-19",
    "band": "PHILHARMONISCHES STREICHQUINTETT BERLIN (PSB)",
    "support": "",
@@ -2178,6 +2254,17 @@
    "estilo": "Rap + Hip-hop + Urbano"
   },
   {
+   "date": "2027-11-26",
+   "band": "Embusteros",
+   "support": "",
+   "venue": "Sala López",
+   "time": "20:30",
+   "url": "https://salalopez.com/",
+   "estilo": "Indie rock",
+   "info": "Puertas 20:00",
+   "gratis": false
+  },
+  {
    "date": "2027-12-03",
    "band": "La Fuga",
    "support": "",
@@ -2262,7 +2349,7 @@
   "ARIADNA REDONDO": "Pop de autor + Electrónica"
  },
  "horas": {
-  "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:00",
+  "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "20:30",
   "2027-03-14|bandasinfonicadelconservatoriosuperiordemusicadearagon": "11:30",
   "2027-01-02|aliziamaravillasmikropera": "18:00",
   "2027-01-30|saratoga": "19:30",
@@ -2334,7 +2421,12 @@
   "2027-04-03|foyone": "20:00",
   "2027-04-02|zetazen": "20:30",
   "2027-05-14|muchachitobomboinfierno": "22:00",
-  "2027-01-02|manboparty": "21:00"
+  "2027-01-02|manboparty": "21:00",
+  "2026-12-28|esenzia10anosdehistoria": "19:30",
+  "2026-12-31|viicampanadasclandestinascreedence": "16:30",
+  "2027-01-05|jamdelzorro": "21:30",
+  "2027-02-20|clearwatercreedencerevivaltributoacreedenceclearwaterrevival": "21:00",
+  "2027-01-08|ironmanostributoaironmaiden": "21:30"
  },
  "quitar": [
   {
@@ -3066,6 +3158,146 @@
   {
    "date": "2027-02-14",
    "band": "James Rhodes"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Somardas Comedy. Especial Fin de Año"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "The Moorland"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Carmen París"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Edu Mecanismo"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
+  },
+  {
+   "date": "2026-12-31",
+   "band": "Happy New Year Fest"
+  },
+  {
+   "date": "2026-12-31",
+   "band": "NOCHEVIEJA"
+  },
+  {
+   "date": "2028-01-08",
+   "band": "IRON MAÑOS"
+  },
+  {
+   "date": "2028-01-09",
+   "band": "Festival PARTIENDO LA PANA ‘Tributos a Estopa y Melendi’"
+  },
+  {
+   "date": "2028-01-15",
+   "band": "BANGALORE CHOIR"
+  },
+  {
+   "date": "2028-01-16",
+   "band": "EL ROCE DE PLATERO Una noche con Fito y Platero y tú"
+  },
+  {
+   "date": "2028-01-23",
+   "band": "RECUERDOS LOCOS ‘Homenaje a El Canto del Loco y Dani Martín’"
+  },
+  {
+   "date": "2028-01-29",
+   "band": "RADAR INDIE"
+  },
+  {
+   "date": "2028-01-30",
+   "band": "SYNCHRONICITY ‘Tributo a The Police’"
+  },
+  {
+   "date": "2028-02-05",
+   "band": "AMERICAN ROCK STARS TRIBUTE FEST ‘Tributo a Rage Against the Machine, System of a Down y Metallica’"
+  },
+  {
+   "date": "2028-02-06",
+   "band": "ÉXTASIS"
+  },
+  {
+   "date": "2028-02-18",
+   "band": "RUPATRUPA"
+  },
+  {
+   "date": "2028-02-20",
+   "band": "CLEARWATER CREEDENCE REVIVAL ‘Tributo a Creedence Clearwater Revival’"
+  },
+  {
+   "date": "2028-02-26",
+   "band": "BIHOTZA"
+  },
+  {
+   "date": "2028-03-06",
+   "band": "DA IGUAL"
+  },
+  {
+   "date": "2028-03-12",
+   "band": "FESTIVAL GRUNGE XXL"
+  },
+  {
+   "date": "2028-03-13",
+   "band": "BOMBAI"
+  },
+  {
+   "date": "2028-04-09",
+   "band": "MERCEDES CAÑAS"
+  },
+  {
+   "date": "2028-04-16",
+   "band": "THESE SMITHS ‘Tributo a The Smiths’"
+  },
+  {
+   "date": "2028-04-30",
+   "band": "NERVE AGENT"
+  },
+  {
+   "date": "2028-05-07",
+   "band": "LINKOLN PARK ‘Tributo a Linkin Park’"
+  },
+  {
+   "date": "2028-11-12",
+   "band": "TIERRA SANTA"
+  },
+  {
+   "date": "2027-12-31",
+   "band": "NOCHEVIEJA"
+  },
+  {
+   "date": "2027-02-20",
+   "band": "Impro Lovers Show"
+  },
+  {
+   "date": "2027-04-24",
+   "band": "Morodo & Okoumé Lions"
+  },
+  {
+   "date": "2027-04-27",
+   "band": "Mercedes Cañas"
+  },
+  {
+   "date": "2027-01-09",
+   "band": "Tributo A Estopa Y Melendi"
+  },
+  {
+   "date": "2027-02-20",
+   "band": "Clearwater Creedence Revival Tributo"
+  },
+  {
+   "date": "2027-04-16",
+   "band": "The Watch plays Genesis: Tales from 1970-1976"
+  },
+  {
+   "date": "2027-04-17",
+   "band": "Construimos Escaleras + Duele"
   }
  ],
  "descripciones": {
@@ -3075,8 +3307,8 @@
   "2027-02-19|pacopecado": "Pase de primera hora de Paco Pecado en La Lata de Bombillas, dentro de Inverfest. Su directo mezcla cumbia, rumba, bolero y ritmos electrónicos con aire de verbena, una propuesta pensada para bailar de principio a fin. Esa misma noche hay un segundo pase, a las 22:00.",
   "2027-03-20|sarria": "Sarria llega al Rock & Blues con su gira «Mi Plan Tour». Hace rock de guitarras con melodías pop y mucho gancho en directo. En 2024 publicó con el sello Esmerarte el disco «El mundo es cruel (pero creo en él)», producido por Paco Loco en su estudio de El Puerto de Santa María.",
   "2027-02-13|musethica": "Musethica es un proyecto nacido en Zaragoza que forma a jóvenes músicos tocando en directo junto a profesionales. En esta sesión de invierno, el violonchelista Louis Rodde comparte escenario con Lena-Marie Stöger, Wiktoria Błaszczak y Parya Moulaei en un programa de cámara con el Divertimento K. 563 de Mozart y el Cuarteto n.º 2 de Arensky.",
-  "2027-02-09|musethica": "Música de cámara en el Rock & Blues: el cuarteto de cuerdas de Musethica, proyecto nacido en Zaragoza que lleva la música clásica a espacios poco habituales, se planta en la sala de la calle Cuatro de Agosto con Louis Rodde, Lena-Marie Stöger, Wiktoria Błaszczak y Parya Moulaei. Una ocasión para escuchar clásica de cerca, con acceso libre hasta completar aforo.",
-  "2027-02-16|musethica": "Segunda cita de Musethica en el Rock & Blues este febrero, ahora con un cuarteto de violas y un quinteto de cuerdas: seis violistas, dos violinistas y un violonchelista. El proyecto, nacido en Zaragoza, forma a jóvenes músicos tocando en directo junto a profesionales y lleva la música de cámara a espacios poco habituales. Acceso libre hasta completar aforo.",
+  "2027-02-09|musethica": "Creado en Zaragoza, el proyecto global Musethica transforma la difusión de la música clásica mediante conciertos de cámara alternativos. Próximamente, un cuarteto integrado por maestros consagrados y promesas extranjeras ofrecerá una actuación especial, fusionando experiencia y juventud sobre el escenario para conectar de manera singular con los asistentes.",
+  "2027-02-16|musethica": "Musethica es una organización y proyecto internacional dedicado a promover la música clásica a través de conciertos interpretados por jóvenes músicos de talento junto a artistas de prestigio. Ofrecen recitales de alta calidad artística con repertorios de cámara que acercan obras fundamentales del género a todo tipo de públicos.",
   "2026-12-28|esenzia10anosdehistoria": "Esenzia es una orquesta de trece músicos y vocalistas, la mayoría navarros, nacida en Olite (Navarra) un 28 de diciembre de 2016. Diez años después, justo el día de su aniversario, celebran su historia en la Sala Mozart con su espectáculo festivo: repertorio actual, mucho baile y el público como protagonista.",
   "2027-01-17|aeternacaledonia": "La orquesta zaragozana Ars Æterna presenta Caledonia, un programa del Romanticismo sinfónico inspirado en la antigua Escocia. Suenan la Obertura Coriolano de Beethoven, la Obertura, Scherzo y Finale de Schumann y la Sinfonía n.º 3 «Escocesa» de Mendelssohn, en el Espacio Shekináh de las Escuelas Pías.",
   "2027-01-03|elprimerconciertodelanosinfonicaciudaddezaragoza": "La Sinfónica Ciudad de Zaragoza, orquesta residente del Auditorio, abre el año en la Sala Mozart con su tradicional concierto de Año Nuevo, dentro del Ciclo de Introducción a la Música. Dirige Laura Pérez Soria y participa el Estudio de Danza María de Ávila, con coreografías de Antonio Ayesta y Claudia Faci.",
@@ -3089,7 +3321,17 @@
   "2027-01-02|pirineosgypsyjazzband": "Quinteto de gypsy jazz nacido en 2023: dos guitarras manouche, contrabajo, percusión y la voz de Alicia Canguero. Mezclan el estilo de Django Reinhardt con ritmos cubanos, brasileños y del folclore español, entre temas propios de su primer disco y estándares de swing, samba, rumba y bolero. Taquilla inversa.",
   "2027-02-26|adamcohen": "Adam Cohen, hijo de Leonard Cohen, trae a la Sala Mozart «Everybody Knows Leonard Cohen», el primer homenaje oficial de la familia desde 2017. Él y, por primera vez, el nieto del cantautor interpretan sus canciones más conocidas, acompañadas de fotografías y material de archivo en un montaje visual del estudio canadiense Moment Factory.",
   "2027-03-12|ritapayesyluciafumero": "La cantante y trombonista catalana Rita Payés y la pianista y compositora Lucía Fumero presentan «Rueda Eterna», su proyecto a dúo: una propuesta muy personal que pasa con elegancia por el jazz, la canción de autor y las raíces de la música mediterránea y latinoamericana.",
-  "2027-03-14|jamesrhodes": "El pianista y escritor británico James Rhodes, afincado en España y conocido por acercar la música clásica al gran público, presenta «Solo Chopin», un recital dedicado entero a la obra del compositor romántico, con su formato cercano de siempre."
+  "2027-03-14|jamesrhodes": "El pianista y escritor británico James Rhodes, afincado en España y conocido por acercar la música clásica al gran público, presenta «Solo Chopin», un recital dedicado entero a la obra del compositor romántico, con su formato cercano de siempre.",
+  "2027-01-09|festivalpartiendolapanatributosaestopaymelendi": "Este evento forma parte del festival Partiendo la Pana, una propuesta musical centrada en rendir homenaje a dos de las figuras más importantes de la música española: el dúo de rumba urbana Estopa y el carismático cantautor de pop-rock Melendi. Los directos repasan los grandes éxitos que han marcado a varias generaciones dentro de estos géneros.",
+  "2027-02-04|mariapelae": "María Peláe es una cantautora malagueña referente de la copla y la canción de autor con tintes modernos y flamencos. Con una marcada personalidad y letras llenas de crítica social y acento andaluz, la artista presenta su aclamado álbum El Evangelio, un trabajo que consolida su exitosa trayectoria en la escena musical nacional.",
+  "2027-02-07|amanciopradainverfest": "Amancio Prada es un veterano cantautor de Ponferrada con una larga trayectoria dedicada a musicar grandes obras poéticas y literarias. En este concierto enmarcado en el ciclo Inverfest, presenta el aniversario de su icónico trabajo sobre el Cántico espiritual, acompañado de su voz, guitarra, violín y violonchelo para ofrecer una propuesta de raíz folk y canción de autor.",
+  "2027-02-20|clearwatercreedencerevivaltributoacreedenceclearwaterrevival": "Integrada por veteranos instrumentistas procedentes de agrupaciones anglosajonas y norteamericanas como Free y The Animals, la reconocida formación Clearwater Creedence Revival rinde tributo con total precisión al catálogo de Creedence Clearwater Revival. Su propuesta en directo despliega un contundente repertorio de rock sureño y clásico repleto de composiciones legendarias e imborrables.",
+  "2027-02-20|spino": "Spino es una formación zaragozana dedicada a los sonidos contundentes del metal en castellano. En esta ocasión comparten escenario en una potente velada conjunta junto a la banda barcelonesa Cöntraband, referentes del hard rock y el heavy rock, ofreciendo un directo imperdible para los amantes de las guitarras afiladas.",
+  "2027-02-23|wdrfunkhausorchester": "La WDR Funkhausorchester es una prestigiosa orquesta sinfónica alemana con sede en Colonia y vinculada a la cadena pública WDR. Su repertorio destaca por fusionar la música clásica con géneros como el jazz sinfónico, el swing y las grandes obras del crossover orquestal del siglo XX.",
+  "2027-02-24|octetodevioloncheloscsma": "El Octeto de Violonchelos del CSMA es una formación integrada por talentosos alumnos y profesores de este conservatorio superior en Zaragoza. Interpretan un cuidado repertorio de música clásica, destacando por la riqueza sonora y la expresividad que aporta la conjunción de ocho violonchelos en un mismo escenario.",
+  "2027-02-26|mundochillon": "Radicado en Madrid, el músico granadino Pedro Chillón encabeza Mundo Chillón, una iniciativa con amplia experiencia en el circuito alternativo. Su repertorio combina con singularidad la copla, la rumba, el swing y la tonada festiva de raigambre callejera, fusionando todo ello con composiciones de autor poco convencionales y dosis de surrealismo humorístico.",
+  "2027-02-27|iberrockzaragozatributosaextremoduroymarea": "Concierto tributo dedicado al rock urbano español, rindiendo homenaje a dos de las bandas más emblemáticas del género como son Extremoduro y Marea, referentes indiscutibles de la música y la cultura rock nacional.",
+  "2027-04-16|thewatchplaysgenesis": "The Watch es una formación italiana de rock progresivo reconocida internacionalmente por rendir fiel tributo a la época dorada de Genesis entre 1970 y 1976. Con una cuidada puesta en escena y una impresionante recreación vocal e instrumental, la banda revive la esencia y los pasajes más complejos de los años clásicos del legendario grupo británico."
  },
  "precios": {
   "2026-12-25|giuliettafederico": "10",
@@ -3137,7 +3379,7 @@
   "2027-01-15|3tres": "10",
   "2027-01-15|axolotesmexicanos": "16,50",
   "2027-01-15|carinoinverfest": "20",
-  "2027-01-15|davidreecesbangalorechoir": "19",
+  "2027-01-15|davidreecesbangalorechoir": "18",
   "2027-01-15|hothands": "12",
   "2027-01-15|mamaladilla": "15",
   "2027-01-15|miguelcostassiniestrototal": "22,70",
@@ -3506,6 +3748,9 @@
   "2027-01-03|elmanteldenoa": "12",
   "2027-03-12|ritapayesyluciafumero": "40",
   "2027-03-14|jamesrhodes": "45",
-  "2027-02-04|mariapelae": "40"
+  "2027-02-04|mariapelae": "40",
+  "2027-04-16|thewatchplaysgenesistalesfrom19701976": "38",
+  "2027-11-26|embusteros": "17",
+  "2027-02-26|mundochillon": "15,60"
  }
 }
