@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-29-juanpardolarisatedtoeva@zgzenvivo.es
-DTSTAMP:20261231T150002Z
+DTSTAMP:20270101T023714Z
 DTSTART;TZID=Europe/Madrid:20270429T193000
 DTEND;TZID=Europe/Madrid:20270429T213000
 SUMMARY:Juan Pardo & Larisa Tedtoeva · Auditorio de Zaragoza
