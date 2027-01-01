@@ -248,3 +248,5 @@ dialog.cartel button{display:block;margin:12px auto 0;font:600 15px "IBM Plex Sa
 
 /* ficha: 'más conciertos' y 'próximos en la sala' debajo del cartel, a todo lo ancho */
 .relac{clear:both;padding-top:18px}
+/* 1-1-2027: en los gratis no hace falta botón de entradas (ya lo dice la etiqueta verde GRATIS) */
+.gE .links a.es-libre{display:none}
