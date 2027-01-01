@@ -1,71 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-26",
-   "band": "Funk Attack, R de Rumba y Pendejo",
-   "support": "",
-   "venue": "Centro Cívico la Almozara",
-   "time": "17:00",
-   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
-   "estilo": "Funk + Rumba",
-   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-29",
-   "band": "El Mesías",
-   "support": "Atlántida Chamber Orchestra, Michel Bourdoncle (piano), Alexandra Zamfira (soprano), Hamster Vocal Ensemble · dir. Manuel Tévar",
-   "venue": "Sala Luis Galve",
-   "time": "19:30",
-   "url": "https://auditoriozaragoza.com/programacion/el-mesias-concierto-de-navidad/",
-   "estilo": "Clásica",
-   "info": "Concierto de Navidad: Concierto para piano nº 11 en Re mayor y selección de El Mesías de Haendel",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-31",
-   "band": "Happy New Year Fest",
-   "support": "",
-   "venue": "Sala Z",
-   "time": "",
-   "url": "https://www.instagram.com/sala_z_/",
-   "estilo": "Fiesta · DJ",
-   "info": "Fiesta de Nochevieja en Sala Z",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-31",
-   "band": "Vermut de Nochevieja",
-   "support": "Música de la casa",
-   "venue": "Moliner7 Terraza (Parque Castillo Palomar)",
-   "time": "11:00",
-   "url": "https://www.instagram.com/moliner7zgz/",
-   "estilo": "Rock",
-   "info": "Vermut de Nochevieja con picoteo hasta fin de existencias y rock del bueno puesto por la casa.",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-31",
-   "band": "VII Campanadas Clandestinas Creedence",
-   "support": "DJ Manolón",
-   "venue": "Sala Creedence",
-   "time": "16:30",
-   "url": "https://www.instagram.com/sala_creedence/",
-   "estilo": "Fiesta · DJ",
-   "info": "Tardeo desde las 16:30; campanadas a las 18:00 en punto. Música en directo, DJ Manolón, uvas, cotillón y matasuegras."
-  },
-  {
-   "date": "2026-12-31",
-   "band": "Nochevieja en la Plaza del Pilar",
-   "support": "Orquesta Impakto",
-   "venue": "Plaza del Pilar",
-   "time": "23:00",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317089",
-   "estilo": "Orquesta",
-   "info": "Fiesta popular de Nochevieja con la Orquesta Impakto, campanadas y uvas en la plaza.",
-   "gratis": true
-  },
-  {
    "date": "2027-01-01",
    "band": "Nochevieja en La Casa del Loco",
    "support": "",
@@ -332,6 +267,18 @@
    "estilo": "Rock + Tributo",
    "gratis": true,
    "info": "Gratis con taquilla inversa"
+  },
+  {
+   "date": "2027-01-09",
+   "band": "Festival PARTIENDO LA PANA ‘Tributos a Estopa y Melendi’",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "time": "20:00",
+   "url": "https://www.arenarock.es/evento/tributo-a-estopa-y-melendi",
+   "estilo": "Tributo",
+   "info": "",
+   "gratis": false,
+   "mantenido": "2027-01-01"
   },
   {
    "date": "2027-01-09",
@@ -1202,6 +1149,18 @@
   },
   {
    "date": "2027-02-20",
+   "band": "CLEARWATER CREEDENCE REVIVAL ‘Tributo a Creedence Clearwater Revival’",
+   "support": "",
+   "venue": "La Casa del Loco",
+   "time": "20:00",
+   "url": "https://mutick.com/e/entradas-clearwater-creedence-revival-zaragoza-2027",
+   "estilo": "Tributo + Rock + Psicodelia + Soul",
+   "info": "",
+   "gratis": false,
+   "mantenido": "2027-01-01"
+  },
+  {
+   "date": "2027-02-20",
    "band": "Pignoise",
    "support": "",
    "venue": "Sala Multiusos",
@@ -1777,6 +1736,18 @@
   },
   {
    "date": "2027-04-16",
+   "band": "THE WATCH PLAYS GENESIS",
+   "support": "",
+   "venue": "Teatro de las Esquinas",
+   "time": "20:00",
+   "url": "https://www.teatrodelasesquinas.com/es/programacion/c/876-the-watch-plays-genesis.html",
+   "estilo": "Tributo + Progresivo + Rock",
+   "info": "",
+   "gratis": false,
+   "mantenido": "2027-01-01"
+  },
+  {
+   "date": "2027-04-16",
    "band": "Un pingüino en mi ascensor",
    "support": "",
    "venue": "Sala Roze",
@@ -2229,6 +2200,39 @@
    "info": "Gira «Salas del Barrio»"
   },
   {
+   "date": "2027-12-31",
+   "band": "Vermut de Nochevieja",
+   "support": "",
+   "venue": "Moliner7 Terraza (Parque Castillo Palomar)",
+   "time": "",
+   "url": "",
+   "estilo": "",
+   "info": "",
+   "gratis": false
+  },
+  {
+   "date": "2027-12-31",
+   "band": "VII Campanadas Clandestinas Creedence",
+   "support": "",
+   "venue": "Sala Creedence",
+   "time": "",
+   "url": "",
+   "estilo": "",
+   "info": "",
+   "gratis": false
+  },
+  {
+   "date": "2027-12-31",
+   "band": "Nochevieja en la Plaza del Pilar",
+   "support": "",
+   "venue": "Plaza del Pilar",
+   "time": "",
+   "url": "",
+   "estilo": "",
+   "info": "",
+   "gratis": false
+  },
+  {
    "date": "2028-05-12",
    "band": "The World of Hans Zimmer – The Immersive Symphony",
    "support": "",
@@ -2308,7 +2312,6 @@
   "2027-04-03|joaquinhernandez": "21:00",
   "2027-05-22|latraviataoperadeverdi": "19:00",
   "2027-05-28|kadecsantaanna": "20:00",
-  "2026-12-31|viicampanadasclandestinascreedence": "16:30",
   "2027-01-08|therapantsinverfest": "20:00",
   "2027-01-02|vermuticswingdeanonuevo": "12:00",
   "2027-01-10|muyintimojorgecasado": "17:00",
@@ -2331,8 +2334,7 @@
   "2027-04-03|foyone": "20:00",
   "2027-04-02|zetazen": "20:30",
   "2027-05-14|muchachitobomboinfierno": "22:00",
-  "2027-01-02|manboparty": "21:00",
-  "2026-12-28|esenzia10anosdehistoria": "19:30"
+  "2027-01-02|manboparty": "21:00"
  },
  "quitar": [
   {
@@ -2986,10 +2988,6 @@
    "band": "DIGESTIVO CLUB"
   },
   {
-   "date": "2026-12-31",
-   "band": "Happy New Year Fest"
-  },
-  {
    "date": "2027-01-01",
    "band": "Nochevieja en La Casa del Loco"
   },
@@ -2998,16 +2996,8 @@
    "band": "Loco: Nochevieja"
   },
   {
-   "date": "2026-12-31",
-   "band": "NOCHEVIEJA"
-  },
-  {
    "date": "2027-04-11",
    "band": "Atlántida Chamber Orchestra ‘9 Sinfonía’"
-  },
-  {
-   "band": "Nochevieja Kroma",
-   "date": "2026-12-31"
   },
   {
    "band": "Edgar Allan Poe Speakeasy",
@@ -3068,26 +3058,6 @@
   {
    "date": "2027-01-05",
    "band": "Noche de Reyes con Leo Susana"
-  },
-  {
-   "date": "2026-12-27",
-   "band": "Somardas Comedy. Especial Fin de Año"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "The Moorland"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Carmen París"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Edu Mecanismo"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
   },
   {
    "date": "2027-02-12",
