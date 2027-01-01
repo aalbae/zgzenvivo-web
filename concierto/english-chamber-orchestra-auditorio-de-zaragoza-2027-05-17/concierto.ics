@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-05-17-englishchamberorchestra@zgzenvivo.es
-DTSTAMP:20270101T093647Z
+DTSTAMP:20270101T094741Z
 DTSTART;TZID=Europe/Madrid:20270517T193000
 DTEND;TZID=Europe/Madrid:20270517T213000
 SUMMARY:English Chamber Orchestra · Auditorio de Zaragoza

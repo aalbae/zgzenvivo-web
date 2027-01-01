@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-03-01-eseoscuroobjetodeldeseo@zgzenvivo.es
-DTSTAMP:20270101T093647Z
+DTSTAMP:20270101T094741Z
 DTSTART;TZID=Europe/Madrid:20270301T193000
 DTEND;TZID=Europe/Madrid:20270301T213000
 SUMMARY:Ese oscuro objeto del deseo · Auditorio de Zaragoza · Sala Luis Galve

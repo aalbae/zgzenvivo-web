@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-24-malwinamasternakgradus@zgzenvivo.es
-DTSTAMP:20270101T093647Z
+DTSTAMP:20270101T094741Z
 DTSTART;TZID=Europe/Madrid:20270124T183000
 DTEND;TZID=Europe/Madrid:20270124T203000
 SUMMARY:Malwina Masternak & Gradus · Auditorio de Zaragoza · Sala Luis Galve
