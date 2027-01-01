@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-30-johnnydynamiteeuropeantour@zgzenvivo.es
-DTSTAMP:20270101T094741Z
+DTSTAMP:20270101T100003Z
 DTSTART;TZID=Europe/Madrid:20270130T210000
 DTEND;TZID=Europe/Madrid:20270130T230000
 SUMMARY:Johnny Dynamite (European Tour) + Lost Tapes · Sala Creedence
