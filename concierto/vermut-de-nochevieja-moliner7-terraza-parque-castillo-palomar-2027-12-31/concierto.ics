@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-31-vermutdenochevieja@zgzenvivo.es
+DTSTAMP:20270101T093647Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Vermut de Nochevieja · Moliner7 Terraza (Parque Castillo Palomar)
+LOCATION:Moliner7 Terraza (Parque Castillo Palomar)\, Zaragoza
+URL:https://zgzenvivo.es/concierto/vermut-de-nochevieja-moliner7-terraza-parque-castillo-palomar-2027-12-31/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/vermut-de-nochevieja-moliner7-terraza-parque-castillo-palomar-2027-12-31/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

@@ -4,9 +4,9 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-05-jamdelzorro@zgzenvivo.es
-DTSTAMP:20270101T093231Z
-DTSTART;TZID=Europe/Madrid:20270105T210000
-DTEND;TZID=Europe/Madrid:20270105T230000
+DTSTAMP:20270101T093647Z
+DTSTART;TZID=Europe/Madrid:20270105T213000
+DTEND;TZID=Europe/Madrid:20270105T233000
 SUMMARY:Jam del Zorro + Soulmates · Sala Z
 LOCATION:Sala Z\, Zaragoza
 URL:https://zgzenvivo.es/concierto/jam-del-zorro-sala-z-2027-01-05/

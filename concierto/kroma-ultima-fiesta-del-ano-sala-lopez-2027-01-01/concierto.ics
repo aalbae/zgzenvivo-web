@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-01-kromaultimafiestadelano@zgzenvivo.es
-DTSTAMP:20270101T093231Z
+DTSTAMP:20270101T093647Z
 DTSTART;TZID=Europe/Madrid:20270101T020000
 DTEND;TZID=Europe/Madrid:20270101T040000
 SUMMARY:Kroma: última fiesta del año · Sala López

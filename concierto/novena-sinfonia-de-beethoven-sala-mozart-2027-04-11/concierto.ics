@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-11-novenasinfoniadebeethoven@zgzenvivo.es
-DTSTAMP:20270101T093231Z
+DTSTAMP:20270101T093647Z
 DTSTART;TZID=Europe/Madrid:20270411T193000
 DTEND;TZID=Europe/Madrid:20270411T213000
 SUMMARY:Novena sinfonía de Beethoven + Atlántida Chamber Orchestra · Auditorio de Zaragoza · Sala Mozart

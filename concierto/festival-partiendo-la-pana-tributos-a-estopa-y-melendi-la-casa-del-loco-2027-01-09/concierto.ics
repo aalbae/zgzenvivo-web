@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZGZ en vivo//Concierto//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-festivalpartiendolapanatributosaestopaymelendi@zgzenvivo.es
+DTSTAMP:20270101T093647Z
+DTSTART;TZID=Europe/Madrid:20270109T203000
+DTEND;TZID=Europe/Madrid:20270109T223000
+SUMMARY:Festival PARTIENDO LA PANA ‘Tributos a Estopa y Melendi’ · La Casa del Loco
+LOCATION:La Casa del Loco\, Zaragoza
+URL:https://zgzenvivo.es/concierto/festival-partiendo-la-pana-tributos-a-estopa-y-melendi-la-casa-del-loco-2027-01-09/
+DESCRIPTION:Más info: https://zgzenvivo.es/concierto/festival-partiendo-la-pana-tributos-a-estopa-y-melendi-la-casa-del-loco-2027-01-09/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
+END:VEVENT
+END:VCALENDAR

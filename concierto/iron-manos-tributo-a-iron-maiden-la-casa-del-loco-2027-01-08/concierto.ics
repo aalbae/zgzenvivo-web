@@ -4,9 +4,9 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-08-ironmanostributoaironmaiden@zgzenvivo.es
-DTSTAMP:20270101T093231Z
-DTSTART;TZID=Europe/Madrid:20270108T210000
-DTEND;TZID=Europe/Madrid:20270108T230000
+DTSTAMP:20270101T093647Z
+DTSTART;TZID=Europe/Madrid:20270108T213000
+DTEND;TZID=Europe/Madrid:20270108T233000
 SUMMARY:IRON MAÑOS- Tributo a IRON MAIDEN · La Casa del Loco
 LOCATION:La Casa del Loco\, Zaragoza
 URL:https://zgzenvivo.es/concierto/iron-manos-tributo-a-iron-maiden-la-casa-del-loco-2027-01-08/

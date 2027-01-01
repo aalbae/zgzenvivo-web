@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-21-orquestareinoaragon@zgzenvivo.es
-DTSTAMP:20270101T093231Z
+DTSTAMP:20270101T093647Z
 DTSTART;TZID=Europe/Madrid:20270221T113000
 DTEND;TZID=Europe/Madrid:20270221T133000
 SUMMARY:Orquesta Reino Aragón · Auditorio de Zaragoza · Sala Mozart
