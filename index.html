@@ -350,6 +350,10 @@ function parseLoco(html){
     if(m){var mo=MN[m[3].toLowerCase()],d=iso(y0,mo,+m[2]),dias=function(x,y){return(new Date(x)-new Date(y))/864e5};
       if(prev&&dias(prev,d)>60){y0++;d=iso(y0,mo,+m[2])}  /* la lista va por fechas: si de pronto vuelve atrás, es que ha cambiado el año */
       else if(!prev&&dias(hoy,d)>60){y0++;d=iso(y0,mo,+m[2])}
+      else if(!prev&&dias(d,hoy)>300){y0--;d=iso(y0,mo,+m[2])}  /* 1-1-2027: la lista empezaba con la Nochevieja de ayer y la tomó como la del año que viene → todo lo demás salía en 2028 */
+      /* y el día de la semana manda: «Sáb 8 enero» tiene que caer en sábado (si no, se prueba el año de antes o el de después) */
+      var DW={lun:1,mar:2,mie:3,'mié':3,jue:4,vie:5,sab:6,'sáb':6,dom:0}[m[1].toLowerCase().slice(0,3)];
+      if(DW!=null&&new Date(d+'T12:00:00Z').getUTCDay()!==DW){[y0-1,y0+1].some(function(y){var x=iso(y,mo,+m[2]);if(new Date(x+'T12:00:00Z').getUTCDay()===DW){y0=y;d=x;return true}})}
       prev=d;if(d<hoy){cur=null;return}  /* ya ha pasado */
       cur={date:d,title:m[4].trim(),sub:''};out.push(cur);return}
     if(cur&&!cur.sub&&/^\(.{3,120}\)$/.test(t))cur.sub=t.slice(1,-1).trim();else if(cur&&!cur.title&&t.length<80)cur.title=t});
