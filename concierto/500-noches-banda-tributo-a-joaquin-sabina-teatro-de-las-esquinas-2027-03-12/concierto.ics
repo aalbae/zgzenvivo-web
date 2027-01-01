@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-03-12-500nochesbandatributoajoaquinsabina@zgzenvivo.es
-DTSTAMP:20270101T085526Z
+DTSTAMP:20270101T093231Z
 DTSTART;TZID=Europe/Madrid:20270312T210000
 DTEND;TZID=Europe/Madrid:20270312T230000
 SUMMARY:500 Noches Banda. Tributo a Joaquín Sabina · Teatro de las Esquinas
