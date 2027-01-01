@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-06-netherlandsphilharmonicorchestra@zgzenvivo.es
-DTSTAMP:20270101T101102Z
+DTSTAMP:20270101T101424Z
 DTSTART;TZID=Europe/Madrid:20270406T193000
 DTEND;TZID=Europe/Madrid:20270406T213000
 SUMMARY:Netherlands Philharmonic Orchestra · Auditorio de Zaragoza · Sala Mozart

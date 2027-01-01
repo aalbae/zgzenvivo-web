@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-03-primerconciertodelanosinfonicaciudaddezaragoza@zgzenvivo.es
-DTSTAMP:20270101T101102Z
+DTSTAMP:20270101T101423Z
 DTSTART;TZID=Europe/Madrid:20270103T113000
 DTEND;TZID=Europe/Madrid:20270103T133000
 SUMMARY:El primer concierto del año · Sinfónica Ciudad de Zaragoza + Estudio de Danza María de Ávila · Auditorio de Zaragoza · Sala Mozart
