@@ -1,60 +1,6 @@
 {
  "conciertos": [
   {
-   "date": "2026-12-26",
-   "band": "Funk Attack, R de Rumba y Pendejo",
-   "support": "",
-   "venue": "Centro Cívico la Almozara",
-   "time": "17:00",
-   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
-   "estilo": "Funk + Rumba",
-   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-29",
-   "band": "El Mesías",
-   "support": "Atlántida Chamber Orchestra, Michel Bourdoncle (piano), Alexandra Zamfira (soprano), Hamster Vocal Ensemble · dir. Manuel Tévar",
-   "venue": "Sala Luis Galve",
-   "time": "19:30",
-   "url": "https://auditoriozaragoza.com/programacion/el-mesias-concierto-de-navidad/",
-   "estilo": "Clásica",
-   "info": "Concierto de Navidad: Concierto para piano nº 11 en Re mayor y selección de El Mesías de Haendel",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-31",
-   "band": "Vermut de Nochevieja",
-   "support": "Música de la casa",
-   "venue": "Moliner7 Terraza (Parque Castillo Palomar)",
-   "time": "11:00",
-   "url": "https://www.instagram.com/moliner7zgz/",
-   "estilo": "Rock",
-   "info": "Vermut de Nochevieja con picoteo hasta fin de existencias y rock del bueno puesto por la casa.",
-   "gratis": false
-  },
-  {
-   "date": "2026-12-31",
-   "band": "VII Campanadas Clandestinas Creedence",
-   "support": "DJ Manolón",
-   "venue": "Sala Creedence",
-   "time": "16:30",
-   "url": "https://www.instagram.com/sala_creedence/",
-   "estilo": "Fiesta · DJ",
-   "info": "Tardeo desde las 16:30; campanadas a las 18:00 en punto. Música en directo, DJ Manolón, uvas, cotillón y matasuegras."
-  },
-  {
-   "date": "2026-12-31",
-   "band": "Nochevieja en la Plaza del Pilar",
-   "support": "Orquesta Impakto",
-   "venue": "Plaza del Pilar",
-   "time": "23:00",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317089",
-   "estilo": "Orquesta",
-   "info": "Fiesta popular de Nochevieja con la Orquesta Impakto, campanadas y uvas en la plaza.",
-   "gratis": true
-  },
-  {
    "date": "2027-01-01",
    "band": "Nochevieja en La Casa del Loco",
    "support": "",
@@ -2422,8 +2368,6 @@
   "2027-04-02|zetazen": "20:30",
   "2027-05-14|muchachitobomboinfierno": "22:00",
   "2027-01-02|manboparty": "21:00",
-  "2026-12-28|esenzia10anosdehistoria": "19:30",
-  "2026-12-31|viicampanadasclandestinascreedence": "16:30",
   "2027-01-05|jamdelzorro": "21:30",
   "2027-02-20|clearwatercreedencerevivaltributoacreedenceclearwaterrevival": "21:00",
   "2027-01-08|ironmanostributoaironmaiden": "21:30"
@@ -3158,34 +3102,6 @@
   {
    "date": "2027-02-14",
    "band": "James Rhodes"
-  },
-  {
-   "date": "2026-12-27",
-   "band": "Somardas Comedy. Especial Fin de Año"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "The Moorland"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Carmen París"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "Edu Mecanismo"
-  },
-  {
-   "date": "2026-12-26",
-   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
-  },
-  {
-   "date": "2026-12-31",
-   "band": "Happy New Year Fest"
-  },
-  {
-   "date": "2026-12-31",
-   "band": "NOCHEVIEJA"
   },
   {
    "date": "2028-01-08",
