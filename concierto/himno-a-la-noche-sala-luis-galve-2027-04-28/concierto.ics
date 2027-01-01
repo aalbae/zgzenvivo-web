@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-28-himnoalanoche@zgzenvivo.es
-DTSTAMP:20270101T100355Z
+DTSTAMP:20270101T101102Z
 DTSTART;TZID=Europe/Madrid:20270428T193000
 DTEND;TZID=Europe/Madrid:20270428T213000
 SUMMARY:Himno a la noche · Auditorio de Zaragoza · Sala Luis Galve

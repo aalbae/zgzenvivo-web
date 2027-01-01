@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-06-03-federicoalbanesethebluehour@zgzenvivo.es
-DTSTAMP:20270101T100355Z
+DTSTAMP:20270101T101102Z
 DTSTART;TZID=Europe/Madrid:20270603T200000
 DTEND;TZID=Europe/Madrid:20270603T220000
 SUMMARY:Federico Albanese - The Blue Hour · Auditorio de Zaragoza · Sala Luis Galve
