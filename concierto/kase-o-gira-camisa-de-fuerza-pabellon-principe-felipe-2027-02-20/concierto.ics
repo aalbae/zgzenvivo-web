@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-20-kaseogiracamisadefuerza@zgzenvivo.es
-DTSTAMP:20270102T061315Z
+DTSTAMP:20270102T090011Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
 SUMMARY:Kase.O. Gira Camisa de Fuerza · Pabellón Príncipe Felipe

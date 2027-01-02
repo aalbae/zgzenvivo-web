@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-26-catherinerussell@zgzenvivo.es
-DTSTAMP:20270102T061315Z
+DTSTAMP:20270102T090011Z
 DTSTART;TZID=Europe/Madrid:20270226T200000
 DTEND;TZID=Europe/Madrid:20270226T220000
 SUMMARY:Catherine Russell · Auditorio de Zaragoza · Sala Luis Galve
