@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-03-vermutmolineroconnitawild@zgzenvivo.es
-DTSTAMP:20270102T023609Z
+DTSTAMP:20270102T031719Z
 DTSTART;TZID=Europe/Madrid:20270103T120000
 DTEND;TZID=Europe/Madrid:20270103T140000
 SUMMARY:Vermut Molinero con Nita Wild · Moliner7 Terraza (Parque Castillo Palomar)
