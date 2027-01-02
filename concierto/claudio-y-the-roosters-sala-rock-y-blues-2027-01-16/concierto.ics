@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-16-claudiotheroosters@zgzenvivo.es
-DTSTAMP:20270102T031718Z
+DTSTAMP:20270102T061315Z
 DTSTART;TZID=Europe/Madrid:20270116T210000
 DTEND;TZID=Europe/Madrid:20270116T230000
-SUMMARY:CLAUDIO & THE ROOSTERS · Sala Rock & Blues
+SUMMARY:Claudio & The Roosters · Sala Rock & Blues
 LOCATION:Sala Rock & Blues\, Zaragoza
 URL:https://zgzenvivo.es/concierto/claudio-y-the-roosters-sala-rock-y-blues-2027-01-16/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/claudio-y-the-roosters-sala-rock-y-blues-2027-01-16/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-05-07-linkolnparktributoalinkinpark@zgzenvivo.es
-DTSTAMP:20270102T031719Z
+DTSTAMP:20270102T061315Z
 DTSTART;TZID=Europe/Madrid:20270507T210000
 DTEND;TZID=Europe/Madrid:20270507T230000
 SUMMARY:Linkoln Park (Tributo a Linkin Park) · La Casa del Loco

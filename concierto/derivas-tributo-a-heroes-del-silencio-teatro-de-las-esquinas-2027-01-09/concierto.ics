@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-09-derivastributoaheroesdelsilencio@zgzenvivo.es
-DTSTAMP:20270102T031719Z
+DTSTAMP:20270102T061315Z
 DTSTART;TZID=Europe/Madrid:20270109T210000
 DTEND;TZID=Europe/Madrid:20270109T230000
 SUMMARY:Derivas. Tributo a Héroes del Silencio · Teatro de las Esquinas

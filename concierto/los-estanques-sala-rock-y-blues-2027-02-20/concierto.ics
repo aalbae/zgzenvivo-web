@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-20-losestanques@zgzenvivo.es
-DTSTAMP:20270102T031718Z
+DTSTAMP:20270102T061315Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
-SUMMARY:LOS ESTANQUES · Sala Rock & Blues
+SUMMARY:Los Estanques · Sala Rock & Blues
 LOCATION:Sala Rock & Blues\, Zaragoza
 URL:https://zgzenvivo.es/concierto/los-estanques-sala-rock-y-blues-2027-02-20/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/los-estanques-sala-rock-y-blues-2027-02-20/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

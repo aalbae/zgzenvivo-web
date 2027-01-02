@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-23-felis@zgzenvivo.es
-DTSTAMP:20270102T031719Z
+DTSTAMP:20270102T061315Z
 DTSTART;TZID=Europe/Madrid:20270423T210000
 DTEND;TZID=Europe/Madrid:20270423T230000
-SUMMARY:FÉLIS · Sala Rock & Blues
+SUMMARY:Félis · Sala Rock & Blues
 LOCATION:Sala Rock & Blues\, Zaragoza
 URL:https://zgzenvivo.es/concierto/felis-sala-rock-y-blues-2027-04-23/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/felis-sala-rock-y-blues-2027-04-23/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-25-thomaskretzschmar4tet@zgzenvivo.es
-DTSTAMP:20270102T031719Z
+DTSTAMP:20270102T061315Z
 DTSTART;TZID=Europe/Madrid:20270425T200000
 DTEND;TZID=Europe/Madrid:20270425T220000
-SUMMARY:THOMAS KRETZSCHMAR 4TET · Sala Rock & Blues
+SUMMARY:Thomas Kretzschmar 4Tet · Sala Rock & Blues
 LOCATION:Sala Rock & Blues\, Zaragoza
 URL:https://zgzenvivo.es/concierto/thomas-kretzschmar-4tet-sala-rock-y-blues-2027-04-25/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/thomas-kretzschmar-4tet-sala-rock-y-blues-2027-04-25/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

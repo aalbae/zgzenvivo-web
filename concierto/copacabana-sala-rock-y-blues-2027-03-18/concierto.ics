@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-03-18-copacabana@zgzenvivo.es
-DTSTAMP:20270102T031719Z
+DTSTAMP:20270102T061315Z
 DTSTART;TZID=Europe/Madrid:20270318T210000
 DTEND;TZID=Europe/Madrid:20270318T230000
-SUMMARY:COPACABANA · Sala Rock & Blues
+SUMMARY:Copacabana · Sala Rock & Blues
 LOCATION:Sala Rock & Blues\, Zaragoza
 URL:https://zgzenvivo.es/concierto/copacabana-sala-rock-y-blues-2027-03-18/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/copacabana-sala-rock-y-blues-2027-03-18/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

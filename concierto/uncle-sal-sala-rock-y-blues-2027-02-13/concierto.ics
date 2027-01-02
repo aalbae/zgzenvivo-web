@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-13-unclesal@zgzenvivo.es
-DTSTAMP:20270102T031718Z
+DTSTAMP:20270102T061315Z
 DTSTART;TZID=Europe/Madrid:20270213T210000
 DTEND;TZID=Europe/Madrid:20270213T230000
-SUMMARY:UNCLE SAL · Sala Rock & Blues
+SUMMARY:Uncle Sal · Sala Rock & Blues
 LOCATION:Sala Rock & Blues\, Zaragoza
 URL:https://zgzenvivo.es/concierto/uncle-sal-sala-rock-y-blues-2027-02-13/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/uncle-sal-sala-rock-y-blues-2027-02-13/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

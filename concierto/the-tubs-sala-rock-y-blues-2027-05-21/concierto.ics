@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-05-21-thetubs@zgzenvivo.es
-DTSTAMP:20270102T031719Z
+DTSTAMP:20270102T061315Z
 DTSTART;TZID=Europe/Madrid:20270521T210000
 DTEND;TZID=Europe/Madrid:20270521T230000
-SUMMARY:THE TUBS · Sala Rock & Blues
+SUMMARY:The Tubs · Sala Rock & Blues
 LOCATION:Sala Rock & Blues\, Zaragoza
 URL:https://zgzenvivo.es/concierto/the-tubs-sala-rock-y-blues-2027-05-21/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/the-tubs-sala-rock-y-blues-2027-05-21/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

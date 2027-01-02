@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-05-14-sickbrains@zgzenvivo.es
-DTSTAMP:20270102T031719Z
+DTSTAMP:20270102T061315Z
 DTSTART;TZID=Europe/Madrid:20270514T210000
 DTEND;TZID=Europe/Madrid:20270514T230000
-SUMMARY:SICK BRAINS · Sala Rock & Blues
+SUMMARY:Sick Brains · Sala Rock & Blues
 LOCATION:Sala Rock & Blues\, Zaragoza
 URL:https://zgzenvivo.es/concierto/sick-brains-sala-rock-y-blues-2027-05-14/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/sick-brains-sala-rock-y-blues-2027-05-14/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.

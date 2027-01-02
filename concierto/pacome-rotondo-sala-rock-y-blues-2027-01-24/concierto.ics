@@ -4,10 +4,10 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-24-pacomerotondo@zgzenvivo.es
-DTSTAMP:20270102T031719Z
+DTSTAMP:20270102T061315Z
 DTSTART;TZID=Europe/Madrid:20270124T200000
 DTEND;TZID=Europe/Madrid:20270124T220000
-SUMMARY:PACOME ROTONDO · Sala Rock & Blues
+SUMMARY:Pacome Rotondo · Sala Rock & Blues
 LOCATION:Sala Rock & Blues\, Zaragoza
 URL:https://zgzenvivo.es/concierto/pacome-rotondo-sala-rock-y-blues-2027-01-24/
 DESCRIPTION:Más info: https://zgzenvivo.es/concierto/pacome-rotondo-sala-rock-y-blues-2027-01-24/\nDatos de ZGZ en vivo. Confirma en la sala antes de ir.
