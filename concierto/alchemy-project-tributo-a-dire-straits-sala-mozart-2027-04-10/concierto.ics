@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-04-10-alchemyprojecttributoadirestraits@zgzenvivo.es
-DTSTAMP:20270101T122305Z
+DTSTAMP:20270102T023609Z
 DTSTART;TZID=Europe/Madrid:20270410T203000
 DTEND;TZID=Europe/Madrid:20270410T223000
 SUMMARY:Alchemy Project. Tributo a Dire Straits · Auditorio de Zaragoza · Sala Mozart

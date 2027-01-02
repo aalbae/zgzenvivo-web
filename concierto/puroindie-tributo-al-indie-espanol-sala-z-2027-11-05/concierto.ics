@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-11-05-puroindietributoalindieespanol@zgzenvivo.es
-DTSTAMP:20270101T122305Z
+DTSTAMP:20270102T023609Z
 DTSTART;TZID=Europe/Madrid:20271105T210000
 DTEND;TZID=Europe/Madrid:20271105T230000
 SUMMARY:PuroIndie. Tributo al Indie Español · Sala Z
