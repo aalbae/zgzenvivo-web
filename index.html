@@ -154,7 +154,7 @@ var CART={},CWEB={},FICHAS={},SALAW={},CART_OK=false;
 function ck(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]/g,'')}
 function cargaCarteles(){
   function j(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return null})}
-  return Promise.all([j('carteles/carteles.json'),j('data/carteles_web.json'),j('data/fichas.json'),j('data/salas.json')]).then(function(r){SALAW=r[3]||{};
+  return Promise.all([j('carteles/carteles.json'),j('data/carteles_web.json'),j('data/fichas.json'),j('data/salas.json'),j('data/entradas.json')]).then(function(r){SALAW=r[3]||{};ENTR=r[4]||{};
     (r[0]||[]).forEach(function(e){(CART[e.f]=CART[e.f]||[]).push(e)});
     var w=r[1]||{};for(var k in w){var p=k.split('|');if(p.length<2||!w[k]||!w[k].img)continue;(CWEB[p[0]]=CWEB[p[0]]||[]).push({k:ck(p[1]).slice(0,14),u:w[k].m||w[k].img,ug:w[k].g||w[k].img,t:'web'})}
     FICHAS=r[2]||{};CART_OK=true;try{if(gigs&&gigs.length&&!document.querySelector('#list .cart'))render()}catch(e){}})}
@@ -166,7 +166,17 @@ function cartBusca(lista,k){if(!lista)return null;var i,e;
 function cartDe(x){if(x.news)return null;var k=ck(x.band),c=cartBusca(CART[x.date],k),w=cartBusca(CWEB[x.date],k);if(c&&c.t==='no')return null;if(c&&c.t==='propia'&&w)return w;return c||w}  /* propia = tarjeta nuestra: gana el cartel oficial aprobado */  /* t:'no' = el del robot está mal */
 function cartSrc(e,grande){return e.i?'carteles/'+(grande?'g':'m')+'/'+e.i+'.jpg':(grande&&e.ug?e.ug:e.u)}  /* los del robot: guardados en data/carteles (m y g) */
 var TICKETERA=/qr4events|zgzenvivo\.es\/carteles\/g\/[\w-]*-entradas\.|entradium|taquilla\.com|enterticket|feverup|fourvenues|dice\.fm|ticketmaster|entradas\.com|mutick|woutick|tickety|entradas\.plus|elcorteingles|ibercaja\.es|janto|lalatadebombillas|salaoasis|salalopez|jacksonlive|arenarock|sweetcaroline|creedencesound|notikumi|thelastseat|entrance|ticketswap|wegow|giglon|aragontickets|kultur/i;
-function entradasDe(x){return x.tix||(TICKETERA.test(x.url||'')?x.url:tix(x))}
+/* 2-1-2027: el botón va directo a donde se compra: la ticketera de la agenda, la que ha encontrado la revisión IA (data/entradas.json),
+   la página de venta de la sala… y solo si no hay nada, Google */
+var ENTR={};
+/* la página de ESE concierto en la web de la sala (de ahí se compra): cuenta como enlace directo */
+var PAG_SALA=/rockandbluescafe\.com\/conciertos\/[^\/?#]+|auditoriozaragoza\.com\/programacion\/[^\/?#]+|teatrodelasesquinas\.com\/es\/programacion\/c\/|teatroprincipalzaragoza\.com\/evento\/|salalopez\.com\/project\/|sweetcaroline\.app\/venta-de-entradas\//i;
+function esVenta(u){return !!u&&(PAG_SALA.test(u)||(TICKETERA.test(u)&&!/salalopez\.com\/eventos\/?$/.test(u)))}
+var SALA_VENTA=[[/mozart|luis galve|multiusos|auditorio de zaragoza/i,'https://www.auditoriozaragoza.com/programacion/'],[/esquinas/i,'https://www.teatrodelasesquinas.com/es/programacion/'],[/rock ?(&|and|n) ?blues/i,'https://www.rockandbluescafe.com/conciertos/'],[/lata de bombillas/i,'https://entradas.lalatadebombillas.es/'],[/oasis/i,'https://www.salaoasis.com/'],[/l[oó]pez/i,'https://salalopez.com/'],[/utop[ií]a/i,'https://www.taquilla.com/zaragoza/sala-utopia-zaragoza'],[/creedence/i,'https://creedencesound.com/agenda_creedence'],[/casa del loco/i,'https://www.arenarock.es/'],[/teatro principal/i,'https://teatroprincipalzaragoza.com/programacion/']];
+function salaVenta(v){for(var i=0;i<SALA_VENTA.length;i++)if(SALA_VENTA[i][0].test(v||''))return SALA_VENTA[i][1];return''}
+function entradasDe(x){if(esVenta(x.tix))return x.tix;if(esVenta(x.url))return x.url;
+  var k=x.date+'|'+String(x.band||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+  return ENTR[k]||(x.tix&&!/songkick|google\./i.test(x.tix)?x.tix:'')||salaVenta(x.venue)||tix(x)}
 
 /* "Gratis" + info sin repetir: si la info ya dice "Gratis con…" va solo esa línea (en verde);
    si dice "Entrada libre / Acceso libre / Entrada gratuita" se quita ese trozo porque ya pone "Gratis" */
@@ -489,8 +499,12 @@ function parseLopez(html){
     var title=m[1].replace(/\|?\s*sold\s*out\s*\|?/ig,' ').replace(/\binverfest\b/ig,' ').replace(/[|·\-–]?\s*\b(vibra mahou|mahou|ambar|estrella galicia|son estrella galicia)\b\s*[|·\-–]?/ig,' ').replace(/^[\s|\-–]+|[\s|\-–]+$/g,'').replace(/\s+/g,' ').trim();
     if(!title||/party|fiesta|nochevieja|tardeo|remember|session|sesi[oó]n|flow 2000/i.test(title))return;
     var mo=LMES[m[3].toLowerCase().slice(0,3)],d=iso(y,mo,+m[2]);if(d<ds(-1)){if(d>=ds(-60))return;d=iso(y+1,mo,+m[2])}  /* sin año: uno de hace unos días ya ha pasado (no es del año que viene) */
-    var k=d+'|'+vkey(title);if(seen[k])return;seen[k]=1;
-    out.push({date:d,band:title,support:'',genre:'',venue:'Sala López',city:'Zaragoza',time:pad(m[4])+':'+m[5],url:'https://salalopez.com/eventos/'})});
+    var k=d+'|'+vkey(title);if(seen[k])return;
+    /* 2-1-2027: la página de cada concierto (salalopez.com/project/…): el enlace más cercano que sea solo de este concierto */
+    var u='https://salalopez.com/eventos/',n=el;for(var i=0;i<5&&n;i++,n=n.parentElement){var L=n.tagName==='A'?[n]:[].slice.call(n.querySelectorAll?n.querySelectorAll('a[href*="/project/"]'):[]);L=L.filter(function(a){return /\/project\//.test(a.getAttribute('href')||'')});
+      var hs=L.map(function(a){return a.getAttribute('href')}).filter(function(h,j,A){return A.indexOf(h)===j});if(hs.length===1){u=hs[0].indexOf('http')===0?hs[0]:'https://salalopez.com'+(hs[0][0]==='/'?'':'/')+hs[0];break}if(hs.length>1){if(i===0)return;break}}  /* si el bloque tiene varios conciertos, se espera al de dentro */
+    seen[k]=1;
+    out.push({date:d,band:title,support:'',genre:'',venue:'Sala López',city:'Zaragoza',time:pad(m[4])+':'+m[5],url:u})});
   return out}
 
 /* ---------- Zaragoza Heavy ---------- */
@@ -1545,7 +1559,7 @@ var AG=[],RS=[],STA=[],STR=[],SAVED=[],hora0='',AR=[],VAR=[],FU={};  /* AR: conc
 /* el mismo concierto puede venir de varias agendas: si una no trae la hora (o teloneros, estilo o enlace) se coge de otra */
 /* enlaces que llevan a la portada de una agenda y no a la ficha del concierto */
 function urlGen(u){return !u||/^https?:\/\/[^\/]+\/?$/.test(u)||/zaragozaheavy\.es\/agenda\/?$|planomato\.com\/es\/zaragoza\/conciertos\/?$|convoca\.la\/?$/.test(u)}
-function fillGig(a,b,soloHora){if(!a||!b||a===b)return;if(!a.time&&b.time)a.time=b.time;if(!a.tix&&b.tix)a.tix=b.tix;if(!a.pr&&b.pr)a.pr=b.pr;if(!a.free&&b.free&&!a.man)a.free=1;  /* lo puesto a mano manda: si no lo marcamos gratis, no se vuelve gratis por otra agenda */if(soloHora)return;if(!a.support&&b.support)a.support=b.support;if(!a.genre&&b.genre)a.genre=b.genre;if((urlGen(a.url)||a.news)&&b.url&&!urlGen(b.url)&&!b.news){a.url=b.url;a.news=0}}
+function fillGig(a,b,soloHora){if(!a||!b||a===b)return;if(!a.time&&b.time)a.time=b.time;if(!a.tix&&b.tix)a.tix=b.tix;if(!esVenta(a.tix)&&!esVenta(a.url)&&esVenta(b.url))a.tix=b.url;  /* 2-1-2027: si otra fuente del mismo concierto es la web de la sala o la ticketera (p. ej. salalopez.com/project/…), el botón va ahí */if(!a.pr&&b.pr)a.pr=b.pr;if(!a.free&&b.free&&!a.man)a.free=1;  /* lo puesto a mano manda: si no lo marcamos gratis, no se vuelve gratis por otra agenda */if(soloHora)return;if(!a.support&&b.support)a.support=b.support;if(!a.genre&&b.genre)a.genre=b.genre;if((urlGen(a.url)||a.news)&&b.url&&!urlGen(b.url)&&!b.news){a.url=b.url;a.news=0}}
 function merge(){var seen={},all=[];manAll().concat(AG,RS).forEach(function(g){var k=g.date+'|'+bkey(g.band);if(g.man&&seen[k]&&seen[k].man&&g.time&&seen[k].time&&g.time!==seen[k].time)k+='|'+g.time;  /* dos pases puestos a mano: dos fichas */
   if(seen[k]){fillGig(seen[k],g);return}seen[k]=g;all.push(g)});
   SAVED.forEach(function(g){fillGig(seen[g.date+'|'+bkey(g.band)],g,1)});  /* y si ninguna agenda en directo la trae, la de la copia guardada */
