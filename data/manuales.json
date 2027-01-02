@@ -834,6 +834,17 @@
   },
   {
    "date": "2027-01-30",
+   "band": "Micro libre Now or Never",
+   "support": "",
+   "venue": "AVV Arrebato",
+   "time": "",
+   "url": "https://www.instagram.com/nowornever.zgz/",
+   "estilo": "Fiesta · Micro libre",
+   "info": "Sesión de micro libre organizada por Now or Never con la AVV Arrebato",
+   "gratis": false
+  },
+  {
+   "date": "2027-01-30",
    "band": "Johnny Dynamite (European Tour)",
    "support": "Lost Tapes",
    "venue": "Sala Creedence",
@@ -2420,7 +2431,11 @@
   "2027-01-08|ironmanostributoaironmaiden": "21:30",
   "2027-04-16|thewatchplaysgenesis": "20:00",
   "2026-12-28|esenzia10anosdehistoria": "19:30",
-  "2026-12-31|viicampanadasclandestinascreedence": "16:30"
+  "2026-12-31|viicampanadasclandestinascreedence": "16:30",
+  "2027-02-27|tiburonagps": "21:00",
+  "2027-03-03|miguelmontalbanthesouthernvultures": "21:00",
+  "2027-04-29|benpoole": "21:00",
+  "2027-05-06|larrycambellandteresawilliams": "21:00"
  },
  "quitar": [
   {
@@ -3762,6 +3777,7 @@
   "2027-02-04|mariapelae": "40",
   "2027-04-16|thewatchplaysgenesistalesfrom19701976": "38",
   "2027-11-26|embusteros": "17",
-  "2027-02-26|mundochillon": "15,60"
+  "2027-02-26|mundochillon": "15,60",
+  "2027-05-06|larrycampbellteresawilliams": "20"
  }
 }
