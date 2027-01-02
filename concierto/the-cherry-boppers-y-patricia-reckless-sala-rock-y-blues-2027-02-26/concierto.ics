@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-26-thecherrybopperspatriciareckless@zgzenvivo.es
-DTSTAMP:20270102T094513Z
+DTSTAMP:20270102T114127Z
 DTSTART;TZID=Europe/Madrid:20270226T210000
 DTEND;TZID=Europe/Madrid:20270226T230000
 SUMMARY:The Cherry Boppers & Patricia Reckless · Sala Rock & Blues

@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-23-vermutmolineroconstartapart@zgzenvivo.es
-DTSTAMP:20270102T094513Z
+DTSTAMP:20270102T114128Z
 DTSTART;TZID=Europe/Madrid:20270123T120000
 DTEND;TZID=Europe/Madrid:20270123T140000
 SUMMARY:Vermut Molinero con Startapart · Moliner7 Terraza (Parque Castillo Palomar)
