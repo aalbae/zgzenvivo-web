@@ -4,7 +4,7 @@ PRODID:-//ZGZ en vivo//Concierto//ES
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-09-royalconcertgebouworchestra@zgzenvivo.es
-DTSTAMP:20270102T093412Z
+DTSTAMP:20270102T094513Z
 DTSTART;TZID=Europe/Madrid:20270209T193000
 DTEND;TZID=Europe/Madrid:20270209T213000
 SUMMARY:Royal Concertgebouw Orchestra · Auditorio de Zaragoza · Sala Mozart
