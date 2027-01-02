@@ -1,6 +1,94 @@
 {
  "conciertos": [
   {
+   "date": "2026-12-26",
+   "band": "Funk Attack, R de Rumba y Pendejo",
+   "support": "",
+   "venue": "Centro Cívico la Almozara",
+   "time": "17:00",
+   "url": "https://www.aragonmusical.com/agenda/te-debo-un-baile/",
+   "estilo": "Funk + Rumba",
+   "info": "Te Debo un Baile: homenaje a las salas que marcaron historia (Desafinado, 2001). Funk Attack hace un homenaje a James Brown",
+   "gratis": false
+  },
+  {
+   "date": "2026-12-29",
+   "band": "El Mesías",
+   "support": "Atlántida Chamber Orchestra, Michel Bourdoncle (piano), Alexandra Zamfira (soprano), Hamster Vocal Ensemble · dir. Manuel Tévar",
+   "venue": "Sala Luis Galve",
+   "time": "19:30",
+   "url": "https://auditoriozaragoza.com/programacion/el-mesias-concierto-de-navidad/",
+   "estilo": "Clásica",
+   "info": "Concierto de Navidad: Concierto para piano nº 11 en Re mayor y selección de El Mesías de Haendel",
+   "gratis": false
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Nochevieja en Tony Wilson",
+   "support": "Alex Curreya, Eleven, Fantasmas Amarillos (DJs)",
+   "venue": "Tony Wilson & Social Club",
+   "time": "00:30",
+   "url": "https://www.instagram.com/p/DhVbPtTliq7/",
+   "estilo": "Fiesta · DJ",
+   "info": "Fiesta de Nochevieja con DJs después de las uvas. Gratis hasta completar aforo.",
+   "gratis": true
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Nochevieja en Utopía",
+   "support": "Ambiente y música de la casa",
+   "venue": "Sala Utopía",
+   "time": "00:30",
+   "url": "",
+   "estilo": "Fiesta · Ambiente",
+   "info": "Utopía abre después de las uvas con su ambiente y su música de siempre.",
+   "gratis": false
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Nochevieja en la Sala Z",
+   "support": "",
+   "venue": "Sala Z",
+   "time": "01:00",
+   "url": "https://www.instagram.com/sala_z_/",
+   "estilo": "Fiesta · DJ",
+   "info": "Madrugada del 1 de enero, después de las uvas",
+   "gratis": false
+  },
+  {
+   "date": "2027-01-01",
+   "band": "NEW YEAR´S EVE PARTY",
+   "support": "Anita Shaker, Bram Stomper, GaragErika, Psychopomodoro (DJs)",
+   "venue": "Sala Creedence",
+   "time": "01:00",
+   "url": "https://creedencesound.com/agenda_creedence/new-years-eve-party",
+   "estilo": "Garage + Sixties",
+   "info": "Sesión de selectores sixties y garage después de las uvas. Entrada libre.",
+   "gratis": true
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Bembé: Noche de Viejas",
+   "support": "SÄS, Kampy, Lexieh",
+   "venue": "Bembe Club",
+   "time": "01:00",
+   "url": "https://site.fourvenues.com/es/bembe-club-zaragoza/events/FHTU",
+   "estilo": "Fiesta · DJ",
+   "info": "Noche de Viejas en Bembé después de las uvas. Entrada con copa.",
+   "gratis": false
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Kroma: última fiesta del año",
+   "support": "",
+   "venue": "Sala López",
+   "time": "02:00",
+   "url": "https://www.instagram.com/salalopez/",
+   "estilo": "Fiesta · DJ",
+   "info": "Nochevieja en la López después de las uvas (madrugada del 1 de enero). Incluye una copa y ropero",
+   "gratis": false
+  },
+  {
    "date": "2027-01-02",
    "band": "CantaJuego",
    "support": "",
@@ -72,6 +160,17 @@
    "estilo": "Heavy Metal",
    "info": "",
    "gratis": false
+  },
+  {
+   "date": "2027-01-02",
+   "band": "Bea Fair",
+   "support": "",
+   "venue": "Sala Creedence",
+   "time": "23:30",
+   "url": "https://www.instagram.com/sala_creedence/",
+   "estilo": "Fiesta · DJ",
+   "info": "Primer sábado del año · indie dance y techno hypnotic · 3 decks · de 23:30 a 4:30 · Entrada libre",
+   "gratis": true
   },
   {
    "date": "2027-01-03",
@@ -2293,7 +2392,7 @@
   "2027-04-03|joaquinhernandez": "21:00",
   "2027-05-22|latraviataoperadeverdi": "19:00",
   "2027-05-28|kadecsantaanna": "20:00",
-  "2027-01-08|therapantsinverfest": "19:30",
+  "2027-01-08|therapantsinverfest": "20:00",
   "2027-01-02|vermuticswingdeanonuevo": "12:00",
   "2027-01-10|muyintimojorgecasado": "17:00",
   "2027-01-09|tributototal": "21:00",
@@ -2319,7 +2418,9 @@
   "2027-01-05|jamdelzorro": "21:30",
   "2027-02-20|clearwatercreedencerevivaltributoacreedenceclearwaterrevival": "21:00",
   "2027-01-08|ironmanostributoaironmaiden": "21:30",
-  "2027-04-16|thewatchplaysgenesis": "20:00"
+  "2027-04-16|thewatchplaysgenesis": "20:00",
+  "2026-12-28|esenzia10anosdehistoria": "19:30",
+  "2026-12-31|viicampanadasclandestinascreedence": "16:30"
  },
  "quitar": [
   {
@@ -3171,6 +3272,42 @@
   {
    "date": "2027-02-07",
    "band": "Solistas y Coro Sinfónico Amici Musicae"
+  },
+  {
+   "date": "2026-12-27",
+   "band": "Somardas Comedy. Especial Fin de Año"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "The Moorland"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Carmen París"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "Edu Mecanismo"
+  },
+  {
+   "date": "2026-12-26",
+   "band": "25 años de Desafinado con Fonki Cheff & Ladyfunk"
+  },
+  {
+   "date": "2026-12-31",
+   "band": "Happy New Year Fest"
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Nochevieja en La Casa del Loco"
+  },
+  {
+   "date": "2027-01-01",
+   "band": "Loco: Nochevieja"
+  },
+  {
+   "date": "2026-12-31",
+   "band": "NOCHEVIEJA"
   }
  ],
  "descripciones": {
